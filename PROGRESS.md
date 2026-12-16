@@ -4,11 +4,11 @@
 | Étape | Statut |
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
-| 1. Site fonctionnel | ✅ Terminée (83 questions d'exemple), **en attente de relecture** |
-| 2. Banque de questions (500) | ⏳ À faire |
+| 1. Site fonctionnel | ✅ Terminée et validée |
+| 2. Banque de questions (500) | 🟡 En cours : lot 1 (T6) terminé, **en attente de relecture** — 168/500 |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** attendre le retour de l'utilisateur sur le site. Ensuite, étape 2, lot 1 : **thème 6, Relations avec les clients** (thème le plus pondéré et à 16 questions A), environ 85 questions pour atteindre ≈ 95. Ensuite, dans l'ordre : T8 (finance durable en priorité), T7, T1, puis les petits thèmes.
+**Prochaine action :** attendre la relecture du lot 1 par l'utilisateur. Ensuite, lot 2 : **thème 8, Gestion collective**, en commençant par le sous-thème 8.7 Finance durable (15 questions à l'examen). Objectif : environ 86 nouvelles questions pour atteindre ≈ 95. Avant de le rédiger, télécharger SFDR, Taxonomie et la doctrine AMF finance durable (EUR-Lex, amf-france.org).
 
 **Règles de travail :** commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -95,14 +95,38 @@
 | T3 | 6 | exemples |
 | T4 | 6 | exemples |
 | T5 | 6 | exemples |
-| T6 | 10 | exemples |
+| T6 | 95 | exemples + lot 1 |
 | T7 | 9 | exemples |
 | T8 | 9 | exemples |
 | T9 | 6 | exemples |
 | T10 | 5 | exemples |
 | T11 | 5 | exemples |
 | T12 | 6 | exemples |
-| **Total** | **83** (30 A, 53 C) | |
+| **Total** | **168** (85 A, 83 C) | |
+
+## Objectifs par thème (banque de 500)
+T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
+
+## Lot 1 : thème 6 « Relations avec les clients » (85 questions, T06-011 à T06-095)
+- Répartition par sous-thème, total après le lot (cible proportionnelle à l'examen) : 6.1.1 = 20 · 6.1.2 = 7 · 6.2 = 19 · 6.3 = 11 · 6.4 = 11 · 6.5 = 8 · 6.6 = 4 · 6.7 = 4 · 6.8 = 7 · 6.9 = 4.
+- Types : définitions, cas pratiques, calculs (frais, courtage, alertes de 10 %, FGDR), mises en situation, pièges.
+- Sources téléchargées dans `sources/textes/` : directive MIF 2, règlement délégué 2017/565 et directive déléguée 2017/593 (EUR-Lex, version d'origine, non consolidée).
+- Vérification :
+  1. Réponse à l'aveugle (relecture des énoncés et propositions sans la réponse) : 85/85 conformes, aucun écart.
+  2. Chiffres vérifiés sur le texte officiel : avis d'exécution J+1 ouvré (2017/565 art. 59) ; relevé de gestion trimestriel, mensuel avec levier (art. 60) ; alertes de baisse de 10 % (art. 62) ; relevé des avoirs trimestriel (art. 63) ; OPC programmés, semestriel (art. 59 § 3) ; réexamen annuel de la politique d'exécution (art. 66) et de la politique de sélection (art. 65) ; adéquation (art. 54 § 3, 6, 9, 11, 12, 13) ; performances passées sur 5 ans (art. 44) ; enregistrements 5 à 7 ans (MIF 2 art. 16 § 7) ; offres groupées (art. 24 § 11) ; consentement exprès hors plate-forme (art. 27 § 5) ; seuils des professionnels par nature (annexe II) ; contreparties éligibles (art. 30) ; avantages mineurs (2017/593 art. 12) ; information annuelle sur les rétrocessions (2017/593 art. 11) ; certification AMF dans les 6 mois (DOC-2009-29).
+  3. Vérifiés par recherche sur le site de l'AMF : interdiction des options binaires (décision AMF du 2 juillet 2019), restrictions sur les CFD (décision du 1er août 2019), interdiction de la publicité électronique (CFD, options binaires, forex) ; supervision de 4 ans au maximum (orientations ESMA).
+- Corrigé :
+  - T06-004 (exemple) rattachée au § 6.1.1 (A) au lieu du § 6.1.2 (C), car le programme officiel place la catégorisation au § 6.1.1 ;
+  - positions des bonnes réponses rééquilibrées : la réponse B était correcte dans 72 % des cas ; répartition désormais d'environ 25 % par lettre.
+- Reste incertain (`a_verifier: true`) :
+  - T06-042 : caractéristiques des AMC (pas de texte AMF consulté) ;
+  - T06-052 : revue annuelle des compétences (orientations ESMA non téléchargées) ;
+  - T06-077 : périmètre des « frais courants » ;
+  - T06-078 : exclusions du droit de rétractation (art. L. 341-16 du CMF ; Légifrance refuse les accès automatiques, erreur 403) ;
+  - T06-083 : effets de la recevabilité d'un dossier de surendettement ;
+  - T06-087 : répartition d'un compte joint pour la garantie FGDR.
+- Limite constatée : dans plusieurs questions, la bonne réponse est la proposition la plus longue et la plus nuancée, et certains distracteurs sont peu plausibles. Les questions sont donc plus faciles que celles de l'examen réel. Ce point est à corriger dans les prochains lots (distracteurs plausibles de longueur comparable), puis par une passe de durcissement du lot 1 si l'utilisateur le souhaite.
+- Accès aux sources : EUR-Lex et amf-france.org fonctionnent ; Légifrance renvoie une erreur 403 aux téléchargements automatiques.
 
 ## Corrections / incertitudes
 ### Lot d'exemples (étape 1)
