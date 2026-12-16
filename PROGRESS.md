@@ -5,10 +5,10 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | 🟡 En cours : lots 1 (T6), 2 (T8) et 3 (T7) terminés — 325/500 |
+| 2. Banque de questions (500) | 🟡 En cours : lots 1 à 4 terminés (T6, T8, T7, T1) — 371/500 |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** lot 4 : **thème 1, Cadre institutionnel et réglementaire** (14 questions à l'examen, catégorie A). Objectif : environ 46 nouvelles questions pour atteindre ≈ 55, puis durcir les exemples T1. Enchaîner ensuite les thèmes 2, 5, 9, 12, 3, 4, 10 et 11.
+**Prochaine action :** lot 5 : **thèmes 2, 3 et 4** (catégorie A : déontologie et réclamations, LCB-FT, abus de marché). Objectif : T2 ≈ 30, T3 ≈ 20, T4 ≈ 15, soit 24 + 14 + 9 = 47 nouvelles questions, avec durcissement des exemples. Doctrine réclamations téléchargée : instruction AMF DOC-2012-07 (version 2023).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -90,7 +90,7 @@
 ## Banque de questions
 | Thème | Questions | Lots |
 |---|---|---|
-| T1 | 9 | exemples |
+| T1 | 55 | exemples (durcis) + lot 4 |
 | T2 | 6 | exemples |
 | T3 | 6 | exemples |
 | T4 | 6 | exemples |
@@ -102,7 +102,7 @@
 | T10 | 5 | exemples |
 | T11 | 5 | exemples |
 | T12 | 6 | exemples |
-| **Total** | **325** (85 A, 240 C) | |
+| **Total** | **371** (85 A, 286 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -127,6 +127,24 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - positions 20 / 20 / 20 / 20 ;
   - relecture à l'aveugle : **80/80**.
 - Points à vérifier : T07-053 (référence de la doctrine AMF sur les produits complexes), T07-058 (plafonds des livrets, Légifrance), T07-009 (exemple).
+
+## Lot 4 : thème 1 « Cadre institutionnel et réglementaire » (46 questions, T01-010 à T01-055)
+- Total par paragraphe : 1.1 = 8 · 1.2.1 = 8 · 1.2.2 = 4 · 1.3 = 12 · 1.5.1 = 8 · 1.5.2 = 8 · 1.8 = 7.
+- Contenu :
+  - AMF : missions, statut, Collège et Commission des sanctions, recours devant le Conseil d'État ou la cour d'appel de Paris ;
+  - ACPR ; HCSF (35 % et 25 ans) ;
+  - règlement et directive ; ESMA ; SESF ; procédure législative ordinaire ; MRU ;
+  - OICV, FSB, Bâle III (CET1 de 4,5 %) ;
+  - PSI ; services d'investissement et services connexes ; agent lié ; CIF ; agrément ACPR et AMF ; passeport ; PSFP ; conseil et recommandation générale ; ORIAS ;
+  - économie : PIB, IPCH, taux directeurs, politique budgétaire, QE, courbe inversée ;
+  - marchés internationaux : change, euro-obligations, risque souverain, interbancaire, risque systémique, subprimes ;
+  - instruments financiers : titres, contrats, dématérialisation, nominatif et porteur, jetons.
+- Les 9 exemples T1 ont été durcis.
+- Contrôles :
+  - la bonne réponse est la plus longue dans 15 questions sur 55 ;
+  - relecture à l'aveugle : **55/55**.
+  - Correction après la relecture : T01-024 (les SGP sont une catégorie de PSI distincte des entreprises d'investissement). Formulation précisée : T01-007, T01-027.
+- À vérifier : T01-015 (décision HCSF, référence exacte), T01-034 (périmètre de l'ORIAS), avec Légifrance inaccessible.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
