@@ -5,10 +5,10 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | 🟡 En cours : lot 1 (T6) terminé puis durci, **en attente de relecture** — 168/500 |
+| 2. Banque de questions (500) | 🟡 En cours : lots 1 (T6) et 2 (T8) terminés ; lot 2 **en attente de relecture** — 254/500 |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** attendre la relecture du lot 1 durci par l'utilisateur. Ensuite, lot 2 : **thème 8, Gestion collective**, en commençant par le sous-thème 8.7 Finance durable (15 questions à l'examen). Objectif : environ 86 nouvelles questions pour atteindre ≈ 95. Avant de le rédiger, télécharger SFDR, Taxonomie et la doctrine AMF finance durable (EUR-Lex, amf-france.org).
+**Prochaine action :** attendre la relecture du lot 2 par l'utilisateur. Ensuite, lot 3 : **thème 7, Instruments financiers** (21 questions à l'examen, catégorie C). Objectif : environ 71 nouvelles questions pour atteindre ≈ 80. Durcir aussi les 9 exemples T7, que l'indicateur de longueur signale. Contrôler les sous-paragraphes 7.x et leurs effectifs dans config.json avant de rédiger.
 
 **Règles de travail :** commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -97,15 +97,44 @@
 | T5 | 6 | exemples |
 | T6 | 95 | exemples + lot 1 |
 | T7 | 9 | exemples |
-| T8 | 9 | exemples |
+| T8 | 95 | exemples (durcis) + lot 2 |
 | T9 | 6 | exemples |
 | T10 | 5 | exemples |
 | T11 | 5 | exemples |
 | T12 | 6 | exemples |
-| **Total** | **168** (85 A, 83 C) | |
+| **Total** | **254** (85 A, 169 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
+
+## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
+- Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
+- Contenu du 8.7 :
+  - SFDR : définitions, articles 4, 6, 8 et 9, indicateurs PAI, révision en cours ;
+  - Taxonomie : 4 conditions, 6 objectifs, activités habilitantes et transitoires, DNSH, garanties minimales, gaz et nucléaire, indicateurs CA/CapEx/OpEx, article 7 ;
+  - préférences de durabilité MIF 2 ;
+  - doctrine AMF DOC-2020-03 (communication centrale, réduite ou limitée ; seuils de 20 % et 90 % ; exclusions du calcul) ;
+  - orientations ESMA sur les noms de fonds (80 %, exclusions PAB ou CTB) ;
+  - indices CTB et PAB (30 % / 50 %, puis 7 % par an) ;
+  - labels ISR 2024 (sélectivité de 30 %, exclusions fossiles), Greenfin et Finansol, fonds 90/10, loi PACTE ;
+  - article 29 de la loi Énergie-Climat ;
+  - approches ISR et engagement ;
+  - investissement à impact ;
+  - obligations EuGB (85 %) et sustainability-linked bonds ;
+  - scopes 1, 2 et 3 ; risques physiques et de transition.
+- Les 9 exemples T8 ont été durcis. T08-062 a été remplacée par une question sur la frontière efficiente, car elle faisait doublon avec T07-001 (diversification).
+- Sources téléchargées : SFDR 2019/2088, Taxonomie 2020/852, règlement délégué 2022/1288, directives 2009/65 et 2011/61 (EUR-Lex), DOC-2020-03 version du 30/12/2024 (amf-france.org). Recherches web : accord provisoire sur la révision de SFDR du 19/11/2026, référentiel du label ISR 2024.
+- Contrôles :
+  - la bonne réponse est la plus longue dans 34 questions sur 95 ; indicateur « > 30 % » : 1 % ;
+  - positions A 24 · B 24 · C 24 · D 23 ;
+  - relecture à l'aveugle par un relecteur indépendant : 95/95 en accord, après correction d'un décalage d'une ligne dans ses réponses T08-073 à T08-083.
+- Corrections après la relecture : T08-034 précise la version de la doctrine (décembre 2024) ; T08-036 a été reformulée (sélectivité de 10 %) pour lever l'ambiguïté entre communication centrale et réduite.
+- `valider.py` : la détection des propositions en double conserve désormais les signes (−1 / +1, −4 % / +4 %).
+- Points à vérifier :
+  - **T08-020** : la révision de SFDR n'est pas encore publiée au JOUE. Mettre à jour la question dès la publication ; les autres questions SFDR deviendront obsolètes à l'application du nouveau texte.
+  - **T08-048** : obligations de la loi PACTE en assurance vie (L. 131-1-2 C. assur., Légifrance inaccessible).
+  - **T08-083** : quota FCPI de 70 % (L. 214-30 CMF).
+  - T08-004 reste marquée depuis les exemples.
 
 ## Lot 1 : thème 6 « Relations avec les clients » (85 questions, T06-011 à T06-095)
 - Répartition par sous-thème, total après le lot (cible proportionnelle à l'examen) : 6.1.1 = 20 · 6.1.2 = 7 · 6.2 = 19 · 6.3 = 11 · 6.4 = 11 · 6.5 = 8 · 6.6 = 4 · 6.7 = 4 · 6.8 = 7 · 6.9 = 4.

@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "lot-1-theme-6"
+  "lot": "lot-2-theme-8"
  },
  "questions": [
   {
@@ -1419,18 +1419,18 @@
    "difficulte": 2,
    "enonce": "Pour un OPCVM, quelle règle de division des risques s'applique aux titres d'un même émetteur (règle dite « 5/10/40 ») ?",
    "propositions": [
-    "Au plus 5 % de l'actif par émetteur, sans exception",
-    "Au plus 5 % de l'actif par émetteur, pouvant être porté à 10 %, à condition que les lignes de plus de 5 % ne dépassent pas 40 % de l'actif au total",
-    "Au plus 10 % par émetteur et 50 % au total",
-    "Au plus 40 % par émetteur"
+    "5 % par émetteur, porté à 10 % si le total des lignes de plus de 5 % ne dépasse pas 40 % de l'actif",
+    "5 % par émetteur, porté à 40 % pour un seul émetteur si les autres lignes restent sous 10 %",
+    "10 % par émetteur, porté à 20 % si le total des lignes de plus de 10 % ne dépasse pas 40 % de l'actif",
+    "5 % par émetteur, porté à 10 % si le total des lignes de plus de 5 % ne dépasse pas 50 % de l'actif"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Règle des 5/10/40 : 5 % maximum de l'actif dans les titres d'un même émetteur ; cette limite peut être portée à 10 %, à condition que le total des lignes dépassant 5 % n'excède pas 40 % de l'actif.",
    "pourquoi_faux": [
-    "La limite de 5 % peut être portée à 10 %.",
     "",
-    "Ce ne sont pas les seuils réglementaires.",
-    "40 % correspond au plafond cumulé des lignes de plus de 5 %, pas à une limite par émetteur."
+    "Aucune ligne ne peut dépasser 10 %, hors ratios dérogatoires (par exemple 35 % pour certains émetteurs publics).",
+    "Les seuils sont 5 % et 10 %, et non 10 % et 20 %.",
+    "La limite globale des lignes de plus de 5 % est de 40 %, et non de 50 %."
    ],
    "rappel_cours": "Des dérogations existent : jusqu'à 35 %, voire 100 % sous conditions, pour les titres émis ou garantis par un État ; règles spécifiques pour les fonds indiciels.",
    "source": "Directive OPCVM 2009/65/CE art. 52 ; Code monétaire et financier, art. R. 214-21",
@@ -1446,18 +1446,18 @@
    "difficulte": 2,
    "enonce": "Un fonds a réalisé une performance annuelle de 8 %, avec une volatilité de 12 %. Le taux sans risque est de 2 %. Quel est son ratio de Sharpe ?",
    "propositions": [
-    "0,25",
-    "0,50",
     "0,67",
-    "1,50"
+    "0,83",
+    "0,25",
+    "0,50"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Ratio de Sharpe = (performance − taux sans risque) / volatilité = (8 % − 2 %) / 12 % = 0,50.",
    "pourquoi_faux": [
-    "Ce résultat ne correspond pas à la formule.",
-    "",
-    "0,67 = 8 / 12. Cette réponse oublie de retrancher le taux sans risque.",
-    "1,5 = 12 / 8. Cette réponse inverse la formule."
+    "0,67 correspond à 8 / 12 : le taux sans risque n'a pas été retranché.",
+    "0,83 correspond à 10 / 12 : le taux sans risque a été ajouté au lieu d'être retranché.",
+    "0,25 correspond à 2 / 8 : le calcul n'a pas de sens.",
+    ""
    ],
    "rappel_cours": "Le ratio de Sharpe mesure la rémunération de chaque unité de risque pris. Plus il est élevé, mieux c'est. Ne pas le confondre avec la tracking error (écart de suivi par rapport à l'indice de référence) ni avec le ratio d'information.",
    "source": "Programme AMF § 8.2.2 (mesures de performances des fonds)",
@@ -1473,18 +1473,18 @@
    "difficulte": 1,
    "enonce": "Qu'est-ce qu'une gestion indicielle (passive) ?",
    "propositions": [
-    "Une gestion qui cherche à battre son indice de référence en sélectionnant les meilleurs titres",
+    "Une gestion qui suit un indice, mais s'en écarte librement selon les convictions du gérant",
+    "Une gestion qui investit à parts égales dans les titres d'un indice pour le surperformer",
     "Une gestion qui cherche à répliquer le plus fidèlement possible la performance d'un indice",
-    "Une gestion qui garantit le capital à l'échéance",
-    "Une gestion qui n'investit que dans des titres non cotés"
+    "Une gestion qui cherche à battre son indice de référence en sélectionnant les meilleurs titres"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "La gestion indicielle cherche à reproduire la performance d'un indice, par réplication physique ou synthétique. Ses frais sont généralement faibles. La qualité de la réplication se mesure par la tracking error.",
    "pourquoi_faux": [
-    "Cela décrit la gestion active.",
+    "S'écarter librement de l'indice relève de la gestion active, au moins en partie.",
+    "L'équipondération en vue de surperformer est une stratégie active (smart beta), et non une réplication.",
     "",
-    "Cela décrit la gestion à capital garanti ou protégé.",
-    "Cela décrit le capital-investissement (private equity)."
+    "Chercher à battre l'indice relève de la gestion active."
    ],
    "rappel_cours": "Les ETF (trackers) sont des OPC indiciels cotés en continu. Gestion active : stock picking, approche top-down ou bottom-up, objectif de surperformance.",
    "source": "Programme AMF § 8.6",
@@ -1500,18 +1500,18 @@
    "difficulte": 2,
    "enonce": "Au sens du règlement SFDR, quelle est la différence entre un fonds « article 8 » et un fonds « article 9 » ?",
    "propositions": [
-    "Un fonds article 8 promeut des caractéristiques environnementales ou sociales ; un fonds article 9 a pour objectif l'investissement durable",
-    "Un fonds article 8 a pour objectif l'investissement durable ; un fonds article 9 ne prend pas en compte la durabilité",
-    "Les deux catégories sont des labels délivrés par l'AMF",
-    "Un fonds article 9 est obligatoirement un fonds indiciel climat"
+    "L'article 8 a pour objectif l'investissement durable ; l'article 9 promeut des caractéristiques E ou S",
+    "L'article 8 promeut des caractéristiques E ou S ; l'article 9 a pour objectif l'investissement durable",
+    "L'article 8 exige un label ISR ; l'article 9 exige un label Greenfin",
+    "L'article 8 vise les fonds environnementaux ; l'article 9 les fonds sociaux"
    ],
-   "bonne_reponse": 0,
+   "bonne_reponse": 1,
    "explication": "SFDR est un règlement de transparence. Les produits « article 8 » promeuvent des caractéristiques environnementales ou sociales, sous réserve de bonnes pratiques de gouvernance. Les produits « article 9 » ont pour objectif l'investissement durable.",
    "pourquoi_faux": [
+    "Les définitions sont inversées.",
     "",
-    "Les articles sont inversés. Les produits sans prise en compte de la durabilité relèvent de l'article 6.",
-    "SFDR n'est pas un label. Ce sont des catégories de transparence déclarées par les acteurs.",
-    "Un fonds article 9 n'est pas nécessairement indiciel."
+    "La classification SFDR est indépendante des labels.",
+    "Les deux articles couvrent à la fois l'environnemental et le social."
    ],
    "rappel_cours": "SFDR (règlement (UE) 2019/2088) impose une transparence aux acteurs et aux produits. Article 6 : intégration des risques de durabilité. Article 8 : promotion de caractéristiques E/S. Article 9 : objectif d'investissement durable. Une révision de SFDR est en cours au niveau européen.",
    "source": "Règlement (UE) 2019/2088 (SFDR), art. 6, 8 et 9",
@@ -1535,10 +1535,10 @@
    "bonne_reponse": 2,
    "explication": "La taxonomie retient 6 objectifs environnementaux : atténuation du changement climatique, adaptation, utilisation durable et protection des ressources aquatiques et marines, transition vers une économie circulaire, prévention et réduction de la pollution, protection et restauration de la biodiversité et des écosystèmes.",
    "pourquoi_faux": [
-    "Il y a plus de 3 objectifs.",
-    "Il y a plus de 4 objectifs.",
+    "Le règlement compte six objectifs.",
+    "Quatre objectifs ont reçu leurs critères techniques en 2023, avec l'acte délégué environnemental, mais le règlement en compte six au total.",
     "",
-    "17 correspond aux objectifs de développement durable (ODD) de l'ONU."
+    "17 est le nombre d'objectifs de développement durable (ODD) de l'ONU."
    ],
    "rappel_cours": "Une activité est « alignée » sur la taxonomie si elle contribue substantiellement à au moins un objectif, ne cause pas de préjudice important aux autres (principe DNSH), respecte des garanties sociales minimales et satisfait aux critères techniques.",
    "source": "Règlement (UE) 2020/852 (Taxonomie), art. 9",
@@ -1555,17 +1555,17 @@
    "enonce": "Une société de gestion sélectionne, dans chaque secteur d'activité, les entreprises ayant les meilleures notes ESG, sans exclure aucun secteur. Quelle approche ISR met-elle en œuvre ?",
    "propositions": [
     "L'exclusion sectorielle",
-    "Le « best-in-class »",
-    "L'investissement à impact",
-    "L'exclusion normative"
+    "Le best effort",
+    "Le best-in-universe",
+    "Le best-in-class"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Le « best-in-class » consiste à privilégier, au sein de chaque secteur, les émetteurs les mieux notés sur les critères ESG, sans écarter de secteur a priori.",
    "pourquoi_faux": [
-    "L'exclusion sectorielle écarte des secteurs entiers, comme le tabac ou le charbon.",
-    "",
-    "L'investissement à impact recherche un impact positif mesurable, en plus de la performance financière.",
-    "L'exclusion normative écarte les entreprises qui ne respectent pas des normes internationales, comme le Pacte mondial ou les conventions de l'OIT."
+    "Aucun secteur n'est exclu : il ne s'agit pas d'une exclusion sectorielle.",
+    "Le best effort retient les entreprises en progrès, pas les mieux notées.",
+    "Le best-in-universe compare tous les émetteurs entre eux, sans raisonner secteur par secteur.",
+    ""
    ],
    "rappel_cours": "Approches ISR : exclusions (sectorielles ou normatives), best-in-class, best-in-universe, best effort, thématique, impact, engagement actionnarial (dialogue avec les entreprises, vote en assemblée générale).",
    "source": "Programme AMF § 8.7 (finance durable)",
@@ -1581,18 +1581,18 @@
    "difficulte": 1,
    "enonce": "Dans l'acronyme ESG, à quoi correspond le critère « G » ?",
    "propositions": [
-    "Garantie",
+    "Gestion des risques",
+    "Garanties sociales",
     "Gouvernance",
-    "Gestion",
-    "Géographie"
+    "Croissance verte (green growth)"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "ESG signifie Environnement, Social et Gouvernance. Le pilier gouvernance couvre par exemple l'indépendance du conseil, la rémunération des dirigeants, l'éthique des affaires et les droits des actionnaires.",
    "pourquoi_faux": [
-    "« Garantie » n'est pas un pilier ESG.",
+    "La gestion des risques n'est pas l'un des trois piliers ESG.",
+    "Les aspects sociaux relèvent du « S ».",
     "",
-    "« Gestion » n'est pas un pilier ESG.",
-    "« Géographie » n'est pas un pilier ESG."
+    "La croissance verte relève du « E », et non du « G »."
    ],
    "rappel_cours": "E : émissions de gaz à effet de serre, biodiversité, eau. S : conditions de travail, santé et sécurité, relations avec les parties prenantes. G : gouvernance d'entreprise.",
    "source": "Programme AMF § 8.7",
@@ -1608,18 +1608,18 @@
    "difficulte": 2,
    "enonce": "Comment le droit européen définit-il un FIA (fonds d'investissement alternatif) ?",
    "propositions": [
-    "Tout fonds investi exclusivement dans des actifs non cotés",
-    "Tout OPC qui n'est pas un OPCVM relevant de la directive OPCVM",
     "Tout fonds réservé aux investisseurs professionnels",
-    "Tout fonds bénéficiant d'un passeport européen de commercialisation auprès du grand public"
+    "Tout OPC qui n'est pas un OPCVM relevant de la directive OPCVM",
+    "Tout fonds utilisant un effet de levier supérieur à 2",
+    "Tout fonds investi principalement dans des actifs non cotés"
    ],
    "bonne_reponse": 1,
    "explication": "La directive AIFM définit les FIA de manière résiduelle : ce sont les OPC qui lèvent des capitaux auprès d'investisseurs pour les investir selon une politique définie, et qui ne sont pas des OPCVM. Cette catégorie est très large : fonds ouverts à des investisseurs non professionnels, FCPR, SCPI, OPCI…",
    "pourquoi_faux": [
-    "De nombreux FIA investissent dans des actifs cotés.",
+    "Certains FIA sont ouverts aux non-professionnels (FIVG, SCPI, FCPI).",
     "",
-    "Certains FIA sont ouverts aux investisseurs non professionnels.",
-    "Le passeport de commercialisation auprès du grand public est l'apanage des OPCVM."
+    "L'effet de levier n'est pas le critère de définition d'un FIA.",
+    "De nombreux FIA investissent dans des titres cotés (FIVG, fonds de fonds)."
    ],
    "rappel_cours": "OPCVM : directive 2009/65/CE, passeport européen de commercialisation auprès du public, règles d'investissement strictes. FIA : directive 2011/61/UE (AIFM), qui encadre surtout le gestionnaire.",
    "source": "Directive 2011/61/UE (AIFM), art. 4 ; Code monétaire et financier, art. L. 214-24",
@@ -1635,17 +1635,17 @@
    "difficulte": 2,
    "enonce": "Quel est le rôle du dépositaire d'un OPC ?",
    "propositions": [
-    "Prendre les décisions d'investissement du fonds",
-    "Assurer la garde des actifs et contrôler la régularité des décisions de la société de gestion",
-    "Commercialiser les parts auprès du public",
-    "Certifier les comptes annuels du fonds"
+    "Conserver les actifs du fonds et prendre, avec la société de gestion, les décisions d'investissement",
+    "Conserver les actifs et contrôler la régularité des décisions de la société de gestion",
+    "Calculer la valeur liquidative et commercialiser les parts du fonds",
+    "Certifier les comptes annuels et contrôler la régularité des décisions"
    ],
    "bonne_reponse": 1,
    "explication": "Le dépositaire conserve les actifs de l'OPC (garde et tenue de position), contrôle la régularité des décisions de la société de gestion et suit les flux de liquidités.",
    "pourquoi_faux": [
     "Les décisions d'investissement relèvent de la société de gestion.",
     "",
-    "La commercialisation relève des distributeurs.",
+    "Le calcul de la VL relève de la SGP ou de son délégataire, et la commercialisation des distributeurs.",
     "La certification des comptes relève du commissaire aux comptes."
    ],
    "rappel_cours": "Les acteurs d'un OPC : société de gestion, dépositaire, valorisateur, centralisateur, commissaire aux comptes et distributeurs. Le dépositaire doit être indépendant de la société de gestion.",
@@ -4539,6 +4539,2328 @@
    ],
    "rappel_cours": "L'AMF publie des listes noires de sites non autorisés proposant ces produits. Elle invite les épargnants à vérifier qu'un intermédiaire est autorisé avant d'investir.",
    "source": "Loi n° 2016-1691 du 9 décembre 2016 (Sapin 2) ; Code monétaire et financier, art. L. 533-12-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-010",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – investissement durable",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Au sens du règlement SFDR (art. 2, point 17), laquelle de ces conditions N'EST PAS exigée pour qu'un investissement soit qualifié d'« investissement durable » ?",
+   "propositions": [
+    "Les sociétés bénéficiaires appliquent des pratiques de bonne gouvernance",
+    "L'investissement contribue à un objectif environnemental ou social",
+    "L'activité financée est alignée sur la taxonomie européenne",
+    "L'investissement ne cause de préjudice important à aucun de ces objectifs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La définition SFDR de l'investissement durable repose sur trois conditions : une contribution à un objectif environnemental ou social, l'absence de préjudice important (DNSH) et la bonne gouvernance des sociétés investies. L'alignement sur la taxonomie n'est pas exigé. Un investissement peut être durable au sens de SFDR sans être aligné sur la taxonomie, notamment s'il poursuit un objectif social, que la taxonomie ne couvre pas.",
+   "pourquoi_faux": [
+    "La bonne gouvernance des sociétés investies est la troisième condition de la définition.",
+    "C'est l'une des trois conditions cumulatives de la définition SFDR.",
+    "",
+    "C'est le principe « ne pas causer de préjudice important » (DNSH), exigé par la définition SFDR."
+   ],
+   "rappel_cours": "Investissement durable SFDR = contribution E ou S + DNSH + bonne gouvernance. « Aligné taxonomie » est une notion distincte, plus étroite et uniquement environnementale.",
+   "source": "Règlement (UE) 2019/2088 (SFDR), art. 2, point 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-011",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – risque de durabilité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une inondation pourrait endommager les usines d'une entreprise et faire chuter la valeur de ses actions détenues par un fonds. Au sens de SFDR, de quelle notion s'agit-il ?",
+   "propositions": [
+    "Une principale incidence négative sur les facteurs de durabilité",
+    "Un risque en matière de durabilité",
+    "Un préjudice important au sens du principe DNSH",
+    "Un facteur de durabilité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le risque en matière de durabilité est un événement ou une situation environnementale, sociale ou de gouvernance qui, s'il survient, pourrait avoir une incidence négative importante sur la valeur de l'investissement. C'est une approche « de l'extérieur vers l'intérieur » (outside-in).",
+   "pourquoi_faux": [
+    "Les principales incidences négatives désignent l'effet des investissements sur l'environnement ou la société. Ici, c'est l'inverse : l'environnement affecte la valeur de l'investissement.",
+    "",
+    "Le DNSH porte sur le préjudice causé par l'activité financée aux objectifs environnementaux ou sociaux, et non sur un risque pour la valeur.",
+    "Les facteurs de durabilité sont les questions environnementales, sociales, de personnel, de droits de l'homme et de corruption. Ce ne sont pas des événements de risque."
+   ],
+   "rappel_cours": "Risque de durabilité = l'ESG affecte la valeur du placement (outside-in). Principales incidences négatives = le placement affecte l'environnement et la société (inside-out).",
+   "source": "Règlement (UE) 2019/2088 (SFDR), art. 2, point 22",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-012",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – incidences négatives",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que désignent les « principales incidences négatives » (PAI) au sens du règlement SFDR ?",
+   "propositions": [
+    "Les écarts de performance d'un fonds ESG par rapport à son indice de référence",
+    "Les pertes de valeur subies par un fonds du fait d'événements climatiques",
+    "Les effets négatifs des décisions d'investissement sur les facteurs de durabilité",
+    "Les exclusions sectorielles appliquées par la société de gestion"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les principales incidences négatives (« principal adverse impacts ») sont les effets négatifs que les investissements ont sur l'environnement et la société : émissions de gaz à effet de serre, atteintes à la biodiversité, violations des droits sociaux, etc. Elles sont mesurées par des indicateurs définis par le règlement délégué 2022/1288.",
+   "pourquoi_faux": [
+    "L'écart de performance relève de la mesure de performance, pas des incidences de durabilité.",
+    "Une perte de valeur due à un événement climatique relève du risque en matière de durabilité.",
+    "",
+    "Les exclusions sont un outil de gestion, pas une incidence."
+   ],
+   "rappel_cours": "PAI = impact du portefeuille sur le monde (inside-out). Indicateurs obligatoires : tableau 1 de l'annexe I du règlement délégué 2022/1288.",
+   "source": "Règlement (UE) 2019/2088, art. 4 et 7 ; règlement délégué (UE) 2022/1288, annexe I",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-013",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – obligations des entités",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un acteur des marchés financiers emploie en moyenne 650 salariés sur l'exercice. Au regard de l'article 4 de SFDR, quelle obligation s'applique à lui sur les principales incidences négatives ?",
+   "propositions": [
+    "Choisir entre publier cette déclaration ou expliquer pourquoi il ne prend pas en compte les PAI",
+    "Publier sur son site une déclaration sur sa prise en compte des PAI, sans possibilité de s'en dispenser",
+    "Aucune obligation, la déclaration PAI ne concernant que les entités de plus de 1 000 salariés",
+    "Publier une déclaration sur les PAI uniquement pour ses fonds article 9"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Au-delà de 500 salariés en moyenne sur l'exercice, l'acteur des marchés financiers doit publier et tenir à jour sur son site internet une déclaration sur ses politiques de diligence raisonnable concernant les principales incidences négatives. En dessous, il peut soit les prendre en compte et le déclarer, soit expliquer pourquoi il ne le fait pas (« comply or explain »).",
+   "pourquoi_faux": [
+    "Le choix « appliquer ou expliquer » n'est ouvert qu'aux acteurs de 500 salariés ou moins.",
+    "",
+    "Le seuil de SFDR est de 500 salariés en moyenne sur l'exercice.",
+    "La déclaration de l'article 4 se fait au niveau de l'entité, pas seulement de certains fonds."
+   ],
+   "rappel_cours": "SFDR art. 4 : plus de 500 salariés → déclaration PAI obligatoire. 500 ou moins → appliquer ou expliquer.",
+   "source": "Règlement (UE) 2019/2088, art. 4, § 1 et 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-014",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – classification des produits",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un fonds ne promeut aucune caractéristique environnementale ou sociale et n'a pas d'objectif d'investissement durable. Quelle obligation SFDR s'applique néanmoins à lui ?",
+   "propositions": [
+    "Décrire comment les risques de durabilité sont intégrés, ou expliquer pourquoi ils ne sont pas pertinents",
+    "Aucune : SFDR ne s'applique qu'aux fonds article 8 et article 9",
+    "Indiquer dans sa dénomination qu'il ne prend pas en compte les critères ESG",
+    "Publier chaque année un rapport périodique sur la part d'investissements durables qu'il détient en portefeuille"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Tout produit financier est soumis à l'article 6 de SFDR : l'information précontractuelle décrit la manière dont les risques en matière de durabilité sont intégrés dans les décisions d'investissement et leurs incidences probables sur le rendement. Si ces risques sont jugés non pertinents, une explication claire et succincte doit être donnée. Ces fonds sont couramment appelés « fonds article 6 ».",
+   "pourquoi_faux": [
+    "",
+    "L'article 6 de SFDR s'applique à tous les produits financiers.",
+    "Aucune obligation de dénomination de ce type n'existe.",
+    "Le rapport périodique sur la durabilité (art. 11) concerne les produits article 8 et 9."
+   ],
+   "rappel_cours": "Article 6 : tous les produits (intégration des risques de durabilité). Article 8 : promotion de caractéristiques E/S. Article 9 : objectif d'investissement durable.",
+   "source": "Règlement (UE) 2019/2088, art. 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-015",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – fonds article 8",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un fonds article 8 promeut des caractéristiques environnementales. Laquelle de ces affirmations est exacte ?",
+   "propositions": [
+    "Il doit obligatoirement être titulaire du label ISR",
+    "Il ne peut détenir aucun investissement durable, cette notion étant réservée à l'article 9",
+    "Il doit être intégralement composé d'investissements durables",
+    "Les sociétés dans lesquelles il investit doivent appliquer des pratiques de bonne gouvernance"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'article 8 vise les produits qui promeuvent des caractéristiques environnementales ou sociales, à condition que les sociétés investies appliquent des pratiques de bonne gouvernance. Le fonds peut, s'il le souhaite, s'engager sur une part minimale d'investissements durables. Il n'est pas tenu d'être labellisé.",
+   "pourquoi_faux": [
+    "Le label ISR est une démarche volontaire, distincte de la classification SFDR.",
+    "Un fonds article 8 peut s'engager à détenir une proportion minimale d'investissements durables.",
+    "L'investissement intégralement durable caractérise le fonds article 9.",
+    ""
+   ],
+   "rappel_cours": "Article 8 : promotion E/S + bonne gouvernance des sociétés investies. Part d'investissements durables possible, mais non obligatoire.",
+   "source": "Règlement (UE) 2019/2088, art. 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-016",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – fonds article 9",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un fonds article 9 a pour objectif l'investissement durable. Son gérant envisage d'acheter des actions d'une entreprise rentable, sans contribution identifiée à un objectif environnemental ou social, mais très bien notée en gouvernance. Que prévoit SFDR ?",
+   "propositions": [
+    "L'achat est conforme, la bonne gouvernance de l'entreprise suffisant à qualifier l'investissement de durable",
+    "Hors couverture et liquidités, il ne doit détenir que des investissements durables : l'achat n'est pas conforme",
+    "L'achat est possible dans la limite de 20 % de l'actif net",
+    "L'achat est possible si l'entreprise n'appartient pas à un secteur exclu par le fonds"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un fonds article 9 investit dans des investissements durables. Selon les questions-réponses de la Commission européenne, seuls des actifs détenus à des fins spécifiques, comme la couverture ou la liquidité, peuvent échapper à cette qualification, et ils doivent respecter des garanties minimales. Une entreprise sans contribution à un objectif environnemental ou social ne remplit pas la définition de l'investissement durable.",
+   "pourquoi_faux": [
+    "La bonne gouvernance est une condition nécessaire, mais pas suffisante : la contribution à un objectif E ou S est aussi requise.",
+    "",
+    "SFDR ne prévoit pas de poche libre de 20 % pour les fonds article 9.",
+    "L'absence d'exclusion sectorielle ne suffit pas : l'investissement doit être durable."
+   ],
+   "rappel_cours": "Article 9 = investissements durables, sauf la couverture et les liquidités. Durable = contribution E/S + DNSH + bonne gouvernance.",
+   "source": "Règlement (UE) 2019/2088, art. 9 et art. 2, point 17 ; Q&R de la Commission européenne (2022-2023)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-017",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – indices climat",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un fonds article 9 a pour objectif la réduction des émissions de carbone. Selon SFDR, sur quel type d'indice de référence s'appuie en principe cet objectif, lorsqu'un tel indice est disponible ?",
+   "propositions": [
+    "Un indice ESG « best-in-class » publié par une agence de notation extra-financière reconnue",
+    "Un indice de marché large, pondéré par les capitalisations",
+    "L'indice de référence de la stratégie, quelle que soit sa méthodologie",
+    "Un indice climat de l'UE : « transition climatique » (CTB) ou « accord de Paris » (PAB)"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Lorsqu'un produit a pour objectif la réduction des émissions de carbone, l'objectif d'investissement durable s'entend comme l'exposition à un faible niveau d'émissions de carbone, en vue de réaliser les objectifs de long terme de l'accord de Paris. S'il existe un indice « transition climatique » de l'UE (CTB) ou « accord de Paris » de l'UE (PAB), il est utilisé comme référence. À défaut, le produit explique comment l'objectif est atteint.",
+   "pourquoi_faux": [
+    "SFDR vise les indices climat de l'UE définis par le règlement Benchmark, pas un indice ESG quelconque.",
+    "Un indice de marché large n'intègre pas d'objectif de décarbonation.",
+    "L'indice doit être un indice climat de l'UE, et non un indice quelconque.",
+    ""
+   ],
+   "rappel_cours": "Fonds article 9 bas carbone → indice CTB ou PAB de l'UE (règlement Benchmark 2016/1011 modifié en 2019).",
+   "source": "Règlement (UE) 2019/2088, art. 9, § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-018",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Climat – périmètres d'émissions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pour un constructeur automobile, les émissions de gaz à effet de serre produites par les véhicules vendus lors de leur utilisation par les clients relèvent de quel périmètre ?",
+   "propositions": [
+    "Le scope 0, réservé aux produits vendus",
+    "Le scope 1",
+    "Le scope 3",
+    "Le scope 2"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le GHG Protocol distingue trois périmètres : le scope 1 (émissions directes de l'entreprise), le scope 2 (émissions indirectes liées à l'énergie achetée) et le scope 3 (autres émissions indirectes, en amont et en aval de la chaîne de valeur, dont l'usage des produits vendus). Pour un constructeur automobile, le scope 3 représente l'essentiel des émissions.",
+   "pourquoi_faux": [
+    "Le scope 0 n'existe pas dans le GHG Protocol.",
+    "Le scope 1 couvre les émissions directes de l'entreprise (usines, flotte propre).",
+    "",
+    "Le scope 2 couvre les émissions indirectes liées à l'énergie achetée (électricité, chaleur)."
+   ],
+   "rappel_cours": "Scope 1 : direct. Scope 2 : énergie achetée. Scope 3 : chaîne de valeur, amont et aval.",
+   "source": "GHG Protocol ; règlement délégué (UE) 2022/1288, annexe I, indicateur 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-019",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – indicateurs PAI",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Le règlement délégué 2022/1288 fixe des indicateurs obligatoires de principales incidences négatives. Combien de ces indicateurs obligatoires portent sur les investissements dans des sociétés ?",
+   "propositions": [
+    "14",
+    "18",
+    "10",
+    "24"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le tableau 1 de l'annexe I du règlement délégué 2022/1288 prévoit 14 indicateurs obligatoires pour les investissements dans des sociétés. Exemples : émissions de GES, empreinte carbone, exposition aux combustibles fossiles, biodiversité, violations des principes du Pacte mondial des Nations unies, écart de rémunération entre hommes et femmes, armes controversées. S'y ajoutent 2 indicateurs pour les émetteurs souverains et 2 pour l'immobilier, soit 18 au total.",
+   "pourquoi_faux": [
+    "",
+    "18 correspond au total des indicateurs obligatoires, y compris les 2 indicateurs sur les émetteurs souverains et les 2 sur les actifs immobiliers.",
+    "Le tableau 1 en compte 14 pour les sociétés.",
+    "Le tableau 1 en compte 14 pour les sociétés."
+   ],
+   "rappel_cours": "PAI obligatoires : 14 pour les sociétés + 2 pour les souverains + 2 pour l'immobilier = 18. Il existe aussi des indicateurs facultatifs (tableaux 2 et 3).",
+   "source": "Règlement délégué (UE) 2022/1288, annexe I, tableau 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-020",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR – révision",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un client vous indique avoir lu dans la presse que les fonds « article 8 » et « article 9 » allaient disparaître au profit de nouvelles catégories. Quelle réponse est exacte début 2027 ?",
+   "propositions": [
+    "Les fonds article 8 et 9 sont désormais remplacés par le label ISR",
+    "Un accord politique a été trouvé, mais les articles 8 et 9 restent applicables tant que le texte révisé n'est pas en application",
+    "La révision a été adoptée, mais elle ne concerne que les fonds réservés aux investisseurs professionnels",
+    "Les catégories article 8 et 9 ont été supprimées au 1er janvier 2027 et remplacées par trois nouvelles catégories de produits"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La Commission européenne a proposé en novembre 2025 une révision de SFDR créant des catégories de produits (« durable », « transition », « ESG basics »). Un accord provisoire entre le Parlement et le Conseil a été annoncé en novembre 2026, avec une application différée d'environ deux ans. Tant que le texte révisé n'est pas applicable, les obligations actuelles des articles 6, 8 et 9 continuent de s'appliquer.",
+   "pourquoi_faux": [
+    "Le label ISR est un label français volontaire. Il ne remplace pas la classification SFDR.",
+    "",
+    "La révision concerne l'ensemble des produits. Une dérogation est envisagée pour certains fonds professionnels.",
+    "Le texte révisé prévoit un délai avant son application. Au 1er janvier 2027, les articles 8 et 9 restent en vigueur."
+   ],
+   "rappel_cours": "SFDR « 2.0 » : accord provisoire en novembre 2026, application différée. Les règles actuelles des articles 6, 8 et 9 restent applicables entre-temps.",
+   "source": "Proposition de la Commission du 20/11/2025 ; accord provisoire du 19/11/2026 (à confirmer à la publication au JOUE)",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-021",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – conditions",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Selon l'article 3 du règlement Taxonomie, laquelle de ces conditions N'EST PAS requise pour qu'une activité économique soit considérée comme durable sur le plan environnemental ?",
+   "propositions": [
+    "L'activité contribue substantiellement à au moins un des objectifs environnementaux",
+    "L'activité est exercée dans le respect des garanties minimales prévues par le règlement",
+    "L'activité contribue substantiellement à un objectif social",
+    "L'activité ne cause de préjudice important à aucun des objectifs environnementaux"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une activité est alignée sur la taxonomie si quatre conditions cumulatives sont réunies : (a) une contribution substantielle à au moins un des six objectifs environnementaux ; (b) l'absence de préjudice important aux autres objectifs (DNSH) ; (c) le respect des garanties minimales ; (d) la conformité aux critères d'examen technique fixés par la Commission. La taxonomie actuelle est uniquement environnementale : il n'existe pas de taxonomie sociale en vigueur.",
+   "pourquoi_faux": [
+    "C'est la première condition de l'article 3.",
+    "Le respect des garanties minimales (art. 18) est la troisième condition.",
+    "",
+    "C'est le principe DNSH, deuxième condition de l'article 3."
+   ],
+   "rappel_cours": "Taxonomie, 4 conditions : contribution substantielle + DNSH + garanties minimales + critères d'examen technique.",
+   "source": "Règlement (UE) 2020/852 (Taxonomie), art. 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-022",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – objectifs",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces éléments N'EST PAS l'un des six objectifs environnementaux du règlement Taxonomie ?",
+   "propositions": [
+    "La protection et la restauration de la biodiversité et des écosystèmes",
+    "La réduction de la dépendance énergétique de l'Union européenne",
+    "La transition vers une économie circulaire",
+    "L'adaptation au changement climatique"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les six objectifs environnementaux sont : (1) l'atténuation du changement climatique ; (2) l'adaptation au changement climatique ; (3) l'utilisation durable et la protection des ressources aquatiques et marines ; (4) la transition vers une économie circulaire ; (5) la prévention et la réduction de la pollution ; (6) la protection et la restauration de la biodiversité et des écosystèmes.",
+   "pourquoi_faux": [
+    "La biodiversité est le sixième objectif.",
+    "",
+    "La transition vers une économie circulaire est le quatrième objectif.",
+    "L'adaptation au changement climatique est le deuxième objectif."
+   ],
+   "rappel_cours": "Six objectifs : atténuation, adaptation, eau, économie circulaire, pollution, biodiversité.",
+   "source": "Règlement (UE) 2020/852, art. 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-023",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – activités habilitantes",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un fabricant d'éoliennes n'émet pas lui-même beaucoup de gaz à effet de serre, mais ses produits permettent à d'autres activités de réduire fortement leurs émissions. Au sens de la taxonomie, il s'agit d'une activité :",
+   "propositions": [
+    "De transition au sens de SFDR",
+    "Habilitante",
+    "Transitoire",
+    "Neutre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une activité habilitante permet directement à d'autres activités d'apporter une contribution substantielle à un objectif environnemental, sans entraîner de verrouillage technologique. La fabrication d'équipements d'énergie renouvelable en est un exemple typique.",
+   "pourquoi_faux": [
+    "SFDR ne définit pas d'« activité de transition ». Cette catégorie relève de la taxonomie (activité transitoire).",
+    "",
+    "Une activité transitoire est une activité pour laquelle il n'existe pas encore d'alternative bas carbone, mais dont les émissions sont les plus faibles du secteur.",
+    "La notion d'activité « neutre » n'existe pas dans la taxonomie."
+   ],
+   "rappel_cours": "Habilitante : permet aux autres de contribuer (art. 16). Transitoire : pas encore d'alternative bas carbone, mais meilleure performance du secteur (art. 10 § 2).",
+   "source": "Règlement (UE) 2020/852, art. 16",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-024",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – activités transitoires",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Selon la taxonomie, comment qualifier une activité pour laquelle il n'existe pas encore d'alternative bas carbone viable, mais dont les émissions correspondent aux meilleures performances du secteur ?",
+   "propositions": [
+    "Une activité transitoire",
+    "Une activité habilitante",
+    "Une activité alignée par nature, sans autre condition",
+    "Une activité exclue de la taxonomie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une activité transitoire contribue substantiellement à l'atténuation du changement climatique lorsqu'il n'existe pas d'alternative bas carbone réalisable. Ses émissions doivent correspondre aux meilleures performances du secteur, elle ne doit pas freiner le développement d'alternatives bas carbone et elle ne doit pas entraîner de verrouillage d'actifs à forte intensité de carbone.",
+   "pourquoi_faux": [
+    "",
+    "Une activité habilitante permet à d'autres activités de contribuer à un objectif environnemental.",
+    "Une activité transitoire doit aussi respecter le DNSH, les garanties minimales et les critères techniques.",
+    "La taxonomie prévoit précisément de reconnaître ces activités, sous conditions."
+   ],
+   "rappel_cours": "Activité transitoire (art. 10 § 2) : objectif d'atténuation seulement, meilleures performances du secteur, pas de verrouillage carbone.",
+   "source": "Règlement (UE) 2020/852, art. 10, § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-025",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – garanties minimales",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Les « garanties minimales » exigées par la taxonomie renvoient notamment à :",
+   "propositions": [
+    "Un niveau minimal de notation ESG, attribué par une agence de notation agréée par l'ESMA",
+    "Un seuil minimal de 50 % de chiffre d'affaires vert",
+    "Les principes directeurs de l'OCDE et de l'ONU sur les entreprises et les droits de l'homme",
+    "Une garantie en capital offerte aux investisseurs du fonds"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les garanties minimales sont des procédures mises en œuvre par l'entreprise pour s'aligner sur les principes directeurs de l'OCDE à l'intention des entreprises multinationales et sur les principes directeurs des Nations unies relatifs aux entreprises et aux droits de l'homme. Elles incluent les conventions fondamentales de l'OIT et la Charte internationale des droits de l'homme.",
+   "pourquoi_faux": [
+    "La taxonomie ne fait pas référence à une notation ESG minimale.",
+    "Aucun seuil de chiffre d'affaires vert ne définit les garanties minimales.",
+    "",
+    "Les garanties minimales n'ont aucun lien avec une garantie en capital."
+   ],
+   "rappel_cours": "Garanties minimales = respect des droits humains et sociaux (OCDE, ONU, OIT). C'est le volet « social » minimal de la taxonomie.",
+   "source": "Règlement (UE) 2020/852, art. 18",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-026",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – DNSH",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une centrale photovoltaïque contribue à l'atténuation du changement climatique, mais son implantation détruit une zone humide protégée. Au regard de la taxonomie :",
+   "propositions": [
+    "Elle est alignée si l'entreprise compense par l'achat de crédits carbone",
+    "Elle ne peut pas être alignée, car elle cause un préjudice important à l'objectif de biodiversité",
+    "Elle est alignée, la contribution à l'atténuation l'emportant sur l'atteinte à la biodiversité",
+    "Elle est alignée pour moitié, une contribution sur deux objectifs étant remplie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le principe « ne pas causer de préjudice important » (DNSH, « do no significant harm ») impose qu'une activité contribuant à un objectif environnemental ne nuise significativement à aucun des cinq autres. Une atteinte importante à la biodiversité empêche l'alignement, quelle que soit la contribution climatique.",
+   "pourquoi_faux": [
+    "L'achat de crédits carbone ne répare pas l'atteinte à la biodiversité.",
+    "",
+    "Il n'y a pas de compensation entre objectifs : le DNSH s'applique à chacun d'eux.",
+    "La taxonomie ne prévoit pas d'alignement partiel en fonction du nombre d'objectifs."
+   ],
+   "rappel_cours": "DNSH : une contribution à un objectif ne compense jamais un préjudice important causé à un autre objectif.",
+   "source": "Règlement (UE) 2020/852, art. 3 et 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-027",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – gaz et nucléaire",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Certaines activités liées au gaz fossile et au nucléaire peuvent-elles être alignées sur la taxonomie européenne ?",
+   "propositions": [
+    "Oui, sous conditions strictes, depuis un acte délégué complémentaire de 2022",
+    "Oui pour le gaz, mais le nucléaire reste totalement exclu",
+    "Oui, sans condition, comme toute activité de production d'énergie",
+    "Non, elles sont expressément exclues par le règlement Taxonomie de 2020, sans exception"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'acte délégué complémentaire (règlement délégué 2022/1214) a ajouté, à titre d'activités transitoires, certaines activités de production d'énergie nucléaire et à partir de gaz fossile. Ces activités sont encadrées par des critères stricts et font l'objet d'une information spécifique.",
+   "pourquoi_faux": [
+    "",
+    "L'acte délégué complémentaire inclut certaines activités nucléaires comme certaines activités gazières.",
+    "Les conditions techniques sont strictes : seuils d'émissions, échéances, gestion des déchets.",
+    "Le règlement de 2020 ne les exclut pas. C'est un acte délégué de 2022 qui les a intégrées, sous conditions."
+   ],
+   "rappel_cours": "Gaz et nucléaire : intégrés sous conditions par l'acte délégué complémentaire de 2022, comme activités transitoires.",
+   "source": "Règlement délégué (UE) 2022/1214",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-028",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – indicateurs des entreprises",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pour mesurer la part « verte » de leur activité au sens de la taxonomie, les entreprises non financières concernées publient la proportion alignée de trois indicateurs. Lesquels ?",
+   "propositions": [
+    "Effectifs, masse salariale et dividendes versés",
+    "Émissions de scope 1, de scope 2 et de scope 3",
+    "Chiffre d'affaires, résultat net et capitalisation boursière au jour de la clôture",
+    "Chiffre d'affaires, CapEx (investissements) et OpEx (dépenses d'exploitation)"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'article 8 du règlement Taxonomie impose aux entreprises soumises au reporting de durabilité de publier la part de leur chiffre d'affaires, de leurs dépenses d'investissement (CapEx) et de leurs dépenses d'exploitation (OpEx) associée à des activités alignées sur la taxonomie.",
+   "pourquoi_faux": [
+    "Ce sont des indicateurs sociaux ou financiers, étrangers à la taxonomie.",
+    "Les émissions sont des indicateurs climat, et non les indicateurs d'alignement de la taxonomie.",
+    "Le résultat net et la capitalisation ne font pas partie des indicateurs de la taxonomie.",
+    ""
+   ],
+   "rappel_cours": "Indicateurs taxonomie des entreprises : CA, CapEx, OpEx alignés. Le CapEx montre la trajectoire future.",
+   "source": "Règlement (UE) 2020/852, art. 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-029",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie – produits financiers",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un fonds « article 6 », sans caractéristique environnementale ni sociale, doit-il faire une mention relative à la taxonomie ?",
+   "propositions": [
+    "Non : seules les entreprises non financières sont soumises à la taxonomie, pas les produits financiers",
+    "Non : la taxonomie ne concerne que les fonds article 9",
+    "Oui : il publie sa part d'investissements alignés sur la taxonomie, qui doit atteindre au moins 10 % de l'actif",
+    "Oui : il précise que ses investissements ne prennent pas en compte les critères de l'UE sur les activités durables"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'article 7 du règlement Taxonomie impose aux produits ne relevant ni de l'article 8 ni de l'article 9 de SFDR une mention standard : « Les investissements sous-jacents à ce produit financier ne prennent pas en compte les critères de l'UE en matière d'activités économiques durables sur le plan environnemental. » Les fonds article 8 et 9 indiquent, eux, la proportion de leurs investissements alignés.",
+   "pourquoi_faux": [
+    "Les articles 5 à 7 du règlement Taxonomie visent expressément les produits financiers.",
+    "Le règlement Taxonomie impose aussi une mention aux produits qui ne relèvent ni de l'article 8 ni de l'article 9.",
+    "Aucun seuil minimal d'alignement n'est imposé à un fonds article 6.",
+    ""
+   ],
+   "rappel_cours": "Taxonomie et produits : articles 8 et 9 → part alignée publiée (art. 5 et 6) ; autres produits → mention négative standard (art. 7).",
+   "source": "Règlement (UE) 2020/852, art. 5 à 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-030",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "MIF 2 – préférences de durabilité",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Au sens de MIF 2, les « préférences en matière de durabilité » d'un client peuvent porter sur l'un des éléments suivants. Lequel N'EN FAIT PAS partie ?",
+   "propositions": [
+    "La détention de fonds titulaires d'un label ISR",
+    "La prise en compte des principales incidences négatives",
+    "Une proportion minimale d'investissements durables au sens de SFDR",
+    "Une proportion minimale d'investissements alignés sur la taxonomie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le règlement délégué 2021/1253, modifiant le règlement 2017/565, définit les préférences en matière de durabilité comme le choix du client d'intégrer : (a) une proportion minimale d'investissements alignés sur la taxonomie ; (b) une proportion minimale d'investissements durables au sens de SFDR ; (c) des produits qui prennent en compte les principales incidences négatives. Un label n'est pas en soi l'un de ces critères, même s'il peut aider à identifier des produits adaptés.",
+   "pourquoi_faux": [
+    "",
+    "C'est la troisième option de la définition.",
+    "C'est la deuxième option de la définition.",
+    "C'est la première option de la définition."
+   ],
+   "rappel_cours": "Préférences de durabilité MIF 2 : taxonomie (%) / investissements durables SFDR (%) / PAI. À recueillir lors de l'évaluation de l'adéquation depuis le 2 août 2022.",
+   "source": "Règlement délégué (UE) 2017/565, art. 2, point 7, ajouté par le règlement délégué (UE) 2021/1253",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-031",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Risques climatiques",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "L'instauration d'une taxe carbone élevée fait chuter la valeur des réserves d'une compagnie pétrolière, devenues non rentables. Ce risque est principalement un risque :",
+   "propositions": [
+    "Physique chronique",
+    "De contrepartie",
+    "Physique aigu",
+    "De transition"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les risques de transition résultent de l'ajustement vers une économie bas carbone : évolutions réglementaires (taxe carbone), technologiques, de marché ou de réputation. Ils peuvent transformer des réserves fossiles en « actifs échoués » (stranded assets). Les risques physiques résultent, eux, des effets directs du changement climatique.",
+   "pourquoi_faux": [
+    "Un risque physique chronique résulte d'évolutions lentes du climat (hausse des températures, du niveau de la mer).",
+    "Le risque de contrepartie est le défaut d'un cocontractant, sans lien direct avec le climat.",
+    "Un risque physique aigu résulte d'événements climatiques extrêmes (tempêtes, inondations).",
+    ""
+   ],
+   "rappel_cours": "Climat : risques physiques (aigus ou chroniques) et risques de transition (réglementation, technologie, marché, réputation).",
+   "source": "Recommandations de la TCFD ; doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-032",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "MIF 2 – préférences de durabilité",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un client souhaite que ses placements prennent en compte les principales incidences négatives sur les émissions de gaz à effet de serre. Lequel de ces fonds répond, a priori, à cette préférence ?",
+   "propositions": [
+    "Un fonds article 8 dont la documentation indique qu'il ne prend pas en compte les PAI, mais qui exclut le charbon",
+    "Un fonds de grandes capitalisations dont l'indice de référence est un indice de marché large",
+    "Un fonds article 6 qui intègre les risques de durabilité dans ses décisions d'investissement",
+    "Un fonds dont la documentation indique comment il prend en compte les PAI liées aux émissions de GES"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La prise en compte des principales incidences négatives au niveau d'un produit est décrite dans ses informations précontractuelles (art. 7 SFDR) : le fonds indique s'il prend en compte les PAI et comment. C'est sur cette base que le conseiller vérifie l'adéquation avec la préférence du client, en précisant au besoin les indicateurs concernés (ici, les émissions de GES).",
+   "pourquoi_faux": [
+    "Un fonds article 8 ne prend pas nécessairement en compte les PAI : ici, sa documentation l'exclut.",
+    "Un indice de marché large n'implique aucune prise en compte des PAI.",
+    "Intégrer les risques de durabilité (outside-in) n'est pas prendre en compte les incidences négatives (inside-out).",
+    ""
+   ],
+   "rappel_cours": "Préférence « PAI » : vérifier dans la documentation du produit que les PAI sont pris en compte, et lesquels. L'article 8 ne le garantit pas.",
+   "source": "Règlement (UE) 2019/2088, art. 7 ; règlement délégué (UE) 2017/565, art. 54",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-033",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "MIF 2 – préférences de durabilité",
+   "type": "mise_en_situation",
+   "difficulte": 3,
+   "enonce": "Aucun produit de la gamme d'un conseiller ne correspond aux préférences de durabilité exprimées par un client. Que prévoient les orientations de l'ESMA sur l'adéquation ?",
+   "propositions": [
+    "Le conseiller doit modifier lui-même le profil du client pour le rendre compatible avec la gamme",
+    "Le client peut décider d'adapter ses préférences ; cette décision et ses raisons sont documentées dans le rapport d'adéquation",
+    "Le conseiller peut recommander le produit le plus proche sans en informer le client, l'adéquation financière primant",
+    "Le conseiller doit orienter le client vers un concurrent, sans autre option"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les orientations de l'ESMA sur l'adéquation (2022) indiquent que le conseiller ne recommande pas un produit ne correspondant pas aux préférences de durabilité du client. Si aucun produit ne convient, le client peut choisir d'adapter ses préférences. Cette décision doit être documentée, avec ses raisons, dans le rapport d'adéquation. Le conseiller ne peut pas modifier lui-même les préférences.",
+   "pourquoi_faux": [
+    "Le PSI ne peut pas adapter les préférences à la place du client.",
+    "",
+    "Le client doit être informé, et c'est à lui de décider d'adapter ses préférences.",
+    "Les orientations prévoient la possibilité, pour le client, d'adapter ses préférences."
+   ],
+   "rappel_cours": "Aucun produit adapté aux préférences de durabilité → le client peut adapter ses préférences, avec traçabilité dans le rapport d'adéquation.",
+   "source": "Orientations ESMA sur certains aspects des exigences d'adéquation de MIF 2 (ESMA35-43-3172, 2022)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-034",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Doctrine AMF – communication centrale",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Selon la position-recommandation AMF DOC-2020-03 (version du 30 décembre 2024), un fonds qui veut faire de la prise en compte de critères extra-financiers un élément central de sa communication, avec une approche en « sélectivité », doit réduire son univers d'investissement d'au moins :",
+   "propositions": [
+    "20 %",
+    "10 %",
+    "50 %",
+    "30 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La doctrine AMF exige, pour une communication centrale, une approche « significativement engageante ». En sélectivité, l'univers d'investissement doit être réduit d'au moins 20 %. En amélioration de note, la note du fonds doit dépasser celle de l'univers après élimination d'au moins 20 % des valeurs les moins bien notées. Le taux d'analyse extra-financière doit en outre dépasser 90 %.",
+   "pourquoi_faux": [
+    "",
+    "10 % est insuffisant pour être qualifié d'engagement significatif au sens de la doctrine AMF.",
+    "50 % n'est pas le seuil de la doctrine AMF.",
+    "30 % est le taux de sélectivité exigé par le label ISR depuis 2024, et non par la doctrine AMF."
+   ],
+   "rappel_cours": "DOC-2020-03, communication centrale : sélectivité ≥ 20 % (ou amélioration de note sur l'univers réduit de 20 %) + taux d'analyse > 90 %. Label ISR V3 : sélectivité de 30 %.",
+   "source": "AMF, DOC-2020-03, position n° 2 (version du 30/12/2024)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-035",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Doctrine AMF – taux d'analyse",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Pour une communication centrale sur les critères extra-financiers selon la doctrine AMF, quel taux minimal d'analyse ou de notation extra-financière le portefeuille doit-il atteindre ?",
+   "propositions": [
+    "Plus de 50 %",
+    "Plus de 75 %, quelle que soit la classe d'actifs",
+    "100 %, sans exception",
+    "Plus de 90 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le taux d'analyse, de notation ou de couverture extra-financière doit être supérieur à 90 %, en nombre d'émetteurs ou en part de l'actif net. Le calcul exclut le cas échéant les titres d'émetteurs publics ou quasi publics, les liquidités détenues à titre accessoire et les actifs solidaires.",
+   "pourquoi_faux": [
+    "50 % est très insuffisant au regard de la doctrine.",
+    "75 % est un taux admis pour certaines classes d'actifs, mais en communication réduite seulement.",
+    "La doctrine fixe un seuil de plus de 90 %, et non une couverture totale.",
+    ""
+   ],
+   "rappel_cours": "Communication centrale : taux d'analyse > 90 %. Communication réduite : > 90 % ou > 75 %, selon la classe d'actifs.",
+   "source": "AMF, DOC-2020-03, position n° 2, c)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-036",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Doctrine AMF – communication réduite",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un fonds intègre des critères ESG avec des objectifs mesurables, mais il n'atteint pas les seuils d'une approche « significativement engageante » : son univers n'est réduit que de 10 %. Sa note ESG moyenne reste supérieure à celle de son univers. Selon la doctrine AMF, quelle communication peut-il adopter ?",
+   "propositions": [
+    "Une communication réduite : mention concise dans le DIC et les documents commerciaux",
+    "Aucune communication extra-financière, même dans le prospectus",
+    "Une communication centrale dans tous ses documents, à condition de mentionner son classement article 8",
+    "Une communication centrale, sa note ESG moyenne étant supérieure à celle de son univers"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La doctrine AMF distingue trois niveaux de communication : centrale (approche significativement engageante), réduite (approche non significativement engageante, mais avec des objectifs mesurables, une note moyenne supérieure à celle de l'univers et des taux d'analyse minimaux) et limitée au prospectus (standards non atteints).",
+   "pourquoi_faux": [
+    "",
+    "Une communication réduite reste possible si les conditions de la position n° 2 bis sont remplies.",
+    "La classification SFDR ne suffit pas à autoriser une communication centrale.",
+    "Une communication centrale exige une approche significativement engageante."
+   ],
+   "rappel_cours": "Doctrine AMF : centrale / réduite / limitée au prospectus, selon le niveau d'engagement de l'approche extra-financière.",
+   "source": "AMF, DOC-2020-03, position n° 2 bis",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-037",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Doctrine AMF – communication limitée",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un fonds ne remplit ni les standards de la communication centrale ni ceux de la communication réduite. Que peut-il mentionner dans son DIC au sujet de la durabilité ?",
+   "propositions": [
+    "Une présentation détaillée de sa démarche ESG, à condition qu'elle soit exacte et vérifiable par l'AMF",
+    "Le terme « durable » dans son nom, à condition de le justifier dans le prospectus",
+    "Une simple mention neutre et succincte de sa catégorie SFDR (article 8 ou 9)",
+    "Aucune information sur la durabilité, même sa catégorie SFDR"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pour un fonds dont la communication est limitée au prospectus, le DIC et la documentation commerciale ne font pas référence aux aspects extra-financiers. Seules sont admises des mentions neutres et succinctes de la catégorie article 8 ou 9 de SFDR, ou du respect des orientations de l'ESMA sur les noms de fonds.",
+   "pourquoi_faux": [
+    "Hors standards, la documentation ne peut pas présenter de démarche ESG.",
+    "L'usage du terme « durable » dans le nom est encadré par les orientations de l'ESMA, qui imposent des seuils.",
+    "",
+    "Une mention neutre et succincte de la catégorie SFDR reste autorisée."
+   ],
+   "rappel_cours": "Communication limitée au prospectus : rien sur l'ESG dans le DIC, sauf une mention neutre de la catégorie SFDR.",
+   "source": "AMF, DOC-2020-03, tableau de synthèse et notes 14 et 15",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-038",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Doctrine AMF – calcul des seuils",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Pour le calcul des seuils de la doctrine AMF (sélectivité, taux d'analyse), quels actifs peuvent être exclus du calcul, le cas échéant ?",
+   "propositions": [
+    "Les titres des secteurs exclus par la politique d'investissement du fonds et les titres non notés",
+    "Les actions de petites et moyennes capitalisations",
+    "Tous les titres qui ne sont pas notés par une agence de notation extra-financière",
+    "La dette publique ou quasi publique, les liquidités accessoires et les actifs solidaires"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le calcul des normes chiffrées se fait, le cas échéant, à l'exclusion des obligations et autres titres de créance émis par des émetteurs publics ou quasi publics, des liquidités détenues à titre accessoire et des actifs solidaires.",
+   "pourquoi_faux": [
+    "Les exclusions sectorielles peuvent compter dans la réduction de l'univers, mais ces titres ne sont pas retirés du calcul.",
+    "Les petites et moyennes capitalisations sont incluses. Elles bénéficient seulement d'un taux d'analyse réduit en communication réduite.",
+    "Exclure les titres non notés fausserait le taux d'analyse, qui sert justement à les mesurer.",
+    ""
+   ],
+   "rappel_cours": "Exclus du calcul des seuils AMF : dette publique ou quasi publique, liquidités accessoires, actifs solidaires.",
+   "source": "AMF, DOC-2020-03, position n° 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-039",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "ESMA – noms des fonds",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Selon les orientations de l'ESMA sur les noms de fonds utilisant des termes liés à l'ESG ou à la durabilité, quelle proportion minimale des investissements doit servir les caractéristiques E/S ou les objectifs durables promus ?",
+   "propositions": [
+    "90 %",
+    "80 %",
+    "70 %",
+    "50 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un fonds dont le nom contient un terme ESG, durable, environnemental, social, de gouvernance, d'impact ou de transition doit consacrer au moins 80 % de ses investissements à la réalisation des caractéristiques E/S ou des objectifs durables promus. Il doit aussi appliquer les exclusions des indices climat de l'UE (PAB ou CTB, selon le terme). Ces orientations s'appliquent depuis le 21 novembre 2024 aux nouveaux fonds et depuis le 21 mai 2025 aux fonds existants.",
+   "pourquoi_faux": [
+    "Le seuil des orientations est de 80 %. 90 % correspond au taux d'analyse de la doctrine AMF.",
+    "",
+    "70 % est le seuil envisagé dans la révision de SFDR, et non celui des orientations de l'ESMA.",
+    "50 % est trop faible au regard des orientations."
+   ],
+   "rappel_cours": "Noms de fonds ESMA : seuil de 80 % + exclusions PAB ou CTB. Termes « durable » : investissement significatif en investissements durables.",
+   "source": "ESMA, orientations sur les noms de fonds (ESMA34-1592494965-657), 2024",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-040",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "ESMA – noms des fonds",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un fonds souhaite s'appeler « Actions Europe Durable ». Selon les orientations de l'ESMA, quelles exigences s'appliquent ?",
+   "propositions": [
+    "Seuil de 80 % et exclusions des indices « transition climatique » (CTB), sans autre exigence",
+    "Seuil de 50 % et label ISR obligatoire",
+    "Aucune exigence particulière s'il est classé article 8",
+    "Seuil de 80 %, exclusions PAB et investissement significatif en investissements durables"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pour les termes liés à la durabilité (« durable », « sustainable »), les orientations exigent : au moins 80 % d'investissements servant les objectifs promus, l'application des exclusions des indices PAB (y compris les exclusions liées aux combustibles fossiles) et l'engagement d'investir de manière significative dans des investissements durables au sens de SFDR.",
+   "pourquoi_faux": [
+    "Les exclusions CTB, moins strictes, s'appliquent aux termes « transition », « social » et « gouvernance ».",
+    "Les orientations fixent un seuil de 80 % et ne rendent aucun label obligatoire.",
+    "Les orientations s'appliquent quelle que soit la classification SFDR.",
+    ""
+   ],
+   "rappel_cours": "« Durable » dans le nom : 80 % + exclusions PAB + investissement significatif en investissements durables. « Transition » : 80 % + exclusions CTB.",
+   "source": "ESMA, orientations sur les noms de fonds, 2024",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-041",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "ESMA – noms des fonds",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un fonds envisage d'intégrer le terme « Transition » dans son nom. Quelles exclusions minimales doit-il appliquer selon les orientations de l'ESMA ?",
+   "propositions": [
+    "Aucune exclusion : seul le seuil de 80 % s'applique",
+    "Celles des indices « accord de Paris » de l'UE (PAB), y compris les combustibles fossiles",
+    "Celles des indices « transition climatique » de l'UE (CTB)",
+    "Les exclusions du label Greenfin"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les termes « transition », « social » et « gouvernance » imposent les exclusions des indices CTB : armes controversées, culture et production de tabac, violations des principes du Pacte mondial ou de l'OCDE. Pour « transition », les fonds doivent aussi suivre une trajectoire de transition claire et mesurable. Les exclusions PAB, plus larges, concernent les termes environnementaux, d'impact et de durabilité.",
+   "pourquoi_faux": [
+    "Les orientations imposent des exclusions minimales en plus du seuil de 80 %.",
+    "Les exclusions PAB s'appliquent aux termes environnementaux, d'impact et de durabilité. Pour « transition », ce sont les exclusions CTB.",
+    "",
+    "Les orientations renvoient aux indices climat de l'UE, et non au label Greenfin."
+   ],
+   "rappel_cours": "CTB : exclusions de base. PAB : exclusions de base + charbon, pétrole, gaz et électricité fortement émettrice au-delà de seuils de chiffre d'affaires.",
+   "source": "ESMA, orientations sur les noms de fonds ; règlement délégué (UE) 2020/1818, art. 12",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-042",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Indices climat de l'UE",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Par rapport à leur univers d'investissement, quelle réduction minimale de l'intensité carbone les indices « transition climatique » (CTB) et « accord de Paris » (PAB) de l'UE doivent-ils respectivement présenter ?",
+   "propositions": [
+    "20 % pour les deux",
+    "7 % pour le CTB et 30 % pour le PAB",
+    "30 % pour le CTB et 50 % pour le PAB",
+    "50 % pour le CTB et 30 % pour le PAB"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le règlement délégué 2020/1818 impose une réduction initiale d'au moins 30 % de l'intensité de GES pour un CTB et d'au moins 50 % pour un PAB, par rapport à l'univers investissable. Les deux indices doivent ensuite suivre une trajectoire de décarbonation d'au moins 7 % par an.",
+   "pourquoi_faux": [
+    "Les seuils sont différenciés : 30 % et 50 %.",
+    "7 % est la trajectoire annuelle de décarbonation commune aux deux indices, et non la réduction initiale.",
+    "",
+    "Les seuils sont inversés : le PAB est le plus exigeant."
+   ],
+   "rappel_cours": "CTB : −30 %. PAB : −50 %. Puis −7 % par an pour les deux.",
+   "source": "Règlement délégué (UE) 2020/1818, art. 7, 9 et 11",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-043",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Label ISR",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Depuis l'entrée en vigueur de son nouveau référentiel en 2024, quel taux de sélectivité minimal le label ISR exige-t-il ?",
+   "propositions": [
+    "50 % de l'univers d'investissement",
+    "30 % de l'univers d'investissement",
+    "20 % de l'univers d'investissement",
+    "10 % de l'univers d'investissement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le label ISR, créé en 2016 par le ministère de l'Économie et des Finances, a été réformé : le nouveau référentiel s'applique depuis le 1er mars 2024 aux nouveaux fonds et depuis le 1er janvier 2025 aux fonds déjà labellisés. Il exige notamment l'exclusion d'au moins 30 % de l'univers d'investissement (contre 20 % auparavant), des exclusions sectorielles renforcées et des exigences liées à la transition climatique.",
+   "pourquoi_faux": [
+    "Le label n'exige pas 50 %.",
+    "",
+    "20 % était l'exigence de l'ancien référentiel. C'est aussi le seuil de la doctrine AMF pour une communication centrale.",
+    "10 % est très en deçà de l'exigence du label."
+   ],
+   "rappel_cours": "Label ISR (référentiel 2024) : sélectivité de 30 %, exclusions fossiles, plans de transition. Label public, délivré par des organismes certificateurs accrédités.",
+   "source": "Référentiel du label ISR (décret et arrêté de décembre 2023) ; DG Trésor",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-044",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Label ISR",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Selon le référentiel du label ISR applicable depuis 2024, quelles entreprises un fonds labellisé doit-il notamment exclure ?",
+   "propositions": [
+    "Toutes les entreprises du secteur de l'énergie, y compris les producteurs d'énergies renouvelables",
+    "Uniquement les entreprises dont la notation ESG est la plus faible de leur secteur",
+    "Celles qui lancent de nouveaux projets d'exploration ou d'exploitation d'hydrocarbures",
+    "Les entreprises non cotées"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le nouveau référentiel a introduit un socle d'exclusions : les entreprises exploitant du charbon ou des hydrocarbures non conventionnels, et celles qui lancent de nouveaux projets d'exploration, d'exploitation ou de raffinage d'hydrocarbures, conventionnels ou non. Les autres entreprises les plus émettrices doivent présenter un plan de transition.",
+   "pourquoi_faux": [
+    "Les énergies renouvelables ne sont pas exclues : le label cherche au contraire à financer la transition.",
+    "Le label impose des exclusions sectorielles en plus de la sélectivité fondée sur les notes.",
+    "",
+    "Le label ne vise pas le caractère coté ou non des entreprises."
+   ],
+   "rappel_cours": "Label ISR 2024 : exclusion du charbon, des hydrocarbures non conventionnels et des nouveaux projets fossiles. Plan de transition exigé des plus gros émetteurs.",
+   "source": "Référentiel du label ISR 2024 ; DG Trésor, communiqué du 11/12/2023",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-045",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Labels – Greenfin",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel label public français vise les fonds finançant la transition énergétique et écologique, et exclut notamment les entreprises de la filière nucléaire et de l'ensemble de la chaîne de valeur des combustibles fossiles ?",
+   "propositions": [
+    "Finansol",
+    "Greenfin",
+    "Le label Relance",
+    "Le label ISR"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le label Greenfin, créé par le ministère de la Transition écologique, garantit la qualité verte des fonds. Il s'appuie sur une nomenclature d'éco-activités et exclut notamment les entreprises de la filière nucléaire et de la chaîne de valeur des combustibles fossiles.",
+   "pourquoi_faux": [
+    "Finansol est un label d'épargne solidaire.",
+    "",
+    "Le label Relance visait le financement en fonds propres des entreprises françaises après la crise sanitaire.",
+    "Le label ISR exclut certaines activités fossiles, mais ni le nucléaire ni toute la chaîne fossile."
+   ],
+   "rappel_cours": "Greenfin : label « vert » du ministère de la Transition écologique, qui exclut le fossile et le nucléaire.",
+   "source": "Référentiel du label Greenfin (ministère de la Transition écologique)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-046",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Labels – Finansol",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un épargnant souhaite qu'une partie de son épargne finance des entreprises à forte utilité sociale ou environnementale, comme l'insertion ou le logement très social. Quel label l'aide à identifier ces produits ?",
+   "propositions": [
+    "Finansol",
+    "Le label ISR",
+    "Greenfin",
+    "Le label « Article 9 » de l'AMF"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le label Finansol, attribué par l'association FAIR, distingue les produits d'épargne solidaire. Ces produits financent des activités à forte utilité sociale et environnementale, par exemple des entreprises bénéficiant de l'agrément « entreprise solidaire d'utilité sociale » (ESUS).",
+   "pourquoi_faux": [
+    "",
+    "Le label ISR vise l'intégration de critères ESG, pas spécifiquement le financement solidaire.",
+    "Greenfin est un label orienté vers la transition écologique, pas l'épargne solidaire.",
+    "« Article 9 » est une catégorie de SFDR, et non un label de l'AMF."
+   ],
+   "rappel_cours": "Finansol : label d'épargne solidaire (association FAIR). Fonds solidaires 90/10 : 5 à 10 % de titres solidaires.",
+   "source": "Règlement du label Finansol ; C. trav., art. L. 3332-17-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-047",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Épargne solidaire",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un fonds solidaire dit « 90/10 », proposé notamment dans l'épargne salariale, investit dans des titres d'entreprises solidaires (ESUS) une part de son actif comprise entre :",
+   "propositions": [
+    "1 % et 5 %",
+    "10 % et 20 %",
+    "5 % et 10 %",
+    "90 % et 100 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le fonds solidaire « 90/10 » investit entre 5 et 10 % de son actif en titres émis par des entreprises solidaires d'utilité sociale (ESUS), le reste (90 % ou plus) étant investi en titres classiques, souvent selon une démarche ISR. Les plans d'épargne salariale (PEE, PERCO, PER collectif) doivent proposer au moins un fonds solidaire.",
+   "pourquoi_faux": [
+    "La part solidaire est comprise entre 5 et 10 %.",
+    "La part solidaire est comprise entre 5 et 10 %.",
+    "",
+    "La part de 90 % est investie en titres classiques. Seuls 5 à 10 % sont solidaires."
+   ],
+   "rappel_cours": "Fonds 90/10 : 5 à 10 % solidaires. Obligation de proposer au moins un fonds solidaire en épargne salariale.",
+   "source": "C. trav., art. L. 3332-17 et L. 3332-17-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-048",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Assurance vie – UC responsables",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Depuis le 1er janvier 2022, en application de la loi PACTE, que doit proposer tout contrat d'assurance vie multisupport ?",
+   "propositions": [
+    "Au moins un fonds article 9 au sens de SFDR et un fonds article 8",
+    "Une gestion pilotée intégralement composée de fonds labellisés",
+    "Au moins 30 % d'unités de compte labellisées",
+    "Au moins une unité de compte labellisée ISR, une labellisée Greenfin et une solidaire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La loi PACTE (2019) impose aux contrats d'assurance vie multisupport de proposer au moins une UC labellisée ISR, ou solidaire, ou Greenfin depuis le 1er janvier 2020, puis au moins une UC de chacune de ces trois catégories depuis le 1er janvier 2022. L'assureur informe aussi le souscripteur de la proportion d'UC labellisées dans le contrat.",
+   "pourquoi_faux": [
+    "La loi PACTE vise des labels et l'épargne solidaire, pas la classification SFDR.",
+    "Aucune gestion pilotée intégralement labellisée n'est imposée par la loi PACTE.",
+    "Aucun pourcentage minimal de la gamme n'est imposé.",
+    ""
+   ],
+   "rappel_cours": "Loi PACTE : depuis 2022, au moins 1 UC ISR + 1 UC Greenfin + 1 UC solidaire dans tout contrat multisupport.",
+   "source": "C. assur., art. L. 131-1-2 (loi n° 2019-486 du 22/05/2019, dite PACTE)",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-049",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Reporting français – article 29 LEC",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle disposition française impose aux sociétés de gestion et aux investisseurs institutionnels de publier des informations sur la prise en compte des critères ESG ainsi que des risques liés au climat et à la biodiversité ?",
+   "propositions": [
+    "L'article 173 de la loi de transition énergétique, toujours applicable sans modification",
+    "Le règlement général de l'AMF, livre II",
+    "La loi Sapin 2",
+    "L'article 29 de la loi Énergie-Climat (art. L. 533-22-1 du Code monétaire et financier)"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'article 29 de la loi Énergie-Climat du 8 novembre 2019, précisé par le décret du 27 mai 2021, a remplacé le dispositif de l'article 173-VI de la loi de transition énergétique de 2015. Il impose aux acteurs concernés de publier leur politique de prise en compte des critères ESG, leur stratégie d'alignement sur l'accord de Paris et sur les objectifs de biodiversité, et leur gestion des risques de durabilité.",
+   "pourquoi_faux": [
+    "L'article 173-VI de la loi de 2015 a été remplacé et renforcé par l'article 29 de la loi Énergie-Climat de 2019.",
+    "Le livre II du RG AMF concerne les émetteurs et l'information financière.",
+    "La loi Sapin 2 traite de la transparence, de la lutte contre la corruption et de la protection des épargnants.",
+    ""
+   ],
+   "rappel_cours": "Article 29 LEC (2019) : reporting extra-financier français des investisseurs, qui a succédé à l'article 173-VI LTECV (2015).",
+   "source": "C. mon. fin., art. L. 533-22-1 ; décret n° 2021-663 du 27/05/2021",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-050",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Approches ISR – best-in-universe",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société de gestion retient les émetteurs les mieux notés sur le plan ESG, tous secteurs confondus. Elle accepte ainsi de surpondérer les secteurs considérés comme plus vertueux et d'en sous-représenter d'autres. Quelle approche met-elle en œuvre ?",
+   "propositions": [
+    "Le best-in-class",
+    "Le best-in-universe",
+    "Le best effort",
+    "L'exclusion normative"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le best-in-universe sélectionne les émetteurs les mieux notés indépendamment de leur secteur d'activité. Il peut en résulter des biais sectoriels, certains secteurs étant structurellement mieux notés que d'autres. À l'inverse, le best-in-class compare les émetteurs au sein de chaque secteur.",
+   "pourquoi_faux": [
+    "Le best-in-class sélectionne les meilleurs émetteurs de chaque secteur, sans biais sectoriel.",
+    "",
+    "Le best effort privilégie les émetteurs qui progressent, pas les mieux notés.",
+    "L'exclusion normative écarte les émetteurs qui ne respectent pas des normes internationales."
+   ],
+   "rappel_cours": "Best-in-class : les meilleurs de chaque secteur. Best-in-universe : les meilleurs de tout l'univers (biais sectoriel). Best effort : les émetteurs en progrès.",
+   "source": "Doctrine de place (FIR, AFG)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-051",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Approches ISR – best effort",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un gérant investit dans des entreprises dont la notation ESG est encore moyenne, mais qui démontrent une amélioration nette et régulière de leurs pratiques, et il les accompagne par le dialogue. Quelle approche suit-il ?",
+   "propositions": [
+    "Le best effort",
+    "L'investissement thématique",
+    "L'exclusion sectorielle",
+    "Le best-in-class"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le best effort privilégie les émetteurs qui démontrent une amélioration ou de bonnes perspectives de leurs pratiques ESG dans le temps. Il s'accompagne souvent d'une démarche d'engagement auprès des entreprises.",
+   "pourquoi_faux": [
+    "",
+    "L'investissement thématique cible un thème (eau, énergies renouvelables, santé), pas une dynamique de progrès.",
+    "L'exclusion sectorielle écarte des secteurs entiers.",
+    "Le best-in-class retient les entreprises les mieux notées de chaque secteur, pas celles en progrès."
+   ],
+   "rappel_cours": "Best effort = la dynamique de progrès. Souvent associé à l'engagement actionnarial.",
+   "source": "Doctrine de place (FIR, AFG)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-052",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Approches ISR – exclusions",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un fonds écarte les entreprises impliquées dans des violations graves des principes du Pacte mondial des Nations unies, quel que soit leur secteur. De quelle approche s'agit-il ?",
+   "propositions": [
+    "L'investissement à impact",
+    "L'exclusion normative",
+    "L'exclusion sectorielle",
+    "Le best-in-universe"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'exclusion normative consiste à écarter les émetteurs qui ne respectent pas des normes ou conventions internationales : Pacte mondial des Nations unies, principes directeurs de l'OCDE, conventions de l'OIT, conventions sur les armes controversées. L'exclusion sectorielle écarte des activités entières.",
+   "pourquoi_faux": [
+    "L'investissement à impact vise un impact positif mesurable, pas l'exclusion.",
+    "",
+    "L'exclusion sectorielle écarte un secteur entier (tabac, charbon, armement), et non des comportements contraires à des normes.",
+    "Le best-in-universe sélectionne les meilleures notes ESG, sans référence à des normes internationales."
+   ],
+   "rappel_cours": "Exclusion normative : comportements contraires aux normes internationales. Exclusion sectorielle : secteurs entiers.",
+   "source": "Doctrine de place (FIR, AFG)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-053",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Engagement actionnarial",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société de gestion dialogue avec les dirigeants des entreprises détenues, dépose des résolutions et vote en assemblée générale pour les inciter à améliorer leurs pratiques ESG. Quelle approche met-elle en œuvre ?",
+   "propositions": [
+    "La gestion indicielle ESG",
+    "L'exclusion normative",
+    "Le best-in-class",
+    "L'engagement actionnarial"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'engagement actionnarial consiste, pour un investisseur, à exercer son influence sur les entreprises dont il est actionnaire : dialogue, questions écrites, dépôt de résolutions, exercice des droits de vote. Les sociétés de gestion publient une politique d'engagement actionnarial (directive Droits des actionnaires II).",
+   "pourquoi_faux": [
+    "La gestion indicielle ESG réplique un indice et ne suppose pas de dialogue actif.",
+    "L'exclusion normative consiste à vendre ou à ne pas acheter, et non à dialoguer.",
+    "Le best-in-class est une méthode de sélection, et non une action auprès des entreprises détenues.",
+    ""
+   ],
+   "rappel_cours": "Engagement = dialogue + vote + résolutions. Politique d'engagement actionnarial publiée par les sociétés de gestion (C. mon. fin., art. L. 533-22).",
+   "source": "Directive (UE) 2017/828 (SRD II) ; C. mon. fin., art. L. 533-22",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-054",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Investissement à impact",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelles caractéristiques distinguent l'investissement à impact des autres approches ISR ?",
+   "propositions": [
+    "La sélection des émetteurs les mieux notés en ESG",
+    "La réplication d'un indice ESG au moindre coût",
+    "L'exclusion des secteurs controversés et des pires notes ESG",
+    "L'intentionnalité, l'additionnalité et la mesure de l'impact"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'investissement à impact vise à générer, en plus d'un rendement financier, un impact environnemental ou social positif et mesurable. Il repose sur trois piliers : l'intentionnalité (l'impact est un objectif explicite), l'additionnalité (la contribution de l'investisseur) et la mesure de l'impact.",
+   "pourquoi_faux": [
+    "Le best-in-class ou le best-in-universe sélectionnent des notes, sans rechercher d'impact.",
+    "La gestion indicielle ne vise pas un impact mesuré et additionnel.",
+    "L'exclusion est une approche distincte, sans objectif d'impact positif mesuré.",
+    ""
+   ],
+   "rappel_cours": "Impact = intentionnalité + additionnalité + mesure.",
+   "source": "Doctrine de place (FIR, France Invest, AMF)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-055",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Obligations vertes européennes",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Selon le règlement sur la norme européenne des obligations vertes (EuGB), applicable depuis le 21 décembre 2024, quelle part minimale des fonds levés doit être allouée à des activités alignées sur la taxonomie ?",
+   "propositions": [
+    "85 %",
+    "100 %, sans exception",
+    "70 %",
+    "50 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le règlement 2023/2631 crée le label volontaire « obligation verte européenne » (EuGB). Au moins 85 % des fonds levés doivent être alloués à des activités alignées sur la taxonomie. La poche de flexibilité de 15 % est réservée à des activités remplissant les exigences de la taxonomie, mais pour lesquelles il n'existe pas encore de critères d'examen technique. L'émetteur doit faire appel à un examinateur externe enregistré auprès de l'ESMA.",
+   "pourquoi_faux": [
+    "",
+    "Une poche de flexibilité de 15 % est admise pour des activités non encore couvertes par des critères techniques.",
+    "Le seuil est de 85 %.",
+    "Le standard EuGB est bien plus exigeant."
+   ],
+   "rappel_cours": "EuGB : 85 % des fonds alignés sur la taxonomie, examinateur externe supervisé par l'ESMA. Label volontaire, distinct des Green Bond Principles de l'ICMA.",
+   "source": "Règlement (UE) 2023/2631, art. 4 et 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-056",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Obligations durables",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une entreprise émet une obligation dont le coupon augmente si elle n'atteint pas, à une date donnée, un objectif de réduction de ses émissions de CO2. Les fonds levés peuvent financer l'ensemble de ses besoins. De quel type d'obligation s'agit-il ?",
+   "propositions": [
+    "Une obligation sociale (social bond) à coupon variable",
+    "Une obligation indexée sur la durabilité (sustainability-linked bond)",
+    "Une obligation verte européenne (EuGB) à coupon indexé",
+    "Une obligation verte (green bond)"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une sustainability-linked bond ne fléchit pas l'utilisation des fonds. Ses caractéristiques financières, souvent le coupon, varient selon l'atteinte d'objectifs de durabilité mesurés par des indicateurs clés de performance (KPI). Les obligations vertes et sociales sont, à l'inverse, des obligations à « utilisation des fonds » fléchée.",
+   "pourquoi_faux": [
+    "Une obligation sociale affecte les fonds à des projets sociaux.",
+    "",
+    "Une obligation verte européenne affecte au moins 85 % des fonds levés à des activités alignées sur la taxonomie. Ici, les fonds ne sont pas fléchés.",
+    "Une obligation verte affecte les fonds levés à des projets verts identifiés, ce qui n'est pas le cas ici."
+   ],
+   "rappel_cours": "Green / social bonds : fonds fléchés vers des projets. Sustainability-linked bonds : coupon lié à des objectifs (KPI), fonds non fléchés.",
+   "source": "ICMA, Sustainability-Linked Bond Principles ; Green Bond Principles",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-057",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Société de gestion de portefeuille",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quelle autorité délivre l'agrément d'une société de gestion de portefeuille (SGP) en France ?",
+   "propositions": [
+    "L'ESMA",
+    "La Banque de France",
+    "L'ACPR",
+    "L'AMF"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La société de gestion de portefeuille est agréée par l'AMF, au vu d'un programme d'activité qui décrit les services et les types d'instruments gérés. Elle gère des OPC et/ou des portefeuilles sous mandat, et agit dans l'intérêt exclusif des porteurs ou des mandants.",
+   "pourquoi_faux": [
+    "L'ESMA coordonne les superviseurs nationaux, mais ne délivre pas d'agrément aux SGP françaises.",
+    "La Banque de France n'agrée pas les sociétés de gestion.",
+    "L'ACPR agrée les établissements de crédit, les entreprises d'investissement autres que les SGP et les assureurs.",
+    ""
+   ],
+   "rappel_cours": "SGP : agrément de l'AMF + programme d'activité. Elle gère des OPCVM, des FIA et/ou des mandats.",
+   "source": "C. mon. fin., art. L. 532-9 ; RG AMF, art. 311-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-058",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Commissaire aux comptes de l'OPC",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le rôle du commissaire aux comptes d'un OPC ?",
+   "propositions": [
+    "Certifier la régularité et la sincérité des comptes annuels de l'OPC",
+    "Calculer quotidiennement la valeur liquidative et la publier",
+    "Assurer la garde des actifs de l'OPC",
+    "Contrôler la conformité de la politique commerciale du distributeur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le commissaire aux comptes de l'OPC, désigné pour six exercices, certifie la régularité et la sincérité des comptes annuels. Il contrôle aussi la composition de l'actif et certaines informations périodiques. Il signale à l'AMF les irrégularités et inexactitudes relevées dans l'exercice de sa mission.",
+   "pourquoi_faux": [
+    "",
+    "Le calcul de la valeur liquidative relève de la société de gestion ou de son délégataire (valorisateur). Le CAC contrôle notamment l'évaluation.",
+    "La garde des actifs est la mission du dépositaire.",
+    "Le contrôle des distributeurs ne relève pas du commissaire aux comptes de l'OPC."
+   ],
+   "rappel_cours": "Dépositaire : garde et contrôle de régularité. Commissaire aux comptes : certification des comptes. SGP : gestion et valorisation.",
+   "source": "C. mon. fin., art. L. 214-8 et L. 214-24-48",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-059",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Délégation de gestion",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une société de gestion délègue la gestion financière d'un de ses fonds à une autre société agréée. Quelle est sa responsabilité à l'égard des porteurs ?",
+   "propositions": [
+    "Sa responsabilité est partagée par moitié avec le délégataire",
+    "Elle reste responsable à l'égard des porteurs ; la délégation ne l'exonère pas",
+    "Elle est déchargée de toute responsabilité dès que le délégataire est agréé",
+    "Elle n'est responsable que du choix du délégataire, et non de la gestion"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La société de gestion peut déléguer certaines fonctions (gestion financière, gestion administrative et comptable), sous conditions. Elle doit contrôler le délégataire et ne doit pas devenir une « boîte aux lettres ». Elle reste responsable à l'égard des porteurs.",
+   "pourquoi_faux": [
+    "Aucun partage forfaitaire de responsabilité n'est prévu.",
+    "",
+    "La délégation n'exonère jamais le délégant de sa responsabilité.",
+    "Le délégant reste responsable de l'ensemble de la gestion, et pas seulement du choix du délégataire."
+   ],
+   "rappel_cours": "Délégation possible, mais la responsabilité reste à la SGP délégante, qui doit contrôler le délégataire.",
+   "source": "Directive 2011/61/UE, art. 20 ; directive 2009/65/CE, art. 13 ; RG AMF (délégation)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-060",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Centralisation des ordres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui assure, en principe, la centralisation des ordres de souscription et de rachat des parts d'un OPC ?",
+   "propositions": [
+    "L'AMF, qui fixe les heures limites de centralisation",
+    "Le commissaire aux comptes",
+    "Le dépositaire, ou la société de gestion si elle assume cette fonction",
+    "Chaque distributeur, qui exécute lui-même les ordres de ses clients"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La centralisation des ordres consiste à recevoir et regrouper les ordres de souscription et de rachat transmis par les distributeurs, avant l'heure limite fixée par le prospectus, pour les exécuter sur la valeur liquidative applicable. Elle est assurée par le dépositaire ou par la société de gestion, qui peut la déléguer.",
+   "pourquoi_faux": [
+    "L'AMF n'est pas centralisateur. Les heures limites figurent dans le prospectus.",
+    "Le commissaire aux comptes n'intervient pas dans le passage des ordres.",
+    "",
+    "Les ordres sont centralisés pour être exécutés sur une valeur liquidative unique."
+   ],
+   "rappel_cours": "Centralisateur = dépositaire ou SGP (délégation possible). Heure limite de centralisation dans le prospectus.",
+   "source": "RG AMF, livre IV ; prospectus des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-061",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Distributeurs",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment un distributeur de parts d'OPC (banque, CIF, courtier) est-il le plus souvent rémunéré par la société de gestion ?",
+   "propositions": [
+    "Par une commission versée par le dépositaire",
+    "Par une quote-part de la commission de surperformance, versée obligatoirement chaque année",
+    "Par un prélèvement sur les dividendes versés aux porteurs",
+    "Par une rétrocession sur les frais de gestion, voire sur les droits d'entrée non acquis"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le distributeur commercialise les parts et perçoit en général une rétrocession sur les frais de gestion de l'OPC, ainsi que tout ou partie des droits d'entrée non acquis à l'OPC. Ces rémunérations sont soumises aux règles MIF 2 sur les avantages (amélioration de la qualité du service, information du client).",
+   "pourquoi_faux": [
+    "Le dépositaire ne rémunère pas les distributeurs.",
+    "La commission de surperformance revient à la société de gestion. Elle n'est pas obligatoirement partagée.",
+    "Les dividendes reviennent aux porteurs.",
+    ""
+   ],
+   "rappel_cours": "Distributeur : rétrocessions sur les frais de gestion + droits d'entrée non acquis. Encadrement MIF 2.",
+   "source": "Prospectus type AMF ; directive 2014/65/UE, art. 24 § 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-062",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Frontière efficiente",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans la théorie moderne du portefeuille de Markowitz, qu'appelle-t-on la « frontière efficiente » ?",
+   "propositions": [
+    "L'ensemble des portefeuilles offrant la meilleure rentabilité espérée pour chaque niveau de risque",
+    "L'ensemble des portefeuilles présentant un bêta égal à 1 par rapport au portefeuille de marché",
+    "Le niveau de risque au-delà duquel un portefeuille ne peut plus être diversifié",
+    "L'ensemble des portefeuilles composés uniquement de l'actif sans risque et du marché"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La frontière efficiente regroupe les portefeuilles qui, pour un niveau de risque (volatilité) donné, offrent la rentabilité espérée la plus élevée. De façon équivalente, ce sont ceux qui présentent le risque le plus faible pour une rentabilité donnée. Un portefeuille situé sous la frontière est dit inefficient : on peut faire mieux sans prendre davantage de risque.",
+   "pourquoi_faux": [
+    "",
+    "Un bêta de 1 caractérise un portefeuille aussi sensible que le marché, sans lien avec l'efficience.",
+    "La frontière efficiente n'est pas un seuil de risque.",
+    "La combinaison de l'actif sans risque et du portefeuille de marché forme la droite de marché des capitaux (MEDAF), et non la frontière de Markowitz."
+   ],
+   "rappel_cours": "Frontière efficiente (Markowitz) : meilleur couple rendement-risque. Droite de marché des capitaux : actif sans risque + portefeuille de marché.",
+   "source": "Markowitz (1952) ; théorie moderne du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-063",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Corrélation",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Deux actifs ont la même volatilité. Pour quelle valeur de leur coefficient de corrélation la volatilité d'un portefeuille investi à parts égales dans les deux est-elle la plus faible ?",
+   "propositions": [
+    "−1",
+    "+0,5",
+    "0",
+    "+1"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Plus la corrélation entre deux actifs est faible, plus la diversification réduit le risque. Avec une corrélation de −1 et deux actifs de même volatilité pondérés à parts égales, les variations se compensent exactement : la volatilité du portefeuille est nulle.",
+   "pourquoi_faux": [
+    "",
+    "Une corrélation positive réduit peu le risque.",
+    "Une corrélation nulle réduit le risque, mais moins qu'une corrélation négative.",
+    "Avec une corrélation de +1, la diversification n'apporte aucune réduction de risque."
+   ],
+   "rappel_cours": "Corrélation : de −1 (compensation parfaite) à +1 (aucun effet de diversification).",
+   "source": "Théorie moderne du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-064",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Allocation d'actifs",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre l'allocation d'actifs stratégique et l'allocation tactique ?",
+   "propositions": [
+    "La stratégique est décidée par le dépositaire ; la tactique par le gérant",
+    "La stratégique est réservée aux fonds indiciels ; la tactique aux fonds actifs",
+    "La stratégique fixe la cible de long terme ; la tactique s'en écarte temporairement",
+    "La stratégique porte sur le choix des titres ; la tactique sur la répartition entre classes d'actifs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'allocation stratégique définit la répartition cible de long terme entre classes d'actifs, en fonction des objectifs et des contraintes de l'investisseur. L'allocation tactique consiste à s'en écarter ponctuellement, dans des marges prédéfinies, pour profiter d'anticipations de marché à court ou moyen terme.",
+   "pourquoi_faux": [
+    "Le dépositaire ne prend aucune décision de gestion.",
+    "Les deux notions s'appliquent à tous les types de gestion.",
+    "",
+    "Le choix des titres relève de la sélection (stock picking), et non de l'allocation stratégique."
+   ],
+   "rappel_cours": "Stratégique : long terme, portefeuille de référence. Tactique : ajustements de court terme autour de la cible.",
+   "source": "Doctrine de gestion de portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-065",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Horizon de placement",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "À quoi correspond la « durée de placement recommandée » mentionnée dans le DIC d'un fonds actions ?",
+   "propositions": [
+    "La durée de vie légale du fonds",
+    "Une durée de blocage pendant laquelle aucun rachat de parts n'est possible",
+    "La durée minimale conseillée de détention, compte tenu du profil de risque",
+    "La durée au terme de laquelle le capital est garanti"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La durée de placement recommandée indique pendant combien de temps l'investisseur devrait conserver le produit pour en lisser les fluctuations. Elle est en général plus longue pour les actifs volatils (au moins 5 ans pour des actions). Elle sert de référence aux scénarios de performance du DIC.",
+   "pourquoi_faux": [
+    "La durée de vie du fonds est distincte de la durée de placement recommandée.",
+    "Sauf mention contraire (fonds fermés, FCPR, fonds à formule), la durée recommandée ne bloque pas les rachats.",
+    "",
+    "Aucune garantie en capital ne découle de cette durée."
+   ],
+   "rappel_cours": "Durée de placement recommandée : indicative, liée au risque. Ce n'est ni un blocage ni une garantie.",
+   "source": "Règlement (UE) 1286/2014 (PRIIPs) et règlement délégué (UE) 2017/653",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-066",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Couple rendement-risque",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Selon le principe de base de la gestion financière, comment évolue en principe le rendement espéré d'un placement lorsque son risque augmente ?",
+   "propositions": [
+    "Il augmente : l'investisseur exige une prime de risque",
+    "Il reste identique, le rendement étant indépendant du risque",
+    "Il diminue, le risque supplémentaire détruisant de la valeur",
+    "Il devient garanti au-delà d'un certain niveau de risque"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un investisseur rationnel exige une rémunération supplémentaire, la prime de risque, pour accepter un placement plus risqué. Le rendement espéré augmente donc avec le risque, mais il n'est jamais garanti : un placement plus risqué peut aussi perdre davantage.",
+   "pourquoi_faux": [
+    "",
+    "Le rendement espéré est lié au risque supporté.",
+    "Le risque n'est pas rémunéré par une baisse du rendement espéré : c'est l'inverse.",
+    "Un niveau de risque élevé ne garantit jamais un rendement."
+   ],
+   "rappel_cours": "Plus de risque → rendement espéré plus élevé (prime de risque), jamais garanti.",
+   "source": "Théorie financière (MEDAF)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-067",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Indice de référence",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quoi sert l'indicateur de référence (benchmark) d'un fonds géré activement ?",
+   "propositions": [
+    "À déterminer le montant des frais de gestion fixes",
+    "À fixer la composition exacte du portefeuille que le gérant doit répliquer",
+    "À apprécier la performance et le risque relatifs du fonds",
+    "À garantir au porteur une performance au moins égale à celle de cet indice"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'indicateur de référence sert d'étalon pour mesurer la performance relative du fonds et le risque pris par rapport à lui (tracking error). Il peut aussi servir au calcul d'une commission de surperformance. Un fonds actif cherche à surperformer son indice, alors qu'un fonds indiciel cherche à le répliquer.",
+   "pourquoi_faux": [
+    "Les frais de gestion fixes ne dépendent pas de l'indice. Seule la commission de surperformance peut y être liée.",
+    "Un fonds actif ne réplique pas son indice : il cherche à s'en écarter pour le battre.",
+    "",
+    "L'indice de référence ne constitue jamais une garantie de performance."
+   ],
+   "rappel_cours": "Benchmark : étalon de performance et de risque relatifs. Il peut servir au calcul de la commission de surperformance.",
+   "source": "Règlement (UE) 2016/1011 (Benchmark) ; doctrine AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-068",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Volatilité",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Que mesure la volatilité d'un fonds ?",
+   "propositions": [
+    "La perte maximale observée entre un plus haut et un plus bas",
+    "La sensibilité de sa performance à celle de son marché de référence",
+    "L'ampleur des variations de ses rendements, mesurée par l'écart-type",
+    "L'écart de performance entre le fonds et son indice de référence"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La volatilité est l'écart-type des rendements, en général annualisé. Plus elle est élevée, plus la performance du fonds fluctue, à la hausse comme à la baisse. C'est la mesure de risque la plus utilisée et elle entre dans le calcul du ratio de Sharpe.",
+   "pourquoi_faux": [
+    "La perte maximale entre un plus haut et un plus bas est la perte maximale historique (max drawdown).",
+    "La sensibilité au marché est mesurée par le bêta.",
+    "",
+    "L'écart de performance avec l'indice est la performance relative. Sa volatilité est la tracking error."
+   ],
+   "rappel_cours": "Volatilité = écart-type des rendements (risque total). Bêta = sensibilité au marché.",
+   "source": "Statistique financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-069",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Tracking error",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure la tracking error (écart de suivi) d'un fonds ?",
+   "propositions": [
+    "La volatilité de l'écart de performance entre le fonds et son indice",
+    "La volatilité absolue du fonds",
+    "Les frais prélevés par le fonds par rapport à son indice",
+    "La différence de performance cumulée entre le fonds et son indice de référence"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La tracking error est l'écart-type de la différence entre les rendements du fonds et ceux de son indice. Elle est faible pour un fonds indiciel, qui suit son indice de près, et plus élevée pour un fonds de gestion active qui s'en écarte.",
+   "pourquoi_faux": [
+    "",
+    "La volatilité absolue mesure le risque total, sans référence à l'indice.",
+    "Les frais influencent l'écart de performance, mais la tracking error n'est pas une mesure de frais.",
+    "La différence de performance cumulée est la performance relative, et non sa volatilité."
+   ],
+   "rappel_cours": "Tracking error faible = gestion proche de l'indice (indicielle). Tracking error élevée = gestion active.",
+   "source": "Statistique financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-070",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Ratio d'information",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un fonds a réalisé une performance de 7 %, contre 5 % pour son indice de référence. Sa tracking error est de 4 %. Quel est son ratio d'information ?",
+   "propositions": [
+    "2",
+    "0,5",
+    "1,75",
+    "0,25"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le ratio d'information rapporte la surperformance du fonds par rapport à son indice à la tracking error : (7 % − 5 %) / 4 % = 0,5. Il mesure la surperformance obtenue par unité de risque relatif pris.",
+   "pourquoi_faux": [
+    "2 correspond à l'écart de performance (7 − 5) non divisé par la tracking error.",
+    "",
+    "1,75 correspond à 7 / 4, sans retrancher la performance de l'indice.",
+    "0,25 correspond à 1 / 4 : l'écart de performance retenu est faux."
+   ],
+   "rappel_cours": "Ratio d'information = (performance du fonds − performance de l'indice) / tracking error. Ratio de Sharpe = (performance − taux sans risque) / volatilité.",
+   "source": "Statistique financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-071",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Bêta",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un fonds actions a un bêta de 1,2 par rapport à son marché. Si le marché baisse de 10 %, quelle variation du fonds peut-on anticiper, toutes choses égales par ailleurs ?",
+   "propositions": [
+    "−12 %",
+    "−8,3 %",
+    "−1,2 %",
+    "−10 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le bêta mesure la sensibilité du fonds aux variations du marché. Avec un bêta de 1,2, le fonds amplifie les mouvements du marché de 20 % : une baisse de 10 % du marché se traduit par une baisse attendue d'environ 12 %.",
+   "pourquoi_faux": [
+    "",
+    "−8,3 % correspond à −10 % divisé par 1,2, au lieu d'une multiplication.",
+    "−1,2 % confond le bêta avec une variation exprimée en pourcentage.",
+    "Une variation de −10 % correspond à un bêta de 1."
+   ],
+   "rappel_cours": "Bêta > 1 : fonds plus réactif que le marché (offensif). Bêta < 1 : fonds moins réactif (défensif).",
+   "source": "MEDAF",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-072",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Perte maximale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure la « perte maximale historique » (max drawdown) d'un fonds ?",
+   "propositions": [
+    "La plus mauvaise performance annuelle du fonds depuis sa création",
+    "La perte estimée avec une probabilité de 99 % sur un horizon de temps donné",
+    "La plus forte baisse observée d'un plus haut au plus bas suivant",
+    "La perte maximale garantie par la société de gestion"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La perte maximale historique mesure la baisse la plus importante subie par un investisseur entré au plus haut et sorti au plus bas suivant, sur la période étudiée. On l'associe souvent au délai de recouvrement, c'est-à-dire le temps nécessaire pour revenir au plus haut précédent.",
+   "pourquoi_faux": [
+    "La plus mauvaise performance annuelle ne capte pas une baisse qui s'étend sur deux années civiles.",
+    "Une perte estimée avec une probabilité donnée est la Value at Risk (VaR).",
+    "",
+    "Aucune perte maximale n'est garantie."
+   ],
+   "rappel_cours": "Max drawdown : du plus haut au plus bas suivant. VaR : perte potentielle à un niveau de confiance donné.",
+   "source": "Statistique financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-073",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Performance cumulée",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un fonds gagne 20 % la première année, puis perd 20 % la deuxième année. Quelle est sa performance cumulée sur les deux ans ?",
+   "propositions": [
+    "+4 %",
+    "−4 %",
+    "0 %",
+    "−2 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les performances successives se multiplient : 1,20 × 0,80 = 0,96, soit −4 %. Une baisse de 20 % efface plus qu'une hausse de 20 %, car elle s'applique à une base plus élevée.",
+   "pourquoi_faux": [
+    "Le signe est faux : 1,2 × 0,8 = 0,96.",
+    "",
+    "Les performances se composent : elles ne s'additionnent pas.",
+    "−2 % ne correspond à aucun calcul correct."
+   ],
+   "rappel_cours": "Performance cumulée = produit des (1 + rᵢ) − 1. Une perte de x % exige un gain supérieur à x % pour être compensée.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-074",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Indicateur synthétique de risque",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Sur quelle échelle est exprimé l'indicateur synthétique de risque (SRI) figurant dans le DIC PRIIPs ?",
+   "propositions": [
+    "De 1 à 7",
+    "De 0 à 10",
+    "De 1 à 5",
+    "De A à G"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le SRI (Summary Risk Indicator) classe les produits de 1 (risque le plus faible) à 7 (risque le plus élevé). Il combine une mesure du risque de marché et une mesure du risque de crédit. Il succède au SRRI des anciens DICI d'OPCVM, qui était aussi gradué de 1 à 7, mais reposait sur la seule volatilité.",
+   "pourquoi_faux": [
+    "",
+    "L'échelle du SRI comporte 7 classes.",
+    "L'échelle du SRI comporte 7 classes.",
+    "Les lettres de A à G sont utilisées par l'étiquette énergie, pas par le SRI."
+   ],
+   "rappel_cours": "SRI PRIIPs : 1 à 7, risque de marché + risque de crédit.",
+   "source": "Règlement délégué (UE) 2017/653, annexe II",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-075",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Directive OPCVM",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le principal avantage, pour un OPCVM agréé dans un État membre, de relever de la directive 2009/65/CE ?",
+   "propositions": [
+    "Le passeport : commercialisation dans les autres États membres sur simple notification",
+    "La possibilité d'investir sans limite dans des actifs non cotés",
+    "L'exonération de tout contrôle par l'autorité de son pays d'origine après l'agrément",
+    "La garantie du capital investi par le FGDR"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La directive OPCVM harmonise les règles applicables aux fonds ouverts au public : actifs éligibles, ratios de diversification, information des investisseurs. En contrepartie, l'OPCVM agréé dans un État membre peut être commercialisé dans toute l'Union européenne par une procédure de notification entre autorités.",
+   "pourquoi_faux": [
+    "",
+    "Les OPCVM sont soumis à des règles strictes d'éligibilité des actifs et de diversification.",
+    "Le passeport ne supprime pas le contrôle de l'autorité d'origine, qui reste compétente.",
+    "Aucun OPCVM ne bénéficie de la garantie du FGDR."
+   ],
+   "rappel_cours": "OPCVM : produit harmonisé européen, avec passeport de commercialisation et règles strictes d'actifs et de diversification.",
+   "source": "Directive 2009/65/CE, art. 91 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-076",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Directive AIFM",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Selon la directive AIFM, en dessous de quel seuil d'actifs gérés un gestionnaire de FIA n'utilisant pas l'effet de levier, et dont les fonds n'offrent pas de droit de rachat pendant 5 ans, peut-il bénéficier d'un régime allégé ?",
+   "propositions": [
+    "1 Md€",
+    "100 M€",
+    "500 M€",
+    "250 M€"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La directive AIFM prévoit un régime allégé (enregistrement plutôt qu'agrément) pour les gestionnaires dont les actifs gérés ne dépassent pas 100 M€, effet de levier compris, ou 500 M€ lorsque les FIA n'ont pas recours à l'effet de levier et n'accordent pas de droit de remboursement pendant 5 ans.",
+   "pourquoi_faux": [
+    "1 Md€ n'est pas un seuil de la directive AIFM.",
+    "100 M€ est le seuil applicable aux gestionnaires dont les FIA recourent à l'effet de levier.",
+    "",
+    "250 M€ n'est pas un seuil de la directive AIFM."
+   ],
+   "rappel_cours": "AIFM, régime allégé : 100 M€ (avec levier) ou 500 M€ (sans levier et sans rachat pendant 5 ans).",
+   "source": "Directive 2011/61/UE, art. 3, § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-077",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Agrément et déclaration des FIA",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Lequel de ces fonds fait l'objet d'une simple déclaration à l'AMF, et non d'un agrément préalable ?",
+   "propositions": [
+    "Un fonds commun de placement dans l'innovation (FCPI)",
+    "Un OPCVM",
+    "Un fonds d'investissement à vocation générale (FIVG)",
+    "Un fonds professionnel spécialisé (FPS)"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les fonds ouverts aux investisseurs non professionnels (OPCVM, FIVG, FCPR, FCPI, FIP, OPCI grand public) sont agréés par l'AMF. Certains fonds professionnels, comme le fonds professionnel spécialisé (FPS) ou le fonds professionnel de capital investissement (FPCI), sont seulement déclarés à l'AMF après leur constitution.",
+   "pourquoi_faux": [
+    "Le FCPI, ouvert au grand public, doit être agréé.",
+    "L'OPCVM doit être agréé par l'AMF.",
+    "Le FIVG, ouvert aux non-professionnels, doit être agréé.",
+    ""
+   ],
+   "rappel_cours": "Agrément : fonds grand public. Déclaration a posteriori : FPS, FPCI (fonds professionnels).",
+   "source": "C. mon. fin., art. L. 214-152 et suivants (fonds professionnels) ; RG AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-078",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "DIC PRIIPs",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle est la longueur maximale du document d'informations clés (DIC) prévu par le règlement PRIIPs ?",
+   "propositions": [
+    "Aucune limite, s'il reste clair",
+    "3 pages A4",
+    "2 pages A4",
+    "5 pages A4"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le DIC PRIIPs est un document précontractuel standardisé, d'au plus trois pages A4 imprimées. Il présente le produit, ses risques (SRI), des scénarios de performance, les coûts et la durée de détention recommandée. Il doit être remis à l'investisseur de détail avant la souscription. Depuis le 1er janvier 2023, il remplace le DICI pour les OPCVM.",
+   "pourquoi_faux": [
+    "Le règlement fixe une limite de 3 pages pour garantir la concision.",
+    "",
+    "Deux pages était le format de l'ancien DICI des OPCVM.",
+    "Le DIC est limité à 3 pages."
+   ],
+   "rappel_cours": "DIC PRIIPs : 3 pages maximum, remis avant la souscription, obligatoire pour les OPCVM depuis 2023.",
+   "source": "Règlement (UE) 1286/2014, art. 6, § 4 et art. 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-079",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Documentation des OPC",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel document d'un OPC décrit de façon détaillée sa stratégie, ses règles de fonctionnement, ses frais et ses risques, et complète le DIC ?",
+   "propositions": [
+    "La fiche commerciale (reporting mensuel)",
+    "Le rapport annuel",
+    "Le prospectus",
+    "La lettre aux porteurs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le prospectus comprend notamment le règlement du FCP ou les statuts de la SICAV. Il détaille la stratégie, les actifs éligibles, les règles de souscription et de rachat, les frais et le profil de risque. Il est tenu à la disposition des investisseurs et remis sur demande. Le DIC en est la version courte et standardisée.",
+   "pourquoi_faux": [
+    "La fiche commerciale est un document marketing, non réglementaire.",
+    "Le rapport annuel rend compte de la gestion passée. Il ne décrit pas les règles de fonctionnement.",
+    "",
+    "La lettre aux porteurs informe d'une modification du fonds."
+   ],
+   "rappel_cours": "DIC : remis avant la souscription. Prospectus : document complet, disponible sur demande. Rapports périodiques : semestriel et annuel.",
+   "source": "C. mon. fin., art. L. 214-23-1 ; RG AMF, livre IV",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-080",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Outils de gestion de la liquidité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Face à des demandes de rachat massives, un fonds plafonne temporairement les rachats exécutés sur une même valeur liquidative, le solde étant reporté. Quel outil utilise-t-il ?",
+   "propositions": [
+    "Le plafonnement des rachats (gates)",
+    "Le swing pricing",
+    "Les droits ajustables (anti-dilution levy)",
+    "La suspension définitive du fonds"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le mécanisme de plafonnement des rachats (gates) permet, si le règlement du fonds le prévoit, de limiter la part des rachats exécutés au-delà d'un seuil, et de reporter le reste à la valeur liquidative suivante. Il protège les porteurs restants en évitant des ventes forcées. Le swing pricing et les droits ajustables sont d'autres outils anti-dilution.",
+   "pourquoi_faux": [
+    "",
+    "Le swing pricing ajuste la valeur liquidative pour faire supporter les coûts de transaction aux porteurs entrants ou sortants.",
+    "Les droits ajustables sont des frais prélevés au profit du fonds lors des souscriptions ou des rachats.",
+    "Le plafonnement est temporaire et partiel. Ce n'est pas une suspension, encore moins définitive."
+   ],
+   "rappel_cours": "Outils de liquidité : gates (plafonnement), swing pricing (ajustement de la VL), droits ajustables, préavis, suspension dans des cas exceptionnels.",
+   "source": "C. mon. fin., art. L. 214-8-7 ; RG AMF, art. 411-20-1 ; directive (UE) 2024/927",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-081",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "FIVG",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un fonds d'investissement à vocation générale (FIVG) ?",
+   "propositions": [
+    "Un OPCVM de droit français bénéficiant du passeport européen",
+    "Un fonds investi au moins à 70 % dans des PME innovantes",
+    "Un fonds de droit français réservé aux investisseurs professionnels",
+    "Un FIA ouvert aux non-professionnels, aux règles proches de celles des OPCVM"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le FIVG est un FIA français agréé par l'AMF et ouvert à tous les investisseurs. Il obéit à des règles proches de celles des OPCVM, mais plus souples : ratios d'emprise et de diversification élargis, possibilité de plafonner les rachats, actifs éligibles plus larges.",
+   "pourquoi_faux": [
+    "Le FIVG est un FIA, et non un OPCVM. Il ne bénéficie pas du passeport grand public.",
+    "Ce quota caractérise le FCPI.",
+    "Le FIVG est ouvert aux non-professionnels.",
+    ""
+   ],
+   "rappel_cours": "FIVG = FIA grand public « proche OPCVM », agréé par l'AMF, sans passeport européen pour le grand public.",
+   "source": "C. mon. fin., art. L. 214-24-24 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-082",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "SICAV et FCP",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quelle différence juridique principale existe-t-il entre une SICAV et un FCP ?",
+   "propositions": [
+    "Le FCP est une société ; la SICAV est une copropriété",
+    "La SICAV est forcément un FIA ; le FCP forcément un OPCVM",
+    "La SICAV a la personnalité morale ; le FCP est une copropriété sans personnalité morale",
+    "Le porteur de parts de FCP vote aux assemblées générales, l'actionnaire de SICAV ne vote pas"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La SICAV est une société anonyme ou une SAS à capital variable : ses actionnaires disposent du droit de vote en assemblée générale. Le FCP est une copropriété sans personnalité morale, représentée par la société de gestion : les porteurs de parts n'ont pas de droit de vote.",
+   "pourquoi_faux": [
+    "Les qualifications sont inversées.",
+    "SICAV et FCP peuvent être des OPCVM ou des FIA.",
+    "",
+    "C'est l'actionnaire de SICAV qui dispose du droit de vote. Le porteur de parts de FCP n'en a pas."
+   ],
+   "rappel_cours": "SICAV : personne morale, actionnaires votants. FCP : copropriété, porteurs de parts sans vote, représentés par la SGP.",
+   "source": "C. mon. fin., art. L. 214-7 et L. 214-8",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-083",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds de capital investissement",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel quota minimal d'investissement dans des PME innovantes un FCPI doit-il respecter ?",
+   "propositions": [
+    "70 %",
+    "40 %",
+    "50 %",
+    "60 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le fonds commun de placement dans l'innovation (FCPI) doit investir au moins 70 % de son actif dans des PME innovantes. Le fonds d'investissement de proximité (FIP) doit investir au moins 70 % dans des PME régionales. Le FCPR doit investir au moins 50 % en titres non cotés ou assimilés.",
+   "pourquoi_faux": [
+    "",
+    "40 % n'est pas le quota d'un FCPI.",
+    "50 % est le quota du FCPR (titres non cotés ou assimilés).",
+    "60 % était le quota en vigueur avant son relèvement à 70 %."
+   ],
+   "rappel_cours": "FCPR : 50 % non cotés. FCPI : 70 % PME innovantes. FIP : 70 % PME régionales. Tous trois sont des FIA, souvent avec des rachats bloqués.",
+   "source": "C. mon. fin., art. L. 214-28, L. 214-30 et L. 214-31",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-084",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Immobilier – SCPI et OPCI",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle affirmation sur les SCPI est exacte ?",
+   "propositions": [
+    "Ce sont des FIA immobiliers, dont la liquidité des parts n'est pas garantie",
+    "Leur valeur de part est garantie par la société de gestion",
+    "Elles doivent détenir au moins 60 % de leur actif en actions de sociétés immobilières cotées",
+    "Ce sont des OPCVM investis dans des foncières cotées"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La société civile de placement immobilier (SCPI) est un FIA qui détient un patrimoine immobilier, principalement locatif. Le risque de perte en capital existe et la revente des parts dépend de l'existence de contreparties. L'OPCI doit détenir au moins 60 % d'actifs immobiliers et une poche de liquidités.",
+   "pourquoi_faux": [
+    "",
+    "Aucune garantie de valeur n'existe : la valeur des parts suit celle du patrimoine immobilier.",
+    "Les actions de foncières cotées ne sont pas l'investissement principal d'une SCPI. Le seuil de 60 % d'actifs immobiliers concerne les OPCI.",
+    "Les SCPI investissent directement dans des immeubles. Ce ne sont pas des OPCVM."
+   ],
+   "rappel_cours": "SCPI : FIA immobilier, liquidité non garantie. OPCI : au moins 60 % d'actifs immobiliers, plus une poche de liquidités.",
+   "source": "C. mon. fin., art. L. 214-114 et suivants ; art. L. 214-34 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-085",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "ETF",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un ETF (fonds indiciel coté) ?",
+   "propositions": [
+    "Un produit structuré émis par une banque, garanti en capital à l'échéance",
+    "Une action de société cotée dont le cours suit un indice",
+    "Un fonds indiciel dont les parts se négocient en continu en bourse",
+    "Un fonds fermé, dont les parts ne peuvent être cédées qu'à l'échéance"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ETF (Exchange Traded Fund) est un fonds indiciel dont les parts sont admises aux négociations et se négocient en continu, comme une action. La réplication peut être physique (détention des titres de l'indice) ou synthétique (swap). Ses frais sont en général faibles.",
+   "pourquoi_faux": [
+    "Un ETF ne garantit pas le capital. Il est exposé au risque de l'indice répliqué.",
+    "L'ETF est un fonds, et non une action d'une société commerciale.",
+    "",
+    "Les parts d'ETF se négocient en continu sur le marché secondaire."
+   ],
+   "rappel_cours": "ETF : fonds indiciel coté. Réplication physique ou synthétique (swap). Négociation en continu.",
+   "source": "Orientations ESMA sur les ETF (ESMA/2014/937)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-086",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds monétaires",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Selon le règlement européen sur les fonds monétaires, lequel de ces types de fonds monétaires existe ?",
+   "propositions": [
+    "Les fonds à valeur liquidative variable (VNAV)",
+    "Les fonds monétaires dynamiques à effet de levier",
+    "Les fonds monétaires investis en actions",
+    "Les fonds monétaires à capital garanti"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le règlement 2017/1131 distingue trois types de fonds monétaires : à valeur liquidative variable (VNAV), à valeur liquidative constante de dette publique (CNAV) et à valeur liquidative à faible volatilité (LVNAV). Ils peuvent être « court terme » ou « standard », selon leurs maturités.",
+   "pourquoi_faux": [
+    "",
+    "Les fonds monétaires ont un objectif de préservation du capital et ne recourent pas à l'effet de levier.",
+    "Les fonds monétaires investissent en instruments du marché monétaire, et non en actions.",
+    "Aucun fonds monétaire n'offre de garantie en capital."
+   ],
+   "rappel_cours": "Fonds monétaires : VNAV, CNAV dette publique, LVNAV. Court terme ou standard.",
+   "source": "Règlement (UE) 2017/1131 (MMF), art. 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-087",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds à formule",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un fonds à formule ?",
+   "propositions": [
+    "Un fonds dont la performance est garantie par l'AMF",
+    "Un fonds indiciel coté répliquant physiquement son indice",
+    "Un fonds dont le gérant choisit librement, chaque jour, l'allocation d'actifs à appliquer",
+    "Un fonds dont le résultat à l'échéance découle d'une formule de calcul prédéfinie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un fonds à formule offre à l'échéance un résultat calculé selon une formule connue à l'avance, en fonction de l'évolution d'un sous-jacent. Il peut comporter une protection ou une garantie du capital, apportée par un établissement garant. Les sorties avant l'échéance se font à la valeur liquidative du moment et peuvent supporter des frais.",
+   "pourquoi_faux": [
+    "L'AMF ne garantit aucune performance. Une éventuelle garantie est donnée par un établissement garant.",
+    "Un ETF réplique un indice en continu, sans formule d'échéance.",
+    "Le fonds à formule suit une formule prédéterminée, à l'opposé d'une gestion discrétionnaire.",
+    ""
+   ],
+   "rappel_cours": "Fonds à formule : résultat calculé selon une formule à l'échéance, garantie éventuelle d'un garant. Une sortie anticipée se fait sans bénéficier de la formule.",
+   "source": "RG AMF ; doctrine AMF sur les fonds à formule",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-088",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds de fonds",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un OPCVM investit dans d'autres OPC. Quelle limite s'applique, en principe, à son investissement dans les parts d'un même OPCVM ou autre OPC ?",
+   "propositions": [
+    "20 % de son actif",
+    "35 % de son actif",
+    "10 % de son actif",
+    "50 % de son actif"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un OPCVM ne peut investir plus de 20 % de son actif dans les parts d'un même OPCVM ou autre OPC. Ses placements dans des OPC autres que des OPCVM ne peuvent dépasser au total 30 %. Le fonds cible ne doit pas lui-même investir plus de 10 % de son actif dans d'autres OPC.",
+   "pourquoi_faux": [
+    "",
+    "35 % concerne certains émetteurs publics, dans le cadre des ratios dérogatoires.",
+    "10 % est la limite que doit respecter le fonds cible dans d'autres OPC pour être éligible, pas la limite par fonds.",
+    "50 % n'est pas une limite de la directive OPCVM."
+   ],
+   "rappel_cours": "OPCVM de fonds : 20 % maximum par fonds ; 30 % maximum au total en FIA ; fonds cibles investis à 10 % maximum en OPC.",
+   "source": "Directive 2009/65/CE, art. 50 § 1, e) et art. 55",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-089",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Valeur liquidative",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "L'actif net d'un FCP s'élève à 25 M€ et 200 000 parts sont en circulation. Quelle est sa valeur liquidative ?",
+   "propositions": [
+    "1 250 €",
+    "8 €",
+    "12,50 €",
+    "125 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La valeur liquidative (VL) est égale à l'actif net divisé par le nombre de parts : 25 000 000 / 200 000 = 125 €. L'actif net est la valeur des actifs du fonds, diminuée de ses dettes, frais de gestion provisionnés compris.",
+   "pourquoi_faux": [
+    "1 250 € résulte d'une erreur d'un facteur 10.",
+    "8 € correspond à l'inverse du calcul (200 000 / 25 000).",
+    "12,50 € résulte d'une erreur d'un facteur 10.",
+    ""
+   ],
+   "rappel_cours": "VL = actif net / nombre de parts. C'est le prix de souscription et de rachat, avant d'éventuels droits d'entrée ou de sortie.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-090",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Cours inconnu",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client transmet un ordre de rachat de parts d'OPC avant l'heure limite de centralisation. Sur quelle valeur liquidative cet ordre est-il, en principe, exécuté ?",
+   "propositions": [
+    "Sur le cours le plus favorable de la journée, choisi par le distributeur",
+    "Sur la prochaine valeur liquidative, inconnue au moment de l'ordre",
+    "Sur la moyenne des valeurs liquidatives du mois",
+    "Sur la dernière valeur liquidative publiée, connue au moment de la transmission de l'ordre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les souscriptions et rachats de parts d'OPC sont exécutés à cours inconnu : l'ordre centralisé avant l'heure limite est exécuté sur la prochaine valeur liquidative, calculée à partir des cours de clôture. Ce principe protège l'égalité entre les porteurs.",
+   "pourquoi_faux": [
+    "Les ordres sont exécutés sur une valeur liquidative unique, et non au choix du distributeur.",
+    "",
+    "Aucune moyenne mensuelle n'est utilisée.",
+    "L'exécution à cours connu permettrait aux porteurs informés d'arbitrer au détriment des autres porteurs. Le principe est le cours inconnu."
+   ],
+   "rappel_cours": "OPC : ordres à cours inconnu, avant l'heure limite de centralisation → prochaine VL.",
+   "source": "RG AMF, livre IV ; prospectus des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-091",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion active",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quel est l'objectif d'une gestion active ?",
+   "propositions": [
+    "Investir de façon égale dans tous les titres d'un marché",
+    "Reproduire au plus près l'évolution d'un indice, au moindre coût",
+    "Garantir le capital à une échéance donnée",
+    "Surperformer un indice ou atteindre un objectif grâce aux choix du gérant"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La gestion active repose sur les décisions du gérant (allocation, sélection de titres, choix de style) pour battre un indice de référence ou atteindre un objectif de performance. Elle supporte en général des frais plus élevés qu'une gestion indicielle et génère une tracking error plus importante.",
+   "pourquoi_faux": [
+    "L'équipondération systématique n'est pas une gestion active fondée sur les convictions du gérant.",
+    "Reproduire un indice est l'objectif de la gestion indicielle (passive).",
+    "La garantie du capital relève des fonds garantis ou à formule.",
+    ""
+   ],
+   "rappel_cours": "Active : convictions du gérant, frais plus élevés, tracking error significative. Passive : réplication, frais faibles.",
+   "source": "Doctrine de gestion de portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-092",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Styles de gestion – value et growth",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un gérant sélectionne des actions qu'il juge sous-évaluées par rapport à leur valeur intrinsèque, souvent avec des PER faibles et des rendements élevés. Quel style de gestion pratique-t-il ?",
+   "propositions": [
+    "La gestion « momentum »",
+    "La gestion « value »",
+    "La gestion « growth »",
+    "La gestion indicielle"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La gestion value recherche des titres décotés par rapport à leurs fondamentaux (PER, valeur comptable, rendement). La gestion growth privilégie les sociétés dont les bénéfices devraient croître rapidement, quitte à payer une valorisation élevée.",
+   "pourquoi_faux": [
+    "La gestion momentum suit les tendances de cours récentes.",
+    "",
+    "La gestion growth privilégie les entreprises à forte croissance attendue, souvent valorisées avec des PER élevés.",
+    "La gestion indicielle réplique un indice, sans sélection de titres."
+   ],
+   "rappel_cours": "Value : décote et fondamentaux. Growth : croissance attendue, valorisation élevée.",
+   "source": "Doctrine de gestion de portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-093",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion alternative",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un fonds achète des actions qu'il juge sous-évaluées et vend à découvert des actions qu'il juge surévaluées, afin de réduire son exposition nette au marché. Quelle stratégie met-il en œuvre ?",
+   "propositions": [
+    "Une gestion indicielle",
+    "Une stratégie d'arbitrage de fusions (merger arbitrage)",
+    "Une stratégie long/short equity",
+    "Une gestion à formule"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La stratégie long/short equity, typique de la gestion alternative, combine des positions acheteuses (long) et vendeuses (short) sur des actions. Le gérant cherche à profiter de ses convictions relatives tout en réduisant, voire en neutralisant, son exposition nette au marché.",
+   "pourquoi_faux": [
+    "La gestion indicielle n'utilise pas de vente à découvert pour réduire l'exposition au marché.",
+    "L'arbitrage de fusions porte sur les écarts de prix lors d'opérations de rapprochement d'entreprises.",
+    "",
+    "Une gestion à formule suit une formule d'échéance prédéfinie."
+   ],
+   "rappel_cours": "Gestion alternative : long/short, global macro, arbitrage, event driven. Recherche de performance décorrélée.",
+   "source": "Doctrine de gestion de portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-094",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Approches top-down et bottom-up",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un gérant part de l'analyse macroéconomique pour choisir les zones géographiques et les secteurs, puis sélectionne les titres. Quelle approche suit-il ?",
+   "propositions": [
+    "Une approche best-in-class",
+    "Une approche « bottom-up »",
+    "Une gestion indicielle",
+    "Une approche « top-down »"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'approche top-down va du général au particulier : analyse macroéconomique, allocation par pays et par secteur, puis sélection des titres. L'approche bottom-up, ou stock picking, part de l'analyse fondamentale des entreprises, indépendamment des considérations macroéconomiques.",
+   "pourquoi_faux": [
+    "Le best-in-class est une approche ISR de sélection au sein des secteurs.",
+    "L'approche bottom-up part de l'analyse de chaque entreprise, sans partir de la macroéconomie.",
+    "La gestion indicielle ne repose pas sur l'analyse macroéconomique.",
+    ""
+   ],
+   "rappel_cours": "Top-down : macro → secteurs → titres. Bottom-up : analyse de chaque titre d'abord.",
+   "source": "Doctrine de gestion de portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-095",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion de performance absolue",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'une gestion dite « de performance absolue » ?",
+   "propositions": [
+    "Une gestion qui réplique un indice obligataire",
+    "Une gestion visant une performance positive en toutes conditions de marché",
+    "Une gestion qui cherche à battre un indice actions de 2 % par an en moyenne",
+    "Une gestion qui garantit une performance positive chaque année"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La gestion de performance absolue (« absolute return ») cherche à obtenir une performance positive régulière, souvent exprimée par rapport à un taux monétaire, quelle que soit l'évolution des marchés. Elle recourt souvent aux techniques de la gestion alternative. L'objectif n'est pas garanti.",
+   "pourquoi_faux": [
+    "Répliquer un indice relève de la gestion indicielle.",
+    "",
+    "Battre un indice est un objectif de performance relative.",
+    "L'objectif de performance absolue n'est jamais une garantie."
+   ],
+   "rappel_cours": "Performance absolue : objectif positif décorrélé des marchés, jamais garanti. Performance relative : battre un indice.",
+   "source": "Doctrine de gestion de portefeuille",
    "a_verifier": false
   }
  ]

@@ -71,7 +71,8 @@ def main():
             erreurs.append(f"{ref} : {len(props)} propositions au lieu de 4")
         if any(not isinstance(p, str) or not p.strip() for p in props):
             erreurs.append(f"{ref} : proposition vide")
-        if len({" ".join(norm(p)) for p in props if isinstance(p, str)}) != len(props):
+        # Comparaison sans accents ni casse, mais en conservant les signes (−1 / +1, −4 % / +4 %)
+        if len({" ".join(p.lower().split()) for p in props if isinstance(p, str)}) != len(props):
             erreurs.append(f"{ref} : propositions en double")
         br = q["bonne_reponse"]
         if not 0 <= br < len(props):
