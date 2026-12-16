@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-1"
+  "lot": "theme-4"
  },
  "questions": [
   {
@@ -258,18 +258,18 @@
    "difficulte": 2,
    "enonce": "Un prestataire de services d'investissement (PSI) constate que ses dispositifs organisationnels ne suffisent pas à garantir, avec une certitude raisonnable, que le risque d'atteinte aux intérêts d'un client lié à un conflit d'intérêts sera évité. Que doit-il faire ?",
    "propositions": [
-    "Rien de particulier, puisqu'il a mis en place une politique de gestion des conflits d'intérêts",
-    "Informer clairement le client de la nature générale et des sources du conflit, ainsi que des mesures prises, avant d'agir pour son compte",
+    "Rien de plus, sa politique de gestion des conflits étant formalisée",
+    "L'informer de la nature et des sources du conflit avant d'agir",
     "Obtenir l'autorisation préalable de l'AMF avant de réaliser l'opération",
-    "Faire signer au client une décharge de responsabilité générale"
+    "Faire signer au client une renonciation à toute réclamation liée au conflit"
    ],
    "bonne_reponse": 1,
    "explication": "L'information du client est une mesure de dernier recours. Quand les mesures organisationnelles ne suffisent pas, le PSI doit informer le client sur un support durable, de façon assez détaillée pour qu'il décide en connaissance de cause, et avant d'agir pour son compte.",
    "pourquoi_faux": [
-    "Avoir une politique ne suffit pas quand elle ne permet pas de prévenir le conflit identifié.",
+    "Une politique formalisée ne suffit pas si elle ne garantit pas la protection du client : l'information devient alors nécessaire.",
     "",
     "L'AMF n'autorise pas les opérations au cas par cas.",
-    "Une décharge générale ne remplace pas l'obligation d'information précise et ne supprime pas la responsabilité du PSI."
+    "Une renonciation générale ne remplace pas l'information et serait contraire à l'intérêt du client."
    ],
    "rappel_cours": "La gestion des conflits d'intérêts suit cet ordre : 1) identifier les conflits ; 2) les prévenir et les gérer (barrières à l'information, indépendance des fonctions, politique de rémunération…) ; 3) en dernier ressort, informer le client. Le PSI tient aussi un registre des conflits.",
    "source": "Directive MIF 2 art. 23 ; règlement délégué (UE) 2017/565 art. 33 à 35",
@@ -285,22 +285,22 @@
    "difficulte": 1,
    "enonce": "Dans un établissement financier, comment appelle-t-on le dispositif qui empêche la circulation d'informations confidentielles entre des services dont les activités pourraient entrer en conflit (par exemple les fusions-acquisitions et la vente actions) ?",
    "propositions": [
-    "Une liste d'initiés",
-    "Une « muraille de Chine » (barrière à l'information)",
+    "Une muraille de Chine",
     "Une fenêtre négative",
-    "Un contrôle permanent de second niveau"
+    "Une liste d'initiés",
+    "Une liste de surveillance (watch list)"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "La « muraille de Chine » regroupe des procédures et des mesures (séparation physique, accès informatiques restreints, listes de surveillance) qui empêchent la circulation indue d'informations confidentielles ou privilégiées entre services.",
    "pourquoi_faux": [
-    "La liste d'initiés recense les personnes ayant accès à une information privilégiée. Elle ne bloque pas la circulation des informations.",
     "",
-    "La fenêtre négative est une période où certaines personnes ne peuvent pas intervenir sur un titre, par exemple avant la publication des résultats.",
-    "Le contrôle de second niveau vérifie le respect des procédures. Ce n'est pas une barrière à l'information."
+    "La fenêtre négative est une période d'interdiction de transactions pour les dirigeants.",
+    "La liste d'initiés recense les personnes ayant accès à une information privilégiée. Elle n'empêche pas sa circulation.",
+    "La liste de surveillance sert à suivre certaines valeurs sensibles. Elle complète la muraille de Chine sans la remplacer."
    ],
    "rappel_cours": "Le RCSI ou le RCCI organise les barrières à l'information. Il tient aussi les listes de surveillance (watch list) et d'interdiction (restricted list).",
    "source": "RG AMF art. 315-15 et s. (barrières à l'information) ; programme AMF § 2.1",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T02-003",
@@ -312,18 +312,18 @@
    "difficulte": 2,
    "enonce": "Une banque envisage de rémunérer ses conseillers uniquement selon le volume de souscriptions réalisé sur un fonds maison à frais élevés. Au regard de MIF 2, ce dispositif est :",
    "propositions": [
-    "Autorisé, la rémunération relevant de la liberté contractuelle de l'employeur",
-    "Autorisé, à condition que le client en soit informé",
-    "Contraire aux règles, car il crée une incitation susceptible de nuire à l'intérêt des clients",
-    "Autorisé seulement pour les clients professionnels"
+    "Contraire aux règles : il incite à desservir le client",
+    "Autorisé, si le fonds figure dans le marché cible des clients",
+    "Autorisé, à condition que les clients en soient informés",
+    "Autorisé, la rémunération relevant de la liberté de l'employeur"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "Un PSI ne peut pas rémunérer ou évaluer ses collaborateurs d'une façon qui entre en conflit avec son obligation d'agir au mieux des intérêts des clients. Une rémunération fondée uniquement sur des critères commerciaux quantitatifs, et poussant un produit précis, est le cas typique d'incitation contraire.",
    "pourquoi_faux": [
-    "La liberté contractuelle est encadrée par les règles de bonne conduite.",
-    "Informer le client ne corrige pas une incitation contraire à son intérêt.",
     "",
-    "L'obligation d'agir au mieux des intérêts du client s'applique à tous les clients."
+    "Le respect du marché cible ne suffit pas à rendre neutre une rémunération fondée sur le seul volume d'un produit.",
+    "L'information des clients ne neutralise pas l'incitation.",
+    "La liberté contractuelle est encadrée par les règles MIF 2 sur les rémunérations."
    ],
    "rappel_cours": "Une politique de rémunération conforme combine des critères quantitatifs et qualitatifs (respect des règles, qualité du service, satisfaction client). Elle est validée par l'organe de direction et contrôlée par la conformité.",
    "source": "Directive MIF 2 art. 24 § 10 ; règlement délégué (UE) 2017/565 art. 27",
@@ -339,22 +339,22 @@
    "difficulte": 2,
    "enonce": "Selon la doctrine de l'AMF sur le traitement des réclamations, dans quels délais maximaux un PSI doit-il accuser réception d'une réclamation, puis y répondre (sauf circonstances particulières justifiées) ?",
    "propositions": [
-    "48 heures pour l'accusé de réception, 15 jours pour la réponse",
     "10 jours ouvrables pour l'accusé de réception, 2 mois pour la réponse",
-    "1 mois pour l'accusé de réception, 6 mois pour la réponse",
-    "Aucun délai n'est fixé, le PSI doit seulement répondre « dans un délai raisonnable »"
+    "48 heures pour l'accusé de réception, 15 jours pour la réponse",
+    "1 mois pour l'accusé de réception, 2 mois pour la réponse",
+    "10 jours ouvrables pour l'accusé de réception, 6 mois pour la réponse"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Le PSI accuse réception de la réclamation dans un délai maximal de 10 jours ouvrables à compter de son envoi, sauf s'il répond dans ce délai. Il y répond dans un délai maximal de 2 mois, sauf circonstances particulières dûment justifiées.",
    "pourquoi_faux": [
-    "Ces délais ne correspondent pas à ceux fixés par la doctrine de l'AMF.",
     "",
-    "Ces délais sont bien trop longs par rapport aux maxima de 10 jours ouvrables et de 2 mois.",
-    "La doctrine fixe des délais maximaux précis."
+    "Ces délais ne sont pas ceux de l'instruction AMF.",
+    "L'accusé de réception doit intervenir en 10 jours ouvrables au plus.",
+    "La réponse doit intervenir en 2 mois au plus."
    ],
    "rappel_cours": "Une réclamation est une déclaration actant le mécontentement d'un client envers un professionnel. Une demande d'information ou d'avis n'en est pas une. Le traitement est gratuit pour le client. La réponse lui indique les voies de recours, dont le médiateur.",
    "source": "Instruction AMF DOC-2012-07 ; RG AMF art. 313-8 (réclamations)",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T02-005",
@@ -366,18 +366,18 @@
    "difficulte": 2,
    "enonce": "Concernant la saisine du médiateur de l'AMF par un épargnant, quelle affirmation est exacte ?",
    "propositions": [
-    "Le médiateur peut être saisi gratuitement, en principe après une réclamation écrite préalable auprès du professionnel",
-    "La médiation est payante et réservée aux litiges supérieurs à 10 000 €",
-    "L'avis du médiateur s'impose aux deux parties",
-    "La saisine du médiateur est obligatoire avant toute action en justice"
+    "Il est gratuit, après une réclamation écrite au professionnel",
+    "Il est payant au-delà de 10 000 € de litige",
+    "Il est gratuit, et son avis s'impose aux deux parties",
+    "Il doit obligatoirement être saisi avant toute action en justice"
    ],
    "bonne_reponse": 0,
    "explication": "La médiation de l'AMF est gratuite. Elle suppose en principe que l'épargnant ait d'abord fait une réclamation écrite auprès du professionnel. La procédure est confidentielle et suspend la prescription pendant sa durée.",
    "pourquoi_faux": [
     "",
-    "La médiation est gratuite et sans seuil de montant.",
-    "L'avis du médiateur n'est pas contraignant. Les parties restent libres de le suivre ou non.",
-    "La médiation est facultative. L'épargnant peut aller directement en justice."
+    "La médiation est gratuite, quel que soit le montant.",
+    "L'avis du médiateur ne s'impose pas aux parties.",
+    "La médiation est facultative."
    ],
    "rappel_cours": "La saisine du médiateur suspend la prescription. Le médiateur ne se prononce pas sur un litige déjà porté devant un tribunal. Ses recommandations sont confidentielles.",
    "source": "Code monétaire et financier, art. L. 621-19 ; programme AMF § 2.3",
@@ -393,18 +393,18 @@
    "difficulte": 2,
    "enonce": "Dans un PSI, quelle caractéristique doit présenter la fonction de conformité ?",
    "propositions": [
-    "Elle est rattachée au responsable commercial afin d'être au plus près des ventes",
-    "Elle peut être exercée par le collaborateur qui réalise les opérations qu'elle contrôle",
-    "Elle est exercée de manière indépendante et dispose de l'autorité, des ressources et de l'accès à l'information nécessaires",
-    "Elle n'est obligatoire que dans les établissements de plus de 250 salariés"
+    "Elle est indépendante et dotée de moyens suffisants",
+    "Elle est indépendante, mais n'est obligatoire qu'au-delà de 250 salariés",
+    "Elle est rattachée au responsable commercial, pour être au plus près des ventes",
+    "Elle peut être exercée par le collaborateur qui réalise les opérations contrôlées"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "La fonction de conformité doit être permanente, efficace et indépendante. Ses responsables ne participent pas à l'exécution des services qu'ils contrôlent. Elle dispose des moyens, de l'expertise et de l'accès à l'information nécessaires.",
    "pourquoi_faux": [
-    "Un rattachement à la fonction commerciale compromettrait son indépendance.",
-    "C'est contraire au principe de séparation entre la personne qui contrôle et celle qui est contrôlée.",
     "",
-    "L'obligation s'applique à tous les PSI, de façon proportionnée à leur taille et à leur activité, sans seuil de 250 salariés."
+    "La fonction de conformité est obligatoire pour tous les PSI, de façon proportionnée.",
+    "Un rattachement commercial compromettrait son indépendance.",
+    "Le contrôleur ne peut pas contrôler ses propres opérations."
    ],
    "rappel_cours": "Le RCSI (dans les PSI hors SGP) ou le RCCI (dans les SGP) est titulaire d'une carte professionnelle délivrée par l'AMF. Il rend compte directement aux dirigeants et à l'organe de surveillance.",
    "source": "Règlement délégué (UE) 2017/565 art. 22 ; RG AMF art. 312-1 et s.",
@@ -420,18 +420,18 @@
    "difficulte": 1,
    "enonce": "Les trois étapes classiques du blanchiment de capitaux, dans l'ordre, sont :",
    "propositions": [
-    "Empilement, placement, intégration",
-    "Placement, empilement (dispersion), intégration",
-    "Intégration, placement, empilement",
-    "Collecte, transfert, réinvestissement"
+    "Placement, empilement, intégration",
+    "Placement, intégration, empilement",
+    "Collecte, dissimulation, réinvestissement",
+    "Empilement, placement, intégration"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Le placement fait entrer les fonds illicites dans le système financier. L'empilement (dispersion) multiplie les opérations pour brouiller l'origine des fonds. L'intégration réinjecte les fonds dans l'économie légale.",
    "pourquoi_faux": [
-    "L'ordre est faux : le placement vient toujours en premier.",
     "",
-    "L'intégration est la dernière étape, pas la première.",
-    "Ces termes ne correspondent pas à la typologie classique du blanchiment."
+    "L'intégration est la dernière étape.",
+    "Ce ne sont pas les termes consacrés.",
+    "L'empilement suit le placement des fonds dans le circuit financier."
    ],
    "rappel_cours": "L'étape de placement est la plus facile à détecter (dépôts d'espèces fractionnés, par exemple). Plus le processus avance, plus l'origine illicite des fonds est difficile à établir.",
    "source": "Programme AMF § 3 (définition des opérations de blanchiment : placement, empilement, intégration)",
@@ -447,18 +447,18 @@
    "difficulte": 2,
    "enonce": "Une conseillère a des soupçons sur l'origine des fonds d'un client qui fractionne des versements en espèces. Après analyse, l'établissement effectue une déclaration de soupçon. Le client lui demande ensuite pourquoi son opération a été examinée. Que peut-elle répondre ?",
    "propositions": [
-    "Elle doit l'informer qu'une déclaration a été transmise à TRACFIN, par transparence",
-    "Elle peut l'informer, mais seulement après accord de TRACFIN",
-    "Elle ne doit pas révéler l'existence de la déclaration de soupçon, qui est confidentielle",
-    "Elle doit l'informer, car la déclaration a été transmise à l'AMF qui va le contacter"
+    "Elle peut l'informer, une fois l'opération exécutée",
+    "Elle peut l'informer, après accord de TRACFIN",
+    "Elle doit taire l'existence de la déclaration",
+    "Elle doit l'informer de la déclaration, par loyauté envers le client"
    ],
    "bonne_reponse": 2,
    "explication": "La déclaration de soupçon est confidentielle. Il est interdit d'en divulguer l'existence ou le contenu au client ou à des tiers. Cette interdiction de « tipping off » est sanctionnée pénalement.",
    "pourquoi_faux": [
-    "La divulguer est interdit, même au nom de la transparence.",
-    "L'interdiction de divulgation ne dépend pas d'un accord de TRACFIN.",
+    "La confidentialité perdure après l'exécution de l'opération.",
+    "TRACFIN n'autorise pas la divulgation au client.",
     "",
-    "La déclaration est adressée à TRACFIN, pas à l'AMF. Elle ne doit pas être révélée au client."
+    "La loyauté ne justifie pas la divulgation : la confidentialité est imposée par la loi."
    ],
    "rappel_cours": "TRACFIN est la cellule de renseignement financier française, rattachée aux ministères économiques et financiers. Le déclarant de bonne foi bénéficie d'une immunité civile, pénale et professionnelle.",
    "source": "Code monétaire et financier, art. L. 561-15 et L. 561-18",
@@ -474,18 +474,18 @@
    "difficulte": 2,
    "enonce": "Combien de temps un établissement doit-il conserver les documents relatifs à l'identité de ses clients ?",
    "propositions": [
-    "1 an à compter de l'ouverture du compte",
-    "3 ans à compter de chaque opération",
-    "5 ans à compter de la clôture du compte ou de la cessation de la relation d'affaires",
-    "10 ans à compter de l'entrée en relation"
+    "5 ans après la fin de la relation",
+    "5 ans à compter de l'ouverture du compte",
+    "10 ans à compter de l'entrée en relation",
+    "3 ans à compter de chaque opération"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "Les documents relatifs à l'identité des clients sont conservés 5 ans à compter de la clôture des comptes ou de la cessation de la relation. Ceux relatifs aux opérations sont conservés 5 ans à compter de leur exécution.",
    "pourquoi_faux": [
-    "1 an est bien trop court, et le point de départ est faux.",
-    "La durée et le point de départ sont faux.",
     "",
-    "La durée et le point de départ ne sont pas ceux prévus par le texte LCB-FT."
+    "Le point de départ est la fin de la relation, et non l'ouverture du compte.",
+    "La durée LCB-FT est de 5 ans, et non de 10.",
+    "La durée est de 5 ans."
    ],
    "rappel_cours": "Durée de conservation LCB-FT : 5 ans. Pour l'identité, le délai court à partir de la fin de la relation. Pour les opérations, il court à partir de leur exécution.",
    "source": "Code monétaire et financier, art. L. 561-12",
@@ -501,18 +501,18 @@
    "difficulte": 2,
    "enonce": "Un établissement entre en relation avec la fille d'un ministre étranger en exercice. Quelle mesure s'impose ?",
    "propositions": [
-    "Aucune, seule la personne qui exerce la fonction publique est concernée",
-    "Refuser l'entrée en relation, les PPE ne pouvant être clientes",
-    "Appliquer des mesures de vigilance renforcée : décision d'entrée en relation par un membre de la direction, vérification de l'origine du patrimoine et des fonds, suivi renforcé",
-    "Faire une déclaration de soupçon à TRACFIN dès l'ouverture du compte"
+    "Appliquer une vigilance renforcée (direction, origine des fonds)",
+    "Faire une déclaration de soupçon à TRACFIN dès l'ouverture du compte",
+    "Aucune mesure particulière, seul le ministre lui-même étant une PPE",
+    "Refuser l'entrée en relation, les PPE et leurs proches ne pouvant être clients"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "Les membres directs de la famille d'une personne politiquement exposée (PPE) relèvent aussi des mesures de vigilance renforcée. L'entrée en relation est décidée par un membre de l'organe exécutif ou une personne habilitée. L'établissement recherche l'origine du patrimoine et des fonds et exerce un suivi renforcé.",
    "pourquoi_faux": [
-    "Les membres de la famille et les personnes étroitement associées à la PPE sont aussi visés.",
-    "Une PPE peut être cliente. Le statut appelle une vigilance renforcée, pas un refus automatique.",
     "",
-    "Le statut de PPE ne constitue pas en soi un soupçon. Une déclaration n'est faite qu'en cas de soupçon."
+    "La qualité de PPE ne constitue pas en soi un soupçon.",
+    "Les membres de la famille d'une PPE relèvent aussi des mesures renforcées.",
+    "Les PPE peuvent être clientes, sous vigilance renforcée."
    ],
    "rappel_cours": "La qualité de PPE demeure un an après la cessation des fonctions. L'approche par les risques est le principe de la LCB-FT : vigilance simplifiée, standard ou renforcée selon le risque.",
    "source": "Code monétaire et financier, art. L. 561-10 et R. 561-18 et s.",
@@ -528,18 +528,18 @@
    "difficulte": 2,
    "enonce": "En France, quelle administration est l'autorité compétente en matière de mesures de gel des avoirs ?",
    "propositions": [
-    "TRACFIN",
+    "L'ACPR",
     "La Direction générale du Trésor",
-    "L'AMF",
-    "La Direction générale des finances publiques (DGFiP)"
+    "La Direction générale des finances publiques (DGFiP)",
+    "TRACFIN"
    ],
    "bonne_reponse": 1,
    "explication": "La Direction générale du Trésor met en œuvre les mesures nationales et européennes de gel des avoirs. Elle publie le registre national des gels et traite les demandes d'autorisation de déblocage.",
    "pourquoi_faux": [
-    "TRACFIN reçoit les déclarations de soupçon. Il ne gère pas les mesures de gel.",
+    "L'ACPR contrôle le respect des obligations de gel, mais n'est pas l'autorité compétente pour les mesures.",
     "",
-    "L'AMF contrôle le respect des obligations par les professionnels qu'elle supervise. Elle n'est pas l'autorité compétente pour le gel.",
-    "La DGFiP gère la fiscalité et les finances publiques."
+    "La DGFiP n'est pas compétente en matière de gel des avoirs.",
+    "TRACFIN est la cellule de renseignement financier, et non l'autorité du gel des avoirs."
    ],
    "rappel_cours": "En cas de gel, l'établissement bloque immédiatement les fonds et les ressources économiques de la personne désignée. Il ne met aucun fonds à sa disposition et informe la DG Trésor.",
    "source": "Code monétaire et financier, art. L. 562-1 et s. ; programme AMF § 3 (embargos)",
@@ -555,18 +555,18 @@
    "difficulte": 3,
    "enonce": "La loi Sapin 2 impose un programme de conformité anticorruption à certaines sociétés. Quels seuils déclenchent cette obligation ?",
    "propositions": [
-    "Au moins 50 salariés et un chiffre d'affaires supérieur à 10 M€",
-    "Au moins 500 salariés et un chiffre d'affaires supérieur à 100 M€",
-    "Au moins 1 000 salariés, quel que soit le chiffre d'affaires",
-    "Toutes les sociétés cotées, quelle que soit leur taille"
+    "Au moins 1 000 salariés et un chiffre d'affaires supérieur à 100 M€",
+    "Au moins 250 salariés et un chiffre d'affaires supérieur à 50 M€",
+    "Au moins 500 salariés, quel que soit le chiffre d'affaires",
+    "Au moins 500 salariés et un chiffre d'affaires supérieur à 100 M€"
    ],
-   "bonne_reponse": 1,
-   "explication": "L'obligation vise les sociétés (et groupes) employant au moins 500 salariés et réalisant un chiffre d'affaires supérieur à 100 M€. L'Agence française anticorruption (AFA) contrôle ces dispositifs.",
+   "bonne_reponse": 3,
+   "explication": "L'obligation vise les sociétés employant au moins 500 salariés, ou appartenant à un groupe dont la société mère a son siège en France et dont l'effectif est d'au moins 500 salariés, et réalisant un chiffre d'affaires (ou chiffre d'affaires consolidé) supérieur à 100 M€. L'Agence française anticorruption (AFA) contrôle ces dispositifs.",
    "pourquoi_faux": [
-    "Ces seuils sont trop bas.",
-    "",
-    "Le texte combine un critère d'effectif (500) et un critère de chiffre d'affaires (100 M€).",
-    "La cotation n'est pas le critère retenu."
+    "Le seuil d'effectif est de 500 salariés.",
+    "Ces seuils ne sont pas ceux de la loi Sapin 2.",
+    "Les deux critères sont cumulatifs.",
+    ""
    ],
    "rappel_cours": "Le programme anticorruption comprend notamment : code de conduite, dispositif d'alerte interne, cartographie des risques, évaluation des tiers, contrôles comptables, formation, régime disciplinaire et contrôle interne.",
    "source": "Loi n° 2016-1691 du 9 décembre 2016 (Sapin 2), art. 17",
@@ -582,18 +582,18 @@
    "difficulte": 2,
    "enonce": "Selon le règlement Abus de marché (MAR), laquelle des caractéristiques suivantes N'EST PAS exigée pour qu'une information soit qualifiée de privilégiée ?",
    "propositions": [
+    "Elle serait susceptible d'influencer sensiblement le cours si elle était rendue publique",
     "Elle est précise",
-    "Elle n'a pas été rendue publique",
-    "Elle concerne directement ou indirectement un ou plusieurs émetteurs ou instruments financiers",
-    "Elle a été obtenue dans le cadre d'une relation de travail avec l'émetteur"
+    "Elle a été obtenue dans le cadre d'une relation de travail avec l'émetteur",
+    "Elle n'a pas été rendue publique"
    ],
-   "bonne_reponse": 3,
+   "bonne_reponse": 2,
    "explication": "Une information privilégiée est précise, non publique, et concerne un ou plusieurs émetteurs ou instruments. Si elle était rendue publique, elle serait susceptible d'influencer sensiblement leur cours. Peu importe la manière dont elle a été obtenue : un tiers sans lien avec l'émetteur peut aussi détenir une information privilégiée.",
    "pourquoi_faux": [
-    "Le caractère précis est l'un des critères de la définition.",
-    "Le caractère non public est l'un des critères de la définition.",
-    "Le lien avec un émetteur ou un instrument est l'un des critères de la définition.",
-    ""
+    "L'influence sensible sur le cours est l'une des conditions de MAR.",
+    "La précision est l'une des conditions de MAR.",
+    "",
+    "L'absence de publicité est l'une des conditions de MAR."
    ],
    "rappel_cours": "Critères MAR : précise, non publique, liée à un émetteur ou un instrument, et susceptible d'influencer sensiblement le cours. Ce dernier critère s'apprécie au regard de l'« investisseur raisonnable ».",
    "source": "Règlement (UE) n° 596/2014 (MAR), art. 7",
@@ -609,18 +609,18 @@
    "difficulte": 2,
    "enonce": "Lors d'un dîner, Marc apprend d'un ami banquier d'affaires qu'une OPA sera annoncée la semaine suivante sur la société X, cotée. Marc n'a aucun lien avec X et achète des actions X le lendemain. Quelle qualification retenir ?",
    "propositions": [
-    "Aucun manquement : Marc n'est ni dirigeant ni salarié de X",
-    "Opération d'initié : Marc a utilisé une information privilégiée qu'il savait ou aurait dû savoir être telle",
-    "Simple rumeur de marché, sans conséquence juridique",
-    "Manipulation de cours"
+    "Communication illicite d'information privilégiée par Marc",
+    "Aucun manquement, l'information ayant été obtenue dans un cadre privé",
+    "Aucun manquement, Marc n'étant ni dirigeant ni salarié de X",
+    "Opération d'initié, même sans lien avec l'émetteur"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Toute personne qui détient une information privilégiée en sachant, ou en devant savoir, qu'il s'agit d'une telle information est soumise aux interdictions de MAR. Marc a acheté des actions sur la base de cette information : c'est une opération d'initié. L'ami banquier a, de son côté, commis une communication illicite d'information privilégiée.",
    "pourquoi_faux": [
-    "Les interdictions ne visent pas que les initiés « internes » à l'émetteur.",
-    "",
-    "L'information était précise et émanait d'un professionnel impliqué. Ce n'est pas une simple rumeur.",
-    "La manipulation de cours consiste à fausser le cours ou à donner des indications trompeuses. Ici, il s'agit de l'utilisation d'une information privilégiée."
+    "Marc n'a rien communiqué : il a utilisé l'information. C'est son ami qui a commis une communication illicite.",
+    "Le cadre privé n'exonère pas l'utilisation d'une information privilégiée.",
+    "MAR vise tout initié, quelle que soit sa relation avec l'émetteur.",
+    ""
    ],
    "rappel_cours": "MAR interdit trois comportements liés à une information privilégiée : l'opération d'initié (l'utiliser), la recommandation ou l'incitation fondée sur elle, et sa communication illicite.",
    "source": "Règlement (UE) n° 596/2014 (MAR), art. 8, 10 et 14",
@@ -636,18 +636,18 @@
    "difficulte": 2,
    "enonce": "Un PSI détecte des ordres d'un client qui pourraient constituer une opération d'initié. Quelle est son obligation ?",
    "propositions": [
-    "Adresser sans délai une déclaration d'opération suspecte (STOR) à l'AMF",
+    "Adresser une déclaration (STOR) à l'AMF",
+    "Déclarer à l'AMF, mais seulement une fois le manquement prouvé",
     "Faire une déclaration de soupçon à TRACFIN",
-    "Prévenir le client et lui demander des explications avant toute démarche",
-    "Attendre d'avoir la preuve du manquement avant de déclarer"
+    "Prévenir le client et lui demander des explications"
    ],
    "bonne_reponse": 0,
    "explication": "Les PSI qui détectent des ordres ou des transactions pouvant constituer un abus de marché les déclarent sans délai à l'autorité compétente, l'AMF, au moyen d'une déclaration d'ordres et de transactions suspects (STOR).",
    "pourquoi_faux": [
     "",
-    "TRACFIN est l'interlocuteur pour le blanchiment, pas pour les abus de marché.",
-    "Le client ne doit pas être informé de la déclaration.",
-    "Un soupçon raisonnable suffit. Il n'est pas nécessaire d'avoir une preuve."
+    "Un soupçon raisonnable suffit : aucune preuve n'est exigée.",
+    "TRACFIN est compétent pour le blanchiment, pas pour les abus de marché.",
+    "Informer le client compromettrait l'enquête."
    ],
    "rappel_cours": "Ne pas confondre : une STOR (abus de marché) est adressée à l'AMF ; une déclaration de soupçon (blanchiment) est adressée à TRACFIN. Dans les deux cas, l'existence de la déclaration est confidentielle.",
    "source": "Règlement (UE) n° 596/2014 (MAR), art. 16",
@@ -663,18 +663,18 @@
    "difficulte": 2,
    "enonce": "Lequel de ces comportements constitue une manipulation de marché ?",
    "propositions": [
-    "Acheter des actions après avoir lu une analyse financière publiée",
-    "Passer massivement des ordres sans intention de les exécuter pour donner une fausse impression de l'offre ou de la demande",
-    "Céder ses titres après la publication de résultats décevants",
-    "Placer un ordre à cours limité éloigné du cours actuel"
+    "Passer des ordres fictifs pour fausser l'offre ou la demande",
+    "Placer un ordre à cours limité éloigné du cours actuel",
+    "Vendre ses titres juste après la publication de résultats décevants",
+    "Acheter des actions après avoir lu une analyse financière publiée"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Des ordres passés sans intention d'exécution (pratique dite de « spoofing » ou de « layering ») donnent des indications fausses ou trompeuses sur l'offre et la demande. C'est une manipulation de marché.",
    "pourquoi_faux": [
-    "Utiliser une analyse publique est légitime.",
     "",
-    "Réagir à une information publique est légitime.",
-    "Un ordre limité éloigné du cours, passé avec une réelle intention d'exécution, est légitime."
+    "Un ordre limité éloigné du cours, passé avec l'intention de l'exécuter, est licite.",
+    "Réagir à une information publique est licite.",
+    "S'appuyer sur une analyse publique est licite."
    ],
    "rappel_cours": "Formes de manipulation : opérations ou ordres donnant des indications trompeuses, fixation du cours à un niveau anormal, procédés fictifs, diffusion de fausses informations ou rumeurs, et manipulation d'indices de référence.",
    "source": "Règlement (UE) n° 596/2014 (MAR), art. 12 et 15",
@@ -690,22 +690,22 @@
    "difficulte": 3,
    "enonce": "Un dirigeant d'une société cotée achète des actions de sa société pour un montant qui dépasse le seuil de déclaration. Dans quel délai doit-il notifier cette opération à l'émetteur et à l'AMF ?",
    "propositions": [
-    "24 heures",
-    "3 jours ouvrables après la date de la transaction",
-    "15 jours calendaires",
-    "Avant la fin de l'exercice social"
+    "24 heures après la date de la transaction",
+    "5 jours ouvrables après la date de la transaction",
+    "15 jours calendaires après la date de la transaction",
+    "3 jours ouvrables après la date de la transaction"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Les personnes exerçant des responsabilités dirigeantes, et les personnes qui leur sont étroitement liées, notifient leurs transactions dans un délai de 3 jours ouvrables après la date de la transaction.",
    "pourquoi_faux": [
-    "Le délai est de 3 jours ouvrables, pas de 24 heures.",
-    "",
-    "15 jours est trop long.",
-    "La notification ne peut pas être reportée à la fin de l'exercice."
+    "MAR accorde 3 jours ouvrables.",
+    "Le délai est de 3 jours ouvrables, et non de 5.",
+    "Le délai est de 3 jours ouvrables.",
+    ""
    ],
    "rappel_cours": "La déclaration n'est due qu'au-delà d'un montant cumulé de transactions sur l'année civile. Ce seuil a été relevé à 20 000 € en France, puis harmonisé par la réforme européenne « Listing Act ». Chiffre à confirmer.",
    "source": "Règlement (UE) n° 596/2014 (MAR), art. 19 ; RG AMF art. 223-22 A et s.",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T04-006",
@@ -718,17 +718,17 @@
    "enonce": "Selon MAR, pendant quelle période précédant l'annonce d'un rapport financier intermédiaire ou de fin d'exercice un dirigeant ne peut-il pas effectuer de transactions sur les titres de l'émetteur ?",
    "propositions": [
     "15 jours calendaires",
+    "30 jours ouvrables",
     "30 jours calendaires",
-    "45 jours ouvrables",
-    "60 jours calendaires"
+    "45 jours calendaires"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "MAR prévoit une période d'arrêt (« fenêtre négative ») de 30 jours calendaires avant l'annonce d'un rapport financier intermédiaire ou de fin d'année. Des dérogations limitées existent.",
    "pourquoi_faux": [
-    "La durée est de 30 jours calendaires, pas de 15.",
+    "La fenêtre négative de MAR est de 30 jours calendaires.",
+    "Le délai s'exprime en jours calendaires, et non ouvrables.",
     "",
-    "La durée est de 30 jours, et elle est calculée en jours calendaires.",
-    "60 jours est trop long."
+    "La durée est de 30 jours, et non de 45."
    ],
    "rappel_cours": "La fenêtre négative de 30 jours s'applique indépendamment de la détention d'une information privilégiée. Même en dehors de cette période, utiliser une information privilégiée reste interdit.",
    "source": "Règlement (UE) n° 596/2014 (MAR), art. 19 § 11",
@@ -10020,6 +10020,1275 @@
    ],
    "rappel_cours": "Jeton = titre financier tokenisé → MIF 2. MiCA = crypto-actifs hors législation financière existante.",
    "source": "Règlement (UE) 2023/1114, art. 2, § 4 ; directive 2014/65/UE",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-007",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Conflits d'intérêts – politique",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle obligation un PSI doit-il respecter en matière de conflits d'intérêts ?",
+   "propositions": [
+    "Faire approuver chaque conflit d'intérêts identifié par l'AMF avant d'agir",
+    "Renoncer à toute activité susceptible de générer un conflit d'intérêts",
+    "Informer systématiquement tous ses clients de chaque conflit, quelle que soit la mesure prise",
+    "Appliquer une politique écrite de gestion des conflits, adaptée à son activité"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI doit identifier les situations de conflits d'intérêts, établir une politique écrite de gestion adaptée à sa taille, à son organisation et à la nature de ses activités, et l'appliquer. Il tient un registre des situations de conflits. L'information du client n'intervient que si les dispositifs organisationnels ne suffisent pas à prévenir le risque d'atteinte à ses intérêts.",
+   "pourquoi_faux": [
+    "L'AMF n'approuve pas les conflits au cas par cas.",
+    "Le PSI n'est pas tenu de renoncer à ses activités : il doit identifier, prévenir et gérer les conflits.",
+    "L'information du client est un dernier recours, quand les mesures prises ne suffisent pas.",
+    ""
+   ],
+   "rappel_cours": "Conflits d'intérêts : identifier → prévenir et gérer (politique écrite, registre) → informer le client en dernier recours.",
+   "source": "Directive 2014/65/UE, art. 23 ; règlement délégué (UE) 2017/565, art. 33 à 35",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-008",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Conflits d'intérêts – registre",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que doit contenir le registre des conflits d'intérêts tenu par un PSI ?",
+   "propositions": [
+    "Les transactions personnelles de tous les collaborateurs",
+    "Les situations de conflit survenues ou potentielles",
+    "Les réclamations des clients et leurs réponses",
+    "La liste nominative des clients ayant subi un préjudice"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PSI tient et met à jour régulièrement un registre consignant les types de services d'investissement, de services connexes ou d'autres activités pour lesquels un conflit d'intérêts comportant un risque sensible d'atteinte aux intérêts d'un ou plusieurs clients s'est produit ou est susceptible de se produire. La direction reçoit au moins une fois par an des rapports écrits sur ces situations.",
+   "pourquoi_faux": [
+    "Les transactions personnelles font l'objet d'un enregistrement distinct.",
+    "",
+    "Les réclamations ont leur propre registre.",
+    "Le registre ne recense pas les clients lésés."
+   ],
+   "rappel_cours": "Registre des conflits : situations survenues ou potentielles. Rapport à la direction au moins une fois par an.",
+   "source": "Règlement délégué (UE) 2017/565, art. 35",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-009",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Transactions personnelles",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un gérant apprend que son fonds va acheter massivement une action peu liquide. Il achète d'abord cette action pour son propre compte. Comment qualifier ce comportement ?",
+   "propositions": [
+    "Une opération licite, faute d'information privilégiée sur l'émetteur",
+    "Une transaction personnelle licite, s'il la déclare ensuite",
+    "Une simple erreur de procédure, sans sanction possible",
+    "Un front running, contraire aux règles sur les transactions personnelles"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le front running consiste à exploiter la connaissance d'ordres de clients en attente pour réaliser une opération pour son propre compte avant eux. Il est interdit au titre des règles sur les transactions personnelles et peut constituer une opération d'initié, l'information sur des ordres en attente pouvant être une information privilégiée.",
+   "pourquoi_faux": [
+    "Utiliser la connaissance des ordres à venir d'un client ou d'un fonds est interdit, et peut aussi constituer un abus de marché.",
+    "La déclaration ne rend pas licite l'exploitation d'informations sur les ordres des clients.",
+    "Ce comportement peut être sanctionné par l'AMF et par l'employeur.",
+    ""
+   ],
+   "rappel_cours": "Front running : passer devant les ordres des clients. Interdit (transactions personnelles + MAR).",
+   "source": "Règlement délégué (UE) 2017/565, art. 29 ; règlement (UE) 596/2014, art. 7 § 1 d)",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-010",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Transactions personnelles – procédure",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Selon MIF 2, quelle mesure un PSI doit-il prendre concernant les transactions personnelles de ses collaborateurs concernés ?",
+   "propositions": [
+    "Interdire à tous ses collaborateurs toute transaction sur instruments financiers",
+    "Faire approuver chaque transaction personnelle par l'AMF",
+    "Être informé rapidement de toute transaction personnelle et la consigner",
+    "Contrôler uniquement les transactions supérieures à 100 000 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le PSI met en place des dispositions pour que les personnes concernées ne réalisent pas de transactions personnelles interdites (utilisation d'informations confidentielles, opérations contraires aux obligations du PSI, abus de marché). Il doit être informé rapidement de toute transaction personnelle et en conserver l'enregistrement.",
+   "pourquoi_faux": [
+    "MIF 2 n'interdit pas toute transaction personnelle : il l'encadre.",
+    "L'AMF n'approuve pas les transactions personnelles.",
+    "",
+    "Aucun seuil de 100 000 € n'est prévu."
+   ],
+   "rappel_cours": "Transactions personnelles : information rapide du PSI + enregistrement + interdictions ciblées.",
+   "source": "Règlement délégué (UE) 2017/565, art. 28 et 29",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-011",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Barrières à l'information",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Le service fusions-acquisitions d'une banque prépare une offre publique sur une société cotée. Comment la banque doit-elle traiter la salle de marché ?",
+   "propositions": [
+    "La séparer par des murailles de Chine, avec contrôle des accès",
+    "Laisser chaque collaborateur juger de l'usage de l'information",
+    "Informer les vendeurs pour qu'ils préparent leurs clients à l'opération",
+    "Suspendre toute activité de la salle de marché jusqu'à l'annonce"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les « murailles de Chine » sont des dispositifs organisationnels (séparation physique et informatique, contrôle des accès, listes de surveillance et listes d'interdiction) qui empêchent la circulation d'informations confidentielles entre des activités susceptibles d'entrer en conflit d'intérêts.",
+   "pourquoi_faux": [
+    "",
+    "L'usage de l'information ne peut pas être laissé à l'appréciation individuelle.",
+    "Transmettre l'information aux vendeurs constituerait une communication illicite d'information privilégiée.",
+    "Une suspension générale n'est pas exigée : les barrières à l'information suffisent."
+   ],
+   "rappel_cours": "Murailles de Chine : séparation des activités, listes de surveillance et listes d'interdiction, contrôle par la conformité.",
+   "source": "Règlement délégué (UE) 2017/565, art. 34",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-012",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Cadeaux et avantages",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un conseiller se voit offrir par une société de gestion un week-end de loisirs pour lui et sa famille. Que doit-il faire ?",
+   "propositions": [
+    "L'accepter s'il n'en informe pas ses clients",
+    "L'accepter, les cadeaux personnels n'étant pas encadrés",
+    "Le refuser, ou à défaut le signaler à la conformité",
+    "L'accepter, à condition de recommander davantage les fonds de cette société"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les cadeaux et avantages reçus de tiers peuvent créer des conflits d'intérêts et nuire à l'obligation d'agir au mieux des intérêts des clients. Un week-end de loisirs pour le conseiller et sa famille dépasse manifestement les avantages mineurs admissibles : il doit être refusé, et la conformité doit être informée selon la politique interne (seuils, déclaration, registre).",
+   "pourquoi_faux": [
+    "L'absence d'information des clients aggraverait le manquement.",
+    "Les cadeaux et avantages reçus par les collaborateurs sont encadrés par les politiques internes et les règles sur les conflits d'intérêts.",
+    "",
+    "Lier l'avantage à des recommandations est précisément le conflit d'intérêts à éviter."
+   ],
+   "rappel_cours": "Cadeaux et avantages : politique interne, seuils, déclaration à la conformité. Pas d'avantage disproportionné.",
+   "source": "Directive 2014/65/UE, art. 23 et 24 ; codes de déontologie de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-013",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Primauté de l'intérêt du client",
+   "type": "piege",
+   "difficulte": 1,
+   "enonce": "Quel principe général fonde les règles de bonne conduite des PSI ?",
+   "propositions": [
+    "Proposer en priorité les produits maison",
+    "Agir de façon honnête, loyale et au mieux des intérêts du client",
+    "Maximiser le chiffre d'affaires de l'établissement",
+    "Traiter de la même manière tous les clients, quelle que soit leur catégorie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "MIF 2 impose aux PSI d'agir d'une manière honnête, loyale et professionnelle, servant au mieux les intérêts de leurs clients. Ce principe irrigue l'ensemble des règles de bonne conduite : information, conseil, meilleure exécution, conflits d'intérêts, rémunérations.",
+   "pourquoi_faux": [
+    "Privilégier les produits maison peut créer un conflit d'intérêts.",
+    "",
+    "La recherche du chiffre d'affaires ne doit pas primer sur l'intérêt du client.",
+    "Le niveau de protection varie selon la catégorie du client."
+   ],
+   "rappel_cours": "Principe général : honnêteté, loyauté, professionnalisme, intérêt du client.",
+   "source": "Directive 2014/65/UE, art. 24 § 1 ; C. mon. fin., art. L. 533-11",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-014",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Code de déontologie",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quoi sert le code de déontologie d'une association professionnelle de CIF ?",
+   "propositions": [
+    "À fixer les tarifs maximaux des CIF",
+    "À remplacer les obligations légales du Code monétaire et financier",
+    "À préciser les règles de conduite des membres",
+    "À dispenser les membres de tout contrôle de l'AMF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Chaque association professionnelle de CIF agréée par l'AMF établit un code de bonne conduite, approuvé par l'AMF, qui s'impose à ses membres. Il précise notamment les règles de compétence, de connaissance du client, d'information et de gestion des conflits d'intérêts.",
+   "pourquoi_faux": [
+    "Il ne fixe pas de tarifs.",
+    "Le code complète la loi, il ne la remplace pas.",
+    "",
+    "Les CIF restent soumis au contrôle de l'AMF."
+   ],
+   "rappel_cours": "Code de bonne conduite des associations de CIF : approuvé par l'AMF, s'impose aux membres.",
+   "source": "C. mon. fin., art. L. 541-4 ; RG AMF, art. 325-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-015",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Politique de rémunération",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Selon MIF 2, comment un PSI doit-il concevoir la rémunération de ses vendeurs ?",
+   "propositions": [
+    "Sans inciter à vendre un produit moins adapté au client",
+    "Elle doit être identique pour tous les collaborateurs",
+    "Elle doit être validée chaque année par l'AMF",
+    "Elle doit reposer uniquement sur le volume des ventes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI ne doit pas rémunérer ou évaluer son personnel d'une façon qui contrevient à son obligation d'agir au mieux des intérêts des clients. Les politiques de rémunération intègrent des critères qualitatifs (respect des règles, satisfaction et traitement équitable des clients) et prévoient un équilibre entre parts fixe et variable.",
+   "pourquoi_faux": [
+    "",
+    "L'égalité de rémunération n'est pas exigée.",
+    "L'AMF ne valide pas les politiques de rémunération.",
+    "Une rémunération fondée uniquement sur le volume crée une incitation contraire à l'intérêt du client."
+   ],
+   "rappel_cours": "Rémunération des vendeurs : pas d'incitation contraire à l'intérêt du client, critères qualitatifs.",
+   "source": "Directive 2014/65/UE, art. 24 § 10 ; règlement délégué (UE) 2017/565, art. 27",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-016",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Fonction de conformité – missions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle mission relève de la fonction de conformité d'un PSI ?",
+   "propositions": [
+    "Réaliser l'audit interne périodique de l'établissement",
+    "Négocier les rétrocessions avec les sociétés de gestion",
+    "Contrôler le respect des règles et conseiller",
+    "Fixer les objectifs commerciaux des agences"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La fonction de conformité contrôle et évalue régulièrement l'adéquation et l'efficacité des procédures de respect des obligations professionnelles. Elle conseille et assiste les personnes concernées, et rend compte à la direction au moins une fois par an.",
+   "pourquoi_faux": [
+    "L'audit interne relève du contrôle périodique, distinct de la conformité.",
+    "La négociation commerciale est étrangère à la conformité.",
+    "",
+    "Fixer les objectifs commerciaux n'entre pas dans le rôle de la conformité."
+   ],
+   "rappel_cours": "Conformité : contrôle permanent du respect des règles + conseil + rapport annuel à la direction.",
+   "source": "Règlement délégué (UE) 2017/565, art. 22",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-017",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "RCCI et RCSI",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que doit détenir le responsable de la conformité pour les services d'investissement (RCSI) d'un PSI, ou le RCCI d'une SGP ?",
+   "propositions": [
+    "Une carte professionnelle de l'AMF",
+    "Une immatriculation à l'ORIAS",
+    "Un diplôme d'expert-comptable",
+    "Un agrément individuel de l'ACPR"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le RCSI d'un PSI (hors SGP) et le RCCI d'une SGP doivent obtenir une carte professionnelle délivrée par l'AMF. La délivrance est subordonnée à la vérification de leurs connaissances, au moyen d'un examen organisé par l'AMF.",
+   "pourquoi_faux": [
+    "",
+    "L'ORIAS immatricule des intermédiaires, pas des responsables de la conformité.",
+    "Aucun diplôme d'expertise comptable n'est exigé.",
+    "L'ACPR ne délivre pas d'agrément individuel au RCSI."
+   ],
+   "rappel_cours": "RCSI (PSI) et RCCI (SGP) : carte professionnelle de l'AMF, après examen.",
+   "source": "RG AMF, art. 312-2 et 313-2 (PSI) ; art. 318-4 (SGP)",
+   "a_verifier": true
+  },
+  {
+   "id": "T02-018",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Contrôle périodique",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre le contrôle permanent et le contrôle périodique dans un PSI ?",
+   "propositions": [
+    "Le périodique est réalisé chaque jour par les opérationnels",
+    "Il n'y a pas de différence : ce sont deux noms du même contrôle",
+    "Le permanent est confié à l'AMF ; le périodique au PSI",
+    "Permanent : conformité et risques ; périodique : audit interne"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le dispositif de contrôle interne comprend le contrôle permanent, exercé de façon continue par les fonctions de conformité et de gestion des risques (deuxième niveau), et le contrôle périodique, exercé par l'audit interne (troisième niveau), qui évalue de manière indépendante l'ensemble du dispositif.",
+   "pourquoi_faux": [
+    "Les contrôles quotidiens par les opérationnels relèvent du contrôle de premier niveau.",
+    "Ce sont deux niveaux distincts du dispositif de contrôle interne.",
+    "L'AMF réalise des contrôles externes, mais le contrôle permanent est interne au PSI.",
+    ""
+   ],
+   "rappel_cours": "Trois niveaux : opérationnels (1er) · conformité et risques (2e, permanent) · audit interne (3e, périodique).",
+   "source": "Règlement délégué (UE) 2017/565, art. 22 à 24 ; arrêté du 3 novembre 2014",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-019",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Lanceurs d'alerte",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un collaborateur constate une violation grave de la réglementation dans son établissement. Quelle protection lui offre le statut de lanceur d'alerte ?",
+   "propositions": [
+    "Une prime proportionnelle aux sanctions prononcées",
+    "Aucune, le secret professionnel interdisant tout signalement",
+    "Une immunité totale, quels que soient les moyens utilisés pour obtenir l'information",
+    "Une protection contre les représailles, s'il signale de bonne foi par les canaux prévus"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La loi Sapin 2, modifiée par la loi Waserman de 2022, protège le lanceur d'alerte qui signale sans contrepartie financière directe et de bonne foi des violations du droit. Il peut utiliser un canal interne ou s'adresser directement aux autorités, comme l'AMF. Il est protégé contre les représailles (licenciement, sanction, discrimination).",
+   "pourquoi_faux": [
+    "La loi française ne prévoit pas de prime au lanceur d'alerte.",
+    "Le signalement par les canaux prévus est protégé, même face au secret professionnel dans certaines limites.",
+    "La protection suppose le respect des conditions légales.",
+    ""
+   ],
+   "rappel_cours": "Lanceur d'alerte : bonne foi, sans contrepartie financière, signalement interne ou externe (AMF), protection contre les représailles.",
+   "source": "Loi n° 2016-1691 (Sapin 2), modifiée par la loi n° 2022-401 ; C. mon. fin., art. L. 634-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-020",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Gouvernance – organe de direction",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle responsabilité MIF 2 confie-t-il à l'organe de direction d'un PSI ?",
+   "propositions": [
+    "Approuver chaque transaction réalisée pour un client",
+    "Définir la gouvernance et en assumer la responsabilité",
+    "Se limiter à la stratégie commerciale, la conformité relevant de l'AMF",
+    "Confier entièrement la responsabilité de la conformité au RCSI"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'organe de direction définit, supervise et assume la responsabilité de la mise en œuvre du dispositif de gouvernance garantissant une gestion efficace et prudente du PSI : séparation des fonctions, prévention des conflits d'intérêts, politique de produits et de services, rémunérations.",
+   "pourquoi_faux": [
+    "La direction ne valide pas chaque transaction.",
+    "",
+    "La direction est responsable de la conformité de l'établissement.",
+    "Le RCSI exerce la fonction de conformité, mais la direction en reste responsable."
+   ],
+   "rappel_cours": "Organe de direction : responsable de la gouvernance, de la conformité et de la politique de produits.",
+   "source": "Directive 2014/65/UE, art. 9 § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-021",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Connaissances des collaborateurs",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un PSI recrute un conseiller qui n'a pas encore vérifié ses connaissances minimales (examen certifié AMF ou vérification interne). Dans quel délai le PSI doit-il s'en assurer ?",
+   "propositions": [
+    "3 mois à compter de sa prise de fonction",
+    "Avant toute prise de fonction, sans délai",
+    "12 mois à compter de son embauche",
+    "6 mois à compter de sa prise de fonction"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI vérifie que ses collaborateurs exerçant certaines fonctions, comme la vente ou le conseil, disposent d'un niveau de connaissances minimal, par un examen certifié par l'AMF ou une vérification interne. Il dispose pour cela d'un délai de 6 mois à compter de la date à laquelle le collaborateur commence à exercer, sous la supervision d'une personne qualifiée.",
+   "pourquoi_faux": [
+    "Le délai est de 6 mois.",
+    "Un délai de 6 mois est accordé, sous la supervision d'une personne qualifiée.",
+    "Le délai est de 6 mois, à compter de la prise de fonction.",
+    ""
+   ],
+   "rappel_cours": "Connaissances minimales : examen certifié AMF ou vérification interne, dans les 6 mois.",
+   "source": "RG AMF, art. 313-7-1 ; AMF DOC-2009-29",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-022",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Gouvernance des produits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans le cadre de la gouvernance des produits, que doit définir un PSI producteur pour chaque instrument financier ?",
+   "propositions": [
+    "Un objectif de rendement garanti",
+    "La liste nominative des clients autorisés à souscrire",
+    "Un prix de vente identique pour tous les distributeurs",
+    "Un marché cible et une stratégie de distribution"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le producteur identifie, pour chaque instrument, un marché cible de clients finaux (type de clients, connaissances, capacité à subir des pertes, objectifs) ainsi qu'un marché cible négatif, et définit une stratégie de distribution compatible. Le distributeur affine ce marché cible et en rend compte au producteur.",
+   "pourquoi_faux": [
+    "Aucun rendement garanti n'est exigé.",
+    "Le marché cible décrit des catégories de clients, et non une liste nominative.",
+    "La gouvernance des produits ne fixe pas un prix unique.",
+    ""
+   ],
+   "rappel_cours": "Gouvernance des produits : marché cible positif et négatif, stratégie de distribution, revue périodique.",
+   "source": "Directive 2014/65/UE, art. 16 § 3 et 24 § 2 ; directive déléguée (UE) 2017/593, art. 9 et 10",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-023",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Réclamation – définition",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Selon l'instruction AMF sur le traitement des réclamations, laquelle de ces demandes constitue une réclamation ?",
+   "propositions": [
+    "Une demande de conseil sur un placement",
+    "Une demande de duplicata d'un relevé de compte",
+    "Une demande d'information sur les frais d'un fonds",
+    "L'expression d'un mécontentement envers le professionnel"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une réclamation est une déclaration actant le mécontentement du client envers le professionnel, quel que soit l'interlocuteur auprès duquel elle est formulée. Une demande d'information, d'avis, de clarification, de service ou de prestation n'est pas une réclamation. La réclamation peut émaner de toute personne ayant un intérêt à agir, y compris un ancien client.",
+   "pourquoi_faux": [
+    "Une demande d'avis ou de conseil n'est pas une réclamation.",
+    "Une demande de service n'est pas une réclamation.",
+    "Une demande d'information n'est pas une réclamation.",
+    ""
+   ],
+   "rappel_cours": "Réclamation = mécontentement. Demande d'information ou de service ≠ réclamation.",
+   "source": "AMF, instruction DOC-2012-07 (version applicable au 01/01/2024)",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-024",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Réclamation – gratuité",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un PSI peut-il facturer à ses clients le traitement de leurs réclamations ?",
+   "propositions": [
+    "Oui, s'il en informe le client à l'avance",
+    "Oui, si la réclamation se révèle infondée",
+    "Non, le traitement des réclamations est gratuit",
+    "Oui, au-delà de la première réclamation de l'année"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'instruction AMF prévoit que l'accès au dispositif de traitement des réclamations est gratuit : aucune tarification spécifique ne peut être appliquée. Les coordonnées de saisine doivent être accessibles, avec un numéro de téléphone non surtaxé.",
+   "pourquoi_faux": [
+    "Une information préalable ne rend pas la facturation licite.",
+    "Même infondée, une réclamation ne peut pas être facturée.",
+    "",
+    "Aucune franchise d'une réclamation par an n'est prévue."
+   ],
+   "rappel_cours": "Traitement des réclamations : gratuit, numéro non surtaxé.",
+   "source": "AMF, instruction DOC-2012-07",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-025",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Réclamation – délais",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un client a adressé une réclamation écrite à son PSI il y a deux mois, sans recevoir de réponse. Que peut-il faire ?",
+   "propositions": [
+    "Saisir directement la Commission des sanctions de l'AMF",
+    "Saisir le médiateur compétent, par exemple le médiateur de l'AMF",
+    "Attendre la réponse, la médiation n'étant possible qu'après un refus écrit",
+    "Rien, le PSI disposant de 6 mois pour répondre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le professionnel accuse réception de la réclamation dans un délai maximal de dix jours ouvrables, sauf si la réponse est apportée dans ce délai. Il y répond dans un délai maximal de deux mois. À défaut de réponse dans ce délai, ou en cas de réponse insatisfaisante, le client peut saisir le médiateur compétent.",
+   "pourquoi_faux": [
+    "La Commission des sanctions ne traite pas les litiges individuels.",
+    "",
+    "Le médiateur peut être saisi deux mois après la réclamation écrite, même sans réponse.",
+    "Le délai maximal de réponse est de deux mois, et non de six."
+   ],
+   "rappel_cours": "Réclamation : accusé de réception en 10 jours ouvrables maximum, réponse en 2 mois maximum, puis médiation.",
+   "source": "AMF, instruction DOC-2012-07, point 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-026",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Médiateur de l'AMF – avis",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Le médiateur de l'AMF rend une proposition de solution dans un litige entre un épargnant et son PSI. Quelle en est la portée ?",
+   "propositions": [
+    "Elle s'impose au PSI, mais pas à l'épargnant",
+    "Les parties restent libres de l'accepter ou de la refuser",
+    "Elle s'impose aux deux parties, comme un jugement",
+    "Elle doit être homologuée par l'AMF pour produire effet"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La médiation est un mode de règlement amiable, gratuit et confidentiel. La proposition du médiateur ne s'impose pas aux parties, qui restent libres de l'accepter ou de la refuser, et peuvent saisir le juge. La saisine du médiateur suspend la prescription pendant la durée de la médiation.",
+   "pourquoi_faux": [
+    "Elle ne s'impose à aucune des parties.",
+    "",
+    "La médiation est un mode amiable : la proposition n'a pas la force d'un jugement.",
+    "L'AMF n'homologue pas les propositions du médiateur."
+   ],
+   "rappel_cours": "Médiation : gratuite, confidentielle, non contraignante, suspend la prescription.",
+   "source": "C. mon. fin., art. L. 621-19 ; C. civ., art. 2238",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-027",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Médiateur de l'AMF – recevabilité",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Dans lequel de ces cas le médiateur de l'AMF ne peut-il pas, en principe, examiner le litige ?",
+   "propositions": [
+    "Le client a adressé une réclamation écrite au PSI deux mois plus tôt",
+    "Le litige fait déjà l'objet d'une procédure devant un tribunal",
+    "Le litige porte sur l'exécution d'un ordre de bourse",
+    "Le client est un particulier non professionnel"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le médiateur de l'AMF est compétent pour les litiges relatifs aux instruments financiers, aux services d'investissement et à l'épargne financière. Il ne peut pas examiner un litige déjà soumis à un tribunal ou à un autre médiateur, ni un litige manifestement infondé, ni une demande sans réclamation préalable auprès du professionnel.",
+   "pourquoi_faux": [
+    "Une réclamation préalable de deux mois rend au contraire la saisine recevable.",
+    "",
+    "L'exécution d'un ordre de bourse entre dans le champ de compétence du médiateur de l'AMF.",
+    "Les particuliers sont les premiers bénéficiaires de la médiation."
+   ],
+   "rappel_cours": "Médiation irrecevable : litige devant un juge ou un autre médiateur, absence de réclamation préalable, demande abusive.",
+   "source": "C. consom., art. L. 612-2 ; charte de la médiation de l'AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-028",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Information sur le dispositif",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle information un professionnel doit-il fournir à ses clients sur son dispositif de traitement des réclamations ?",
+   "propositions": [
+    "Le nombre de réclamations reçues l'année précédente",
+    "Les seules coordonnées de l'AMF",
+    "La saisine, les délais et le médiateur compétent",
+    "Les noms des collaborateurs ayant fait l'objet de réclamations"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le professionnel fournit gratuitement, dans un langage clair, une information à jour sur les modalités de saisine (coordonnées du service en charge des réclamations), les délais de traitement sur lesquels il s'engage, dans la limite de deux mois, et les coordonnées du ou des médiateurs compétents.",
+   "pourquoi_faux": [
+    "Les statistiques ne font pas partie de l'information due au client.",
+    "Les coordonnées de l'AMF ne suffisent pas : le client doit pouvoir saisir le professionnel et le médiateur.",
+    "",
+    "Ces informations sont confidentielles."
+   ],
+   "rappel_cours": "Information sur les réclamations : modalités de saisine, délais (2 mois au plus), médiateur compétent.",
+   "source": "AMF, instruction DOC-2012-07, point 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-029",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Suivi des réclamations",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pourquoi un professionnel doit-il assurer un suivi des réclamations reçues ?",
+   "propositions": [
+    "Pour pouvoir refuser les réclamations répétitives",
+    "Pour corriger les dysfonctionnements identifiés",
+    "Pour calculer la rémunération variable des conseillers",
+    "Pour transmettre automatiquement chaque réclamation à TRACFIN"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'instruction AMF prévoit un suivi des réclamations pour identifier les dysfonctionnements éventuels et mettre en œuvre les actions correctives appropriées. Ces informations doivent être communiquées aux services de l'AMF à leur demande, selon le format demandé.",
+   "pourquoi_faux": [
+    "Les réclamations répétitives ne peuvent pas être écartées pour ce motif.",
+    "",
+    "Le suivi n'a pas cette finalité.",
+    "TRACFIN est sans rapport avec le traitement des réclamations."
+   ],
+   "rappel_cours": "Suivi des réclamations → identification des dysfonctionnements et actions correctives. Communication à l'AMF sur demande.",
+   "source": "AMF, instruction DOC-2012-07",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-030",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Médiateurs compétents",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un PSI dispose d'un médiateur d'entreprise ayant signé une convention avec le médiateur de l'AMF. Quel choix s'offre au client pour un litige sur des instruments financiers ?",
+   "propositions": [
+    "Saisir obligatoirement le médiateur de l'AMF",
+    "Saisir les deux médiateurs successivement",
+    "Le médiateur d'entreprise ou celui de l'AMF, au choix",
+    "Saisir obligatoirement le médiateur d'entreprise"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Lorsqu'un médiateur d'entreprise, sectoriel ou de fédération professionnelle a conclu une convention avec le médiateur de l'AMF, notifiée à la commission d'évaluation et de contrôle de la médiation, le client choisit de s'adresser à l'un ou à l'autre. Ce choix est définitif pour le litige concerné.",
+   "pourquoi_faux": [
+    "Le client n'est pas obligé de s'adresser au médiateur de l'AMF.",
+    "Le choix d'un médiateur est définitif pour le litige : on ne peut pas saisir les deux successivement.",
+    "",
+    "Le client n'est pas obligé de passer par le médiateur d'entreprise."
+   ],
+   "rappel_cours": "Médiateur conventionné : choix du client entre ce médiateur et celui de l'AMF, choix définitif.",
+   "source": "AMF, instruction DOC-2012-07 ; C. mon. fin., art. L. 621-19",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-007",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Bénéficiaire effectif",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "En matière de LCB-FT, à partir de quel seuil de détention du capital ou des droits de vote une personne physique est-elle présumée être bénéficiaire effectif d'une société ?",
+   "propositions": [
+    "Plus de 50 %",
+    "Plus de 5 %",
+    "Plus de 25 %",
+    "Plus de 10 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le bénéficiaire effectif est la personne physique qui détient, directement ou indirectement, plus de 25 % du capital ou des droits de vote de la société, ou qui exerce par tout autre moyen un pouvoir de contrôle. À défaut, il s'agit du représentant légal.",
+   "pourquoi_faux": [
+    "Le seuil est inférieur au contrôle majoritaire.",
+    "5 % n'est pas le seuil légal.",
+    "",
+    "10 % n'est pas le seuil légal français."
+   ],
+   "rappel_cours": "Bénéficiaire effectif : plus de 25 % du capital ou des droits de vote, ou contrôle par d'autres moyens.",
+   "source": "C. mon. fin., art. R. 561-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-008",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Approche par les risques",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que signifie l'« approche par les risques » en matière de LCB-FT ?",
+   "propositions": [
+    "Déléguer l'analyse des risques à TRACFIN",
+    "Adapter la vigilance au niveau de risque",
+    "Appliquer les mêmes mesures maximales à tous les clients",
+    "Ne surveiller que les clients étrangers"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les établissements élaborent une classification des risques (clients, produits, canaux de distribution, pays). Ils adaptent l'intensité de leurs mesures de vigilance, simplifiée, standard ou renforcée, au niveau de risque identifié.",
+   "pourquoi_faux": [
+    "TRACFIN reçoit les déclarations, mais l'analyse des risques incombe à l'établissement.",
+    "",
+    "Appliquer partout les mesures maximales n'est pas une approche par les risques.",
+    "Le risque ne dépend pas seulement de la nationalité."
+   ],
+   "rappel_cours": "Approche par les risques : classification → vigilance simplifiée, standard ou renforcée.",
+   "source": "C. mon. fin., art. L. 561-4-1 et L. 561-9 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-009",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Identification du client",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un établissement ne parvient pas à identifier un client et à vérifier son identité lors de l'entrée en relation. Que doit-il faire ?",
+   "propositions": [
+    "Ouvrir le compte et compléter le dossier dans l'année",
+    "Ouvrir le compte, mais limiter les opérations à 10 000 €",
+    "Ne pas établir la relation et envisager une déclaration",
+    "Demander à TRACFIN l'autorisation d'ouvrir le compte"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Lorsque l'établissement ne peut pas identifier son client ou obtenir les informations sur l'objet et la nature de la relation d'affaires, il n'exécute aucune opération et n'établit ni ne poursuit aucune relation d'affaires. Il apprécie s'il y a lieu d'effectuer une déclaration de soupçon.",
+   "pourquoi_faux": [
+    "L'identification doit précéder l'entrée en relation, sauf exceptions encadrées.",
+    "Aucun plafond d'opérations ne permet de contourner l'obligation.",
+    "",
+    "TRACFIN n'autorise pas l'ouverture de comptes."
+   ],
+   "rappel_cours": "Pas d'identification possible → pas de relation d'affaires, et déclaration de soupçon le cas échéant.",
+   "source": "C. mon. fin., art. L. 561-8",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-010",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Déclaration de soupçon – seuil",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "À partir de quel montant une opération suspecte doit-elle faire l'objet d'une déclaration de soupçon à TRACFIN ?",
+   "propositions": [
+    "À partir de 10 000 €",
+    "Sans seuil",
+    "À partir de 150 000 €",
+    "À partir de 15 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La déclaration de soupçon porte sur les sommes ou opérations dont l'établissement sait, soupçonne ou a de bonnes raisons de soupçonner qu'elles proviennent d'une infraction passible d'une peine de plus d'un an d'emprisonnement ou qu'elles participent au financement du terrorisme. Elle ne dépend d'aucun seuil de montant.",
+   "pourquoi_faux": [
+    "La déclaration de soupçon ne dépend d'aucun seuil.",
+    "",
+    "Aucun seuil de montant ne conditionne la déclaration.",
+    "Aucun seuil de montant ne conditionne la déclaration."
+   ],
+   "rappel_cours": "Déclaration de soupçon : aucun seuil, infraction punie de plus d'un an d'emprisonnement ou financement du terrorisme.",
+   "source": "C. mon. fin., art. L. 561-15",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-011",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Droit d'opposition de TRACFIN",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Après une déclaration de soupçon portant sur une opération non encore exécutée, TRACFIN peut s'opposer à son exécution. Pour quelle durée maximale ?",
+   "propositions": [
+    "1 mois",
+    "5 jours calendaires",
+    "48 heures",
+    "10 jours ouvrables"
+   ],
+   "bonne_reponse": 3,
+   "explication": "TRACFIN peut s'opposer à l'exécution d'une opération déclarée pendant 10 jours ouvrables. Ce délai peut être prolongé, ou les fonds peuvent être placés sous séquestre, par décision du président du tribunal judiciaire de Paris, sur requête de TRACFIN, après avis du procureur.",
+   "pourquoi_faux": [
+    "Un mois dépasse la durée légale. Au-delà, une décision judiciaire est nécessaire.",
+    "La durée a été portée de 5 à 10 jours ouvrables en 2016.",
+    "48 heures n'est pas la durée légale.",
+    ""
+   ],
+   "rappel_cours": "Opposition de TRACFIN : 10 jours ouvrables, prolongeables par le juge.",
+   "source": "C. mon. fin., art. L. 561-24",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-012",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Vigilance renforcée",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un client effectue une opération d'un montant inhabituellement élevé, sans justification économique apparente. Que doit faire l'établissement ?",
+   "propositions": [
+    "Déclarer immédiatement l'opération à l'AMF",
+    "Un examen renforcé de l'opération et des fonds",
+    "Refuser l'opération sans aucune analyse",
+    "Exécuter l'opération, le client étant identifié"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les opérations particulièrement complexes, d'un montant inhabituellement élevé ou sans justification économique apparente font l'objet d'un examen renforcé. L'établissement se renseigne sur l'origine et la destination des fonds, l'objet de l'opération et l'identité du bénéficiaire. Il en conserve une trace et effectue une déclaration de soupçon si nécessaire.",
+   "pourquoi_faux": [
+    "Les soupçons de blanchiment sont déclarés à TRACFIN, et non à l'AMF.",
+    "",
+    "Un refus systématique n'est pas exigé : l'établissement doit d'abord analyser l'opération.",
+    "L'identification du client ne dispense pas d'examiner les opérations atypiques."
+   ],
+   "rappel_cours": "Opération atypique → examen renforcé, documenté, et déclaration de soupçon si nécessaire.",
+   "source": "C. mon. fin., art. L. 561-10-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-013",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Financement du terrorisme",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qui distingue le financement du terrorisme du blanchiment de capitaux ?",
+   "propositions": [
+    "Il n'est pas soumis à la déclaration de soupçon",
+    "Il ne concerne que des opérations en espèces",
+    "Il porte toujours sur des montants très élevés",
+    "Les fonds utilisés peuvent être d'origine licite"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le blanchiment consiste à dissimuler l'origine illicite de fonds. Le financement du terrorisme vise la destination des fonds : ils peuvent provenir d'activités licites (salaires, dons) et porter sur de faibles montants. Les deux relèvent du même dispositif de vigilance et de déclaration.",
+   "pourquoi_faux": [
+    "Il relève bien de la déclaration de soupçon à TRACFIN.",
+    "Il peut utiliser tous les moyens de paiement.",
+    "Le financement du terrorisme passe souvent par de petits montants.",
+    ""
+   ],
+   "rappel_cours": "Blanchiment : origine illicite. Financement du terrorisme : destination terroriste, origine éventuellement licite.",
+   "source": "C. pén., art. 324-1 et 421-2-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-014",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Vigilance simplifiée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans quel cas un établissement peut-il appliquer des mesures de vigilance simplifiées ?",
+   "propositions": [
+    "Lorsque le client est une personne politiquement exposée",
+    "Lorsque le client réside dans un pays à haut risque",
+    "Lorsque le client refuse de fournir ses justificatifs",
+    "Lorsque son évaluation justifie un risque faible"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Lorsque le risque de blanchiment ou de financement du terrorisme est faible, l'établissement peut réduire l'étendue de ses mesures de vigilance, à condition de justifier cette appréciation. Les mesures simplifiées ne sont jamais possibles en cas de soupçon.",
+   "pourquoi_faux": [
+    "Les PPE relèvent de mesures de vigilance renforcées.",
+    "Les pays à haut risque appellent des mesures renforcées.",
+    "Un refus de justificatifs interdit l'entrée en relation.",
+    ""
+   ],
+   "rappel_cours": "Vigilance simplifiée : risque faible justifié, jamais en cas de soupçon.",
+   "source": "C. mon. fin., art. L. 561-9",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-015",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Pays tiers à haut risque",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client souhaite effectuer un virement important vers un pays figurant sur la liste européenne des pays tiers à haut risque. Que doit appliquer l'établissement ?",
+   "propositions": [
+    "Des mesures de vigilance simplifiées",
+    "Une interdiction automatique de l'opération",
+    "Des mesures de vigilance renforcées",
+    "Aucune mesure particulière si le client est connu"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les relations d'affaires et opérations impliquant des pays tiers à haut risque, identifiés par la Commission européenne sur la base notamment des travaux du GAFI, appellent des mesures de vigilance renforcées : informations supplémentaires, origine des fonds, autorisation de la direction, suivi renforcé.",
+   "pourquoi_faux": [
+    "Les mesures simplifiées sont incompatibles avec un pays à haut risque.",
+    "Il n'y a pas d'interdiction automatique, sauf gel des avoirs ou embargo.",
+    "",
+    "La connaissance du client ne dispense pas des mesures renforcées."
+   ],
+   "rappel_cours": "Pays tiers à haut risque (liste de l'UE, GAFI) → vigilance renforcée.",
+   "source": "C. mon. fin., art. L. 561-10 ; règlement délégué (UE) 2016/1675",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-016",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "AMLA",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est le rôle de l'Autorité européenne de lutte contre le blanchiment de capitaux (AMLA), installée à Francfort ?",
+   "propositions": [
+    "Remplacer TRACFIN dans la réception des déclarations de soupçon",
+    "Fixer la liste des sanctions financières des Nations unies",
+    "Coordonner la supervision et contrôler certains établissements",
+    "Prononcer les condamnations pénales pour blanchiment"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'AMLA, créée par le règlement (UE) 2024/1620, coordonne les autorités nationales de supervision LCB-FT et soutient les cellules de renseignement financier. À partir de 2028, elle supervisera directement un nombre limité d'établissements financiers parmi les plus risqués.",
+   "pourquoi_faux": [
+    "Les cellules de renseignement financier, comme TRACFIN, restent nationales. L'AMLA les coordonne et les soutient.",
+    "Les sanctions de l'ONU sont fixées par le Conseil de sécurité.",
+    "",
+    "Les condamnations pénales relèvent des juridictions nationales."
+   ],
+   "rappel_cours": "AMLA (Francfort) : coordination de la supervision LCB-FT, supervision directe de certains établissements à partir de 2028.",
+   "source": "Règlement (UE) 2024/1620",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-017",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Corruption – infractions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un gestionnaire accepte une somme d'argent d'un tiers pour favoriser ses produits auprès de ses clients, contrairement à ses obligations. Quelle infraction peut-il avoir commise ?",
+   "propositions": [
+    "La corruption passive",
+    "La manipulation de cours",
+    "Le blanchiment simple",
+    "Le délit d'initié"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La corruption passive consiste, pour une personne, à solliciter ou accepter un avantage pour accomplir ou s'abstenir d'accomplir un acte de sa fonction, en violation de ses obligations. Celui qui offre l'avantage commet une corruption active. Elle est réprimée dans le secteur privé comme dans le secteur public.",
+   "pourquoi_faux": [
+    "",
+    "La manipulation de cours concerne le fonctionnement des marchés.",
+    "Le blanchiment porte sur la dissimulation de l'origine de fonds.",
+    "Le délit d'initié suppose l'utilisation d'une information privilégiée."
+   ],
+   "rappel_cours": "Corruption active : offrir. Corruption passive : accepter ou solliciter. Trafic d'influence : abus d'influence.",
+   "source": "C. pén., art. 445-1 et 445-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-018",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Sapin 2 – AFA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle autorité contrôle la mise en œuvre des programmes de conformité anticorruption imposés par la loi Sapin 2 ?",
+   "propositions": [
+    "TRACFIN",
+    "L'AMF",
+    "La Direction générale du Trésor",
+    "L'AFA"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La loi Sapin 2 a créé l'Agence française anticorruption (AFA), qui contrôle la qualité et l'efficacité des dispositifs anticorruption des entreprises assujetties : code de conduite, cartographie des risques, dispositif d'alerte interne, évaluation des tiers, formation, contrôles comptables.",
+   "pourquoi_faux": [
+    "TRACFIN reçoit les déclarations de soupçon de blanchiment.",
+    "L'AMF n'est pas l'autorité de contrôle des programmes anticorruption.",
+    "La DG Trésor gère notamment le gel des avoirs.",
+    ""
+   ],
+   "rappel_cours": "Sapin 2 : programme anticorruption (8 mesures) contrôlé par l'AFA.",
+   "source": "Loi n° 2016-1691, art. 1 et 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-019",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Gel des avoirs",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un établissement constate qu'un de ses clients figure sur une liste de gel des avoirs de l'Union européenne. Que doit-il faire ?",
+   "propositions": [
+    "Geler les fonds et informer la DG Trésor",
+    "Informer le client pour qu'il conteste la mesure",
+    "Clôturer le compte et restituer les fonds au client",
+    "Attendre une instruction de TRACFIN avant toute mesure"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les mesures de gel des avoirs sont d'application immédiate. L'établissement gèle les fonds et ressources économiques de la personne visée, n'en met aucun à sa disposition et informe sans délai la Direction générale du Trésor, autorité compétente en France.",
+   "pourquoi_faux": [
+    "",
+    "L'établissement applique la mesure ; la contestation relève du client auprès des autorités.",
+    "Restituer les fonds ferait échec au gel.",
+    "Le gel est immédiat, sans attendre d'instruction."
+   ],
+   "rappel_cours": "Gel des avoirs : application immédiate, information de la DG Trésor, aucune mise à disposition de fonds.",
+   "source": "C. mon. fin., art. L. 562-4 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T03-020",
+   "theme": 3,
+   "paragraphe": "3",
+   "categorie": "A",
+   "sous_theme": "Conservation des données",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Pendant combien de temps les documents relatifs aux opérations réalisées par un client doivent-ils être conservés au titre de la LCB-FT ?",
+   "propositions": [
+    "1 an à compter de la clôture du compte",
+    "5 ans à compter de leur exécution",
+    "5 ans à compter de l'ouverture du compte",
+    "10 ans à compter de leur exécution"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les documents relatifs à l'identité des clients sont conservés 5 ans à compter de la clôture des comptes ou de la cessation de la relation. Les documents relatifs aux opérations sont conservés 5 ans à compter de leur exécution.",
+   "pourquoi_faux": [
+    "1 an est très insuffisant.",
+    "",
+    "Le point de départ est l'exécution de l'opération.",
+    "La durée LCB-FT est de 5 ans. La durée de 10 ans concerne les pièces comptables."
+   ],
+   "rappel_cours": "Conservation LCB-FT : identité → 5 ans après la fin de la relation ; opérations → 5 ans après leur exécution.",
+   "source": "C. mon. fin., art. L. 561-12",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-007",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Liste d'initiés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui doit établir et tenir à jour une liste d'initiés au sens du règlement MAR ?",
+   "propositions": [
+    "Le dépositaire central",
+    "L'AMF, pour chaque société cotée",
+    "L'émetteur et ceux qui agissent pour lui",
+    "Chaque actionnaire détenant plus de 5 % du capital"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les émetteurs, et les personnes agissant en leur nom ou pour leur compte (conseils, banques), établissent une liste de toutes les personnes ayant accès à des informations privilégiées. Ils la tiennent à jour et la transmettent à l'autorité compétente sur demande. Les personnes inscrites doivent reconnaître par écrit leurs obligations.",
+   "pourquoi_faux": [
+    "Le dépositaire central n'a pas ce rôle.",
+    "L'AMF peut demander la liste, mais ne l'établit pas.",
+    "",
+    "Les actionnaires ne tiennent pas de liste d'initiés."
+   ],
+   "rappel_cours": "Liste d'initiés : tenue par l'émetteur et ses conseils, transmise à l'AMF sur demande.",
+   "source": "Règlement (UE) 596/2014 (MAR), art. 18",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-008",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Publication de l'information privilégiée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Selon MAR, quand un émetteur doit-il en principe rendre publique une information privilégiée qui le concerne directement ?",
+   "propositions": [
+    "À la prochaine assemblée générale",
+    "Dans le rapport financier annuel",
+    "Dès que possible",
+    "Dans un délai de 30 jours"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'émetteur rend publiques dès que possible les informations privilégiées qui le concernent directement. Il peut différer cette publication sous sa responsabilité, si trois conditions sont réunies : la publication immédiate porterait atteinte à ses intérêts légitimes, le retard n'est pas susceptible d'induire le public en erreur, et la confidentialité est assurée.",
+   "pourquoi_faux": [
+    "L'assemblée générale n'est pas le moment de diffusion de l'information privilégiée.",
+    "Le rapport annuel ne permet pas une information immédiate.",
+    "",
+    "MAR n'accorde pas de délai de 30 jours."
+   ],
+   "rappel_cours": "Information privilégiée : publication dès que possible ; différé possible sous conditions, avec information de l'AMF ensuite.",
+   "source": "Règlement (UE) 596/2014, art. 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-009",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Annulation d'ordre",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une personne qui a passé un ordre d'achat apprend une information privilégiée défavorable et annule son ordre avant exécution. Au regard de MAR :",
+   "propositions": [
+    "L'annulation est licite si l'ordre avait été passé plus de 24 heures avant",
+    "Seule l'abstention d'acheter est sanctionnable",
+    "L'annulation est licite, puisqu'aucune transaction n'a eu lieu",
+    "L'annulation constitue aussi une opération d'initié"
+   ],
+   "bonne_reponse": 3,
+   "explication": "MAR assimile à une opération d'initié le fait d'utiliser une information privilégiée pour annuler ou modifier un ordre passé avant de détenir cette information. En revanche, la simple abstention de passer un ordre n'est pas, en soi, une opération.",
+   "pourquoi_faux": [
+    "Aucune règle de délai ne rend l'annulation licite.",
+    "L'annulation est assimilée à une opération d'initié.",
+    "MAR vise expressément l'annulation ou la modification d'un ordre sur la base d'une information privilégiée.",
+    ""
+   ],
+   "rappel_cours": "Opération d'initié : acquérir, céder, annuler ou modifier un ordre en utilisant une information privilégiée.",
+   "source": "Règlement (UE) 596/2014, art. 8 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-010",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Communication illicite",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un salarié d'un émetteur apprend un projet de rachat confidentiel. Il en parle à son frère, sans que celui-ci réalise d'opération. Quel manquement a-t-il commis ?",
+   "propositions": [
+    "Une communication illicite",
+    "Une manipulation de marché",
+    "Une opération d'initié",
+    "Aucun, faute d'opération réalisée"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La communication illicite d'informations privilégiées consiste à divulguer une information privilégiée à une autre personne, hors du cadre normal de l'exercice d'un travail, d'une profession ou de fonctions. Elle est sanctionnée même si le destinataire ne réalise aucune opération.",
+   "pourquoi_faux": [
+    "",
+    "La manipulation de marché suppose de fausser le cours ou de donner une fausse impression au marché.",
+    "Aucune opération n'a été réalisée : il ne s'agit pas d'une opération d'initié.",
+    "La communication illicite est sanctionnable indépendamment de toute opération."
+   ],
+   "rappel_cours": "Trois abus de marché : opération d'initié, communication illicite, manipulation de marché.",
+   "source": "Règlement (UE) 596/2014, art. 10 et 14",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-011",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Sondage de marché",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une banque contacte quelques investisseurs pour évaluer leur intérêt pour une future émission d'actions, avant l'annonce. Comment MAR qualifie-t-il cette démarche ?",
+   "propositions": [
+    "Une manipulation de marché",
+    "Un sondage de marché, licite sous conditions",
+    "Une communication illicite, interdite en toutes circonstances",
+    "Une recommandation d'investissement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le sondage de marché consiste à communiquer des informations, éventuellement privilégiées, à des investisseurs potentiels avant l'annonce d'une transaction, pour évaluer leur intérêt. Il est licite si la personne qui sonde respecte les procédures de MAR : accord préalable de l'investisseur pour recevoir l'information, enregistrements, information de l'investisseur sur ses obligations.",
+   "pourquoi_faux": [
+    "Le sondage n'a pas pour objet de fausser les cours.",
+    "",
+    "La communication est licite si les conditions du sondage de marché sont respectées.",
+    "Il ne s'agit pas d'une recommandation au public."
+   ],
+   "rappel_cours": "Sondage de marché : communication licite sous conditions (accord, enregistrement, information des obligations).",
+   "source": "Règlement (UE) 596/2014, art. 11",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-012",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Manipulation – diffusion",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un investisseur achète des actions peu liquides, publie sur les réseaux sociaux de fausses rumeurs d'OPA pour faire monter le cours, puis revend ses titres. De quel abus s'agit-il ?",
+   "propositions": [
+    "Une manipulation de marché",
+    "Une communication illicite d'information privilégiée",
+    "Un comportement licite relevant de la liberté d'expression",
+    "Une opération d'initié"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La diffusion, par tout moyen, d'informations fausses ou trompeuses qui donnent ou sont susceptibles de donner des indications fausses sur le cours d'un instrument financier constitue une manipulation de marché. Le schéma « pump and dump » en est un exemple typique, de plus en plus observé sur les réseaux sociaux.",
+   "pourquoi_faux": [
+    "",
+    "Les rumeurs sont fausses : ce ne sont pas des informations privilégiées.",
+    "La liberté d'expression ne couvre pas la diffusion de fausses informations destinée à manipuler les cours.",
+    "L'opération d'initié suppose une information vraie et privilégiée, et non une rumeur fausse."
+   ],
+   "rappel_cours": "Manipulation : ordres trompeurs, procédés fictifs, diffusion de fausses informations.",
+   "source": "Règlement (UE) 596/2014, art. 12 § 1 c)",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-013",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Personnes étroitement liées",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'obligation de déclarer leurs transactions sur les titres de l'émetteur s'applique aux dirigeants. À qui d'autre s'applique-t-elle ?",
+   "propositions": [
+    "À tous les actionnaires de l'émetteur",
+    "À leurs proches, comme leur conjoint",
+    "Aux clients de la banque de l'émetteur",
+    "À tous les salariés de l'émetteur"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les personnes exerçant des responsabilités dirigeantes et les personnes qui leur sont étroitement liées (conjoint ou partenaire, enfants à charge, parents vivant sous le même toit depuis au moins un an, entités qu'elles contrôlent) notifient leurs transactions à l'émetteur et à l'autorité compétente, dans les 3 jours ouvrables.",
+   "pourquoi_faux": [
+    "Les actionnaires relèvent d'autres obligations, comme les déclarations de franchissement de seuils.",
+    "",
+    "Les clients de la banque ne sont pas concernés.",
+    "Les salariés ne sont pas soumis à cette obligation, sauf s'ils exercent des responsabilités dirigeantes."
+   ],
+   "rappel_cours": "Déclarations des dirigeants : dirigeants + personnes étroitement liées, sous 3 jours ouvrables.",
+   "source": "Règlement (UE) 596/2014, art. 3 § 1, 26) et art. 19",
+   "a_verifier": false
+  },
+  {
+   "id": "T04-014",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Sanctions AMF",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Hors personnes physiques placées sous l'autorité d'un professionnel, quel est le montant maximal de la sanction pécuniaire que la Commission des sanctions de l'AMF peut prononcer pour un abus de marché ?",
+   "propositions": [
+    "Sans plafond, à la discrétion de la Commission",
+    "100 M€ ou dix fois l'avantage retiré",
+    "1 M€",
+    "10 M€ ou 5 fois l'avantage retiré"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour les abus de marché, la Commission des sanctions peut prononcer une sanction pécuniaire d'un montant maximal de 100 M€ ou du décuple du montant de l'avantage retiré, s'il peut être déterminé. Pour les personnes morales, le plafond peut aussi être porté à 15 % du chiffre d'affaires annuel. Les mêmes faits peuvent aussi être poursuivis pénalement, dans le cadre de l'aiguillage entre le parquet national financier et l'AMF. Pour les personnes physiques placées sous l'autorité ou agissant pour le compte d'un professionnel régulé, le plafond est de 15 M€ (ou dix fois l'avantage) en cas d'abus de marché.",
+   "pourquoi_faux": [
+    "La loi fixe un plafond.",
+    "",
+    "1 M€ est très inférieur au plafond légal.",
+    "Le plafond est de 100 M€ ou de dix fois l'avantage retiré."
+   ],
+   "rappel_cours": "Sanction AMF pour abus de marché : 100 M€ ou 10 fois l'avantage (15 % du chiffre d'affaires pour une personne morale).",
+   "source": "C. mon. fin., art. L. 621-15 III",
+   "a_verifier": true
+  },
+  {
+   "id": "T04-015",
+   "theme": 4,
+   "paragraphe": "4",
+   "categorie": "A",
+   "sous_theme": "Pratiques de marché admises",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Lequel de ces mécanismes, s'il respecte les conditions prévues, n'est pas constitutif d'un abus de marché ?",
+   "propositions": [
+    "Acheter massivement à la clôture pour fixer un cours artificiel",
+    "Un contrat de liquidité conforme à une pratique de marché admise par l'AMF",
+    "Placer puis annuler des ordres importants pour tromper les autres intervenants",
+    "Passer des ordres d'achat et de vente simultanés pour créer un volume fictif"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Certaines opérations bénéficient d'une présomption de légitimité lorsqu'elles respectent les conditions fixées : programmes de rachat d'actions et stabilisation (art. 5 de MAR), ou pratiques de marché admises par l'autorité compétente. En France, le contrat de liquidité sur actions est une pratique de marché admise par l'AMF.",
+   "pourquoi_faux": [
+    "Le marquage du cours de clôture est une manipulation.",
+    "",
+    "Le spoofing est une manipulation.",
+    "Les transactions fictives (wash trades) sont une manipulation."
+   ],
+   "rappel_cours": "Exemptions MAR : rachats d'actions et stabilisation (art. 5), pratiques de marché admises (art. 13), comme le contrat de liquidité.",
+   "source": "Règlement (UE) 596/2014, art. 5 et 13 ; décision AMF n° 2021-01",
    "a_verifier": false
   }
  ]

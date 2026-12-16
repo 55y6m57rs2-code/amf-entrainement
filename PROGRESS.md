@@ -5,10 +5,10 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | 🟡 En cours : lots 1 à 4 terminés (T6, T8, T7, T1) — 371/500 |
+| 2. Banque de questions (500) | en cours : 418/500 (lots 1 à 5 faits) |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** lot 5 : **thèmes 2, 3 et 4** (catégorie A : déontologie et réclamations, LCB-FT, abus de marché). Objectif : T2 ≈ 30, T3 ≈ 20, T4 ≈ 15, soit 24 + 14 + 9 = 47 nouvelles questions, avec durcissement des exemples. Doctrine réclamations téléchargée : instruction AMF DOC-2012-07 (version 2023).
+**Prochaine action :** lot 6 : **thème 5** (5.1 gouvernance produits, démarchage, vente à distance — catégorie A ; 5.2 prospectus et DIC — catégorie C), +24 questions, avec durcissement des exemples (T05-003 et T05-004 à vérifier). Ensuite T9 (+24), T12 (+19), T10 (+10) et T11 (+5), puis l'étape 3.
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -91,9 +91,9 @@
 | Thème | Questions | Lots |
 |---|---|---|
 | T1 | 55 | exemples (durcis) + lot 4 |
-| T2 | 6 | exemples |
-| T3 | 6 | exemples |
-| T4 | 6 | exemples |
+| T2 | 30 | exemples (durcis) + lot 5 |
+| T3 | 20 | exemples (durcis) + lot 5 |
+| T4 | 15 | exemples (durcis) + lot 5 |
 | T5 | 6 | exemples |
 | T6 | 95 | exemples + lot 1 |
 | T7 | 80 | exemples (durcis) + lot 3 |
@@ -102,7 +102,7 @@
 | T10 | 5 | exemples |
 | T11 | 5 | exemples |
 | T12 | 6 | exemples |
-| **Total** | **371** (85 A, 286 C) | |
+| **Total** | **418** (132 A, 286 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -145,6 +145,16 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - relecture à l'aveugle : **55/55**.
   - Correction après la relecture : T01-024 (les SGP sont une catégorie de PSI distincte des entreprises d'investissement). Formulation précisée : T01-007, T01-027.
 - À vérifier : T01-015 (décision HCSF, référence exacte), T01-034 (périmètre de l'ORIAS), avec Légifrance inaccessible.
+
+## Lot 5 : thèmes 2, 3 et 4 (47 nouvelles questions)
+- T2 : 6 → 30 (déontologie, conflits d'intérêts, cadeaux, réclamations DOC-2012-07) ; T3 : 6 → 20 (LCB-FT, gel des avoirs, Sapin 2) ; T4 : 6 → 15 (abus de marché, MAR, sanctions AMF).
+- Exemples T2–T4 durcis (distracteurs plausibles). Biais de longueur corrigé : la bonne réponse n'est la plus longue que dans 0 à 5 % des cas, et la plus courte dans 7 % au plus.
+- Instruction AMF DOC-2012-07 (2023) vérifiée : accusé de réception sous 10 jours ouvrables au plus, réponse sous 2 mois au plus, traitement gratuit, saisine du médiateur. Le marqueur « à vérifier » est retiré sur T02-002, T02-004 et T04-005.
+- Relecture à l'aveugle : 65/65. Corrections après relecture :
+  - T04-014 : énoncé précisé, avec le plafond de 15 M€ pour les personnes physiques placées sous l'autorité d'un professionnel ; la question reste « à vérifier », Légifrance étant inaccessible.
+  - T02-012 : bonne réponse reformulée en « refuser, ou à défaut signaler à la conformité ».
+  - T03-006 : explication complétée par le critère des groupes.
+- Incertitudes : T02-017 et T04-014 restent « à vérifier ».
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.

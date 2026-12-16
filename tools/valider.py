@@ -151,12 +151,14 @@ def main():
             continue
         lg = [len(str(x)) for x in props]
         plus_longue = lg[br] == max(lg) and lg.count(max(lg)) == 1 and lg[br] > 1.3 * sorted(lg)[-2]
-        n, k = par_t.get(q.get("theme"), (0, 0))
-        par_t[q.get("theme")] = (n + 1, k + plus_longue)
-    print("\nBonne réponse nettement la plus longue (> 30 % de plus que la suivante), par thème :")
+        plus_courte = lg[br] == min(lg) and lg.count(min(lg)) == 1 and lg[br] * 1.3 < sorted(lg)[1]
+        n, k, c = par_t.get(q.get("theme"), (0, 0, 0))
+        par_t[q.get("theme")] = (n + 1, k + plus_longue, c + plus_courte)
+    print("\nBonne réponse nettement la plus longue / la plus courte (écart > 30 %), par thème :")
     for t in sorted(par_t):
-        n, k = par_t[t]
-        print(f"  T{t:>2} {k:>3}/{n:<3} ({100 * k / n:.0f} %)" + ("  ← distracteurs à durcir" if n and k / n > 0.25 else ""))
+        n, k, c = par_t[t]
+        alerte = "  ← distracteurs à durcir" if n and (k / n > 0.25 or c / n > 0.25) else ""
+        print(f"  T{t:>2} longue {k:>3}/{n:<3} ({100 * k / n:.0f} %) · courte {c:>3} ({100 * c / n:.0f} %)" + alerte)
     verif = [q for q in qs if q.get("a_verifier")]
     print(f"\nQuestions « à vérifier » : {len(verif)}")
     for q in verif:
