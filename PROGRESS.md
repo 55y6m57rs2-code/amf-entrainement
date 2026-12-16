@@ -4,11 +4,13 @@
 | Étape | Statut |
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
-| 1. Site fonctionnel | ⏳ À faire (plan à proposer, puis accord) |
+| 1. Site fonctionnel | ✅ Terminée (83 questions d'exemple), **en attente de relecture** |
 | 2. Banque de questions (500) | ⏳ À faire |
-| 3. Finitions | ⏳ À faire |
+| 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** pousser sur GitHub (connexion GitHub en attente), puis proposer le plan de l'étape 1. Étape 0 validée par l'utilisateur.
+**Prochaine action :** attendre le retour de l'utilisateur sur le site. Ensuite, étape 2, lot 1 : **thème 6, Relations avec les clients** (thème le plus pondéré et à 16 questions A), environ 85 questions pour atteindre ≈ 95. Ensuite, dans l'ordre : T8 (finance durable en priorité), T7, T1, puis les petits thèmes.
+
+**Règles de travail :** commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
 **Dépôt :** https://github.com/55y6m57rs2-code/amf-entrainement (commit + push après chaque lot)
 
@@ -76,10 +78,44 @@
 
 ---
 
+## Étape 1 : site (réalisé)
+- Fichiers : `index.html`, `css/style.css`, `js/app.js`, `config.json` (programme officiel), `questions.json`, `tools/valider.py`, `README.md`.
+- Format d'une question : `id` (T06-001), `theme`, `paragraphe`, `categorie` (A/C), `sous_theme`, `type` (definition, cas_pratique, calcul, mise_en_situation, piege, chiffre), `difficulte` (1 à 3), `enonce`, `propositions` (4), `bonne_reponse` (index 0 à 3), `explication`, `pourquoi_faux` (4 entrées, "" pour la bonne réponse), `rappel_cours`, `source`, `a_verifier`.
+- Examen blanc : tirage par paragraphe selon la répartition officielle, complété dans le même thème et la même catégorie si besoin ; 2 h ; réussite si A ≥ 80 % et C ≥ 80 % ; sauvegarde en cours d'examen (un rechargement ne la perd pas) ; questions marquées. Si la banque compte moins de 120 questions, la taille de l'examen et sa durée sont réduites au prorata.
+- Entraînement : choix des thèmes, du nombre de questions, du filtre (jamais vues / ratées) et de la difficulté ; correction immédiate.
+- Correction : score global, A/C, par thème ; détail de chaque question ; filtres (erreurs, bonnes réponses, marquées, à vérifier).
+- Erreurs : une question sort de la liste après 2 bonnes réponses consécutives. Export, import et réinitialisation des données.
+- Tests faits : parcours complet dans Chromium (entraînement, examen, rechargement en cours d'examen, correction, erreurs, affichage mobile), sans erreur JavaScript.
+
 ## Banque de questions
 | Thème | Questions | Lots |
 |---|---|---|
-| — | 0 | — |
+| T1 | 9 | exemples |
+| T2 | 6 | exemples |
+| T3 | 6 | exemples |
+| T4 | 6 | exemples |
+| T5 | 6 | exemples |
+| T6 | 10 | exemples |
+| T7 | 9 | exemples |
+| T8 | 9 | exemples |
+| T9 | 6 | exemples |
+| T10 | 5 | exemples |
+| T11 | 5 | exemples |
+| T12 | 6 | exemples |
+| **Total** | **83** (30 A, 53 C) | |
 
 ## Corrections / incertitudes
-_(vide)_
+### Lot d'exemples (étape 1)
+- Corrigé : T04-002 et T04-004 avaient une explication des mauvaises réponses mal alignée sur les propositions (détecté par `valider.py`).
+- Marquées « à vérifier », à confirmer sur les sources officielles avant l'étape 2 :
+  - T02-002 : numéro d'article du RG AMF sur les barrières à l'information ;
+  - T02-004 : délais de 10 jours ouvrables et de 2 mois (instruction DOC-2012-07) ;
+  - T04-005 : seuil de déclaration des dirigeants (20 000 €, réforme Listing Act) ;
+  - T05-003 : délai de rétractation de 14 jours et ses exceptions ;
+  - T05-004 : liste des produits exclus du démarchage ;
+  - T07-009 : références du RG AMF sur la souscription à cours inconnu ;
+  - T08-004 : révision en cours de SFDR ;
+  - T10-003 : date de passage à T+1 (11/10/2027) ;
+  - T12-004 : plafonds du PEA et du PEA-PME ;
+  - T12-005 : taux des prélèvements sociaux en 2026 (hausse prévue par la LFSS 2026).
+- Les questions d'exemple n'ont pas encore suivi le protocole complet de vérification (réponse à l'aveugle, puis contrôle sur sources). Il sera appliqué dès le lot 1.
