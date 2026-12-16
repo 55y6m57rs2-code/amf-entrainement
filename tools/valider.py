@@ -141,6 +141,21 @@ def main():
         print("  " + ", ".join(manquants))
     cat = Counter(q.get("categorie") for q in qs)
     print(f"\nCatégories : A = {cat.get('A', 0)}, C = {cat.get('C', 0)}")
+    # Indice de « devinabilité » : la bonne réponse est-elle la plus longue ?
+    par_t = {}
+    for q in qs:
+        props = q.get("propositions") or []
+        br = q.get("bonne_reponse")
+        if len(props) != 4 or not isinstance(br, int) or not 0 <= br < 4:
+            continue
+        lg = [len(str(x)) for x in props]
+        plus_longue = lg[br] == max(lg) and lg.count(max(lg)) == 1 and lg[br] > 1.3 * sorted(lg)[-2]
+        n, k = par_t.get(q.get("theme"), (0, 0))
+        par_t[q.get("theme")] = (n + 1, k + plus_longue)
+    print("\nBonne réponse nettement la plus longue (> 30 % de plus que la suivante), par thème :")
+    for t in sorted(par_t):
+        n, k = par_t[t]
+        print(f"  T{t:>2} {k:>3}/{n:<3} ({100 * k / n:.0f} %)" + ("  ← distracteurs à durcir" if n and k / n > 0.25 else ""))
     verif = [q for q in qs if q.get("a_verifier")]
     print(f"\nQuestions « à vérifier » : {len(verif)}")
     for q in verif:

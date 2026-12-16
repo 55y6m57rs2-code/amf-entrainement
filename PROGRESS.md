@@ -5,10 +5,10 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | 🟡 En cours : lot 1 (T6) terminé, **en attente de relecture** — 168/500 |
+| 2. Banque de questions (500) | 🟡 En cours : lot 1 (T6) terminé puis durci, **en attente de relecture** — 168/500 |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** attendre la relecture du lot 1 par l'utilisateur. Ensuite, lot 2 : **thème 8, Gestion collective**, en commençant par le sous-thème 8.7 Finance durable (15 questions à l'examen). Objectif : environ 86 nouvelles questions pour atteindre ≈ 95. Avant de le rédiger, télécharger SFDR, Taxonomie et la doctrine AMF finance durable (EUR-Lex, amf-france.org).
+**Prochaine action :** attendre la relecture du lot 1 durci par l'utilisateur. Ensuite, lot 2 : **thème 8, Gestion collective**, en commençant par le sous-thème 8.7 Finance durable (15 questions à l'examen). Objectif : environ 86 nouvelles questions pour atteindre ≈ 95. Avant de le rédiger, télécharger SFDR, Taxonomie et la doctrine AMF finance durable (EUR-Lex, amf-france.org).
 
 **Règles de travail :** commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -125,7 +125,16 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - T06-078 : exclusions du droit de rétractation (art. L. 341-16 du CMF ; Légifrance refuse les accès automatiques, erreur 403) ;
   - T06-083 : effets de la recevabilité d'un dossier de surendettement ;
   - T06-087 : répartition d'un compte joint pour la garantie FGDR.
-- Limite constatée : dans plusieurs questions, la bonne réponse est la proposition la plus longue et la plus nuancée, et certains distracteurs sont peu plausibles. Les questions sont donc plus faciles que celles de l'examen réel. Ce point est à corriger dans les prochains lots (distracteurs plausibles de longueur comparable), puis par une passe de durcissement du lot 1 si l'utilisateur le souhaite.
+- Limite constatée au premier passage : la bonne réponse était souvent la plus longue et certains distracteurs étaient peu plausibles. Corrigé par le durcissement ci-dessous.
+
+### Durcissement du lot 1 (décembre 2026)
+- Les 95 questions T6 (exemples T06-001 à T06-010 inclus) ont été reprises. Les distracteurs sont désormais des erreurs plausibles : plafonds inversés (FGDR 100 000 / 70 000 €), délais voisins (J+1 / J+2, 3 / 6 mois, 45 jours), mauvais point de départ d'un délai, régimes inversés (compte joint / compte indivis, usufruit / nue-propriété), conditions du conseil non indépendant appliquées à la gestion ou au conseil indépendant, effets de levier CFD voisins (20:1, 10:1), piège de calcul 10 000 / 1,03 = 9 708,74 €.
+- T06-012 a été réécrite en cas pratique chiffré (2 critères de taille sur 3). T06-069 précise maintenant « sauf demande contraire ». Faute corrigée : « créanciers chirographaires ».
+- Les longueurs sont équilibrées : la bonne réponse est la plus longue dans 32 questions sur 95 (34 %, contre environ 25 % au hasard). Avant le durcissement, l'écart était très net. `valider.py` affiche désormais cet indicateur par thème et signale tout thème au-dessus de 25 % selon le critère « plus de 30 % plus longue que la suivante » (T6 : 0 %).
+- Position des bonnes réponses : A 24, B 24, C 24, D 23.
+- Nouvelle relecture à l'aveugle par un relecteur indépendant : 94/95 en accord. Le seul écart, sur T06-087, est une erreur du relecteur, qui a choisi 200 000 € pour un solde de 160 000 €. La question est confirmée.
+- Points signalés comme serrés, mais justes : T06-050 (semestre ou trimestre, art. 59 §4 du règlement 2017/565), T06-054 (point de départ du délai de 6 mois), T06-081 (art. 1844 C. civ. depuis 2019).
+- Les thèmes d'exemple T2, T3, T4, T5, T7, T9, T10 et T11 sont signalés par l'indicateur. Ils seront durcis lors de leur propre lot.
 - Accès aux sources : EUR-Lex et amf-france.org fonctionnent ; Légifrance renvoie une erreur 403 aux téléchargements automatiques.
 
 ## Corrections / incertitudes
