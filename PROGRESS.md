@@ -5,10 +5,10 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | en cours : 467/500 (lots 1 à 7 faits ; lot 8 T12 en relecture) |
-| 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
+| 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
+| 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** terminer le lot 8 (**T12**, 25 questions, relecture à l'aveugle en cours), puis le lot 9 : T10 (+10 : 10.1 acteurs du post-marché, 10.2 organisation) et T11 (+5 : 11.1 primaire, 11.2 introductions en bourse et placements), puis l'étape 3 (guides).
+**Prochaine action :** projet terminé. Pistes : confirmer les questions « à vérifier » (liste affichée par tools/valider.py) ; mettre à jour T10-003 après le passage à T+1 (11/10/2027) ; vérifier les taux de prélèvements sociaux 2026 (T12-005).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -99,10 +99,10 @@
 | T7 | 80 | exemples (durcis) + lot 3 |
 | T8 | 95 | exemples (durcis) + lot 2 |
 | T9 | 30 | exemples (durcis) + lot 7 |
-| T10 | 5 | exemples |
-| T11 | 5 | exemples |
+| T10 | 15 | exemples (durcis) + lot 9 |
+| T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **485** (155 A, 330 C) | |
+| **Total** | **500** (155 A, 345 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -166,6 +166,28 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - T9 : 6 → 30. Plateformes (OTF, internalisateur systématique), meilleure exécution, cotation Euronext (pré-ouverture, réservation), ordres (au marché, limité, stop, plage, meilleure limite), validité (« exécuter et annuler »), transparence pré- et post-négociation, dérogations, APA, participants (membres, trading à haute fréquence, contrat de liquidité), données (ISIN, LEI, reporting MiFIR, différé de 15 minutes).
   - Relecture à l'aveugle : 30/30. Retouche : T09-013 (portée de la priorité précisée). Reste « à vérifier » : T09-018 (validité maximale d'un an de l'ordre à révocation).
 - Biais de longueur : T5 à 0 % pour la bonne réponse la plus longue et 13 % pour la plus courte ; T9 à 0 % / 0 %.
+
+## Lot 8 : thème 12 (19 nouvelles questions) et lot 9 : thèmes 10 et 11 (15 nouvelles questions)
+- T12 : 6 → 25.
+  - Bilan, EBE, ROE, rendement, dette nette, amortissements.
+  - Rapport financier semestriel (3 mois), information privilégiée (dès que possible), franchissements de seuils (4 jours de négociation), IFRS.
+  - Option pour le barème (abattement de 40 %), PEA (retrait avant 5 ans), moins-values (report sur 10 ans), IFI, assurance vie de plus de 8 ans, PEA-PME (225 000 €).
+  - IS : taux réduit PME, régime mère-fille, plus-values sur titres de participation.
+  - Le marqueur « à vérifier » est retiré sur T12-004 (plafond du PEA de 150 000 €).
+  - T12-005 reste « à vérifier » : la LFSS 2026 a relevé les prélèvements sociaux sur certains revenus du capital (environ 18,6 %, soit un PFU d'environ 31,4 %).
+  - T12-006 : ajout d'une mention de la contribution exceptionnelle des grandes entreprises.
+  - Relecture à l'aveugle : 25/25.
+- T10 : 5 → 15. Novation, marges et fonds de défaillance, compensation EMIR, dépositaire central, nominatif pur, administré et porteur, dépositaire d'OPCVM, ségrégation et garantie des titres, compensation multilatérale, livraison contre paiement, pénalités CSDR.
+  - Le marqueur « à vérifier » est retiré sur T10-003 : T+2 fin 2026, passage à T+1 le 11/10/2027 (**question à mettre à jour fin 2027**).
+  - Reste « à vérifier » : T10-012 (plafond de 70 000 € de la garantie des titres).
+- T11 : 5 → 10. Cours ex-droit, rôle du DPS, prise ferme, option de surallocation, lock-up.
+  - T11-006 réécrit (calcul du cours ex-droit) pour qu'il ne double pas T11-002.
+- Relecture à l'aveugle T10 + T11 : 25/25. Biais de longueur : T10 à 0 %/0 %, T11 à 0 %/0 %, T12 à 8 %/12 %.
+- **Banque complète : 500 questions.**
+
+## Étape 3 : finitions
+- `GUIDE.md` : lancement local, déploiement gratuit (GitHub Pages, Netlify, Vercel), modèle de question et procédure d'ajout, mise à jour du programme.
+- `tools/valider.py` : champs, doublons, couverture, biais de longueur, liste des questions « à vérifier ».
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.

@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-12"
+  "lot": "theme-11"
  },
  "questions": [
   {
@@ -1824,18 +1824,18 @@
    "difficulte": 2,
    "enonce": "Quel est le rôle d'une contrepartie centrale (chambre de compensation) ?",
    "propositions": [
+    "Émettre de nouveaux titres pour le compte des sociétés",
+    "S'interposer entre les parties et garantir la bonne fin",
     "Conserver les titres de l'ensemble des investisseurs",
-    "S'interposer entre l'acheteur et le vendeur pour garantir la bonne fin des transactions et gérer le risque de contrepartie",
-    "Fixer les prix des instruments financiers",
-    "Émettre de nouveaux titres pour le compte des sociétés"
+    "Fixer chaque jour le cours de référence des titres"
    ],
    "bonne_reponse": 1,
    "explication": "La contrepartie centrale devient l'acheteur de chaque vendeur et le vendeur de chaque acheteur. Elle compense les positions et exige des appels de marge et des dépôts de garantie. Elle garantit ainsi la bonne fin des opérations.",
    "pourquoi_faux": [
-    "Le dépositaire central et les teneurs de comptes-conservateurs assurent la conservation.",
+    "L'émission de titres relève du marché primaire.",
     "",
-    "Les prix résultent de la confrontation de l'offre et de la demande.",
-    "L'émission relève de l'émetteur et des banques qui l'accompagnent."
+    "La conservation relève des teneurs de compte et du dépositaire central.",
+    "Les prix se forment sur les plateformes."
    ],
    "rappel_cours": "En France, la contrepartie centrale est LCH SA. Le règlement EMIR encadre les contreparties centrales et impose la compensation centrale de certains dérivés de gré à gré.",
    "source": "Règlement (UE) n° 648/2012 (EMIR) ; programme AMF § 10.1",
@@ -1851,18 +1851,18 @@
    "difficulte": 2,
    "enonce": "Quel est le dépositaire central de titres en France ?",
    "propositions": [
-    "LCH SA",
-    "Euroclear France",
+    "Euronext Paris",
     "La Banque de France",
-    "Euronext Paris"
+    "Euroclear France",
+    "LCH SA"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "Euroclear France est le dépositaire central français. Il assure la tenue des comptes d'émission, la circulation des titres entre teneurs de comptes et le règlement-livraison.",
    "pourquoi_faux": [
-    "LCH SA est la chambre de compensation (contrepartie centrale).",
+    "Euronext Paris est un opérateur de marché.",
+    "La Banque de France fournit la monnaie banque centrale mais n'est pas le dépositaire central.",
     "",
-    "La Banque de France n'est pas dépositaire central de titres.",
-    "Euronext Paris est l'entreprise de marché qui gère la plateforme de négociation."
+    "LCH SA est une contrepartie centrale."
    ],
    "rappel_cours": "La chaîne d'une opération : négociation (Euronext), compensation (LCH SA), règlement-livraison (Euroclear France, sur la plateforme T2S de l'Eurosystème) et conservation (teneurs de comptes-conservateurs).",
    "source": "Règlement (UE) n° 909/2014 (CSDR) ; programme AMF § 10.1",
@@ -1876,24 +1876,24 @@
    "sous_theme": "Cycle de règlement-livraison",
    "type": "chiffre",
    "difficulte": 2,
-   "enonce": "Pour des actions négociées sur un marché réglementé européen fin 2026, quel est le délai normal de règlement-livraison ?",
+   "enonce": "Pour des actions négociées sur un marché réglementé européen fin 2026, quel est le délai normal de règlement-livraison (en jours ouvrés) ?",
    "propositions": [
-    "Le jour même (T)",
-    "T+2 (deux jours ouvrés après la négociation)",
+    "T+2",
+    "T",
     "T+3",
-    "T+5"
+    "T+1"
    ],
-   "bonne_reponse": 1,
-   "explication": "Depuis octobre 2014, le règlement-livraison dans l'Union européenne intervient en T+2. L'Union a décidé de passer à T+1, avec une bascule prévue le 11 octobre 2027 (date à confirmer).",
+   "bonne_reponse": 0,
+   "explication": "Depuis octobre 2014, le règlement-livraison intervient au plus tard le deuxième jour ouvré après la négociation (T+2) pour les transactions sur plateforme (CSDR, art. 5). Le passage de l'Union à T+1 est prévu le 11 octobre 2027.",
    "pourquoi_faux": [
-    "Le règlement le jour même n'est pas la norme.",
     "",
-    "T+3 correspondait à l'ancienne norme européenne, avant 2014.",
-    "Ce délai n'existe pas pour les actions négociées sur un marché réglementé européen."
+    "Le règlement le jour même n'est pas la norme.",
+    "T+3 était la norme avant octobre 2014.",
+    "Le passage à T+1 dans l'Union est prévu le 11 octobre 2027."
    ],
    "rappel_cours": "Le règlement CSDR fixe le cycle de règlement et prévoit des pénalités en cas de défaut de livraison. Les États-Unis sont passés en T+1 en mai 2024.",
    "source": "Règlement (UE) n° 909/2014 (CSDR), art. 5 ; page AMF « Le règlement-livraison à T+1 »",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T10-004",
@@ -1905,18 +1905,18 @@
    "difficulte": 1,
    "enonce": "Quelle est la mission d'un teneur de compte-conservateur ?",
    "propositions": [
-    "Inscrire en compte les titres des clients, les conserver et administrer les événements qui s'y rattachent (dividendes, opérations sur titres)",
-    "Gérer discrétionnairement le portefeuille des clients",
-    "Assurer la compensation des ordres sur le marché",
-    "Agréer les PSI"
+    "Gérer de façon discrétionnaire le portefeuille des clients",
+    "Tenir et administrer les comptes-titres des clients",
+    "Délivrer l'agrément des PSI",
+    "Assurer la compensation des ordres sur le marché"
    ],
-   "bonne_reponse": 0,
+   "bonne_reponse": 1,
    "explication": "Le teneur de compte-conservateur tient les comptes-titres de ses clients, conserve les avoirs et gère les événements sur titres (encaissement des coupons et dividendes, opérations sur titres). Il fournit aussi les relevés et l'imprimé fiscal unique (IFU).",
    "pourquoi_faux": [
+    "La gestion sous mandat est un autre service.",
     "",
-    "La gestion discrétionnaire est un service d'investissement distinct.",
-    "La compensation relève de la chambre de compensation.",
-    "L'agrément des PSI relève des autorités (ACPR et AMF)."
+    "L'agrément relève de l'ACPR et de l'AMF.",
+    "La compensation relève de la CCP."
    ],
    "rappel_cours": "La tenue de compte-conservation est un service connexe au sens de MIF 2. Elle exige une ségrégation des avoirs des clients et des avoirs propres de l'établissement.",
    "source": "RG AMF art. 322-1 et s. ; programme AMF § 10.2",
@@ -1932,18 +1932,18 @@
    "difficulte": 2,
    "enonce": "Qu'est-ce que TARGET2-Securities (T2S) ?",
    "propositions": [
-    "Une plateforme de négociation d'obligations d'État",
-    "Une plateforme de l'Eurosystème permettant le règlement-livraison des titres en monnaie banque centrale",
+    "Un système de paiement de détail par carte",
+    "Une plateforme de règlement-livraison de l'Eurosystème",
     "Une chambre de compensation pour les dérivés",
-    "Un indice boursier européen"
+    "Une plateforme de négociation d'obligations d'État"
    ],
    "bonne_reponse": 1,
    "explication": "T2S est une plateforme technique gérée par l'Eurosystème. Elle permet aux dépositaires centraux de régler les opérations sur titres contre monnaie banque centrale, selon le principe de livraison contre paiement.",
    "pourquoi_faux": [
-    "T2S n'est pas une plateforme de négociation.",
+    "T2S traite les titres, pas les paiements par carte.",
     "",
-    "T2S n'assure pas la compensation.",
-    "Ce n'est pas un indice."
+    "T2S n'est pas une contrepartie centrale.",
+    "T2S ne sert pas à la négociation."
    ],
    "rappel_cours": "La livraison contre paiement (DVP) garantit la simultanéité du transfert des titres et du paiement. Elle supprime le risque en principal.",
    "source": "Programme AMF § 10.2",
@@ -1959,18 +1959,18 @@
    "difficulte": 1,
    "enonce": "Qu'appelle-t-on le marché primaire ?",
    "propositions": [
-    "Le marché sur lequel s'échangent les titres déjà émis",
-    "Le marché de l'émission de titres nouveaux, qui permet aux émetteurs de lever des fonds",
     "Le marché réservé aux grandes capitalisations",
-    "Le marché des produits dérivés"
+    "Le marché sur lequel s'échangent les titres déjà émis",
+    "Le marché des produits dérivés",
+    "Le marché de l'émission de titres nouveaux"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Le marché primaire est celui des émissions : introduction en bourse, augmentation de capital, émission obligataire. L'émetteur y lève des fonds. Le marché secondaire est celui des échanges de titres existants : c'est la « bourse d'occasion ».",
    "pourquoi_faux": [
-    "Cela décrit le marché secondaire.",
-    "",
-    "La taille des sociétés n'est pas le critère.",
-    "Les dérivés sont un autre segment."
+    "Le primaire n'est pas défini par la taille des émetteurs.",
+    "C'est le marché secondaire.",
+    "Les dérivés ne définissent pas le primaire.",
+    ""
    ],
    "rappel_cours": "La liquidité du marché secondaire facilite les émissions sur le marché primaire. Les investisseurs acceptent d'autant mieux de souscrire qu'ils pourront revendre leurs titres.",
    "source": "Programme AMF § 11.1",
@@ -1987,17 +1987,17 @@
    "enonce": "Une action cote 30 €. La société lance une augmentation de capital avec DPS : 1 action nouvelle pour 4 anciennes, au prix de 20 €. Quelle est la valeur théorique du droit préférentiel de souscription ?",
    "propositions": [
     "1 €",
-    "2 €",
     "2,50 €",
-    "10 €"
+    "10 €",
+    "2 €"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Cours théorique après opération = (4 × 30 + 1 × 20) / 5 = 140 / 5 = 28 €. Valeur du DPS = 30 − 28 = 2 €. Contrôle : il faut 4 DPS pour acheter 1 action nouvelle à 20 €, soit 20 + 4 × 2 = 28 €, ce qui correspond bien au cours théorique.",
    "pourquoi_faux": [
-    "Ce résultat ne correspond pas au calcul.",
-    "",
-    "2,50 € = (30 − 20) / 4. Cette réponse oublie que l'action nouvelle dilue aussi le cours.",
-    "10 € est l'écart entre le cours et le prix d'émission, pas la valeur d'un droit."
+    "1 € ne correspond à aucun calcul pertinent.",
+    "2,50 € résulte d'une division de l'écart par 4 au lieu de 5.",
+    "10 € est l'écart entre le cours et le prix d'émission.",
+    ""
    ],
    "rappel_cours": "Formule du DPS : valeur = N × (cours − prix d'émission) / (A + N), avec A le nombre d'actions anciennes et N le nombre d'actions nouvelles. Ici : 1 × (30 − 20) / (4 + 1) = 2 €.",
    "source": "Programme AMF § 11.1 et 7.2",
@@ -2013,18 +2013,18 @@
    "difficulte": 2,
    "enonce": "Lors d'une introduction en bourse en France, quelle procédure est généralement destinée aux investisseurs particuliers ?",
    "propositions": [
+    "La cotation directe sur le marché",
+    "L'offre à prix ouvert",
     "Le placement global",
-    "L'offre à prix ouvert (OPO)",
-    "Le placement privé",
-    "La cotation directe réservée aux investisseurs qualifiés"
+    "Le placement privé"
    ],
    "bonne_reponse": 1,
    "explication": "Dans une introduction en bourse, l'offre à prix ouvert (OPO) est généralement réservée aux particuliers. Les investisseurs institutionnels souscrivent dans le cadre d'un placement global, organisé par les banques qui accompagnent l'opération.",
    "pourquoi_faux": [
-    "Le placement global est destiné aux investisseurs institutionnels.",
+    "La cotation directe n'est pas une offre aux particuliers.",
     "",
-    "Le placement privé vise des investisseurs qualifiés ou un cercle restreint, pas le public.",
-    "Cette procédure n'existe pas pour les particuliers."
+    "Le placement global s'adresse aux investisseurs institutionnels.",
+    "Le placement privé exclut le public."
    ],
    "rappel_cours": "Une offre au public de titres nécessite en principe un prospectus approuvé par l'AMF, sauf dans les cas de dispense prévus par les textes.",
    "source": "Règles de marché d'Euronext ; programme AMF § 11.2",
@@ -2040,18 +2040,18 @@
    "difficulte": 2,
    "enonce": "Qu'est-ce qui caractérise un placement privé de titres ?",
    "propositions": [
-    "Il s'adresse au grand public et nécessite un prospectus",
-    "Il s'adresse uniquement à des investisseurs qualifiés ou à un cercle restreint d'investisseurs, ce qui dispense de prospectus",
-    "Il est réservé aux sociétés non cotées et interdit aux sociétés cotées",
+    "Il est interdit aux sociétés cotées",
+    "Il s'adresse au grand public avec prospectus",
+    "Il vise des investisseurs qualifiés ou peu nombreux",
     "Il est obligatoirement garanti par l'État"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "Une offre adressée exclusivement à des investisseurs qualifiés ou à moins de 150 personnes physiques ou morales par État membre, autres que des investisseurs qualifiés, est dispensée de prospectus. C'est le placement privé.",
    "pourquoi_faux": [
-    "Cela décrit une offre au public avec prospectus.",
+    "Les sociétés cotées peuvent procéder à des placements privés.",
+    "C'est la définition d'une offre au public.",
     "",
-    "Les sociétés cotées recourent aussi au placement privé.",
-    "Le placement privé n'est pas garanti par l'État."
+    "Aucune garantie de l'État n'est requise."
    ],
    "rappel_cours": "Le règlement Prospectus prévoit plusieurs dispenses : investisseurs qualifiés, moins de 150 personnes par État membre, montant unitaire élevé, petites offres en dessous d'un seuil national.",
    "source": "Règlement (UE) 2017/1129 (Prospectus), art. 1 § 4",
@@ -2067,18 +2067,18 @@
    "difficulte": 2,
    "enonce": "Euronext Growth est :",
    "propositions": [
+    "Un SMN destiné aux PME, non réglementé",
+    "Un compartiment réservé aux sociétés de plus de 1 Md€",
     "Un marché réglementé au sens de MIF 2",
-    "Un système multilatéral de négociation (SMN), non réglementé, destiné aux PME",
-    "Un marché de gré à gré sans aucune règle",
-    "Un compartiment d'Euronext réservé aux sociétés de plus de 1 Md€ de capitalisation"
+    "Un marché de gré à gré sans aucune règle"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Euronext Growth est un SMN (MTF) organisé par Euronext, destiné aux PME et aux ETI. Il est enregistré comme « marché de croissance des PME ». Ses obligations sont allégées par rapport au marché réglementé (Euronext Paris), mais les règles d'abus de marché s'y appliquent.",
    "pourquoi_faux": [
-    "Le marché réglementé est Euronext Paris (compartiments A, B, C). Euronext Growth n'en est pas un.",
     "",
-    "Il s'agit d'une plateforme organisée et réglementée, même si elle n'a pas le statut de marché réglementé.",
-    "Euronext Growth n'est pas réservé aux grandes capitalisations."
+    "Il vise au contraire les PME.",
+    "Euronext Growth n'est pas un marché réglementé.",
+    "Il a des règles propres, fixées par Euronext."
    ],
    "rappel_cours": "Piège classique : MAR s'applique aussi aux instruments négociés sur un SMN comme Euronext Growth ou Euronext Access.",
    "source": "Programme AMF § 11.2 et 9.1",
@@ -2235,7 +2235,7 @@
     "33 1/3 %"
    ],
    "bonne_reponse": 1,
-   "explication": "Depuis 2022, le taux normal de l'impôt sur les sociétés est de 25 %. Un taux réduit de 15 % s'applique, sous conditions, à une fraction des bénéfices des PME.",
+   "explication": "Depuis 2022, le taux normal de l'impôt sur les sociétés est de 25 %. Un taux réduit de 15 % s'applique, sous conditions, à une fraction des bénéfices des PME. Les très grandes entreprises (chiffre d'affaires d'au moins 1 Md€) ont été soumises, en 2025-2026, à une contribution exceptionnelle s'ajoutant à l'IS : le taux normal reste 25 %.",
    "pourquoi_faux": [
     "15 % est le taux réduit des PME, limité à 42 500 € de bénéfice.",
     "",
@@ -13003,7 +13003,7 @@
    "enonce": "Quel est le plafond de versements d'un PEA-PME ?",
    "propositions": [
     "75 000 €, indépendant du PEA classique",
-    "225 000 €, plafond commun avec le PEA classique",
+    "225 000 €, cumul avec le PEA classique compris",
     "150 000 €, en plus des versements sur le PEA classique",
     "Il n'existe aucun plafond"
    ],
@@ -13098,6 +13098,411 @@
    ],
    "rappel_cours": "Titres de participation > 2 ans : exonération, sauf quote-part de 12 %.",
    "source": "CGI, art. 219, I-a quinquies",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-006",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Contrepartie centrale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Par quel mécanisme juridique une contrepartie centrale s'interpose-t-elle entre l'acheteur et le vendeur ?",
+   "propositions": [
+    "Le prêt de titres : elle prête les titres au vendeur",
+    "Le mandat : elle agit au nom de l'acheteur seulement",
+    "La novation : elle devient la contrepartie de chacun",
+    "La garantie à première demande délivrée par l'AMF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Par novation, la transaction initiale est remplacée par deux contrats : la CCP devient l'acheteur de tout vendeur et le vendeur de tout acheteur. Elle porte ainsi le risque de contrepartie, qu'elle gère par des marges et un fonds de défaillance.",
+   "pourquoi_faux": [
+    "Le prêt de titres est une opération distincte.",
+    "La CCP n'agit pas pour le compte d'une seule partie.",
+    "",
+    "L'AMF ne délivre pas de garantie."
+   ],
+   "rappel_cours": "CCP = novation, acheteur de tout vendeur et vendeur de tout acheteur.",
+   "source": "Règlement (UE) n° 648/2012 (EMIR), art. 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-007",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Contrepartie centrale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment une contrepartie centrale se protège-t-elle contre la défaillance d'un de ses membres ?",
+   "propositions": [
+    "En souscrivant une assurance auprès de l'AMF",
+    "En refusant les opérations supérieures à 1 M€",
+    "En bloquant les comptes bancaires de tous les investisseurs finaux",
+    "Par des marges et un fonds de défaillance"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La CCP collecte des dépôts de garantie (marges initiales), des appels de marge quotidiens (marges de variation) et des contributions au fonds de défaillance. En cas de défaut, elle mobilise d'abord les ressources du défaillant, puis ses propres fonds, puis le fonds de défaillance (« waterfall »).",
+   "pourquoi_faux": [
+    "L'AMF n'est pas un assureur.",
+    "Aucun plafond d'opération de ce type n'existe.",
+    "La CCP n'a pas de lien direct avec les investisseurs finaux de ses membres.",
+    ""
+   ],
+   "rappel_cours": "Protection de la CCP : marges initiales, marges de variation, fonds de défaillance, cascade de ressources.",
+   "source": "Règlement (UE) n° 648/2012 (EMIR), art. 41 à 45",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-008",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Contrepartie centrale",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Au titre d'EMIR, quels contrats doivent obligatoirement être compensés par une contrepartie centrale ?",
+   "propositions": [
+    "Tous les contrats d'assurance vie",
+    "Toutes les transactions sur actions au comptant entre particuliers",
+    "Les dépôts bancaires des entreprises",
+    "Certains dérivés de gré à gré standardisés"
+   ],
+   "bonne_reponse": 3,
+   "explication": "EMIR impose la compensation centrale des catégories de dérivés de gré à gré suffisamment standardisés (par exemple, certains swaps de taux et dérivés de crédit) déclarées soumises par l'ESMA, lorsque les contreparties dépassent les seuils. Tous les dérivés font aussi l'objet d'une déclaration à un référentiel central.",
+   "pourquoi_faux": [
+    "Les contrats d'assurance ne sont pas concernés.",
+    "L'obligation de compensation EMIR vise les dérivés de gré à gré, pas les actions au comptant.",
+    "Les dépôts bancaires ne sont pas des dérivés.",
+    ""
+   ],
+   "rappel_cours": "EMIR : compensation des dérivés OTC standardisés + déclaration à un référentiel central.",
+   "source": "Règlement (UE) n° 648/2012 (EMIR), art. 4 et 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-009",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Dépositaire central",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle fonction remplit un dépositaire central de titres comme Euroclear France ?",
+   "propositions": [
+    "Il tient les comptes d'émission et règle les titres",
+    "Il détermine le prix des titres sur le marché",
+    "Il conseille les investisseurs dans leurs choix de placement",
+    "Il contrôle les sanctions prononcées par l'AMF"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le dépositaire central assure la fonction notariale (enregistrement initial des titres émis et tenue centralisée des comptes), la tenue des comptes des participants et l'exploitation d'un système de règlement-livraison. Il est encadré par le règlement CSDR.",
+   "pourquoi_faux": [
+    "",
+    "Le prix se forme sur les plateformes de négociation.",
+    "Ce n'est pas un conseiller en investissement.",
+    "Il ne contrôle pas les sanctions de l'AMF."
+   ],
+   "rappel_cours": "Dépositaire central : fonction notariale, comptes des participants, règlement-livraison (CSDR).",
+   "source": "Règlement (UE) n° 909/2014 (CSDR), annexe, section A",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-010",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Teneur de compte-conservateur",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Les actions d'un actionnaire sont inscrites au nominatif pur. Qui tient son compte-titres ?",
+   "propositions": [
+    "Le teneur de compte-conservateur choisi par l'actionnaire",
+    "La contrepartie centrale",
+    "La société émettrice, ou son mandataire",
+    "L'AMF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Au nominatif pur, les titres sont inscrits dans un compte tenu par l'émetteur ou son mandataire. Au nominatif administré, ils sont inscrits chez l'émetteur, mais l'actionnaire confie la gestion de son compte à l'intermédiaire de son choix. Au porteur, le compte est tenu par l'intermédiaire, et l'émetteur ne connaît pas directement l'actionnaire.",
+   "pourquoi_faux": [
+    "Au nominatif administré, le compte est tenu par l'intermédiaire choisi par l'actionnaire.",
+    "La CCP ne tient pas de comptes-titres d'investisseurs.",
+    "",
+    "L'AMF ne tient pas de comptes-titres."
+   ],
+   "rappel_cours": "Nominatif pur : émetteur. Nominatif administré : intermédiaire + inscription chez l'émetteur. Porteur : intermédiaire.",
+   "source": "C. mon. fin., art. L. 211-3 et L. 228-1 C. com.",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-011",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Dépositaire d'OPC",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelles sont les missions principales du dépositaire d'un OPCVM ?",
+   "propositions": [
+    "Garder les actifs et contrôler la régularité de la gestion",
+    "La fixation du prix de souscription par l'AMF",
+    "La gestion financière du portefeuille de l'OPCVM",
+    "La commercialisation des parts auprès du public"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le dépositaire assure la garde des actifs (conservation des instruments financiers, vérification de la propriété des autres actifs), le contrôle de la régularité des décisions de la société de gestion et le suivi des flux de liquidités de l'OPCVM. Il doit être indépendant de la société de gestion.",
+   "pourquoi_faux": [
+    "",
+    "L'AMF ne fixe pas les prix de souscription.",
+    "La gestion financière est le rôle de la société de gestion.",
+    "La commercialisation relève des distributeurs."
+   ],
+   "rappel_cours": "Dépositaire : garde, contrôle de régularité, suivi des liquidités ; indépendant de la SGP.",
+   "source": "Directive 2009/65/CE (OPCVM), art. 22",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-012",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Teneur de compte-conservateur",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "En cas de défaillance d'un teneur de compte-conservateur, quel mécanisme protège les titres des clients ?",
+   "propositions": [
+    "La ségrégation des avoirs, puis la garantie des titres",
+    "Rien, les titres tombent dans la masse des créanciers",
+    "La contrepartie centrale rachète les titres",
+    "L'AMF rembourse la valeur des titres sans limite"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les titres des clients sont ségrégués et ne font pas partie du patrimoine du teneur de compte-conservateur : ils peuvent être revendiqués. Si des titres manquent, le mécanisme de garantie des titres du Fonds de garantie des dépôts et de résolution (FGDR) indemnise jusqu'à 70 000 € par investisseur.",
+   "pourquoi_faux": [
+    "",
+    "Les titres des clients ne font pas partie du patrimoine du teneur de compte.",
+    "La CCP n'intervient pas dans ce cas.",
+    "L'AMF ne rembourse pas les titres."
+   ],
+   "rappel_cours": "Ségrégation des actifs + garantie des titres du FGDR (70 000 €).",
+   "source": "C. mon. fin., art. L. 322-1 ; RG AMF, art. 322-4",
+   "a_verifier": true
+  },
+  {
+   "id": "T10-013",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Contrepartie centrale",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Quel avantage la compensation multilatérale par une contrepartie centrale apporte-t-elle aux membres ?",
+   "propositions": [
+    "Elle garantit aux investisseurs le gain de leurs opérations",
+    "Elle supprime le besoin de dépositaire central",
+    "Elle réduit les flux à régler, réglés pour leur solde net",
+    "Elle supprime toute exigence de garanties"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En compensant les positions de chaque membre, achats et ventes sur un même titre, la CCP ne fait régler que le solde net. Cela réduit le nombre et le montant des règlements, ainsi que le risque de contrepartie.",
+   "pourquoi_faux": [
+    "La CCP garantit la bonne fin de l'opération, pas un gain.",
+    "Le dépositaire central reste nécessaire pour le règlement-livraison.",
+    "",
+    "Les membres doivent au contraire déposer des garanties."
+   ],
+   "rappel_cours": "Compensation : netting des positions → moins de flux, moins de risque.",
+   "source": "Règlement (UE) n° 648/2012 (EMIR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-014",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Règlement-livraison",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que signifie le principe de « livraison contre paiement » (DVP) ?",
+   "propositions": [
+    "Les titres sont livrés uniquement si le prix a augmenté",
+    "L'acheteur paie d'avance sans garantie de livraison",
+    "Le paiement intervient un mois après la livraison",
+    "Titres et espèces sont échangés simultanément"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La livraison contre paiement lie le transfert des titres et le transfert des espèces : l'un n'a pas lieu sans l'autre. Elle supprime le risque en principal (risque de livrer sans être payé, ou de payer sans être livré).",
+   "pourquoi_faux": [
+    "La livraison ne dépend pas de l'évolution du prix.",
+    "La DVP vise justement à supprimer ce risque.",
+    "Le règlement est simultané et non différé d'un mois.",
+    ""
+   ],
+   "rappel_cours": "DVP : simultanéité titres/espèces, suppression du risque en principal.",
+   "source": "Règlement (UE) n° 909/2014 (CSDR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-015",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Discipline de règlement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "En vertu de CSDR, que se passe-t-il si un vendeur ne livre pas les titres à la date de règlement prévue ?",
+   "propositions": [
+    "La transaction est automatiquement annulée par l'AMF",
+    "Le défaillant paie des pénalités quotidiennes en espèces",
+    "Rien, tant que la livraison intervient dans le mois",
+    "L'acheteur doit payer une indemnité au vendeur"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le régime de discipline en matière de règlement de CSDR prévoit des pénalités en espèces, calculées quotidiennement, pour chaque transaction non réglée à la date prévue. La pénalité est payée par le participant défaillant et reversée au participant lésé.",
+   "pourquoi_faux": [
+    "L'AMF n'annule pas les transactions.",
+    "",
+    "Les pénalités s'appliquent dès le premier jour de retard.",
+    "C'est le défaillant qui supporte la pénalité."
+   ],
+   "rappel_cours": "CSDR : pénalités quotidiennes pour retard de règlement.",
+   "source": "Règlement (UE) n° 909/2014 (CSDR), art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-006",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Marché primaire",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une action cote 60 € avant une augmentation de capital avec DPS : 1 action nouvelle pour 5 anciennes, émise à 48 €. Quel est le cours théorique de l'action après détachement du droit ?",
+   "propositions": [
+    "58 €",
+    "57,60 €",
+    "54 €",
+    "48 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Cours théorique après opération = (5 × 60 + 1 × 48) / 6 = 348 / 6 = 58 €. La valeur théorique du DPS est donc 60 − 58 = 2 €.",
+   "pourquoi_faux": [
+    "",
+    "57,60 € s'obtient en divisant par 5 au lieu de 6 (ou en retranchant 2,40 €).",
+    "54 € est la moyenne simple de 60 et 48, sans pondération.",
+    "48 € est le prix d'émission, pas le cours théorique."
+   ],
+   "rappel_cours": "Cours ex-droit = (N × cours + n × prix d'émission) / (N + n) ; DPS = cours avant − cours ex-droit.",
+   "source": "Analyse financière, augmentation de capital",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-007",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Marché primaire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lors d'une augmentation de capital, à quoi sert le droit préférentiel de souscription (DPS) ?",
+   "propositions": [
+    "À garantir un dividende minimum aux nouveaux actionnaires",
+    "À protéger les actionnaires existants contre la dilution",
+    "À réserver l'opération aux investisseurs étrangers",
+    "À fixer le prix des actions sur le marché secondaire"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le DPS permet aux actionnaires existants de souscrire en priorité, au prorata de leur participation, aux actions nouvelles. S'ils ne souscrivent pas, ils peuvent vendre leurs droits sur le marché, ce qui compense la baisse théorique du cours.",
+   "pourquoi_faux": [
+    "Le DPS ne garantit aucun dividende.",
+    "",
+    "Le DPS bénéficie aux actionnaires existants, quelle que soit leur nationalité.",
+    "Le DPS ne fixe pas le prix du marché."
+   ],
+   "rappel_cours": "DPS : priorité de souscription au prorata, droit négociable, protection contre la dilution.",
+   "source": "C. com., art. L. 225-132",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-008",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Marché primaire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment s'appelle l'opération par laquelle un syndicat bancaire s'engage à souscrire les titres non placés auprès des investisseurs ?",
+   "propositions": [
+    "La cotation directe des titres",
+    "Le rachat d'actions",
+    "La prise ferme",
+    "Le placement privé"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Dans une prise ferme, les banques garantes s'engagent à souscrire elles-mêmes les titres qui ne trouveraient pas preneur. L'émetteur est ainsi assuré du montant levé. La rémunération des banques inclut une commission de garantie.",
+   "pourquoi_faux": [
+    "La cotation directe ne comporte pas de levée de fonds garantie.",
+    "Le rachat d'actions est une opération inverse, sur le marché secondaire.",
+    "",
+    "Le placement privé est un mode d'offre, pas un engagement de garantie."
+   ],
+   "rappel_cours": "Prise ferme = garantie de bonne fin du placement par les banques.",
+   "source": "Pratique des marchés primaires",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-009",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Introduction en bourse",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lors d'une introduction en bourse, à quoi sert l'option de surallocation (green shoe) ?",
+   "propositions": [
+    "Réduire la taille de l'offre si la demande est faible",
+    "Augmenter l'offre si la demande est forte et stabiliser le cours",
+    "Interdire la revente des actions pendant six mois",
+    "Garantir aux particuliers l'intégralité de leurs ordres"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'option de surallocation permet aux banques d'allouer jusqu'à 15 % de titres supplémentaires en cas de forte demande. Elles disposent ainsi de titres pour stabiliser le cours dans les 30 jours qui suivent l'introduction.",
+   "pourquoi_faux": [
+    "L'option permet d'augmenter l'offre, pas de la réduire.",
+    "",
+    "L'interdiction de revente relève d'un engagement de conservation (lock-up).",
+    "La demande des particuliers peut être réduite en cas de sursouscription."
+   ],
+   "rappel_cours": "Green shoe : jusqu'à 15 % de plus ; stabilisation pendant 30 jours.",
+   "source": "Règlement (UE) n° 596/2014 (MAR), art. 5 ; Règlement délégué (UE) 2016/1052",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-010",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Introduction en bourse",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Lors d'une introduction en bourse, des actionnaires historiques s'engagent à ne pas céder leurs titres pendant 180 jours. Comment appelle-t-on cet engagement ?",
+   "propositions": [
+    "Un engagement de conservation",
+    "Une option de surallocation",
+    "Un contrat de liquidité",
+    "Un pacte de préférence entre actionnaires"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Cet engagement de conservation, dit lock-up, rassure les nouveaux investisseurs : il évite que les actionnaires historiques vendent massivement juste après l'introduction et fassent chuter le cours.",
+   "pourquoi_faux": [
+    "",
+    "L'option de surallocation permet d'augmenter l'offre.",
+    "Le contrat de liquidité vise l'animation du titre.",
+    "Un pacte de préférence organise une priorité d'achat, pas une interdiction de céder."
+   ],
+   "rappel_cours": "Lock-up : engagement de conservation, souvent 180 jours ou plus.",
+   "source": "Pratique des introductions en bourse",
    "a_verifier": false
   }
  ]
