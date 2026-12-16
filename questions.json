@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "lot-2-theme-8"
+  "lot": "theme-7"
  },
  "questions": [
   {
@@ -1176,18 +1176,18 @@
    "difficulte": 2,
    "enonce": "Quel risque la diversification d'un portefeuille d'actions permet-elle de réduire ?",
    "propositions": [
-    "Le risque systématique (risque de marché)",
-    "Le risque spécifique (propre à chaque titre)",
-    "Le risque de taux sur les obligations détenues",
-    "Tous les risques, jusqu'à les annuler"
+    "Le risque de liquidité des titres les moins échangés",
+    "Le risque de change, quelle que soit la devise des titres",
+    "Le risque spécifique, propre à chaque émetteur",
+    "Le risque systématique, commun à l'ensemble du marché"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "En combinant des titres dont les évolutions ne sont pas parfaitement corrélées, la diversification réduit le risque spécifique, c'est-à-dire propre à chaque émetteur. Le risque systématique, lié au marché dans son ensemble, demeure.",
    "pourquoi_faux": [
-    "Le risque de marché ne se diversifie pas.",
+    "La liquidité dépend de chaque titre et ne se diversifie pas de cette façon.",
+    "Diversifier entre actions ne traite pas spécifiquement le risque de change.",
     "",
-    "Le risque de taux concerne surtout les obligations. La diversification entre actions ne le traite pas.",
-    "Le risque systématique subsiste toujours."
+    "Le risque systématique affecte tous les titres : la diversification ne l'élimine pas."
    ],
    "rappel_cours": "Risque total = risque systématique (non diversifiable, mesuré par le bêta) + risque spécifique (diversifiable). Plus le rendement espéré est élevé, plus le risque l'est aussi : c'est le couple risque/rendement.",
    "source": "Programme AMF § 7.1 (couple risque/rendement)",
@@ -1203,18 +1203,18 @@
    "difficulte": 2,
    "enonce": "Qu'est-ce que le droit préférentiel de souscription (DPS) ?",
    "propositions": [
-    "Le droit pour l'actionnaire de percevoir un dividende prioritaire",
-    "Le droit pour les actionnaires existants de souscrire en priorité aux actions nouvelles lors d'une augmentation de capital en numéraire, ce droit étant négociable",
-    "Le droit de vote double attaché aux actions détenues depuis plus de deux ans",
-    "Le droit de céder ses actions à l'initiateur d'une OPA"
+    "Le droit de vote double attaché aux actions inscrites au nominatif depuis 2 ans",
+    "Le droit de percevoir un dividende prioritaire avant les autres actionnaires",
+    "Le droit négociable de souscrire en priorité aux actions nouvelles émises en numéraire",
+    "Le droit non négociable de souscrire aux actions nouvelles réservées aux salariés"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "Le DPS permet aux actionnaires de souscrire en priorité, au prorata de leurs actions, aux actions nouvelles émises contre des apports en numéraire. Il protège contre la dilution. Il est détachable et négociable pendant la période de souscription.",
    "pourquoi_faux": [
-    "C'est le dividende prioritaire de certaines actions de préférence, pas le DPS.",
+    "Le droit de vote double est un mécanisme distinct, prévu par l'article L. 225-123 du Code de commerce.",
+    "Le dividende prioritaire relève des actions de préférence.",
     "",
-    "Le droit de vote double est un droit distinct, lié à la durée de détention au nominatif.",
-    "C'est l'apport à une offre publique, sans lien avec le DPS."
+    "Le DPS est négociable et bénéficie à tous les actionnaires, pas seulement aux salariés."
    ],
    "rappel_cours": "L'assemblée générale extraordinaire peut supprimer le DPS, par exemple au profit d'une offre au public ou d'investisseurs désignés. Un délai de priorité peut alors être prévu.",
    "source": "Code de commerce, art. L. 225-132 ; programme AMF § 7.2",
@@ -1230,18 +1230,18 @@
    "difficulte": 1,
    "enonce": "Un investisseur détient une obligation à taux fixe émise avec un coupon de 3 %. Les taux de marché pour une maturité équivalente montent à 4 %. Comment évolue le prix de son obligation ?",
    "propositions": [
-    "Il augmente",
     "Il diminue",
-    "Il reste inchangé, car le coupon est fixe",
-    "Il augmente, puis diminue jusqu'à l'échéance"
+    "Il reste inchangé, le coupon étant fixe",
+    "Il augmente",
+    "Il augmente puis revient au pair"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Le prix d'une obligation à taux fixe évolue en sens inverse des taux. Quand les taux montent, les obligations existantes, qui versent un coupon inférieur au marché, deviennent moins attractives et leur prix baisse.",
    "pourquoi_faux": [
-    "C'est l'inverse : le prix monterait si les taux baissaient.",
     "",
-    "Le coupon est fixe, mais le prix de marché varie avec les taux.",
-    "Ce n'est pas l'effet immédiat d'une hausse des taux."
+    "Le prix d'une obligation à taux fixe varie en sens inverse des taux de marché.",
+    "Une hausse des taux rend les anciennes obligations moins attractives : leur prix baisse.",
+    "Le prix ne remonte pas avec la hausse des taux. Il converge vers le pair à l'échéance."
    ],
    "rappel_cours": "Relation inverse entre le prix et les taux. La sensibilité mesure la variation relative du prix pour une variation de 1 % des taux. Plus la maturité est longue et le coupon faible, plus la sensibilité est élevée.",
    "source": "Programme AMF § 7.3",
@@ -1257,18 +1257,18 @@
    "difficulte": 2,
    "enonce": "Une obligation cote 100 % et a une sensibilité de 5. Si les taux de marché baissent de 0,5 point, quelle est la variation approximative de son prix ?",
    "propositions": [
-    "Baisse d'environ 2,5 %",
     "Hausse d'environ 0,5 %",
     "Hausse d'environ 2,5 %",
+    "Baisse d'environ 2,5 %",
     "Hausse d'environ 5 %"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 1,
    "explication": "Variation du prix ≈ − sensibilité × variation des taux = − 5 × (− 0,5 %) = + 2,5 %. Une baisse des taux fait monter le prix.",
    "pourquoi_faux": [
-    "Le sens est inversé : une baisse des taux fait monter le prix.",
-    "Cette réponse oublie de multiplier par la sensibilité.",
+    "0,5 % est la variation des taux, et non celle du prix.",
     "",
-    "Une hausse de 5 % correspondrait à une baisse des taux de 1 point."
+    "Une baisse des taux fait monter le prix.",
+    "5 % correspond à une variation de taux de 1 point, et non de 0,5 point."
    ],
    "rappel_cours": "ΔP/P ≈ − S × Δtaux. Ainsi, avec une sensibilité de 5, une hausse des taux de 1 point fait baisser le prix d'environ 5 %.",
    "source": "Programme AMF § 7.3",
@@ -1284,18 +1284,18 @@
    "difficulte": 2,
    "enonce": "Les titres négociables à court terme (NEU CP) émis par les entreprises ont une durée initiale :",
    "propositions": [
+    "Inférieure ou égale à 3 mois",
     "Inférieure ou égale à 1 an",
-    "Comprise entre 1 et 5 ans",
-    "Supérieure à 5 ans",
-    "Illimitée"
+    "Inférieure ou égale à 2 ans",
+    "Comprise entre 1 et 7 ans"
    ],
-   "bonne_reponse": 0,
+   "bonne_reponse": 1,
    "explication": "Les NEU CP (Negotiable EUropean Commercial Paper) sont des titres de court terme, d'une durée inférieure ou égale à un an. Au-delà d'un an, on parle de NEU MTN (titres négociables à moyen terme).",
    "pourquoi_faux": [
+    "La durée maximale des NEU CP est d'un an, et non de 3 mois.",
     "",
-    "Cette durée correspond aux NEU MTN, d'une durée supérieure à un an.",
-    "Ce n'est pas une durée de titre court terme.",
-    "Les titres de créances négociables ont une échéance déterminée."
+    "Au-delà d'un an, il s'agit de NEU MTN.",
+    "Une durée de plus d'un an correspond aux NEU MTN."
    ],
    "rappel_cours": "Les NEU CP remplacent depuis 2016 les anciens certificats de dépôt et billets de trésorerie. Les NEU MTN remplacent les BMTN. Ce sont des titres émis au gré de l'émetteur, sur le marché monétaire et obligataire.",
    "source": "Code monétaire et financier, art. L. 213-1 A et D. 213-1 ; programme AMF § 7.4",
@@ -1311,18 +1311,18 @@
    "difficulte": 2,
    "enonce": "L'acheteur d'une option d'achat (call) :",
    "propositions": [
-    "A l'obligation d'acheter le sous-jacent à l'échéance",
-    "A le droit, mais non l'obligation, d'acheter le sous-jacent au prix d'exercice, et sa perte est limitée à la prime payée",
-    "Encaisse une prime et s'expose à une perte illimitée",
-    "Anticipe une baisse du sous-jacent"
+    "A le droit d'acheter le sous-jacent ; sa perte est limitée au prix d'exercice",
+    "Encaisse une prime et s'expose à une perte illimitée en cas de hausse",
+    "A l'obligation d'acheter le sous-jacent au prix d'exercice si le vendeur le demande",
+    "A le droit d'acheter le sous-jacent au prix d'exercice ; sa perte est limitée à la prime"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "L'acheteur d'un call paie une prime pour obtenir le droit d'acheter le sous-jacent au prix d'exercice. Sa perte maximale est limitée à la prime. Il anticipe une hausse.",
    "pourquoi_faux": [
-    "Une option donne un droit, pas une obligation, à son acheteur.",
-    "",
-    "Cela décrit le vendeur d'un call, qui encaisse la prime et s'expose à une perte potentiellement illimitée.",
-    "L'acheteur d'un call anticipe une hausse. Pour une baisse, il achèterait un put."
+    "La perte de l'acheteur est limitée à la prime payée.",
+    "Ce profil est celui du vendeur de call.",
+    "L'acheteur a un droit, et non une obligation.",
+    ""
    ],
    "rappel_cours": "Acheteur d'option : perte limitée à la prime. Vendeur : gain limité à la prime, risque élevé. Call = option d'achat ; put = option de vente.",
    "source": "Programme AMF § 7.7",
@@ -1338,18 +1338,18 @@
    "difficulte": 1,
    "enonce": "Dans un contrat d'assurance-vie multisupport, quel est le principe pour les unités de compte ?",
    "propositions": [
-    "Le capital investi est garanti par l'assureur",
-    "La valeur fluctue à la hausse comme à la baisse ; l'assureur garantit le nombre d'unités de compte, pas leur valeur",
-    "Le capital est garanti par l'État jusqu'à 100 000 €",
-    "Le rendement est fixé à l'avance chaque année"
+    "Le FGAP garantit la valeur des unités de compte jusqu'à 70 000 €",
+    "L'assureur garantit la valeur des unités de compte à l'échéance du contrat",
+    "L'assureur garantit la valeur des unités de compte, hors frais de gestion",
+    "L'assureur garantit le nombre d'unités de compte, pas leur valeur"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "Sur les unités de compte, le risque de placement est supporté par l'assuré. L'assureur s'engage sur le nombre d'unités, pas sur leur valeur. Le fonds en euros offre au contraire une garantie du capital par l'assureur.",
    "pourquoi_faux": [
-    "C'est la caractéristique du fonds en euros, pas des unités de compte.",
-    "",
-    "Il n'existe pas de garantie de l'État. Le Fonds de garantie des assurances de personnes couvre jusqu'à 70 000 € en cas de défaillance de l'assureur.",
-    "Aucun rendement n'est fixé à l'avance sur les unités de compte."
+    "Le FGAP intervient en cas de défaillance de l'assureur. Il ne garantit pas la valeur de marché des UC.",
+    "Seul le fonds en euros est garanti en capital. La valeur des UC fluctue.",
+    "La valeur des UC n'est jamais garantie, même hors frais.",
+    ""
    ],
    "rappel_cours": "Fonds en euros : capital garanti par l'assureur (hors frais, selon le contrat). Unités de compte : risque supporté par l'assuré. Délai de renonciation : 30 jours calendaires.",
    "source": "Code des assurances, art. L. 131-1 ; programme AMF § 7.6",
@@ -1365,18 +1365,18 @@
    "difficulte": 2,
    "enonce": "Au sens du règlement européen MiCA, un jeton de monnaie électronique (EMT) est un crypto-actif qui :",
    "propositions": [
-    "Vise à maintenir une valeur stable en se référant à la valeur d'une seule monnaie officielle",
-    "Se réfère à un panier de valeurs, de matières premières ou de monnaies",
-    "N'est adossé à aucun actif, comme le bitcoin",
-    "Représente une action d'une société cotée"
+    "N'est adossé à aucun actif et ne vise aucune stabilité de valeur",
+    "Vise une valeur stable en se référant au cours de l'or",
+    "Vise une valeur stable en se référant à une seule monnaie officielle",
+    "Vise une valeur stable en se référant à un panier de monnaies ou d'actifs"
    ],
-   "bonne_reponse": 0,
+   "bonne_reponse": 2,
    "explication": "Un EMT vise à conserver une valeur stable en se référant à une seule monnaie officielle, par exemple un « stablecoin » adossé à l'euro. Il ne peut être émis que par un établissement de crédit ou un établissement de monnaie électronique.",
    "pourquoi_faux": [
+    "Un crypto-actif non adossé relève des « autres crypto-actifs ».",
+    "Une référence à l'or ou à une matière première caractérise un ART.",
     "",
-    "C'est la définition d'un jeton se référant à un ou des actifs (ART).",
-    "Il s'agit des « autres crypto-actifs » au sens de MiCA, non adossés.",
-    "Une action tokenisée reste un instrument financier régi par MIF 2. Elle n'entre pas dans le champ de MiCA."
+    "Un panier de monnaies ou d'actifs caractérise un ART."
    ],
    "rappel_cours": "MiCA distingue trois catégories : EMT (une monnaie officielle), ART (panier d'actifs) et les autres crypto-actifs. Les prestataires de services sur crypto-actifs (PSCA, ou CASP) sont agréés, en France, par l'AMF.",
    "source": "Règlement (UE) 2023/1114 (MiCA), art. 3",
@@ -1392,18 +1392,18 @@
    "difficulte": 2,
    "enonce": "Un client transmet un ordre de souscription de parts d'un fonds avant l'heure limite de centralisation du jour J. À quelle valeur liquidative son ordre sera-t-il exécuté, selon le principe général ?",
    "propositions": [
-    "La dernière valeur liquidative connue, celle de J-1",
-    "Une valeur liquidative inconnue au moment de l'ordre (« prix inconnu »), calculée après la centralisation",
-    "Un prix négocié librement avec la société de gestion",
-    "La valeur liquidative la plus basse des 5 derniers jours"
+    "La dernière valeur liquidative connue au moment de l'ordre, celle de J−1",
+    "Une valeur liquidative inconnue au moment de l'ordre",
+    "Un prix négocié entre le distributeur et la société de gestion",
+    "La valeur liquidative la plus basse des 5 derniers jours ouvrés"
    ],
    "bonne_reponse": 1,
    "explication": "Les souscriptions et les rachats d'OPC s'exécutent à « cours inconnu » (forward pricing). L'ordre centralisé avant l'heure limite est exécuté sur la prochaine valeur liquidative, calculée après cette centralisation. Cela évite les arbitrages sur une valeur déjà connue.",
    "pourquoi_faux": [
-    "Exécuter un ordre à une valeur connue permettrait des arbitrages au détriment des porteurs.",
+    "L'exécution à cours connu est l'exception. Le principe est le cours inconnu.",
     "",
-    "Le prix n'est pas négocié.",
-    "Cette règle n'existe pas."
+    "Le prix est la valeur liquidative calculée, et non un prix négocié.",
+    "Aucune règle de ce type n'existe."
    ],
    "rappel_cours": "La valeur liquidative est égale à l'actif net de l'OPC divisé par le nombre de parts. La pratique du « market timing » exploite les décalages de valorisation, et le « late trading » consiste à accepter des ordres après l'heure limite : les deux sont proscrits.",
    "source": "RG AMF art. 411-65 et s. ; programme AMF § 7.8",
@@ -6861,6 +6861,1923 @@
    ],
    "rappel_cours": "Performance absolue : objectif positif décorrélé des marchés, jamais garanti. Performance relative : battre un indice.",
    "source": "Doctrine de gestion de portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-010",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Rendement réel",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un placement rapporte 5 % sur un an, alors que l'inflation atteint 3 %. Quel est son rendement réel approximatif ?",
+   "propositions": [
+    "1,67 %",
+    "2 %",
+    "3 %",
+    "8 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le rendement réel mesure le gain de pouvoir d'achat. En première approximation, il est égal au rendement nominal diminué de l'inflation : 5 % − 3 % = 2 %. Le calcul exact (1,05 / 1,03 − 1) donne environ 1,94 %.",
+   "pourquoi_faux": [
+    "1,67 % divise 5 par 3, ce qui n'a pas de sens financier.",
+    "",
+    "3 % est le taux d'inflation, pas le rendement réel.",
+    "8 % additionne le rendement et l'inflation, au lieu de les soustraire."
+   ],
+   "rappel_cours": "Rendement réel ≈ rendement nominal − inflation. Calcul exact : (1 + nominal) / (1 + inflation) − 1.",
+   "source": "Mathématiques financières (relation de Fisher)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-011",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de liquidité",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un investisseur détient des parts d'un actif pour lequel il trouve difficilement un acheteur, sauf à consentir une forte décote. À quel risque est-il exposé ?",
+   "propositions": [
+    "Le risque de liquidité",
+    "Le risque de crédit",
+    "Le risque de taux",
+    "Le risque de change"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le risque de liquidité est le risque de ne pas pouvoir vendre rapidement un actif à un prix proche de sa valeur. Il est élevé pour les titres non cotés, l'immobilier ou les petites capitalisations peu échangées.",
+   "pourquoi_faux": [
+    "",
+    "Le risque de crédit est le risque de défaut de l'émetteur.",
+    "Le risque de taux est l'effet des variations de taux d'intérêt sur la valeur des actifs.",
+    "Le risque de change provient des variations des devises."
+   ],
+   "rappel_cours": "Liquidité : capacité à vendre vite et sans décote. Elle est faible pour le non coté, l'immobilier et les petites valeurs.",
+   "source": "Doctrine de place ; règlement PRIIPs (informations sur les risques)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-012",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de crédit",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quel risque supporte le porteur d'une obligation lorsque la situation financière de l'émetteur se dégrade, au point que celui-ci pourrait ne pas rembourser ?",
+   "propositions": [
+    "Le risque de crédit (de défaut)",
+    "Le risque de change",
+    "Le risque de liquidité",
+    "Le risque de marché actions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le risque de crédit est le risque que l'émetteur ne paie pas les intérêts ou ne rembourse pas le capital. Il est apprécié par les agences de notation et se traduit par une prime de risque (spread) dans le rendement exigé.",
+   "pourquoi_faux": [
+    "",
+    "Le risque de change dépend des devises, pas de la solvabilité de l'émetteur.",
+    "La liquidité concerne la facilité de revendre le titre, pas la solvabilité de l'émetteur.",
+    "Le risque de marché actions concerne les actions."
+   ],
+   "rappel_cours": "Risque de crédit ↔ notation ↔ spread de crédit. Plus le risque est élevé, plus le rendement exigé est élevé.",
+   "source": "Doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-013",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de change",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un épargnant de la zone euro achète des actions américaines. Elles ne varient pas en dollars, mais le dollar baisse de 10 % face à l'euro. Quel est l'effet pour lui, en euros ?",
+   "propositions": [
+    "Une perte d'environ 10 %",
+    "Aucun effet, les actions n'ayant pas varié",
+    "Une perte limitée aux frais de change",
+    "Un gain d'environ 10 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La valeur en euros d'un actif libellé en dollars dépend du cours de change. Si le dollar perd 10 % face à l'euro, l'actif perd environ 10 % de sa valeur en euros, même si son prix en dollars est stable.",
+   "pourquoi_faux": [
+    "",
+    "L'investisseur mesure sa performance en euros : la baisse du dollar réduit la valeur de ses actions en euros.",
+    "Le change affecte toute la valeur du placement, pas seulement les frais.",
+    "C'est l'inverse : une baisse du dollar diminue la valeur en euros."
+   ],
+   "rappel_cours": "Actif en devise étrangère = risque de l'actif + risque de change. Une couverture de change est possible.",
+   "source": "Doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-014",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Prime de risque",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'appelle-t-on la « prime de risque » d'un placement ?",
+   "propositions": [
+    "Le coût d'une assurance contre la perte en capital",
+    "La différence entre le prix d'achat et le prix de vente d'un titre",
+    "La commission versée à l'intermédiaire pour un produit risqué",
+    "Le supplément de rendement exigé par rapport à un placement sans risque"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La prime de risque correspond à l'excédent de rendement attendu d'un placement risqué par rapport au taux sans risque. Elle rémunère l'incertitude supportée par l'investisseur.",
+   "pourquoi_faux": [
+    "Une assurance contre la perte est une protection, et non une prime de risque.",
+    "La différence entre prix d'achat et prix de vente est la fourchette (spread acheteur-vendeur).",
+    "Il ne s'agit pas d'une commission.",
+    ""
+   ],
+   "rappel_cours": "Rendement attendu = taux sans risque + prime de risque.",
+   "source": "Théorie financière (MEDAF)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-015",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Effet de levier",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un investisseur prend une position de 10 000 € sur un sous-jacent en ne mobilisant que 2 000 € de marge. Le sous-jacent baisse de 5 %. Quelle est la perte rapportée à sa mise ?",
+   "propositions": [
+    "−25 %",
+    "−10 %",
+    "−2,5 %",
+    "−5 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La perte est de 5 % × 10 000 € = 500 €. Rapportée à la mise de 2 000 €, elle représente −25 %. L'effet de levier, ici de 5 (10 000 / 2 000), multiplie les gains comme les pertes.",
+   "pourquoi_faux": [
+    "",
+    "−10 % correspond à un levier de 2, alors qu'il est ici de 5.",
+    "−2,5 % sous-estime l'effet du levier.",
+    "−5 % est la variation du sous-jacent, sans tenir compte du levier."
+   ],
+   "rappel_cours": "Variation de la mise = variation du sous-jacent × levier. Le levier amplifie les pertes.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-016",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de perte en capital",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces placements expose son détenteur à un risque de perte en capital ?",
+   "propositions": [
+    "Un fonds en euros d'assurance vie, hors frais",
+    "Un compte à terme dans une banque française",
+    "Des parts d'un OPC actions",
+    "Un livret A"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La valeur d'un OPC actions fluctue avec les marchés : le capital investi n'est pas garanti. Le livret A, le compte à terme et le fonds en euros garantissent, eux, le capital, sous réserve de la solvabilité de l'établissement.",
+   "pourquoi_faux": [
+    "Le fonds en euros est garanti en capital par l'assureur, hors frais éventuels.",
+    "Le compte à terme garantit le capital à l'échéance. Il est couvert par le FGDR en cas de défaillance de la banque.",
+    "",
+    "Le livret A est garanti en capital."
+   ],
+   "rappel_cours": "Capital garanti : livrets, comptes à terme, fonds en euros. Capital non garanti : actions, OPC, UC, produits structurés non garantis.",
+   "source": "Doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-017",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de contrepartie",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une banque conclut un swap de gré à gré avec une autre institution, qui fait faillite avant l'échéance. Quel risque s'est matérialisé ?",
+   "propositions": [
+    "Le risque de taux",
+    "Le risque opérationnel",
+    "Le risque de liquidité",
+    "Le risque de contrepartie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le risque de contrepartie est le risque que le cocontractant d'une opération ne respecte pas ses engagements. Il est fort dans les opérations de gré à gré et réduit par la compensation centrale et les appels de marge.",
+   "pourquoi_faux": [
+    "Le risque de taux résulte de la variation des taux, pas de la défaillance de la contrepartie.",
+    "Le risque opérationnel naît de défaillances internes (processus, systèmes, fraude).",
+    "Le risque de liquidité porte sur la capacité à vendre un actif, pas sur la défaillance du cocontractant.",
+    ""
+   ],
+   "rappel_cours": "Contrepartie : défaillance du cocontractant. Réduit par la compensation (chambre de compensation) et les garanties.",
+   "source": "Règlement (UE) 648/2012 (EMIR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-018",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Classes d'actifs",
+   "type": "piege",
+   "difficulte": 1,
+   "enonce": "Parmi ces classes d'actifs, laquelle présente historiquement, sur longue période, le rendement espéré et la volatilité les plus élevés ?",
+   "propositions": [
+    "Les obligations d'État",
+    "Les placements monétaires",
+    "Les actions",
+    "Les livrets réglementés"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Sur longue période, les actions ont offert le rendement moyen le plus élevé, en contrepartie d'une volatilité importante. Viennent ensuite les obligations, puis les placements monétaires.",
+   "pourquoi_faux": [
+    "Les obligations d'État sont en principe moins volatiles et moins rémunératrices que les actions sur longue période.",
+    "Les placements monétaires ont le risque et le rendement les plus faibles.",
+    "",
+    "Les livrets sont garantis : leur rendement est faible et sans volatilité."
+   ],
+   "rappel_cours": "Rendement et risque croissants : monétaire < obligations < actions.",
+   "source": "Doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-019",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Inflation et obligations",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un épargnant craint une hausse durable de l'inflation. Quel titre protège le mieux son pouvoir d'achat sur la partie obligataire ?",
+   "propositions": [
+    "Une obligation zéro-coupon à 20 ans",
+    "Une OAT indexée sur l'inflation (OATi)",
+    "Un titre de créance négociable à taux fixe",
+    "Une obligation à taux fixe de maturité longue"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une obligation indexée sur l'inflation voit son capital, et donc ses coupons, réévalués en fonction d'un indice des prix. L'OATi est indexée sur l'inflation française hors tabac, l'OAT€i sur celle de la zone euro. Elle protège le pouvoir d'achat de l'investisseur.",
+   "pourquoi_faux": [
+    "Le zéro-coupon long est très sensible à une hausse des taux et n'est pas protégé contre l'inflation.",
+    "",
+    "Un titre à taux fixe ne protège pas contre l'inflation, même s'il est court.",
+    "Une obligation à taux fixe longue perd de la valeur si l'inflation, puis les taux, montent."
+   ],
+   "rappel_cours": "Obligation indexée : capital indexé sur l'inflation, coupon réel appliqué au capital indexé.",
+   "source": "Agence France Trésor",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-020",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Dividende",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une action cote 80 €. La société verse un dividende de 2,40 € par action. Quel est le rendement de cette action ?",
+   "propositions": [
+    "30 %",
+    "33,3 %",
+    "3 %",
+    "2,4 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le rendement d'une action est égal au dividende divisé par le cours : 2,40 / 80 = 3 %.",
+   "pourquoi_faux": [
+    "30 % est faux d'un facteur 10.",
+    "33,3 % correspond à 80 / 2,40, soit l'inverse du rendement.",
+    "",
+    "2,4 % prend le dividende en euros pour un pourcentage, sans le rapporter au cours."
+   ],
+   "rappel_cours": "Rendement = dividende / cours. PER = cours / bénéfice par action.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-021",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "PER",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société a un bénéfice net par action de 4 € et son action cote 60 €. Quel est son PER ?",
+   "propositions": [
+    "0,067",
+    "240",
+    "15",
+    "6,67 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le PER (price earnings ratio) rapporte le cours au bénéfice par action : 60 / 4 = 15. Les investisseurs paient 15 fois le bénéfice annuel. Un PER élevé traduit en général des anticipations de croissance.",
+   "pourquoi_faux": [
+    "0,067 correspond à 4 / 60, l'inverse du PER, qu'on appelle le rendement bénéficiaire.",
+    "240 multiplie au lieu de diviser.",
+    "",
+    "6,67 % est le rendement bénéficiaire (bénéfice / cours), et non le PER."
+   ],
+   "rappel_cours": "PER = cours / BPA. L'inverse du PER est le rendement bénéficiaire.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-022",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Capitalisation boursière",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Une société cotée compte 50 millions d'actions, qui cotent 24 €. Quelle est sa capitalisation boursière ?",
+   "propositions": [
+    "1,2 Md€",
+    "120 M€",
+    "2,08 M€",
+    "12 Md€"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La capitalisation boursière est égale au nombre d'actions multiplié par le cours : 50 000 000 × 24 € = 1 200 000 000 €, soit 1,2 Md€.",
+   "pourquoi_faux": [
+    "",
+    "120 M€ est faux d'un facteur 10.",
+    "2,08 M€ divise au lieu de multiplier.",
+    "12 Md€ est faux d'un facteur 10."
+   ],
+   "rappel_cours": "Capitalisation = nombre d'actions × cours.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-023",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Droits des actionnaires",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quel droit l'action ordinaire confère-t-elle à son détenteur ?",
+   "propositions": [
+    "Un droit de vote et un droit aux dividendes décidés",
+    "Un droit à un dividende minimal garanti chaque année",
+    "Un droit au remboursement de son apport à une date fixée",
+    "Un droit de créance prioritaire en cas de liquidation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'action est un titre de propriété. Elle donne un droit de vote, un droit à l'information, un droit aux dividendes décidés par l'assemblée générale et un droit sur le boni de liquidation. L'actionnaire est remboursé en dernier, après les créanciers.",
+   "pourquoi_faux": [
+    "",
+    "Le dividende n'est jamais garanti : il dépend des bénéfices et du vote de l'assemblée.",
+    "Le remboursement à une date fixée caractérise l'obligation, pas l'action.",
+    "En cas de liquidation, l'actionnaire passe après tous les créanciers."
+   ],
+   "rappel_cours": "Action : vote, information, dividende (non garanti), boni de liquidation (en dernier rang).",
+   "source": "C. com., art. L. 225-96 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-024",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Droit de vote double",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Depuis la loi Florange de 2014, dans les sociétés françaises cotées, à quelles actions un droit de vote double est-il attribué de plein droit, sauf clause contraire des statuts ?",
+   "propositions": [
+    "Aux actions de préférence émises lors d'une introduction en bourse",
+    "Aux actions inscrites au nominatif depuis au moins 2 ans",
+    "À toutes les actions détenues depuis au moins 1 an, au porteur ou au nominatif",
+    "Aux actions détenues par les salariés, quelle que soit la durée de détention"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La loi Florange du 29 mars 2014 a généralisé le droit de vote double dans les sociétés cotées. Il est attribué aux actions entièrement libérées, inscrites au nominatif depuis au moins deux ans au nom du même actionnaire, sauf clause contraire des statuts adoptée en assemblée générale extraordinaire.",
+   "pourquoi_faux": [
+    "Il ne s'agit pas d'actions de préférence.",
+    "",
+    "La durée est de 2 ans et l'inscription au nominatif est obligatoire.",
+    "Le droit de vote double n'est pas réservé aux salariés et suppose une durée de détention."
+   ],
+   "rappel_cours": "Vote double automatique (sociétés cotées) : nominatif + 2 ans, sauf clause statutaire contraire.",
+   "source": "C. com., art. L. 225-123",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-025",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Augmentation de capital",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une société dont l'action cote 50 € émet une action nouvelle à 40 € pour 4 actions anciennes détenues. Quelle est la valeur théorique du droit préférentiel de souscription (DPS) ?",
+   "propositions": [
+    "2,50 €",
+    "2 €",
+    "8 €",
+    "10 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Après l'opération, le cours théorique est de (4 × 50 + 40) / 5 = 48 €. Le DPS vaut la différence entre le cours avant détachement et ce cours théorique : 50 − 48 = 2 €. Formule équivalente : (50 − 40) × 1 / (4 + 1) = 2 €.",
+   "pourquoi_faux": [
+    "2,50 € divise l'écart par 4 au lieu de 5.",
+    "",
+    "8 € ne correspond à aucun calcul correct.",
+    "10 € est l'écart entre le cours et le prix d'émission. Il faut le répartir sur 5 actions."
+   ],
+   "rappel_cours": "DPS théorique = (cours − prix d'émission) × N / (A + N), avec A actions anciennes et N actions nouvelles.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-026",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Actions gratuites",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une société attribue une action gratuite pour 10 actions détenues, par incorporation de réserves. Quel en est l'effet immédiat, toutes choses égales par ailleurs ?",
+   "propositions": [
+    "La valeur du portefeuille de l'actionnaire augmente de 10 %",
+    "La capitalisation boursière augmente de 10 %",
+    "Plus d'actions, un cours ajusté en baisse : la valeur détenue ne change pas",
+    "Les capitaux propres de la société augmentent de 10 %, du fait de l'émission"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une attribution gratuite par incorporation de réserves transforme des réserves en capital : le total des capitaux propres ne change pas. Le nombre d'actions augmente, et le cours s'ajuste théoriquement en baisse (ici de 11 à 10 pour un même total). La valeur du portefeuille reste inchangée.",
+   "pourquoi_faux": [
+    "L'opération ne crée pas de valeur : le cours s'ajuste.",
+    "La capitalisation reste théoriquement inchangée, le cours s'ajustant.",
+    "",
+    "L'incorporation de réserves au capital ne modifie pas le total des capitaux propres."
+   ],
+   "rappel_cours": "Attribution gratuite ou division du nominal : plus d'actions, cours ajusté, valeur inchangée.",
+   "source": "C. com., art. L. 225-130",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-027",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Rachat d'actions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société cotée rachète ses propres actions puis les annule. Quel effet cette opération a-t-elle, toutes choses égales par ailleurs, pour les actionnaires restants ?",
+   "propositions": [
+    "Elle augmente le bénéfice par action, le nombre d'actions diminuant",
+    "Elle crée un droit préférentiel de souscription",
+    "Elle diminue le bénéfice par action, la trésorerie de la société baissant",
+    "Elle n'a aucun effet sur le bénéfice par action"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le rachat d'actions suivi de leur annulation réduit le nombre d'actions en circulation. Le bénéfice se répartit sur moins de titres : le bénéfice par action et la part de chaque actionnaire restant dans la société augmentent. C'est une forme de retour de trésorerie aux actionnaires, alternative au dividende.",
+   "pourquoi_faux": [
+    "",
+    "Un rachat ne crée pas de DPS, qui n'existe que pour les augmentations de capital en numéraire.",
+    "Le bénéfice est réparti sur moins d'actions : il augmente par action, même si la trésorerie baisse.",
+    "La réduction du nombre d'actions modifie mécaniquement le bénéfice par action."
+   ],
+   "rappel_cours": "Rachat et annulation : moins d'actions → BPA en hausse. Encadré par le règlement MAR (programmes de rachat).",
+   "source": "C. com., art. L. 22-10-62 ; règlement (UE) 596/2014 (MAR), art. 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-028",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Actions de préférence",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que peut prévoir une action de préférence ?",
+   "propositions": [
+    "Un droit de vote double automatique après un an de détention au porteur ou au nominatif",
+    "Des droits particuliers, financiers ou politiques, voire l'absence de vote",
+    "Un droit de créance prioritaire sur les obligataires",
+    "Le remboursement garanti du capital à une date fixée"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les actions de préférence peuvent être assorties de droits particuliers de toute nature, à titre temporaire ou permanent : avantages financiers (dividende prioritaire ou majoré) ou politiques. Elles peuvent aussi être privées du droit de vote.",
+   "pourquoi_faux": [
+    "Le droit de vote double relève d'un autre mécanisme, après 2 ans de détention au nominatif.",
+    "",
+    "Un actionnaire, même titulaire d'actions de préférence, passe après les créanciers.",
+    "L'action de préférence reste un titre de capital, sans remboursement garanti."
+   ],
+   "rappel_cours": "Action de préférence : droits particuliers (dividende, vote), modulables. Elle reste un titre de capital.",
+   "source": "C. com., art. L. 228-11",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-029",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "BSA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un bon de souscription d'actions (BSA) ?",
+   "propositions": [
+    "Une obligation remboursable obligatoirement en actions à l'échéance",
+    "Une action nouvelle émise sans droit de vote",
+    "Un droit attribué gratuitement à tout actionnaire pour chaque dividende",
+    "Le droit de souscrire des actions nouvelles à un prix fixé, pendant une période"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le BSA permet à son titulaire de souscrire, pendant une période donnée et à un prix fixé à l'avance, une ou plusieurs actions nouvelles de la société. Il peut être attaché à une autre valeur mobilière ou émis seul, et il est souvent coté. Il présente un effet de levier, comparable à celui d'une option d'achat.",
+   "pourquoi_faux": [
+    "L'obligation remboursable en actions (ORA) est un titre de créance distinct.",
+    "Le BSA est un droit de souscrire des actions, et non une action.",
+    "Le BSA n'est pas lié au versement des dividendes.",
+    ""
+   ],
+   "rappel_cours": "BSA : droit de souscription à prix fixe, effet de levier, valeur liée au cours de l'action.",
+   "source": "C. com., art. L. 228-91 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-030",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Coupon couru",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une obligation de nominal 1 000 € verse un coupon annuel de 4 %. Elle est achetée 3 mois après le dernier détachement du coupon. Quel coupon couru l'acheteur doit-il verser, approximativement ?",
+   "propositions": [
+    "40 €",
+    "10 €",
+    "30 €",
+    "4 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le coupon couru est la part du coupon annuel acquise depuis le dernier détachement. Il revient au vendeur et est payé par l'acheteur : 1 000 € × 4 % × 3 / 12 = 10 €. Le prix d'une obligation se cote « pied de coupon », hors coupon couru.",
+   "pourquoi_faux": [
+    "40 € est le coupon annuel entier. Seuls 3 mois sont courus.",
+    "",
+    "30 € correspond à 9 mois de coupon.",
+    "4 € correspond à un taux annuel de 0,4 %."
+   ],
+   "rappel_cours": "Prix total payé = prix pied de coupon + coupon couru.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-031",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Zéro-coupon",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la caractéristique d'une obligation zéro-coupon ?",
+   "propositions": [
+    "Elle ne verse aucun coupon et n'est pas sensible aux variations de taux",
+    "Elle ne verse aucun coupon ; elle est émise sous son prix de remboursement",
+    "Elle ne verse aucun coupon et elle est remboursée en dessous de son prix d'émission",
+    "Elle verse un coupon unique, la première année"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'obligation zéro-coupon ne verse pas d'intérêts périodiques. Elle est émise avec une décote, et la différence entre le prix d'émission et le prix de remboursement constitue la rémunération de l'investisseur. Sa duration est égale à sa durée de vie restante, ce qui la rend très sensible aux taux.",
+   "pourquoi_faux": [
+    "Un zéro-coupon est au contraire très sensible aux taux : sa duration est égale à sa maturité.",
+    "",
+    "C'est l'inverse : elle est remboursée au-dessus de son prix d'émission, la différence constituant la rémunération.",
+    "Elle ne verse aucun coupon, même la première année."
+   ],
+   "rappel_cours": "Zéro-coupon : pas de coupon, décote à l'émission, duration = maturité.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-032",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Notation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Sur l'échelle de notation de long terme de S&P et Fitch, quelle est la note la plus basse de la catégorie « investment grade » ?",
+   "propositions": [
+    "A−",
+    "BBB−",
+    "BBB+",
+    "BB+"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Chez S&P et Fitch, la catégorie investment grade va de AAA à BBB−. En dessous (BB+ et moins), les titres sont dits spéculatifs ou high yield. Chez Moody's, la note équivalente à BBB− est Baa3.",
+   "pourquoi_faux": [
+    "A− est encore au-dessus du bas de la catégorie investment grade.",
+    "",
+    "BBB+ est au-dessus de BBB−, qui ferme la catégorie investment grade.",
+    "BB+ est la note la plus haute de la catégorie spéculative (high yield)."
+   ],
+   "rappel_cours": "Investment grade : AAA à BBB− (Moody's : Aaa à Baa3). High yield : BB+ et en dessous.",
+   "source": "Échelles des agences de notation (S&P, Moody's, Fitch)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-033",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Obligation convertible",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'une obligation convertible en actions ?",
+   "propositions": [
+    "Une obligation que le porteur peut échanger contre des actions selon une parité fixée",
+    "Une action qui se transforme en obligation en cas de baisse du cours",
+    "Une obligation que l'émetteur rembourse obligatoirement en actions à l'échéance",
+    "Une obligation dont le coupon varie selon le cours de l'action"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'obligation convertible offre au porteur l'option de la convertir en actions, selon une parité de conversion prévue à l'émission. En contrepartie de cette option, son coupon est inférieur à celui d'une obligation classique. Elle combine une protection obligataire et une participation à la hausse de l'action.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une action, mais un titre de créance assorti d'une option de conversion.",
+    "Le remboursement obligatoire en actions caractérise l'obligation remboursable en actions (ORA).",
+    "Le coupon d'une convertible est en général fixe, et plutôt faible."
+   ],
+   "rappel_cours": "Convertible : option de conversion pour le porteur, coupon réduit. ORA : remboursement obligatoire en actions.",
+   "source": "C. com., art. L. 228-91 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-034",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Taux variable",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un investisseur s'attend à une forte hausse des taux d'intérêt. Quelle obligation est la moins exposée à une baisse de prix dans ce scénario ?",
+   "propositions": [
+    "Une obligation zéro-coupon à 15 ans",
+    "Une obligation à taux fixe à 10 ans",
+    "Une obligation perpétuelle à taux fixe",
+    "Une obligation à taux variable"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le coupon d'une obligation à taux variable est révisé périodiquement en fonction d'un taux de référence (par exemple l'€STR ou l'Euribor). Son prix reste donc proche du pair quand les taux varient : sa sensibilité au taux est faible.",
+   "pourquoi_faux": [
+    "Un zéro-coupon long a une duration élevée : il est très sensible à la hausse des taux.",
+    "Une obligation à taux fixe à 10 ans perd de la valeur quand les taux montent.",
+    "Une perpétuelle à taux fixe est très sensible aux taux.",
+    ""
+   ],
+   "rappel_cours": "Taux variable : coupon révisé, faible sensibilité aux taux. Taux fixe long : forte sensibilité.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-035",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Rang de remboursement",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "En cas de liquidation d'une entreprise, quel est l'ordre de remboursement des investisseurs, du premier au dernier ?",
+   "propositions": [
+    "Créanciers seniors et actionnaires à égalité, puis subordonnés",
+    "Créanciers obligataires seniors, puis subordonnés, puis actionnaires",
+    "Actionnaires, puis créanciers obligataires seniors, puis subordonnés",
+    "Créanciers subordonnés, puis seniors, puis actionnaires"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les créanciers seniors sont remboursés avant les créanciers subordonnés, eux-mêmes remboursés avant les actionnaires. Plus un titre est subordonné, plus le risque de perte est élevé et plus le rendement exigé l'est aussi.",
+   "pourquoi_faux": [
+    "Les actionnaires ne sont jamais au même rang que les créanciers.",
+    "",
+    "Les actionnaires sont remboursés en dernier, après tous les créanciers.",
+    "Les créanciers subordonnés passent après les créanciers seniors."
+   ],
+   "rappel_cours": "Ordre : créanciers privilégiés → seniors → subordonnés → actionnaires.",
+   "source": "C. com., livre VI (procédures collectives)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-036",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Taux actuariel",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une obligation à taux fixe de 3 % cote 95 % de son nominal. Comment se situe son taux de rendement actuariel par rapport à son taux nominal ?",
+   "propositions": [
+    "Il est nul, l'obligation cotant sous le pair",
+    "Il est égal à 3 %",
+    "Il est inférieur à 3 %",
+    "Il est supérieur à 3 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Quand une obligation cote sous le pair, l'acheteur perçoit les coupons et un gain à l'échéance, puisqu'elle est remboursée à 100 %. Son rendement actuariel dépasse donc le taux nominal. Au-dessus du pair, c'est l'inverse.",
+   "pourquoi_faux": [
+    "Le taux actuariel n'est pas nul : il intègre les coupons et la prime de remboursement.",
+    "Il ne serait égal à 3 % que si l'obligation cotait au pair (100 %).",
+    "Il serait inférieur si l'obligation cotait au-dessus du pair.",
+    ""
+   ],
+   "rappel_cours": "Sous le pair → taux actuariel > coupon. Au-dessus du pair → taux actuariel < coupon.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-037",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Duration",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Toutes choses égales par ailleurs, laquelle de ces obligations a la duration la plus longue ?",
+   "propositions": [
+    "Une obligation à 10 ans avec un coupon de 6 %",
+    "Une obligation à 2 ans avec un coupon de 6 %",
+    "Une obligation à 5 ans avec un coupon de 1 %",
+    "Une obligation à 10 ans avec un coupon de 1 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La duration est la durée de vie moyenne des flux de l'obligation, pondérée par leur valeur actuelle. Elle augmente avec la maturité et diminue quand le coupon augmente. Une obligation longue à faible coupon a donc la duration la plus longue, et la sensibilité aux taux la plus forte.",
+   "pourquoi_faux": [
+    "Un coupon élevé rapproche les flux dans le temps et raccourcit la duration.",
+    "Une maturité courte et un coupon élevé donnent une duration faible.",
+    "Une maturité plus courte réduit la duration.",
+    ""
+   ],
+   "rappel_cours": "Duration ↑ avec la maturité, ↓ avec le coupon et ↓ avec le niveau des taux.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-038",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Obligation subordonnée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une banque émet une obligation subordonnée à durée indéterminée, dont les coupons peuvent être annulés et le capital déprécié si ses ratios de fonds propres passent sous un seuil. De quel type de titre s'agit-il typiquement ?",
+   "propositions": [
+    "Une obligation assimilable du Trésor (OAT)",
+    "Une obligation senior préférée",
+    "Une obligation sécurisée (covered bond)",
+    "Une obligation AT1, dite CoCo"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les titres AT1, ou obligations contingentes convertibles (CoCo), sont des instruments de fonds propres bancaires perpétuels. Leurs coupons sont discrétionnaires, et ils peuvent être convertis en actions ou dépréciés si un seuil de fonds propres est franchi. Ce sont des produits complexes et très risqués, vendus avec précaution à la clientèle de détail.",
+   "pourquoi_faux": [
+    "Une OAT est émise par l'État français, et non par une banque.",
+    "Une obligation senior préférée est remboursée avant les titres subordonnés et n'a pas de mécanisme de dépréciation de ce type.",
+    "Une covered bond est adossée à un portefeuille d'actifs et très protégée.",
+    ""
+   ],
+   "rappel_cours": "AT1 / CoCo : perpétuelle, coupons annulables, absorption des pertes. Produit complexe et très risqué.",
+   "source": "Règlement (UE) 575/2013 (CRR), art. 52 ; communications AMF sur les produits complexes",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-039",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "TCN – NEU MTN",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la durée initiale d'un titre négociable à moyen terme (NEU MTN) ?",
+   "propositions": [
+    "Inférieure ou égale à 1 an",
+    "Comprise entre 1 et 3 mois",
+    "Supérieure à 30 ans obligatoirement",
+    "Supérieure à 1 an"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les titres de créances négociables (TCN) sont des titres émis au gré de l'émetteur et négociables sur un marché. Les NEU CP (Negotiable European Commercial Paper) ont une durée inférieure ou égale à 1 an. Les NEU MTN (Medium Term Notes) ont une durée initiale supérieure à 1 an.",
+   "pourquoi_faux": [
+    "Une durée inférieure ou égale à 1 an caractérise les NEU CP.",
+    "Ce n'est pas la durée d'un NEU MTN.",
+    "Aucune durée minimale de 30 ans n'est exigée.",
+    ""
+   ],
+   "rappel_cours": "NEU CP : ≤ 1 an. NEU MTN : > 1 an. Marché surveillé par la Banque de France.",
+   "source": "C. mon. fin., art. L. 213-1 et D. 213-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-040",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "TCN – supervision",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle autorité est chargée de veiller au respect des conditions d'émission des titres négociables à court et moyen terme (NEU CP et NEU MTN) ?",
+   "propositions": [
+    "La Banque de France",
+    "L'AMF",
+    "L'ACPR seule",
+    "Le Trésor public"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Banque de France veille au respect par les émetteurs des conditions d'émission des TCN. Elle reçoit et publie la documentation financière des programmes d'émission et des statistiques sur ce marché.",
+   "pourquoi_faux": [
+    "",
+    "L'AMF intervient sur l'information du public, mais la surveillance du marché des TCN relève de la Banque de France.",
+    "L'ACPR ne supervise pas spécifiquement le marché des TCN.",
+    "Le Trésor émet des BTF, mais ne supervise pas le marché des TCN."
+   ],
+   "rappel_cours": "Marché des TCN (NEU CP et NEU MTN) : surveillé par la Banque de France.",
+   "source": "C. mon. fin., art. L. 213-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-041",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Bons du Trésor",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un BTF ?",
+   "propositions": [
+    "Un bon du Trésor à intérêts précomptés, d'au plus un an",
+    "Une obligation de l'État français à 10 ans",
+    "Un titre de créance négociable émis par une entreprise",
+    "Un livret d'épargne réglementé garanti par l'État"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les BTF (bons du Trésor à taux fixe et à intérêts précomptés) sont des titres de dette de l'État français d'une durée initiale d'un an au plus. Les intérêts sont payés d'avance, sous forme de décote. Ils sont émis par l'Agence France Trésor.",
+   "pourquoi_faux": [
+    "",
+    "Une obligation à 10 ans de l'État est une OAT.",
+    "Le BTF est émis par l'État, et non par une entreprise.",
+    "Le BTF est un titre négociable, et non un livret."
+   ],
+   "rappel_cours": "Dette de l'État : BTF (≤ 1 an), OAT (2 à 50 ans), OATi et OAT€i (indexées).",
+   "source": "Agence France Trésor",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-042",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "TCN – montant unitaire",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel est le montant unitaire minimal d'un titre négociable à court terme (NEU CP) émis en euros ?",
+   "propositions": [
+    "10 000 €",
+    "1 000 €",
+    "150 000 €",
+    "1 M€"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le montant unitaire minimal des NEU CP et NEU MTN est fixé à 150 000 € ou à sa contre-valeur dans une autre devise. C'est un marché destiné aux investisseurs institutionnels et aux entreprises.",
+   "pourquoi_faux": [
+    "Le montant minimal n'est pas de 10 000 €.",
+    "Le montant minimal n'est pas de 1 000 €. Le marché des TCN est un marché de gros.",
+    "",
+    "Le montant minimal n'est pas de 1 M€."
+   ],
+   "rappel_cours": "TCN : montant unitaire minimal de 150 000 €. Marché de gros.",
+   "source": "C. mon. fin., art. D. 213-11",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-043",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "TCN – émetteurs",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces acteurs peut émettre des titres négociables à court terme (NEU CP) ?",
+   "propositions": [
+    "Un particulier, pour financer un achat immobilier",
+    "Un OPCVM, pour financer ses rachats",
+    "Un fonds de pension étranger, pour placer ses excédents",
+    "Une entreprise industrielle"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Peuvent émettre des NEU CP les établissements de crédit, les entreprises d'investissement, les entreprises non financières, les collectivités et certains organismes publics. Ces émetteurs doivent remplir les conditions prévues par le Code monétaire et financier.",
+   "pourquoi_faux": [
+    "Les particuliers ne peuvent pas émettre de TCN.",
+    "Un OPCVM n'emprunte qu'à titre temporaire et dans des limites strictes. Il ne finance pas ses rachats par des NEU CP.",
+    "Placer des excédents revient à acheter des TCN, et non à en émettre.",
+    ""
+   ],
+   "rappel_cours": "Émetteurs de TCN : banques, entreprises, collectivités, organismes publics, sous conditions.",
+   "source": "C. mon. fin., art. L. 213-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-044",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Taux monétaires",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel taux de référence, publié par la BCE, mesure le coût des emprunts au jour le jour en euros sans garantie entre banques de la zone euro ?",
+   "propositions": [
+    "L'€STR",
+    "Le taux de l'OAT à 10 ans",
+    "Le taux du livret A",
+    "L'Euribor 3 mois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'€STR (euro short-term rate) est publié chaque jour ouvré par la BCE depuis 2019. Il reflète le coût des emprunts au jour le jour non garantis des banques de la zone euro. Il a remplacé l'Eonia.",
+   "pourquoi_faux": [
+    "",
+    "L'OAT à 10 ans est un taux de long terme de l'État.",
+    "Le taux du livret A est un taux réglementé de l'épargne.",
+    "L'Euribor 3 mois est un taux à trois mois, et non au jour le jour."
+   ],
+   "rappel_cours": "€STR : jour le jour (remplace l'Eonia). Euribor : 1 semaine à 12 mois.",
+   "source": "Banque centrale européenne",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-045",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Taux précomptés",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un investisseur achète un titre de créance de nominal 100 000 € à 3 mois, au prix de 99 000 €. Il est remboursé 100 000 € à l'échéance. Quel est approximativement son taux de rendement annualisé, en base simple ?",
+   "propositions": [
+    "Environ 1 %",
+    "Environ 4 %",
+    "Environ 3 %",
+    "Environ 12 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le gain est de 1 000 € pour 99 000 € investis sur 3 mois, soit environ 1,01 %. Annualisé en base simple (× 12 / 3), il donne environ 4,04 %.",
+   "pourquoi_faux": [
+    "1 % est le gain sur 3 mois, non annualisé.",
+    "",
+    "3 % sous-estime l'annualisation : il y a 4 trimestres dans l'année.",
+    "12 % multiplie à tort par 12, et non par 4."
+   ],
+   "rappel_cours": "Rendement annualisé simple = gain / prix × 12 / nombre de mois.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-046",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Produits structurés – autocall",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un produit structuré de type « autocall » sur l'indice CAC 40 prévoit un remboursement anticipé chaque année si l'indice est au-dessus de son niveau initial à la date de constatation. Que se passe-t-il la première année si l'indice est à 105 % de son niveau initial ?",
+   "propositions": [
+    "L'investisseur perçoit le gain, mais le capital reste investi jusqu'à l'échéance",
+    "Le produit continue jusqu'à l'échéance finale, le remboursement n'étant possible qu'à terme",
+    "Le capital est remboursé sans gain, l'indice n'ayant pas progressé de 10 %",
+    "Il est remboursé par anticipation, avec le gain prévu pour la première année"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un autocall est remboursé automatiquement dès qu'une condition est remplie à une date de constatation, ici un indice au-dessus de son niveau initial. L'investisseur récupère alors son capital et un gain prédéfini, souvent proportionnel au nombre d'années écoulées. Si la condition n'est jamais remplie, le résultat final dépend d'une éventuelle barrière de protection.",
+   "pourquoi_faux": [
+    "Le remboursement anticipé met fin au produit : le capital ne reste pas investi.",
+    "Le mécanisme autocall permet justement un remboursement avant l'échéance finale.",
+    "La condition porte sur le niveau initial (100 %), et non sur une hausse de 10 %.",
+    ""
+   ],
+   "rappel_cours": "Autocall : remboursement anticipé automatique si la condition est remplie. Gain plafonné, protection conditionnelle par une barrière.",
+   "source": "Doctrine AMF sur les produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-047",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Barrière de protection",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un produit structuré prévoit à l'échéance une protection du capital si l'indice n'a pas baissé de plus de 40 % par rapport à son niveau initial. À l'échéance, l'indice a baissé de 45 %. Que reçoit en principe l'investisseur ?",
+   "propositions": [
+    "100 % de son capital, la protection étant acquise",
+    "5 % de son capital, soit l'écart au-delà de la barrière",
+    "Environ 55 % de son capital",
+    "60 % de son capital, la perte étant plafonnée à 40 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une barrière de protection conditionnelle protège le capital tant que la baisse ne dépasse pas le seuil prévu. Si la barrière est franchie, l'investisseur supporte en général l'intégralité de la baisse du sous-jacent. Ici, avec une baisse de 45 %, il récupère environ 55 % de son capital.",
+   "pourquoi_faux": [
+    "La barrière a été franchie : la protection ne joue plus.",
+    "Le calcul porte sur toute la baisse de l'indice, pas seulement sur l'écart au-delà de la barrière.",
+    "",
+    "La perte n'est pas plafonnée à 40 %. Une fois la barrière franchie, elle suit toute la baisse de l'indice."
+   ],
+   "rappel_cours": "Protection conditionnelle : perte nulle sous la barrière, perte totale de la baisse au-delà.",
+   "source": "Doctrine AMF sur les produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-048",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Risque émetteur",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un produit structuré émis sous forme de titre de créance (EMTN) est présenté comme garantissant le capital à l'échéance. Quel risque subsiste pour l'investisseur qui le conserve jusqu'à l'échéance ?",
+   "propositions": [
+    "Le risque de dilution lié aux augmentations de capital de l'émetteur",
+    "Uniquement le risque de change, s'il est libellé en euros",
+    "Le risque de défaut de l'émetteur ou du garant",
+    "Aucun : le capital est garanti par le FGDR"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La garantie du capital d'un titre de créance structuré repose sur la solvabilité de l'émetteur ou de son garant. Si celui-ci fait défaut ou fait l'objet d'une mesure de résolution, l'investisseur peut perdre tout ou partie de son capital. Le produit n'est pas couvert par le FGDR.",
+   "pourquoi_faux": [
+    "La dilution concerne les actionnaires, pas les porteurs d'un titre de créance.",
+    "Un titre libellé en euros n'expose pas un épargnant de la zone euro au risque de change.",
+    "",
+    "Un titre de créance structuré n'est pas couvert par la garantie des dépôts."
+   ],
+   "rappel_cours": "Titre de créance structuré : risque de crédit de l'émetteur, même si le capital est « garanti ». Aucune couverture FGDR.",
+   "source": "Doctrine AMF ; directive 2014/59/UE (BRRD)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-049",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Capital protégé et capital garanti",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre un produit à « capital garanti » et un produit à « capital protégé » ?",
+   "propositions": [
+    "Garanti : 100 % rendu à l'échéance ; protégé : restitution partielle ou conditionnelle",
+    "Le capital garanti est couvert par l'État ; le capital protégé par l'émetteur",
+    "Le capital protégé est restitué intégralement ; le capital garanti partiellement",
+    "Il n'y a aucune différence : les deux termes sont synonymes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un produit à capital garanti restitue 100 % du capital investi à l'échéance, sous réserve de la solvabilité du garant. Un produit à capital protégé ne restitue qu'une partie du capital, ou seulement si certaines conditions sont réunies. Dans les deux cas, une sortie anticipée se fait à la valeur de marché.",
+   "pourquoi_faux": [
+    "",
+    "Aucune garantie de l'État n'est en jeu.",
+    "Les définitions sont inversées.",
+    "Les deux termes ne sont pas équivalents dans le vocabulaire AMF."
+   ],
+   "rappel_cours": "Garanti : 100 % à l'échéance. Protégé : partiel ou conditionnel. Sortie anticipée : valeur de marché.",
+   "source": "Doctrine AMF sur les produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-050",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Sortie anticipée",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un client souhaite revendre un produit structuré à capital garanti trois ans avant son échéance. À quel prix peut-il en principe le faire ?",
+   "propositions": [
+    "Au capital investi majoré des gains déjà constatés",
+    "Au prix de marché du moment, qui peut être inférieur au capital investi",
+    "Au prix d'émission, le teneur de marché étant tenu de racheter au pair",
+    "Au capital investi, la garantie s'appliquant à tout moment"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La garantie ou la protection du capital ne s'applique qu'à l'échéance prévue. En cas de sortie anticipée, le produit est revendu à sa valeur de marché, qui dépend des taux, du sous-jacent, de la volatilité et de la qualité de crédit de l'émetteur. Une perte est possible, en plus d'éventuels frais de sortie.",
+   "pourquoi_faux": [
+    "Les gains ne sont acquis qu'aux dates prévues par la formule.",
+    "",
+    "Aucune obligation de rachat au pair n'existe.",
+    "La garantie ne joue qu'à l'échéance."
+   ],
+   "rappel_cours": "Garantie du capital = à l'échéance seulement. Avant l'échéance = prix de marché.",
+   "source": "Doctrine AMF sur les produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-051",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Warrants et turbos",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un turbo (certificat à barrière désactivante) ?",
+   "propositions": [
+    "Un OPCVM investi dans des valeurs de croissance",
+    "Un produit à levier désactivé si le sous-jacent touche une barrière",
+    "Un produit à capital garanti indexé sur une hausse rapide d'un indice",
+    "Une obligation à coupon croissant chaque année"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le turbo offre un effet de levier sur un sous-jacent. Si le sous-jacent atteint la barrière désactivante, le produit est désactivé : l'investisseur perd tout ou presque tout de sa mise. C'est un produit complexe et très risqué.",
+   "pourquoi_faux": [
+    "Un turbo n'est pas un OPCVM : c'est un produit dérivé titrisé.",
+    "",
+    "Un turbo n'offre aucune garantie en capital.",
+    "Un turbo n'est pas une obligation."
+   ],
+   "rappel_cours": "Turbo : levier + barrière désactivante (knock-out). La mise peut être totalement perdue.",
+   "source": "Doctrine AMF sur les produits complexes",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-052",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "EMTN",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que désigne un EMTN (Euro Medium Term Note) dans le contexte des produits structurés ?",
+   "propositions": [
+    "Un OPCVM monétaire de la zone euro",
+    "Un contrat dérivé standardisé, négocié sur un marché organisé de la zone euro",
+    "Un titre de créance de programme, souvent support de produits structurés",
+    "Un compte à terme rémunéré en euros"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'EMTN est un titre de créance émis dans le cadre d'un programme d'émission, souvent par des banques. Il sert fréquemment d'enveloppe à des produits structurés dont le remboursement dépend d'un sous-jacent. L'investisseur supporte le risque de crédit de l'émetteur.",
+   "pourquoi_faux": [
+    "Un EMTN n'est pas un OPC.",
+    "Un EMTN est un titre de créance, et non un contrat dérivé négocié sur un marché organisé.",
+    "",
+    "Un EMTN n'est pas un dépôt bancaire."
+   ],
+   "rappel_cours": "EMTN : titre de créance de programme, enveloppe de produits structurés, risque émetteur.",
+   "source": "Doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-053",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Commercialisation des produits complexes",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que préconise l'AMF lors de la commercialisation de produits financiers complexes auprès d'une clientèle non professionnelle ?",
+   "propositions": [
+    "Une interdiction totale de commercialiser des produits complexes aux non-professionnels",
+    "Une autorisation préalable de l'AMF pour chaque souscription",
+    "L'obligation de proposer un produit garanti en capital en remplacement",
+    "Une vigilance renforcée sur l'information et l'adéquation au client"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'AMF appelle les distributeurs à une vigilance particulière pour les produits complexes : information claire et équilibrée sur les mécanismes, les risques de perte et les scénarios défavorables, évaluation de l'adéquation ou du caractère approprié, et formation des conseillers. Elle peut aussi restreindre la publicité de certains produits.",
+   "pourquoi_faux": [
+    "Les produits complexes ne sont pas interdits aux non-professionnels, sauf exceptions (options binaires).",
+    "Aucune autorisation n'est exigée pour chaque souscription.",
+    "Aucune substitution obligatoire par un produit garanti n'est prévue.",
+    ""
+   ],
+   "rappel_cours": "Produits complexes : information équilibrée + adéquation ou caractère approprié + formation des vendeurs.",
+   "source": "AMF, DOC-2010-05 et communications sur les produits complexes",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-054",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Assurance vie – fonds en euros",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'est-ce qui caractérise le fonds en euros d'un contrat d'assurance vie ?",
+   "propositions": [
+    "Le capital est garanti par l'assureur, et les intérêts crédités sont acquis",
+    "Il est investi exclusivement en actions européennes",
+    "Sa valeur fluctue chaque jour selon les marchés actions, comme une unité de compte",
+    "Il est garanti par l'État à hauteur de 100 000 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le fonds en euros offre une garantie en capital donnée par l'assureur. La participation aux bénéfices créditée chaque année est en principe définitivement acquise (effet cliquet). Il est surtout investi en obligations. En cas de défaillance de l'assureur, le Fonds de garantie des assurances de personnes (FGAP) intervient jusqu'à 70 000 € par assuré et par assureur.",
+   "pourquoi_faux": [
+    "",
+    "Le fonds en euros est majoritairement investi en obligations.",
+    "Les fluctuations de marché caractérisent les unités de compte.",
+    "La garantie de l'assureur est complétée par le FGAP, jusqu'à 70 000 €, et non par l'État à hauteur de 100 000 €."
+   ],
+   "rappel_cours": "Fonds en euros : capital garanti par l'assureur, effet cliquet, FGAP jusqu'à 70 000 €.",
+   "source": "C. assur., art. L. 423-1 et R. 423-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-055",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Assurance vie – clause bénéficiaire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le rôle de la clause bénéficiaire d'un contrat d'assurance vie ?",
+   "propositions": [
+    "Fixer le taux de rendement minimal garanti",
+    "Désigner la personne autorisée à effectuer des rachats du vivant de l'assuré",
+    "Désigner la ou les personnes qui recevront le capital en cas de décès de l'assuré",
+    "Désigner l'assureur garant du fonds en euros"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La clause bénéficiaire désigne qui recevra le capital au décès de l'assuré. Ce capital est transmis hors succession, dans un cadre fiscal spécifique. La clause peut être modifiée à tout moment, sauf acceptation du bénéficiaire.",
+   "pourquoi_faux": [
+    "Le rendement ne dépend pas de la clause bénéficiaire.",
+    "Les rachats relèvent du souscripteur, et non du bénéficiaire.",
+    "",
+    "Le garant est l'assureur, désigné par le contrat lui-même."
+   ],
+   "rappel_cours": "Clause bénéficiaire : désignation libre et modifiable, sauf acceptation. Capital hors succession.",
+   "source": "C. assur., art. L. 132-8 et L. 132-12",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-056",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Assurance vie – rachat et avance",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un souscripteur a besoin de liquidités, mais ne souhaite pas réduire son épargne en assurance vie. Quelle opération lui permet d'obtenir des fonds de l'assureur sans racheter son contrat ?",
+   "propositions": [
+    "Un arbitrage du fonds en euros vers les unités de compte",
+    "Une modification de la clause bénéficiaire",
+    "Une avance consentie par l'assureur",
+    "Un rachat partiel, qui diminue l'épargne"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'avance est un prêt consenti par l'assureur, dans la limite d'une fraction de l'épargne, moyennant intérêts. Elle ne constitue pas un rachat et n'entraîne pas en principe d'imposition. Le rachat partiel retire au contraire une partie de l'épargne.",
+   "pourquoi_faux": [
+    "Un arbitrage déplace l'épargne entre supports, sans verser de fonds au souscripteur.",
+    "La clause bénéficiaire n'a aucun effet sur la liquidité.",
+    "",
+    "Le rachat partiel réduit l'épargne du contrat."
+   ],
+   "rappel_cours": "Avance : prêt de l'assureur, sans rachat. Rachat partiel : retrait d'épargne, fiscalisé sur la part de gains.",
+   "source": "C. assur., art. L. 132-21",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-057",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Compte à terme",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quelle caractéristique distingue un compte à terme d'un livret d'épargne ?",
+   "propositions": [
+    "Le capital n'est pas garanti",
+    "Les fonds restent disponibles à tout moment, sans aucune pénalité ni perte d'intérêts",
+    "Les fonds sont bloqués pour une durée convenue, à un taux fixé d'avance",
+    "La rémunération dépend de l'évolution des marchés actions"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Sur un compte à terme, l'épargne est bloquée pour une durée déterminée, avec une rémunération fixée à l'avance ou selon un barème progressif. Un retrait anticipé entraîne en général une pénalité sur les intérêts. Le compte à terme est un dépôt couvert par le FGDR.",
+   "pourquoi_faux": [
+    "Le capital d'un compte à terme est garanti et couvert par le FGDR.",
+    "Un retrait anticipé est en général possible, mais pénalisé.",
+    "",
+    "La rémunération est en principe fixée à l'ouverture."
+   ],
+   "rappel_cours": "Compte à terme : durée bloquée, taux connu, pénalité de sortie anticipée, garantie FGDR.",
+   "source": "C. mon. fin., art. L. 312-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-058",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Livrets réglementés",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Quel est le plafond des versements sur un livret A détenu par une personne physique ?",
+   "propositions": [
+    "61 200 €",
+    "10 000 €",
+    "22 950 €",
+    "12 000 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le plafond des versements sur le livret A est de 22 950 € pour une personne physique, hors capitalisation des intérêts. Le LDDS est plafonné à 12 000 €, le LEP à 10 000 € et le PEL à 61 200 €.",
+   "pourquoi_faux": [
+    "61 200 € est le plafond du PEL.",
+    "10 000 € est le plafond du LEP.",
+    "",
+    "12 000 € est le plafond du LDDS."
+   ],
+   "rappel_cours": "Plafonds : livret A 22 950 € · LDDS 12 000 € · LEP 10 000 € · PEL 61 200 €.",
+   "source": "C. mon. fin., art. R. 221-2",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-059",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Assurance vie – unités de compte",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un souscripteur détient 200 unités de compte d'un fonds, valant 50 € chacune. Un an plus tard, la part vaut 45 €. Que garantit l'assureur, et quelle est la valeur de l'épargne sur ce support ?",
+   "propositions": [
+    "Il garantit le nombre d'unités (200) ; l'épargne vaut 9 000 €",
+    "Il garantit la valeur initiale ; l'épargne vaut 10 000 €",
+    "Il garantit le nombre d'unités (200) ; l'épargne vaut 10 000 €",
+    "Il ne garantit rien ; l'épargne vaut 9 500 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Sur un support en unités de compte, l'assureur s'engage sur le nombre d'unités, et non sur leur valeur. L'épargne vaut 200 × 45 € = 9 000 €, soit une baisse de 10 %. Le risque de marché est supporté par l'assuré.",
+   "pourquoi_faux": [
+    "",
+    "L'assureur ne garantit pas la valeur des unités de compte.",
+    "Si le nombre d'unités est garanti, leur valeur, elle, a baissé : 200 × 45 = 9 000 €.",
+    "Le nombre d'unités est garanti, et 200 × 45 = 9 000 €, et non 9 500 €."
+   ],
+   "rappel_cours": "UC : nombre d'unités garanti, valeur non garantie. Risque supporté par l'assuré.",
+   "source": "C. assur., art. L. 131-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-060",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Plan d'épargne logement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la particularité d'un plan d'épargne logement (PEL) ouvert depuis 2018 ?",
+   "propositions": [
+    "Ses intérêts sont totalement exonérés d'impôt et de prélèvements sociaux",
+    "Son taux est fixé à l'ouverture, et ses intérêts sont soumis au PFU",
+    "Les retraits partiels sont possibles à tout moment sans clôture du plan",
+    "Son taux est révisé chaque semestre selon l'inflation"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le taux du PEL est fixé à l'ouverture et ne change pas pendant la vie du plan. Pour les plans ouverts depuis le 1er janvier 2018, les intérêts sont soumis au PFU (impôt et prélèvements sociaux) dès la première année, et la prime d'État a été supprimée. Tout retrait entraîne la clôture du plan.",
+   "pourquoi_faux": [
+    "Depuis 2018, les intérêts des nouveaux PEL sont soumis au prélèvement forfaitaire unique.",
+    "",
+    "Un retrait entraîne la clôture du PEL.",
+    "Le taux est fixé à l'ouverture. La révision semestrielle concerne notamment le livret A."
+   ],
+   "rappel_cours": "PEL : taux fixé à l'ouverture, plafond de 61 200 €, retrait = clôture, PFU pour les plans ouverts depuis 2018.",
+   "source": "C. constr. et hab., art. L. 315-1 et suivants ; CGI, art. 200 A",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-061",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Contrats à terme – marges",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur un marché organisé de contrats à terme (futures), quel mécanisme limite le risque de contrepartie ?",
+   "propositions": [
+    "Le règlement des gains et pertes uniquement à l'échéance du contrat",
+    "L'absence de dépôt de garantie, remplacée par un engagement écrit",
+    "Une chambre de compensation et des appels de marge quotidiens",
+    "La garantie de l'AMF sur toutes les positions ouvertes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Sur un marché organisé, la chambre de compensation s'interpose entre acheteurs et vendeurs : elle devient la contrepartie de chacun. Elle exige un dépôt de garantie initial et procède à des appels de marge quotidiens, qui règlent chaque jour les gains et pertes latents.",
+   "pourquoi_faux": [
+    "Les gains et pertes sont réglés chaque jour par les appels de marge, et non seulement à l'échéance.",
+    "Un dépôt de garantie initial est exigé.",
+    "",
+    "L'AMF ne garantit aucune position."
+   ],
+   "rappel_cours": "Futures : chambre de compensation + dépôt de garantie + appels de marge quotidiens.",
+   "source": "Règlement (UE) 648/2012 (EMIR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-062",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Options – valeur intrinsèque",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une option d'achat (call) a un prix d'exercice de 50 €. L'action sous-jacente cote 58 €. La prime de l'option est de 10 €. Quelle est la valeur temps de l'option ?",
+   "propositions": [
+    "10 €",
+    "18 €",
+    "8 €",
+    "2 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La prime d'une option se décompose en valeur intrinsèque et valeur temps. La valeur intrinsèque d'un call est égale au cours moins le prix d'exercice, soit 58 − 50 = 8 €. La valeur temps est la différence entre la prime et la valeur intrinsèque : 10 − 8 = 2 €.",
+   "pourquoi_faux": [
+    "10 € est la prime totale.",
+    "18 € additionne la prime et la valeur intrinsèque.",
+    "8 € est la valeur intrinsèque (58 − 50), et non la valeur temps.",
+    ""
+   ],
+   "rappel_cours": "Prime = valeur intrinsèque + valeur temps. Call : valeur intrinsèque = max(cours − strike, 0).",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-063",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Options – vendeur",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quel est le risque maximal du vendeur d'une option d'achat (call) qui ne détient pas le sous-jacent ?",
+   "propositions": [
+    "Une perte théoriquement illimitée",
+    "Aucune perte, la prime étant acquise",
+    "Une perte limitée au prix d'exercice",
+    "Une perte limitée à la prime encaissée"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le vendeur d'un call encaisse une prime, mais s'engage à livrer le sous-jacent au prix d'exercice si l'acheteur exerce. Sans détenir le sous-jacent (vente « à découvert »), il subit une perte qui augmente sans limite avec la hausse du cours.",
+   "pourquoi_faux": [
+    "",
+    "La prime est acquise, mais le vendeur peut perdre bien plus qu'elle.",
+    "Le prix d'exercice ne limite pas la perte du vendeur de call : c'est le cas du vendeur de put.",
+    "La prime est le gain maximal du vendeur, et non sa perte maximale."
+   ],
+   "rappel_cours": "Acheteur d'option : perte limitée à la prime. Vendeur de call nu : perte illimitée. Vendeur de put : perte jusqu'au prix d'exercice moins la prime.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-064",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Swap de taux",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une entreprise endettée à taux variable craint une hausse des taux. Quel instrument lui permet de transformer sa dette en dette à taux fixe ?",
+   "propositions": [
+    "Un swap de taux où elle paie le taux fixe et reçoit le taux variable",
+    "L'achat d'une option de vente sur actions",
+    "Un swap de taux où elle paie le taux variable et reçoit le taux fixe",
+    "La vente d'un contrat à terme sur indice actions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Dans un swap de taux, deux parties échangent des flux d'intérêts calculés sur un même notionnel. En payant le taux fixe et en recevant le taux variable, l'entreprise compense les intérêts variables de sa dette : son coût de financement devient fixe.",
+   "pourquoi_faux": [
+    "",
+    "Une option sur actions ne couvre pas le risque de taux.",
+    "Payer le variable et recevoir le fixe renforce l'exposition à la hausse des taux.",
+    "Un contrat sur indice actions ne couvre pas le risque de taux."
+   ],
+   "rappel_cours": "Swap payeur de fixe : couvre une dette à taux variable contre la hausse des taux.",
+   "source": "Doctrine de place",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-065",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "OPC – frais d'entrée",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un client souhaite investir 5 150 € dans un fonds dont la valeur liquidative est de 100 €, avec 3 % de frais d'entrée calculés sur la valeur liquidative. Combien de parts peut-il souscrire ?",
+   "propositions": [
+    "51,5 parts",
+    "50 parts",
+    "49,95 parts",
+    "53 parts"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Avec des frais calculés sur la VL, chaque part coûte 100 € × 1,03 = 103 €. Le client souscrit 5 150 / 103 = 50 parts.",
+   "pourquoi_faux": [
+    "51,5 parts néglige les frais d'entrée.",
+    "",
+    "49,95 parts applique les frais sur le montant total au lieu de majorer le prix de la part.",
+    "53 parts ajoute les frais au lieu de les déduire."
+   ],
+   "rappel_cours": "Prix de souscription = VL × (1 + frais d'entrée). Nombre de parts = montant / prix de souscription.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-066",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "OPC – frais de sortie",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un porteur rachète 100 parts d'un fonds dont la valeur liquidative est de 120 €. Des frais de sortie de 1 % sont appliqués. Quel montant reçoit-il ?",
+   "propositions": [
+    "12 000 €",
+    "11 000 €",
+    "12 120 €",
+    "11 880 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le montant brut du rachat est de 100 × 120 € = 12 000 €. Les frais de sortie de 1 % (120 €) sont déduits : le porteur reçoit 11 880 €.",
+   "pourquoi_faux": [
+    "12 000 € ne tient pas compte des frais de sortie.",
+    "11 000 € correspond à une erreur de calcul (frais de près de 8 %).",
+    "12 120 € ajoute les frais au lieu de les déduire.",
+    ""
+   ],
+   "rappel_cours": "Montant de rachat = nombre de parts × VL × (1 − frais de sortie).",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-067",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Parts de capitalisation et de distribution",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quelle est la différence entre une part de capitalisation et une part de distribution d'un OPC ?",
+   "propositions": [
+    "La part de capitalisation est garantie en capital, contrairement à la part de distribution",
+    "La part de distribution est réservée aux investisseurs professionnels",
+    "La capitalisation réinvestit les revenus ; la distribution les verse aux porteurs",
+    "La part de capitalisation verse un dividende mensuel ; la part de distribution un dividende annuel"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une part de capitalisation (C) réinvestit les revenus perçus par le fonds, ce qui se traduit dans la valeur liquidative. Une part de distribution (D) verse périodiquement tout ou partie des revenus aux porteurs. Un même fonds peut proposer les deux.",
+   "pourquoi_faux": [
+    "Aucun de ces types de parts n'est garanti en capital.",
+    "Les deux types de parts sont accessibles à tous, selon le prospectus.",
+    "",
+    "La part de capitalisation ne verse pas de revenus."
+   ],
+   "rappel_cours": "Part C : revenus réinvestis. Part D : revenus distribués. Les deux peuvent coexister dans un même fonds.",
+   "source": "RG AMF ; prospectus des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-068",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "OPC – ordre en montant",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client passe un ordre de souscription « en montant » de 10 000 € sur un fonds. Qu'en résulte-t-il ?",
+   "propositions": [
+    "Le nombre de parts n'est connu qu'après le calcul de la VL",
+    "Il obtient exactement 100 parts, quelle que soit la VL",
+    "Il connaît dès la passation de l'ordre le prix exact de chaque part",
+    "Son ordre est exécuté sur la VL de la veille"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un ordre peut être passé en montant ou en nombre de parts. Avec un ordre en montant, le nombre de parts, souvent en millièmes de part, est déterminé après le calcul de la valeur liquidative applicable, qui est inconnue lors de la passation de l'ordre.",
+   "pourquoi_faux": [
+    "",
+    "Le nombre de parts dépend de la VL, inconnue au moment de l'ordre.",
+    "La VL n'est pas connue au moment de l'ordre : les ordres sont à cours inconnu.",
+    "L'ordre est exécuté sur la prochaine VL, et non sur celle de la veille."
+   ],
+   "rappel_cours": "Ordre en montant : nombre de parts connu après la VL. Ordre en parts : montant connu après la VL.",
+   "source": "Prospectus des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-069",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "OPC – frais courants et performance",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un fonds affiche une performance brute de ses actifs de 6 % sur l'année et des frais courants de 1,8 %. Quelle est approximativement la performance nette pour le porteur ?",
+   "propositions": [
+    "6 %",
+    "1,8 %",
+    "7,8 %",
+    "4,2 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les frais courants sont prélevés sur l'actif du fonds et réduisent la valeur liquidative. La performance nette pour le porteur est donc d'environ 6 % − 1,8 % = 4,2 %, avant d'éventuels frais d'entrée ou de sortie.",
+   "pourquoi_faux": [
+    "6 % est la performance brute, avant frais.",
+    "1,8 % correspond aux frais, et non à la performance.",
+    "7,8 % ajoute les frais au lieu de les déduire.",
+    ""
+   ],
+   "rappel_cours": "Performance nette ≈ performance brute − frais courants (et commission de surperformance éventuelle).",
+   "source": "Mathématiques financières ; règlement PRIIPs (coûts)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-070",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Biens divers – définition",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société propose au public d'acquérir des bouteilles de grands vins, gérées par elle, avec la promesse d'un rendement financier. Comment qualifie-t-on ce type d'offre en droit français ?",
+   "propositions": [
+    "Une offre de titres financiers, soumise à un prospectus visé par l'AMF",
+    "Une offre de crypto-actifs soumise à MiCA",
+    "Une vente de biens de consommation, non régulée",
+    "Une offre en biens divers, soumise à un document d'information enregistré"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le régime des intermédiaires en biens divers vise les offres proposant d'acquérir des droits sur des biens (vins, forêts, œuvres d'art, panneaux solaires, etc.) avec la promesse d'un rendement financier ou d'un effet économique similaire, lorsque l'acquéreur n'en assure pas lui-même la gestion. L'intermédiaire doit faire enregistrer un document d'information par l'AMF avant toute commercialisation.",
+   "pourquoi_faux": [
+    "Les vins ne sont pas des titres financiers.",
+    "Il s'agit de biens physiques, et non de crypto-actifs.",
+    "La promesse de rendement et la gestion par le vendeur font entrer l'offre dans le régime des biens divers.",
+    ""
+   ],
+   "rappel_cours": "Biens divers : bien + promesse de rendement + gestion par l'intermédiaire → document d'information enregistré par l'AMF.",
+   "source": "C. mon. fin., art. L. 551-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-071",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Biens divers – obligations",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Quelle obligation pèse sur un intermédiaire en biens divers avant toute communication à caractère promotionnel ou tout démarchage ?",
+   "propositions": [
+    "Obtenir la garantie du FGDR pour les biens proposés",
+    "Faire viser l'offre par la Banque de France",
+    "Obtenir un agrément de société de gestion de portefeuille",
+    "Faire enregistrer un document d'information par l'AMF"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Avant toute communication promotionnelle ou tout démarchage, l'intermédiaire en biens divers doit déposer un document d'information auprès de l'AMF, qui l'enregistre. Il doit aussi établir des comptes annuels certifiés et respecter des règles de bonne conduite. L'AMF publie une liste noire des offres non autorisées.",
+   "pourquoi_faux": [
+    "Le FGDR ne couvre pas les biens divers.",
+    "La Banque de France n'intervient pas dans ce régime.",
+    "Il n'est pas tenu d'obtenir l'agrément de SGP.",
+    ""
+   ],
+   "rappel_cours": "Biens divers : document d'information enregistré + comptes certifiés + règles de commercialisation.",
+   "source": "C. mon. fin., art. L. 551-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-072",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Placements atypiques",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un épargnant reçoit par courriel une offre de placement dans du cheptel, promettant un rendement garanti de 12 % par an. Que lui recommander en priorité ?",
+   "propositions": [
+    "Vérifier les autorisations et les listes noires de l'AMF avant tout versement",
+    "Investir rapidement, le rendement garanti étant un gage de sérieux",
+    "Verser une petite somme pour tester le sérieux de l'offre",
+    "Demander un justificatif de rendement passé, qui suffira à écarter tout risque"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les offres de placements atypiques (cheptel, vin, diamants, crypto-actifs) promettant des rendements élevés et garantis sont souvent frauduleuses. L'AMF recommande de vérifier que l'intermédiaire est autorisé (registres, document d'information enregistré) et de consulter ses listes noires et mises en garde.",
+   "pourquoi_faux": [
+    "",
+    "Un rendement élevé et garanti est au contraire un signal d'alerte classique.",
+    "Même une petite somme peut être perdue, et elle encourage souvent des demandes de versements plus importants.",
+    "Des justificatifs peuvent être falsifiés : ils ne remplacent pas la vérification des autorisations."
+   ],
+   "rappel_cours": "Placements atypiques : rendement élevé + garanti = alerte. Vérifier les autorisations et les listes noires de l'AMF.",
+   "source": "AMF, listes noires et mises en garde ; C. mon. fin., art. L. 551-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-073",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Or et métaux précieux",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel risque supporte un épargnant qui achète des lingots d'or physique ?",
+   "propositions": [
+    "Le risque de crédit de l'émetteur du lingot",
+    "Le risque de prix de l'or, qui ne verse aucun revenu",
+    "Le risque de dilution en cas d'émission de nouveaux lingots",
+    "Aucun, l'or étant un placement garanti par la Banque de France"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'or physique ne produit aucun revenu (ni coupon ni dividende). Sa valeur dépend du cours de l'or, souvent exprimé en dollars, ce qui ajoute un risque de change. Des frais de conservation et d'assurance s'ajoutent, ainsi qu'une fiscalité spécifique à la revente.",
+   "pourquoi_faux": [
+    "L'or physique n'est pas une créance sur un émetteur.",
+    "",
+    "La dilution concerne les actions, pas l'or.",
+    "La Banque de France ne garantit pas la valeur de l'or des particuliers."
+   ],
+   "rappel_cours": "Or : pas de revenu, risque de prix et de change, frais de garde. Fiscalité spécifique à la revente.",
+   "source": "CGI, art. 150 VI (taxe sur les métaux précieux)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-074",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "MiCA – ART",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Selon le règlement MiCA, qu'est-ce qu'un jeton se référant à un ou des actifs (ART) ?",
+   "propositions": [
+    "Un crypto-actif stable adossé à d'autres valeurs, droits ou à un panier",
+    "Un crypto-actif sans valeur de référence, comme le bitcoin",
+    "Un titre financier inscrit sur une blockchain",
+    "Un crypto-actif stable qui se réfère à la valeur d'une seule monnaie officielle"
+   ],
+   "bonne_reponse": 0,
+   "explication": "MiCA distingue trois catégories : les jetons de monnaie électronique (EMT), adossés à une seule monnaie officielle ; les jetons se référant à un ou des actifs (ART), adossés à d'autres valeurs ou droits, ou à un panier ; et les autres crypto-actifs (par exemple le bitcoin), qui relèvent d'un régime de livre blanc.",
+   "pourquoi_faux": [
+    "",
+    "Un crypto-actif sans valeur de référence relève des « autres crypto-actifs ».",
+    "Un titre financier tokenisé relève de MIF 2, et non de MiCA.",
+    "Un crypto-actif qui se réfère à une seule monnaie officielle est un jeton de monnaie électronique (EMT)."
+   ],
+   "rappel_cours": "MiCA : EMT (une monnaie officielle) · ART (un ou plusieurs actifs) · autres crypto-actifs.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-075",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "MiCA – émetteurs d'EMT",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Selon MiCA, qui peut offrir au public dans l'Union européenne un jeton de monnaie électronique (EMT) ?",
+   "propositions": [
+    "Toute société commerciale ayant publié un livre blanc",
+    "Une banque ou un établissement de monnaie électronique",
+    "Uniquement les banques centrales de l'Eurosystème",
+    "Tout prestataire de services sur crypto-actifs agréé (PSCA)"
+   ],
+   "bonne_reponse": 1,
+   "explication": "MiCA réserve l'offre au public des EMT aux établissements de crédit et aux établissements de monnaie électronique, qui doivent publier un livre blanc. Les détenteurs disposent d'un droit au remboursement à tout moment et à la valeur nominale. Aucun intérêt ne peut leur être versé.",
+   "pourquoi_faux": [
+    "Le livre blanc ne suffit pas : l'émetteur doit avoir un statut particulier.",
+    "",
+    "Les banques centrales ne sont pas les émetteurs visés par MiCA.",
+    "L'agrément de PSCA permet de fournir des services sur crypto-actifs, mais pas d'émettre des EMT."
+   ],
+   "rappel_cours": "EMT : émis par une banque ou un établissement de monnaie électronique, remboursable au pair, sans intérêt.",
+   "source": "Règlement (UE) 2023/1114, art. 48 à 50",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-076",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "MiCA – intérêts",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un prestataire de services sur crypto-actifs propose de verser des intérêts aux clients qui détiennent un jeton de monnaie électronique (EMT) chez lui. Que prévoit MiCA ?",
+   "propositions": [
+    "C'est autorisé avec l'accord de l'émetteur de l'EMT",
+    "C'est autorisé si le taux est inférieur à celui du livret A",
+    "C'est interdit, pour l'émetteur comme pour le prestataire",
+    "C'est autorisé pour les seuls clients professionnels"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pour éviter que les EMT ne deviennent une réserve de valeur concurrente des dépôts, MiCA interdit aux émetteurs et aux prestataires de services sur crypto-actifs d'accorder des intérêts, ou tout avantage lié à la durée de détention, aux détenteurs d'EMT. La même règle s'applique aux ART.",
+   "pourquoi_faux": [
+    "L'accord de l'émetteur ne lève pas l'interdiction.",
+    "Aucune limite de taux ne rend ces intérêts licites.",
+    "",
+    "L'interdiction ne fait pas de distinction selon la catégorie de client."
+   ],
+   "rappel_cours": "EMT et ART : interdiction des intérêts et des avantages liés à la durée de détention.",
+   "source": "Règlement (UE) 2023/1114, art. 40 et 50",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-077",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "MiCA – PSCA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Depuis l'application de MiCA, quel statut permet à une entreprise de fournir en France des services sur crypto-actifs (conservation, plate-forme de négociation, conseil) en bénéficiant d'un passeport européen ?",
+   "propositions": [
+    "L'agrément de conseiller en investissements financiers (CIF)",
+    "L'immatriculation comme intermédiaire en biens divers",
+    "L'enregistrement comme PSAN, qui reste valable sans limite de durée",
+    "L'agrément de prestataire de services sur crypto-actifs (PSCA, ou CASP)"
+   ],
+   "bonne_reponse": 3,
+   "explication": "MiCA crée l'agrément de prestataire de services sur crypto-actifs (PSCA, ou CASP en anglais), délivré en France par l'AMF, qui ouvre un passeport européen. Les prestataires enregistrés sous l'ancien régime PSAN ont bénéficié d'une période transitoire, que la France a fixée au maximum à 18 mois, soit jusqu'au 1er juillet 2026.",
+   "pourquoi_faux": [
+    "Le statut de CIF concerne les instruments financiers, et non les crypto-actifs.",
+    "Le régime des biens divers ne s'applique pas aux crypto-actifs.",
+    "Le régime PSAN prend fin à l'issue de la période transitoire. Il ne donnait pas de passeport.",
+    ""
+   ],
+   "rappel_cours": "PSCA (MiCA) : agrément de l'AMF + passeport européen. Fin de la période transitoire PSAN en France : 1er juillet 2026.",
+   "source": "Règlement (UE) 2023/1114, art. 59 et 143 ; C. mon. fin., art. L. 54-10-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-078",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "MiCA – livre blanc",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société souhaite offrir au public un crypto-actif qui n'est ni un EMT ni un ART. Quelle obligation principale MiCA lui impose-t-il ?",
+   "propositions": [
+    "Obtenir la garantie de l'émission par une banque",
+    "Obtenir un agrément d'établissement de crédit",
+    "Faire approuver un prospectus par l'AMF, comme pour une action",
+    "Rédiger, notifier et publier un livre blanc sur le crypto-actif"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pour les crypto-actifs autres que les EMT et les ART, l'offreur doit rédiger un livre blanc, le notifier à l'autorité compétente de son État membre d'origine et le publier. Le livre blanc décrit le projet, les droits attachés, la technologie et les risques. Il n'est pas approuvé par l'autorité.",
+   "pourquoi_faux": [
+    "Aucune garantie bancaire n'est exigée.",
+    "L'agrément bancaire n'est pas exigé pour les autres crypto-actifs.",
+    "Le livre blanc des autres crypto-actifs est notifié, mais pas approuvé comme un prospectus.",
+    ""
+   ],
+   "rappel_cours": "Autres crypto-actifs : livre blanc notifié (non approuvé) + règles de commercialisation.",
+   "source": "Règlement (UE) 2023/1114, art. 4 à 15",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-079",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Crypto-actifs – risques",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un client souhaite investir une part importante de son épargne de précaution en bitcoins, qu'il juge « sans risque à long terme ». Quel risque principal le conseiller doit-il lui rappeler ?",
+   "propositions": [
+    "Un risque limité au risque de change euro-dollar",
+    "Un risque limité, le bitcoin étant garanti par le FGDR jusqu'à 100 000 €",
+    "Une volatilité très élevée, avec un risque de perte totale",
+    "Un risque nul si le bitcoin est conservé chez un PSCA agréé"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les crypto-actifs comme le bitcoin sont extrêmement volatils et peuvent perdre une grande partie, voire la totalité, de leur valeur. Ils ne conviennent pas à une épargne de précaution. S'y ajoutent des risques technologiques, de cybersécurité et de perte d'accès aux clés.",
+   "pourquoi_faux": [
+    "Le risque principal est celui du prix du crypto-actif, et pas seulement le change.",
+    "Aucun crypto-actif n'est garanti par le FGDR.",
+    "",
+    "L'agrément du prestataire encadre la conservation, mais ne protège pas contre la baisse du prix."
+   ],
+   "rappel_cours": "Crypto-actifs : forte volatilité, perte totale possible, aucune garantie, risques de cybersécurité.",
+   "source": "AMF, mises en garde sur les crypto-actifs ; règlement (UE) 2023/1114",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-080",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "MiCA – supervision",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle autorité est compétente en France pour agréer les prestataires de services sur crypto-actifs au titre de MiCA ?",
+   "propositions": [
+    "L'ACPR seule",
+    "L'AMF",
+    "La Banque centrale européenne",
+    "La CNIL"
+   ],
+   "bonne_reponse": 1,
+   "explication": "En France, l'AMF est l'autorité compétente pour agréer et surveiller les prestataires de services sur crypto-actifs au titre de MiCA. L'ACPR est consultée sur certains aspects, notamment la lutte contre le blanchiment. Les émetteurs d'EMT relèvent du contrôle de l'ACPR en tant qu'établissements de crédit ou de monnaie électronique.",
+   "pourquoi_faux": [
+    "L'ACPR est consultée, mais l'agrément PSCA est délivré par l'AMF.",
+    "",
+    "La BCE n'agrée pas les prestataires de services sur crypto-actifs.",
+    "La CNIL n'est pas compétente en matière d'agrément financier."
+   ],
+   "rappel_cours": "PSCA : agrément de l'AMF (avis de l'ACPR). Émetteurs d'EMT : contrôle de l'ACPR.",
+   "source": "C. mon. fin., art. L. 54-10-1 et suivants ; règlement (UE) 2023/1114, art. 93",
    "a_verifier": false
   }
  ]

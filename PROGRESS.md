@@ -5,12 +5,12 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | 🟡 En cours : lots 1 (T6) et 2 (T8) terminés ; lot 2 **en attente de relecture** — 254/500 |
+| 2. Banque de questions (500) | 🟡 En cours : lots 1 (T6), 2 (T8) et 3 (T7) terminés — 325/500 |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** attendre la relecture du lot 2 par l'utilisateur. Ensuite, lot 3 : **thème 7, Instruments financiers** (21 questions à l'examen, catégorie C). Objectif : environ 71 nouvelles questions pour atteindre ≈ 80. Durcir aussi les 9 exemples T7, que l'indicateur de longueur signale. Contrôler les sous-paragraphes 7.x et leurs effectifs dans config.json avant de rédiger.
+**Prochaine action :** lot 4 : **thème 1, Cadre institutionnel et réglementaire** (14 questions à l'examen, catégorie A). Objectif : environ 46 nouvelles questions pour atteindre ≈ 55, puis durcir les exemples T1. Enchaîner ensuite les thèmes 2, 5, 9, 12, 3, 4, 10 et 11.
 
-**Règles de travail :** commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
+**Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
 **Dépôt :** https://github.com/55y6m57rs2-code/amf-entrainement (commit + push après chaque lot)
 
@@ -96,16 +96,37 @@
 | T4 | 6 | exemples |
 | T5 | 6 | exemples |
 | T6 | 95 | exemples + lot 1 |
-| T7 | 9 | exemples |
+| T7 | 80 | exemples (durcis) + lot 3 |
 | T8 | 95 | exemples (durcis) + lot 2 |
 | T9 | 6 | exemples |
 | T10 | 5 | exemples |
 | T11 | 5 | exemples |
 | T12 | 6 | exemples |
-| **Total** | **254** (85 A, 169 C) | |
+| **Total** | **325** (85 A, 240 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
+
+## Lot 3 : thème 7 « Instruments financiers » (71 questions, T07-010 à T07-080)
+- Total par paragraphe après le lot : 7.1 = 11 · 7.2 = 11 · 7.3 = 11 · 7.4 = 8 · 7.5 = 8 · 7.6 = 8 · 7.7 = 5 · 7.8 = 6 · 7.9 = 4 · 7.10 = 8.
+- Contenu :
+  - risques (liquidité, crédit, change, contrepartie, levier) et rendement réel ;
+  - actions : rendement, PER, capitalisation, DPS calculé, vote double, actions de préférence, BSA, rachat d'actions ;
+  - obligations : coupon couru, zéro-coupon, notation, convertible, taux variable, rang de remboursement, taux actuariel, duration, AT1 ;
+  - TCN : NEU CP et NEU MTN, BTF, montant minimal de 150 000 €, €STR ;
+  - produits structurés : autocall, barrière, risque émetteur, capital garanti ou protégé, turbo, EMTN ;
+  - assurance vie (fonds en euros et FGAP, clause bénéficiaire, avance, UC), compte à terme, plafonds des livrets, PEL ;
+  - dérivés : marges, valeur temps, vendeur de call, swap ;
+  - calculs sur les OPC : frais d'entrée et de sortie, parts C et D ;
+  - biens divers ;
+  - MiCA : EMT, ART, interdiction des intérêts, PSCA, livre blanc, fin de la période transitoire PSAN le 01/07/2026.
+- Les 9 exemples T7 ont été durcis.
+- Sources : MiCA 2023/1114, téléchargé sur EUR-Lex (application, interdiction des intérêts sur les EMT). Les autres points relèvent de connaissances de place.
+- Contrôles :
+  - la bonne réponse est la plus longue dans 27 questions sur 80 ;
+  - positions 20 / 20 / 20 / 20 ;
+  - relecture à l'aveugle : **80/80**.
+- Points à vérifier : T07-053 (référence de la doctrine AMF sur les produits complexes), T07-058 (plafonds des livrets, Légifrance), T07-009 (exemple).
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
