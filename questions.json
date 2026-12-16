@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-4"
+  "lot": "theme-12"
  },
  "questions": [
   {
@@ -742,20 +742,20 @@
    "sous_theme": "Gouvernance des produits (MIF 2)",
    "type": "piege",
    "difficulte": 2,
-   "enonce": "Une banque distribue un produit structuré conçu par une autre entité. Au titre de la gouvernance des produits MIF 2, quelle affirmation est exacte ?",
+   "enonce": "Une banque distribue un produit structuré conçu par une autre entité. Au titre de la gouvernance des produits MIF 2, quelle est l'obligation de la banque distributrice ?",
    "propositions": [
-    "Seul le producteur doit définir un marché cible ; le distributeur s'y réfère sans autre obligation",
-    "Le distributeur doit lui aussi identifier son marché cible et définir une stratégie de distribution compatible",
-    "La gouvernance des produits ne s'applique qu'aux produits vendus à des clients professionnels",
-    "Le marché cible est fixé par l'AMF pour chaque catégorie de produit"
+    "Elle doit aussi définir son marché cible et sa stratégie de distribution",
+    "Elle applique le marché cible fixé par l'AMF pour ce type de produit",
+    "Elle se fonde sur le marché cible du producteur, sans obligation propre",
+    "Elle n'a d'obligations qu'envers les clients professionnels"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 0,
    "explication": "Le producteur définit un marché cible théorique. Le distributeur affine ce marché cible à partir de la connaissance de sa propre clientèle, détermine sa stratégie de distribution et fait remonter les informations au producteur.",
    "pourquoi_faux": [
-    "Le distributeur a ses propres obligations : il ne peut pas se contenter de reprendre le marché cible du producteur.",
     "",
-    "Le dispositif s'applique quel que soit le type de client, avec une attention particulière pour les clients non professionnels.",
-    "Ce sont le producteur et le distributeur qui définissent le marché cible, pas l'AMF."
+    "L'AMF ne fixe pas de marché cible ; ce sont le producteur et le distributeur qui le définissent.",
+    "Le distributeur a ses propres obligations : il affine le marché cible et définit sa stratégie de distribution.",
+    "La gouvernance des produits s'applique quelle que soit la catégorie de client."
    ],
    "rappel_cours": "Le marché cible s'apprécie selon cinq critères : type de client, connaissances et expérience, situation financière et capacité à subir des pertes, tolérance au risque, objectifs et besoins (dont les préférences en matière de durabilité). Un « marché cible négatif » doit aussi être défini.",
    "source": "Directive MIF 2 art. 16 § 3 et 24 § 2 ; orientations ESMA sur la gouvernance des produits",
@@ -771,18 +771,18 @@
    "difficulte": 3,
    "enonce": "Un client contacte lui-même un conseiller et lui demande de venir à son domicile pour lui présenter des placements. Cette visite constitue-t-elle un acte de démarchage bancaire et financier ?",
    "propositions": [
+    "Oui, mais seulement si le client n'est pas déjà client de l'établissement",
+    "Oui : se rendre au domicile est du démarchage, quel que soit l'initiateur",
     "Non, car c'est le client qui a pris l'initiative du contact",
-    "Oui, car se rendre au domicile d'une personne pour proposer des produits est du démarchage, quelle que soit la personne à l'initiative de la démarche",
-    "Non, le démarchage ne concerne que les contacts téléphoniques",
-    "Oui, mais seulement si le client est une personne morale"
+    "Non, si le client signe une attestation de demande de visite"
    ],
    "bonne_reponse": 1,
    "explication": "Est notamment un acte de démarchage le fait de se rendre physiquement au domicile des personnes, sur leur lieu de travail ou dans des lieux non destinés à la commercialisation de produits financiers, quelle que soit la personne à l'initiative de la démarche.",
    "pourquoi_faux": [
-    "Pour les déplacements au domicile ou sur le lieu de travail, l'initiative du client n'exclut pas le démarchage.",
+    "Ce n'est pas le critère retenu pour le déplacement à domicile.",
     "",
-    "Le démarchage couvre tout moyen de prise de contact, ainsi que le déplacement physique.",
-    "Le démarchage vise aussi bien les personnes physiques que les personnes morales."
+    "L'initiative du client n'écarte pas la qualification de démarchage en cas de déplacement à domicile.",
+    "Une attestation de demande ne change pas la qualification légale."
    ],
    "rappel_cours": "Deux formes de démarchage : 1) une prise de contact non sollicitée, par quelque moyen que ce soit, avec une personne déterminée ; 2) un déplacement au domicile, sur le lieu de travail ou dans un lieu non destiné à la commercialisation, quelle que soit l'initiative.",
    "source": "Code monétaire et financier, art. L. 341-1",
@@ -799,21 +799,21 @@
    "enonce": "En principe, de quel délai la personne démarchée dispose-t-elle pour se rétracter après avoir conclu un contrat à la suite d'un démarchage bancaire et financier ?",
    "propositions": [
     "48 heures",
-    "7 jours calendaires",
-    "14 jours calendaires",
-    "30 jours calendaires"
+    "30 jours calendaires révolus",
+    "14 jours calendaires révolus",
+    "7 jours calendaires"
    ],
    "bonne_reponse": 2,
    "explication": "La personne démarchée dispose en principe d'un délai de 14 jours calendaires révolus pour exercer son droit de rétractation, sans pénalité et sans motif. Ce droit est écarté pour certains services, notamment la réception-transmission et l'exécution d'ordres, et pour les instruments dont le prix dépend des fluctuations du marché.",
    "pourquoi_faux": [
-    "48 heures est un délai de réflexion prévu dans d'autres hypothèses. Ce n'est pas le délai de rétractation du démarchage.",
-    "7 jours est trop court.",
+    "48 heures est le délai de réflexion applicable à certains services (RTO, exécution d'ordres).",
+    "30 jours est le délai de l'assurance vie.",
     "",
-    "30 jours correspond au délai de renonciation en assurance-vie, pas au démarchage."
+    "Le délai de 7 jours ne correspond pas au démarchage financier."
    ],
    "rappel_cours": "Piège classique : distinguer le délai de rétractation du démarchage (14 jours) du délai de renonciation en assurance-vie (30 jours calendaires).",
-   "source": "Code monétaire et financier, art. L. 341-16",
-   "a_verifier": true
+   "source": "C. mon. fin., art. L. 341-16",
+   "a_verifier": false
   },
   {
    "id": "T05-004",
@@ -826,21 +826,21 @@
    "enonce": "Lequel de ces produits ne peut pas, en principe, faire l'objet d'un démarchage ?",
    "propositions": [
     "Des parts d'OPCVM agréés par l'AMF",
-    "Des actions admises aux négociations sur un marché réglementé",
-    "Un instrument financier dont le risque maximal n'est pas connu au moment de la souscription ou peut dépasser le montant de l'apport initial",
-    "Un compte à terme"
+    "Un compte à terme proposé par un établissement de crédit",
+    "Un instrument dont la perte peut dépasser l'apport initial",
+    "Des actions admises aux négociations sur un marché réglementé"
    ],
    "bonne_reponse": 2,
    "explication": "Sont exclus du démarchage les produits dont le risque maximum n'est pas connu au moment de la souscription ou dont le risque de perte peut excéder le montant de l'apport financier initial, sauf exceptions prévues par les textes.",
    "pourquoi_faux": [
-    "Les parts d'OPCVM agréés peuvent être démarchées.",
-    "Les titres admis sur un marché réglementé peuvent être démarchés.",
+    "Les OPCVM agréés peuvent être démarchés.",
+    "Les produits bancaires simples peuvent être démarchés.",
     "",
-    "Les produits bancaires, comme un compte à terme, peuvent faire l'objet d'un démarchage."
+    "Les actions cotées sur un marché réglementé peuvent être démarchées."
    ],
    "rappel_cours": "Ne peuvent pas être démarchés, notamment : les produits dont le risque maximal est inconnu ou excède l'apport, les produits non autorisés à la commercialisation en France, et certains titres non cotés (sauf exceptions).",
    "source": "Code monétaire et financier, art. L. 341-10",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T05-005",
@@ -852,18 +852,18 @@
    "difficulte": 2,
    "enonce": "Combien de pages au maximum le document d'informations clés (DIC) prévu par le règlement PRIIPs peut-il comporter ?",
    "propositions": [
-    "1 page",
-    "2 pages",
+    "5 pages au format A4",
     "3 pages au format A4",
+    "2 pages au format A4",
     "Aucune limite, pourvu qu'il soit compréhensible"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 1,
    "explication": "Le DIC PRIIPs est un document court, d'au plus 3 pages au format A4 une fois imprimé. Il présente le produit, ses risques (indicateur synthétique de 1 à 7), des scénarios de performance et les coûts.",
    "pourquoi_faux": [
-    "1 page est trop court par rapport à la limite réglementaire.",
-    "2 pages correspondait à l'ancien DICI des OPCVM, pas au DIC PRIIPs.",
+    "5 pages dépasse la limite fixée par le règlement.",
     "",
-    "Le règlement fixe une limite stricte."
+    "Le DIC peut aller jusqu'à 3 pages.",
+    "La limite de 3 pages est fixée par le règlement PRIIPs."
    ],
    "rappel_cours": "Depuis le 1er janvier 2023, les OPCVM commercialisés auprès de clients de détail remettent un DIC PRIIPs à la place de l'ancien DICI. Le DIC est remis gratuitement avant la souscription.",
    "source": "Règlement (UE) n° 1286/2014 (PRIIPs), art. 6",
@@ -879,18 +879,18 @@
    "difficulte": 1,
    "enonce": "Dans le DIC d'un produit PRIIPs, l'indicateur synthétique de risque (SRI) est présenté sur une échelle de :",
    "propositions": [
-    "1 à 5",
-    "1 à 7",
-    "1 à 10",
-    "A à E"
+    "De 1 à 10",
+    "De 1 à 7",
+    "De 1 à 5",
+    "De A à E"
    ],
    "bonne_reponse": 1,
    "explication": "L'indicateur synthétique de risque se lit sur une échelle de 1 (risque le plus faible) à 7 (risque le plus élevé). Il combine le risque de marché et le risque de crédit.",
    "pourquoi_faux": [
-    "L'échelle ne s'arrête pas à 5.",
+    "L'échelle comporte 7 classes, pas 10.",
     "",
-    "L'échelle ne va pas jusqu'à 10.",
-    "L'échelle est numérique, pas alphabétique."
+    "L'échelle comporte 7 classes, pas 5.",
+    "L'échelle est numérique et ne va pas de A à E."
    ],
    "rappel_cours": "Le SRI combine une mesure du risque de marché (MRM) et une mesure du risque de crédit (CRM). Une classe 1 ne signifie pas un placement sans risque.",
    "source": "Règlement délégué (UE) 2017/653 (PRIIPs), annexe II",
@@ -1662,18 +1662,18 @@
    "difficulte": 1,
    "enonce": "Un client passe un ordre d'achat à cours limité à 50 €. À quel prix cet ordre pourra-t-il être exécuté ?",
    "propositions": [
-    "À n'importe quel prix, dès l'ouverture du marché",
-    "Uniquement à 50 € exactement",
     "À 50 € ou moins",
-    "À 50 € ou plus"
+    "Au cours d'ouverture, quel qu'il soit",
+    "À 50 € ou plus",
+    "Uniquement à 50 € exactement"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "Un ordre d'achat à cours limité est exécuté au prix limite ou à un prix plus favorable, c'est-à-dire inférieur pour un achat. Il offre une maîtrise du prix, mais l'exécution n'est pas garantie.",
    "pourquoi_faux": [
-    "Cela décrit un ordre au marché, sans limite de prix.",
-    "Un prix plus favorable que la limite est aussi possible.",
     "",
-    "Un prix supérieur à la limite serait défavorable pour un acheteur. Cette réponse décrirait un ordre de vente limité."
+    "Un ordre limité respecte toujours sa limite.",
+    "À l'achat, la limite est un prix maximal.",
+    "L'ordre peut être exécuté à un prix plus favorable que la limite."
    ],
    "rappel_cours": "Types d'ordres : au marché (priorité d'exécution, prix non maîtrisé), à cours limité (prix maîtrisé), à seuil de déclenchement et à plage de déclenchement (stops). Validité : jour, à date déterminée, à révocation.",
    "source": "Règles de marché d'Euronext ; programme AMF § 9.2",
@@ -1689,18 +1689,18 @@
    "difficulte": 3,
    "enonce": "Quelle est la différence entre un ordre à seuil de déclenchement et un ordre à plage de déclenchement ?",
    "propositions": [
-    "Une fois le seuil atteint, l'ordre à seuil devient un ordre au marché, alors que l'ordre à plage devient un ordre à cours limité",
-    "Une fois le seuil atteint, l'ordre à seuil devient un ordre à cours limité, alors que l'ordre à plage devient un ordre au marché",
-    "Il n'y a aucune différence",
-    "Seul l'ordre à plage peut être utilisé à l'achat"
+    "Les deux deviennent des ordres à cours limité au prix du seuil",
+    "Les deux deviennent des ordres au marché ; seul le seuil diffère",
+    "L'ordre à seuil devient un ordre à cours limité, l'ordre à plage un ordre au marché",
+    "L'ordre à seuil devient un ordre au marché, l'ordre à plage un ordre à cours limité"
    ],
-   "bonne_reponse": 0,
+   "bonne_reponse": 3,
    "explication": "L'ordre à seuil de déclenchement devient un ordre au marché dès que le seuil est atteint : son exécution est probable, mais à un prix non maîtrisé. L'ordre à plage de déclenchement fixe en plus une limite et devient un ordre à cours limité : le prix est maîtrisé, mais l'exécution n'est pas garantie.",
    "pourquoi_faux": [
-    "",
-    "Les effets des deux ordres sont inversés.",
-    "Ces deux ordres diffèrent par la limite de prix appliquée après le déclenchement.",
-    "Les deux types d'ordres sont utilisables à l'achat comme à la vente."
+    "L'ordre à seuil n'a pas de limite de prix une fois déclenché.",
+    "L'ordre à plage comporte une limite de prix.",
+    "C'est l'inverse.",
+    ""
    ],
    "rappel_cours": "Les ordres stop servent souvent à limiter les pertes (stop loss à la vente) ou à prendre position quand une tendance se confirme (à l'achat).",
    "source": "Règles de marché d'Euronext ; programme AMF § 9.2",
@@ -1716,18 +1716,18 @@
    "difficulte": 3,
    "enonce": "Sous MIF 2, quel type de plateforme ne peut pas servir à négocier des actions ?",
    "propositions": [
-    "Le marché réglementé",
-    "Le système multilatéral de négociation (SMN ou MTF)",
     "Le système organisé de négociation (OTF)",
+    "Le système multilatéral de négociation (SMN)",
+    "Le marché réglementé",
     "L'internalisateur systématique"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "Les OTF, introduits par MIF 2, sont réservés aux instruments autres que les actions : obligations, produits structurés, quotas d'émission, dérivés. L'opérateur d'un OTF y exerce un pouvoir discrétionnaire sur l'exécution des ordres.",
    "pourquoi_faux": [
-    "Les actions se négocient bien sur les marchés réglementés.",
-    "Les SMN (MTF) peuvent accueillir des actions. Euronext Growth en est un exemple.",
     "",
-    "Un internalisateur systématique peut exécuter des ordres sur actions, pour compte propre."
+    "Les actions peuvent se négocier sur un SMN.",
+    "Les actions se négocient sur les marchés réglementés.",
+    "Un internalisateur systématique peut exécuter des ordres sur actions."
    ],
    "rappel_cours": "Plateformes multilatérales : marché réglementé, SMN et OTF. L'internalisateur systématique est bilatéral : il négocie pour compte propre de façon organisée, fréquente et substantielle.",
    "source": "Directive MIF 2 art. 4 (définitions) ; programme AMF § 9.1",
@@ -1743,18 +1743,18 @@
    "difficulte": 1,
    "enonce": "Quel est le rôle principal d'un teneur de marché (market maker) ou apporteur de liquidité ?",
    "propositions": [
+    "Conserver les titres des investisseurs",
     "Garantir aux investisseurs un rendement minimal",
-    "Afficher en permanence des prix à l'achat et à la vente pour faciliter les transactions",
-    "Contrôler la régularité des opérations à la place de l'AMF",
-    "Conserver les titres des investisseurs"
+    "Afficher en permanence des prix d'achat et de vente",
+    "Fixer le cours de référence en début de séance"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "Le teneur de marché s'engage à afficher en continu des prix acheteur et vendeur (fourchette) sur un instrument. Il améliore ainsi la liquidité et la continuité des cotations.",
    "pourquoi_faux": [
-    "Il ne garantit aucun rendement.",
+    "La conservation relève du teneur de compte-conservateur.",
+    "Un teneur de marché ne garantit aucun rendement.",
     "",
-    "Le contrôle relève de l'AMF et de l'entreprise de marché.",
-    "La conservation relève du teneur de compte-conservateur."
+    "Le cours résulte de la confrontation des ordres, non d'une fixation par le teneur de marché."
    ],
    "rappel_cours": "Le contrat de liquidité permet à un émetteur de mandater un PSI pour animer le marché de son titre, dans le cadre d'une pratique de marché admise par l'AMF.",
    "source": "Programme AMF § 9.4",
@@ -1770,18 +1770,18 @@
    "difficulte": 2,
    "enonce": "En quoi consiste la transparence pré-négociation sur une plateforme de négociation ?",
    "propositions": [
-    "Publier les prix et volumes des transactions déjà réalisées",
-    "Publier les prix acheteurs et vendeurs et la profondeur des intérêts exprimés à ces prix",
-    "Communiquer à l'AMF l'identité des clients finaux",
-    "Publier les résultats financiers des émetteurs"
+    "Publier les prévisions de résultats des émetteurs",
+    "Publier les prix et la profondeur des offres d'achat et de vente",
+    "Déclarer à l'AMF l'identité des clients finaux",
+    "Publier le prix et le volume des transactions déjà réalisées"
    ],
    "bonne_reponse": 1,
    "explication": "La transparence pré-négociation consiste à rendre publics, en continu, les prix offerts et demandés et les quantités correspondantes. Des dérogations existent, par exemple pour les ordres de grande taille.",
    "pourquoi_faux": [
-    "Il s'agit de la transparence post-négociation.",
+    "Cela relève de l'information des émetteurs.",
     "",
-    "Ces informations relèvent de la déclaration des transactions (transaction reporting) au régulateur. Ce n'est pas de la transparence de marché.",
-    "Les résultats financiers relèvent de l'information des émetteurs."
+    "C'est la déclaration des transactions, non publique.",
+    "C'est la transparence post-négociation."
    ],
    "rappel_cours": "Pré-négociation : prix et quantités proposés. Post-négociation : prix, volume et heure des transactions exécutées, publiés le plus près possible du temps réel. Le transaction reporting est une déclaration à l'autorité compétente.",
    "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 3 et 6",
@@ -1797,18 +1797,18 @@
    "difficulte": 2,
    "enonce": "Sur Euronext Paris, qu'est-ce qu'un « fixing » ?",
    "propositions": [
-    "Une cotation où les ordres sont exécutés au fil de l'eau dès qu'ils trouvent une contrepartie",
-    "Une confrontation des ordres accumulés pendant une période, aboutissant à un prix unique maximisant les échanges",
-    "Le cours de référence fixé par l'AMF chaque matin",
-    "Une suspension de cotation décidée par l'émetteur"
+    "Un cours de référence fixé chaque matin par l'opérateur de marché",
+    "Une suspension de cotation décidée par l'émetteur",
+    "Une confrontation des ordres accumulés aboutissant à un prix unique",
+    "Une exécution des ordres au fil de l'eau dès qu'ils se rencontrent"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "Lors d'un fixing, les ordres sont accumulés pendant une phase de pré-ouverture (ou de pré-clôture) sans transaction. Un prix unique, celui qui maximise le volume échangé, est ensuite déterminé. Le fixing est utilisé à l'ouverture et à la clôture, et pour les valeurs peu liquides.",
    "pourquoi_faux": [
-    "Cela décrit la cotation en continu.",
+    "Le cours de fixing résulte des ordres, il n'est pas fixé par l'opérateur.",
+    "Une suspension n'est pas un fixing.",
     "",
-    "L'AMF ne fixe pas les cours.",
-    "Une suspension est un arrêt de cotation, décidé par l'entreprise de marché ou à la demande de l'AMF."
+    "C'est la cotation en continu."
    ],
    "rappel_cours": "Sur Euronext Paris, les valeurs liquides sont cotées en continu, avec un fixing d'ouverture et un fixing de clôture. Les valeurs moins liquides sont cotées au fixing une ou deux fois par jour.",
    "source": "Règles de marché d'Euronext ; programme AMF § 9.1",
@@ -2095,17 +2095,17 @@
    "enonce": "Dans le bilan d'une entreprise, où figurent les capitaux propres ?",
    "propositions": [
     "À l'actif",
+    "Dans l'annexe uniquement",
     "Au passif",
-    "Dans le compte de résultat",
-    "En annexe uniquement"
+    "Dans le compte de résultat"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 2,
    "explication": "Le passif présente les ressources de l'entreprise : capitaux propres (capital, réserves, résultat) et dettes. L'actif présente leurs emplois : immobilisations, stocks, créances, trésorerie.",
    "pourquoi_faux": [
-    "L'actif regroupe les emplois, pas les ressources.",
+    "L'actif recense les emplois, pas les ressources.",
+    "Les capitaux propres figurent au bilan, pas seulement en annexe.",
     "",
-    "Le compte de résultat retrace les produits et les charges de l'exercice.",
-    "Les capitaux propres figurent au bilan, pas seulement en annexe."
+    "Le compte de résultat retrace les produits et charges ; seul le résultat de l'exercice rejoint les capitaux propres."
    ],
    "rappel_cours": "L'actif est toujours égal au passif. Le résultat de l'exercice, issu du compte de résultat, vient s'ajouter aux capitaux propres.",
    "source": "Programme AMF § 12.1",
@@ -2122,17 +2122,17 @@
    "enonce": "Une action cote 50 €. Le bénéfice net par action (BPA) est de 4 €. Quel est le PER (price earning ratio) ?",
    "propositions": [
     "8 %",
-    "12,5",
+    "200",
     "0,08",
-    "200"
+    "12,5"
    ],
-   "bonne_reponse": 1,
+   "bonne_reponse": 3,
    "explication": "PER = cours / BPA = 50 / 4 = 12,5. L'action se paie 12,5 fois son bénéfice annuel.",
    "pourquoi_faux": [
-    "8 % = 4 / 50 est le rendement bénéficiaire (l'inverse du PER), pas le PER.",
-    "",
-    "0,08 est aussi l'inverse du PER, exprimé en décimal.",
-    "200 = 50 × 4, ce qui n'a pas de sens financier ici."
+    "8 % est le rendement bénéficiaire, l'inverse du PER.",
+    "200 est le produit du cours et du BPA, sans signification.",
+    "0,08 est le BPA divisé par le cours, l'inverse du PER.",
+    ""
    ],
    "rappel_cours": "PER = capitalisation / résultat net = cours / BPA. Un PER élevé traduit des anticipations de croissance fortes, ou une action chère. Rendement du dividende = dividende / cours.",
    "source": "Programme AMF § 12.1",
@@ -2148,18 +2148,18 @@
    "difficulte": 2,
    "enonce": "Une société dont les actions sont admises sur un marché réglementé doit publier son rapport financier annuel dans quel délai après la clôture de l'exercice ?",
    "propositions": [
-    "2 mois",
     "3 mois",
+    "2 mois",
     "4 mois",
     "6 mois"
    ],
    "bonne_reponse": 2,
    "explication": "Le rapport financier annuel est publié au plus tard 4 mois après la clôture de l'exercice. Le rapport financier semestriel est publié dans les 3 mois suivant la fin du semestre.",
    "pourquoi_faux": [
-    "2 mois est trop court.",
-    "3 mois correspond au rapport semestriel.",
+    "3 mois est le délai du rapport semestriel.",
+    "Le délai est plus long que 2 mois.",
     "",
-    "6 mois correspond au délai d'approbation des comptes par l'assemblée générale, pas à la publication du rapport financier annuel."
+    "6 mois est trop long."
    ],
    "rappel_cours": "Information périodique (directive Transparence) : rapport annuel sous 4 mois, rapport semestriel sous 3 mois. L'information permanente porte sur la publication dès que possible de toute information privilégiée (MAR, art. 17).",
    "source": "Code monétaire et financier, art. L. 451-1-2 ; RG AMF art. 222-1 et s.",
@@ -2175,22 +2175,22 @@
    "difficulte": 2,
    "enonce": "Quel est le plafond des versements sur un plan d'épargne en actions (PEA) classique, pour une personne seule ?",
    "propositions": [
-    "75 000 €",
-    "100 000 €",
     "150 000 €",
-    "225 000 €"
+    "100 000 €",
+    "225 000 €",
+    "75 000 €"
    ],
-   "bonne_reponse": 2,
+   "bonne_reponse": 0,
    "explication": "Les versements sur un PEA classique sont plafonnés à 150 000 € par personne. Après 5 ans, les gains sont exonérés d'impôt sur le revenu, mais restent soumis aux prélèvements sociaux.",
    "pourquoi_faux": [
-    "75 000 € est l'ancien plafond du PEA-PME.",
-    "100 000 € ne correspond pas au plafond du PEA.",
     "",
-    "225 000 € est le plafond global commun au PEA et au PEA-PME, pas celui du PEA seul."
+    "100 000 € ne correspond pas au plafond.",
+    "225 000 € est le plafond global PEA + PEA-PME.",
+    "75 000 € ne correspond pas au plafond actuel."
    ],
    "rappel_cours": "PEA : un seul plan par contribuable (deux pour un couple). Plafond de versements : 150 000 €. Le PEA-PME a un plafond global commun avec le PEA de 225 000 €. Un retrait avant 5 ans entraîne en principe la clôture du plan, sauf exceptions. À vérifier en cas de réforme récente.",
    "source": "Code monétaire et financier, art. L. 221-30 et s. ; CGI art. 157, 5° bis",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T12-005",
@@ -2202,18 +2202,18 @@
    "difficulte": 2,
    "enonce": "Le prélèvement forfaitaire unique (PFU, ou « flat tax ») sur les revenus de capitaux mobiliers d'un particulier se compose :",
    "propositions": [
-    "D'un impôt sur le revenu au taux forfaitaire de 12,8 % et des prélèvements sociaux",
     "D'un impôt sur le revenu au taux de 30 %, sans prélèvements sociaux",
-    "D'un impôt sur le revenu au taux marginal du contribuable, sans prélèvements sociaux",
-    "Uniquement des prélèvements sociaux"
+    "D'un impôt sur le revenu au taux de 12,8 % et des prélèvements sociaux",
+    "Des seuls prélèvements sociaux, au taux de 12,8 %",
+    "D'un impôt au barème progressif, sans prélèvements sociaux"
    ],
-   "bonne_reponse": 0,
-   "explication": "Le PFU combine un impôt sur le revenu forfaitaire de 12,8 % et les prélèvements sociaux. Historiquement, les prélèvements sociaux étaient de 17,2 %, soit un total de 30 %. Leur taux a été relevé par la loi de financement de la sécurité sociale pour 2026 (taux à vérifier). Le contribuable peut opter pour le barème progressif, de façon globale.",
+   "bonne_reponse": 1,
+   "explication": "Le PFU combine un impôt sur le revenu forfaitaire de 12,8 % et les prélèvements sociaux. Historiquement, les prélèvements sociaux étaient de 17,2 %, soit un total de 30 %. Leur taux a été relevé par la loi de financement de la sécurité sociale pour 2026 (taux à vérifier). Le contribuable peut opter pour le barème progressif, de façon globale. Le taux des prélèvements sociaux a été relevé par la LFSS 2026 pour certains revenus du capital : à vérifier avant l'examen.",
    "pourquoi_faux": [
+    "Le taux global intègre les prélèvements sociaux ; l'impôt sur le revenu est de 12,8 %.",
     "",
-    "30 % était le taux global (IR + prélèvements sociaux). La part d'impôt sur le revenu n'est que de 12,8 %.",
-    "L'imposition au barème est une option, pas le principe du PFU.",
-    "Le PFU comprend aussi une part d'impôt sur le revenu."
+    "12,8 % est la part impôt sur le revenu, pas les prélèvements sociaux.",
+    "Le barème est une option ; et les prélèvements sociaux restent dus."
    ],
    "rappel_cours": "PFU : 12,8 % d'IR + prélèvements sociaux. L'option pour le barème est globale, annuelle et irrévocable. Elle permet notamment l'abattement de 40 % sur les dividendes. Vérifier le taux des prélèvements sociaux applicable à l'année concernée.",
    "source": "CGI art. 200 A ; Code de la sécurité sociale (prélèvements sociaux)",
@@ -2232,15 +2232,15 @@
     "15 %",
     "25 %",
     "28 %",
-    "33,1/3 %"
+    "33 1/3 %"
    ],
    "bonne_reponse": 1,
    "explication": "Depuis 2022, le taux normal de l'impôt sur les sociétés est de 25 %. Un taux réduit de 15 % s'applique, sous conditions, à une fraction des bénéfices des PME.",
    "pourquoi_faux": [
-    "15 % est le taux réduit applicable à certaines PME, sur une partie du bénéfice.",
+    "15 % est le taux réduit des PME, limité à 42 500 € de bénéfice.",
     "",
-    "28 % était un taux de transition (2020).",
-    "33,1/3 % était l'ancien taux normal, réduit progressivement jusqu'en 2022."
+    "28 % était un taux transitoire.",
+    "33 1/3 % était l'ancien taux normal."
    ],
    "rappel_cours": "Le taux réduit de 15 % s'applique, pour les PME éligibles, jusqu'à 42 500 € de bénéfice. Certaines grandes entreprises ont supporté une contribution exceptionnelle temporaire sur leurs bénéfices. À vérifier selon l'année.",
    "source": "CGI art. 219",
@@ -11289,6 +11289,1815 @@
    ],
    "rappel_cours": "Exemptions MAR : rachats d'actions et stabilisation (art. 5), pratiques de marché admises (art. 13), comme le contrat de liquidité.",
    "source": "Règlement (UE) 596/2014, art. 5 et 13 ; décision AMF n° 2021-01",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-007",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Gouvernance des produits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans le cadre de la gouvernance des produits MIF 2, qu'est-ce que le « marché cible négatif » d'un instrument financier ?",
+   "propositions": [
+    "Les clients auxquels le produit ne doit pas être vendu, faute de compatibilité",
+    "La période de marché baissier pendant laquelle le producteur suspend la commercialisation",
+    "Les pays de l'Union dans lesquels la commercialisation du produit fait l'objet d'une interdiction de l'AMF",
+    "Les clients ayant subi des pertes sur ce produit au cours des douze derniers mois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le producteur, puis le distributeur, identifient le marché cible (clients pour lesquels le produit est compatible) et, le cas échéant, un marché cible négatif : les clients dont les besoins, caractéristiques et objectifs ne sont pas compatibles avec le produit.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une notion temporelle liée à la conjoncture.",
+    "Il ne s'agit pas d'une notion géographique ni d'une interdiction de l'AMF.",
+    "Le marché cible négatif est défini a priori, il ne résulte pas de pertes constatées."
+   ],
+   "rappel_cours": "Marché cible positif = à qui le produit convient ; marché cible négatif = à qui il ne doit pas être vendu.",
+   "source": "Directive 2014/65/UE, art. 16(3) et 24(2) ; Directive déléguée (UE) 2017/593, art. 9 et 10 ; orientations ESMA sur la gouvernance des produits",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-008",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Gouvernance des produits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Les orientations de l'ESMA retiennent cinq critères pour définir le marché cible d'un produit. Lequel n'en fait pas partie ?",
+   "propositions": [
+    "La tolérance au risque du client et la compatibilité du profil risque/rendement",
+    "Les connaissances et l'expérience du client",
+    "La nationalité du client",
+    "La capacité du client à supporter des pertes (situation financière)"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les cinq critères sont : le type de client (non professionnel, professionnel, contrepartie éligible), ses connaissances et son expérience, sa situation financière et sa capacité à supporter des pertes, sa tolérance au risque et la compatibilité du profil risque/rendement, et enfin ses objectifs et besoins, y compris ses préférences en matière de durabilité. La nationalité n'en fait pas partie.",
+   "pourquoi_faux": [
+    "La tolérance au risque fait partie des cinq critères.",
+    "Les connaissances et l'expérience sont un critère.",
+    "",
+    "La situation financière, notamment la capacité à supporter des pertes, est un critère."
+   ],
+   "rappel_cours": "5 critères : type de client, connaissances/expérience, capacité à subir des pertes, tolérance au risque, objectifs et besoins.",
+   "source": "Orientations ESMA sur les exigences de gouvernance des produits au titre de MIF 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-009",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Gouvernance des produits",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un conseiller vend à un client un produit dont ce client se situe en dehors du marché cible positif, dans le cadre d'une stratégie de diversification de portefeuille justifiée. Que faut-il en penser ?",
+   "propositions": [
+    "C'est possible si c'est justifié, adéquat et documenté",
+    "C'est autorisé sans condition dès lors que le client signe une décharge de responsabilité",
+    "C'est toujours interdit : un produit ne peut être vendu qu'à l'intérieur de son marché cible",
+    "C'est possible uniquement avec l'accord préalable écrit de l'AMF"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le marché cible n'est pas une liste fermée de clients autorisés. Une vente en dehors du marché cible positif peut être justifiée, par exemple pour diversifier un portefeuille ou couvrir un risque, à condition de rester compatible avec l'évaluation de l'adéquation et d'être documentée. Les ventes dans le marché cible négatif doivent rester exceptionnelles et justifiées. Les écarts significatifs sont remontés au producteur.",
+   "pourquoi_faux": [
+    "",
+    "Une décharge du client ne dispense pas le prestataire de ses obligations.",
+    "Une vente hors marché cible positif n'est pas interdite en soi, notamment dans un objectif de diversification ou de couverture.",
+    "L'AMF n'autorise pas les ventes au cas par cas."
+   ],
+   "rappel_cours": "Vente hors marché cible : possible si justifiée (diversification, couverture) et documentée ; remontée d'information au producteur.",
+   "source": "Orientations ESMA sur la gouvernance des produits ; Directive déléguée (UE) 2017/593, art. 10",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-010",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Gouvernance des produits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle obligation pèse sur le distributeur vis-à-vis du producteur dans le cadre de la gouvernance des produits ?",
+   "propositions": [
+    "Lui remonter des informations sur les ventes et les réclamations",
+    "Faire valider par le producteur chaque ordre passé par un client",
+    "Lui reverser une partie des frais d'entrée perçus auprès des clients",
+    "Aucune : le distributeur et le producteur sont indépendants"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le distributeur doit fournir au producteur des informations sur les ventes et, le cas échéant, sur ses réexamens du produit, afin que le producteur puisse vérifier que le produit reste adapté à son marché cible. Les ventes hors marché cible et les réclamations font partie des remontées utiles.",
+   "pourquoi_faux": [
+    "",
+    "Le producteur ne valide pas les ordres individuels.",
+    "Le partage des frais relève des règles sur les avantages, pas de la gouvernance des produits.",
+    "La gouvernance des produits organise justement un échange d'informations entre eux."
+   ],
+   "rappel_cours": "Producteur → informations sur le produit et marché cible ; distributeur → retours sur les ventes.",
+   "source": "Directive déléguée (UE) 2017/593, art. 10(9)",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-011",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Gouvernance des produits",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Concernant le réexamen des produits par le producteur, quelle affirmation est exacte ?",
+   "propositions": [
+    "Une fois le produit lancé, le marché cible ne peut plus être modifié",
+    "Le réexamen n'est obligatoire qu'en cas de demande de l'AMF",
+    "Le réexamen est réalisé exclusivement par le distributeur",
+    "Il les réexamine régulièrement, au vu des événements affectant le risque"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le producteur réexamine régulièrement les instruments qu'il produit, en tenant compte de tout événement susceptible d'affecter sensiblement le risque potentiel pour le marché cible, afin de vérifier que le produit reste conforme aux besoins de ce marché. Il réalise aussi une analyse de scénarios avant le lancement.",
+   "pourquoi_faux": [
+    "Le marché cible peut être ajusté si l'analyse le justifie.",
+    "Le réexamen régulier est une obligation propre du producteur, sans attendre de demande.",
+    "Le producteur et le distributeur réexaminent chacun les produits, chacun à son niveau.",
+    ""
+   ],
+   "rappel_cours": "Avant lancement : analyse de scénarios et marché cible ; après : réexamen régulier, par le producteur comme par le distributeur.",
+   "source": "Directive déléguée (UE) 2017/593, art. 9(14)",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-012",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un conseiller téléphone, sans y avoir été invité, à un particulier qu'il ne connaît pas pour lui proposer de souscrire des parts d'OPCVM. Cette démarche relève :",
+   "propositions": [
+    "Du démarchage bancaire et financier",
+    "De la vente à distance uniquement, sans application des règles du démarchage",
+    "D'aucune réglementation, faute de rencontre physique",
+    "Du simple conseil en investissement, non réglementé"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Constitue un acte de démarchage toute prise de contact non sollicitée, par quelque moyen que ce soit, avec une personne physique ou morale déterminée, en vue d'obtenir son accord sur la réalisation d'une opération sur instruments financiers, de services bancaires ou d'investissement, etc. Le déplacement au domicile, sur le lieu de travail ou dans un lieu non destiné à la commercialisation est aussi du démarchage, quel que soit l'initiateur.",
+   "pourquoi_faux": [
+    "",
+    "Une prise de contact non sollicitée relève du démarchage, même si le contrat est ensuite conclu à distance.",
+    "Le démarchage peut se faire par tout moyen, y compris par téléphone.",
+    "Le conseil en investissement est un service réglementé ; surtout, la prise de contact non sollicitée caractérise le démarchage."
+   ],
+   "rappel_cours": "Démarchage : contact non sollicité, par tout moyen, avec une personne déterminée ; ou déplacement physique hors des locaux commerciaux.",
+   "source": "C. mon. fin., art. L. 341-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-013",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un client rend visite de sa propre initiative à son conseiller dans l'agence bancaire et y souscrit un produit financier. S'agit-il de démarchage ?",
+   "propositions": [
+    "Non, mais uniquement si le client est déjà titulaire d'un compte-titres",
+    "Oui, si le montant dépasse 1 500 €",
+    "Oui : toute souscription d'un produit financier est un acte de démarchage",
+    "Non : le client est venu de lui-même dans un lieu de vente"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le démarchage suppose soit une prise de contact non sollicitée, soit un déplacement dans un lieu non destiné à la commercialisation (domicile, lieu de travail…). Un client qui vient de lui-même en agence n'est pas démarché.",
+   "pourquoi_faux": [
+    "Le fait d'être déjà client n'est pas la raison : c'est l'absence de sollicitation et le lieu de commercialisation qui comptent.",
+    "Il n'existe pas de seuil de montant pour qualifier le démarchage.",
+    "La souscription en agence à l'initiative du client n'est pas un démarchage.",
+    ""
+   ],
+   "rappel_cours": "Agence + initiative du client = pas de démarchage. Domicile = démarchage quel que soit l'initiateur.",
+   "source": "C. mon. fin., art. L. 341-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-014",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Parmi ces prises de contact, laquelle n'est pas, en principe, qualifiée de démarchage ?",
+   "propositions": [
+    "La sollicitation d'un investisseur qualifié",
+    "L'appel téléphonique non sollicité d'un particulier choisi dans un annuaire",
+    "La visite d'un particulier à son domicile à sa demande",
+    "La rencontre d'un salarié sur son lieu de travail pour lui proposer un placement"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les règles du démarchage ne s'appliquent pas aux contacts avec certaines personnes : investisseurs qualifiés, personnes morales dépassant certains seuils (total de bilan, chiffre d'affaires ou actifs gérés supérieurs à 5 M€), ou clients déjà en relation pour le même type d'opération habituellement réalisée.",
+   "pourquoi_faux": [
+    "",
+    "Un appel non sollicité à une personne déterminée est du démarchage.",
+    "Se rendre au domicile est du démarchage, même à la demande du client.",
+    "Le lieu de travail n'est pas un lieu destiné à la commercialisation : c'est du démarchage."
+   ],
+   "rappel_cours": "Exclusions : investisseurs qualifiés, grandes personnes morales, clients habituels pour des opérations habituelles.",
+   "source": "C. mon. fin., art. L. 341-2 et D. 341-1",
+   "a_verifier": true
+  },
+  {
+   "id": "T05-015",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Parmi ces personnes, laquelle ne peut pas recourir directement au démarchage bancaire et financier ?",
+   "propositions": [
+    "Un établissement de crédit",
+    "Un particulier sans statut ni mandat d'un établissement habilité",
+    "Une entreprise d'investissement",
+    "Un conseiller en investissements financiers, pour les services qu'il est habilité à fournir"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Seules certaines personnes peuvent recourir au démarchage : établissements de crédit, entreprises d'investissement, sociétés de gestion de portefeuille, entreprises d'assurance, CIF, ainsi que les personnes physiques ou morales mandatées par elles. Un particulier sans statut ni mandat ne peut pas démarcher.",
+   "pourquoi_faux": [
+    "Les établissements de crédit peuvent démarcher.",
+    "",
+    "Les entreprises d'investissement peuvent démarcher.",
+    "Les CIF peuvent démarcher pour les services qu'ils sont habilités à fournir."
+   ],
+   "rappel_cours": "Démarcheurs : établissements habilités + personnes mandatées par eux, enregistrées.",
+   "source": "C. mon. fin., art. L. 341-3 et L. 341-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-016",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Après un démarchage, un client signe un contrat de service de réception-transmission d'ordres. De quel délai dispose-t-il ?",
+   "propositions": [
+    "D'un délai de rétractation réduit à 7 jours",
+    "Du délai de rétractation de 14 jours calendaires révolus",
+    "D'un délai de réflexion de 48 heures",
+    "D'un délai de rétractation de 30 jours, comme en assurance vie"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le délai de rétractation de 14 jours ne s'applique pas aux services de réception-transmission et d'exécution d'ordres pour compte de tiers. Le démarché bénéficie alors d'un délai de réflexion de 48 heures, pendant lequel le démarcheur ne peut pas recueillir son accord.",
+   "pourquoi_faux": [
+    "Aucun délai de rétractation réduit n'est prévu : c'est un délai de réflexion qui s'applique.",
+    "Le délai de rétractation de 14 jours ne s'applique pas à ce service, qui relève d'un délai de réflexion.",
+    "",
+    "Le délai de 30 jours concerne l'assurance vie."
+   ],
+   "rappel_cours": "Démarchage : rétractation 14 jours en principe ; RTO et exécution d'ordres : réflexion 48 heures.",
+   "source": "C. mon. fin., art. L. 341-16",
+   "a_verifier": true
+  },
+  {
+   "id": "T05-017",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Le démarcheur doit communiquer certaines informations à la personne démarchée. Laquelle ne figure pas parmi ses obligations ?",
+   "propositions": [
+    "Indiquer son nom, son adresse professionnelle et, le cas échéant, son numéro d'enregistrement",
+    "Informer de l'existence ou de l'absence d'un droit de rétractation",
+    "Préciser l'établissement pour le compte duquel il agit",
+    "Garantir le rendement du produit proposé"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le démarcheur doit notamment indiquer son identité, son numéro d'enregistrement, l'établissement pour le compte duquel il agit, et informer sur le produit, ses risques, les conditions de l'offre et le droit de rétractation. Il ne doit jamais garantir un rendement qui n'est pas contractuellement garanti.",
+   "pourquoi_faux": [
+    "L'identité et le numéro d'enregistrement du démarcheur doivent être communiqués.",
+    "L'existence ou l'absence d'un droit de rétractation fait partie de l'information obligatoire.",
+    "Le nom de l'établissement mandant doit être indiqué.",
+    ""
+   ],
+   "rappel_cours": "Information du démarché : identité, mandant, produit et risques, conditions, rétractation.",
+   "source": "C. mon. fin., art. L. 341-11 et L. 341-12",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-018",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Lors d'un démarchage, le démarcheur peut-il recevoir des fonds de la personne démarchée ?",
+   "propositions": [
+    "Oui, mais seulement après la fin du délai de rétractation",
+    "Oui, s'il les conserve sur son compte personnel jusqu'à la souscription",
+    "Oui, en espèces, à condition de délivrer un reçu signé",
+    "Non : pas d'espèces, les paiements sont à l'ordre de l'établissement"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le démarcheur ne peut pas recevoir de la personne démarchée des espèces, ni des moyens de paiement autres que ceux établis à l'ordre de l'établissement pour lequel il agit. Cela limite les risques de détournement.",
+   "pourquoi_faux": [
+    "Le paiement doit être adressé à l'établissement, pas au démarcheur.",
+    "Le démarcheur ne peut pas détenir les fonds du client sur son compte personnel.",
+    "La remise d'espèces au démarcheur est en principe interdite, reçu ou non.",
+    ""
+   ],
+   "rappel_cours": "Pas d'espèces ; paiements à l'ordre de l'établissement, jamais du démarcheur.",
+   "source": "C. mon. fin., art. L. 341-14",
+   "a_verifier": true
+  },
+  {
+   "id": "T05-019",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage bancaire et financier",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Lequel de ces produits peut en principe faire l'objet d'un démarchage bancaire et financier ?",
+   "propositions": [
+    "Un placement en biens divers dont l'offre n'a pas été enregistrée par l'AMF",
+    "Un produit dont la perte peut dépasser l'apport initial",
+    "Un produit non autorisé à la commercialisation en France",
+    "Des actions admises aux négociations sur un marché réglementé"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sont exclus du démarchage notamment les produits dont le risque maximal n'est pas connu au moment de la souscription ou pouvant entraîner une perte supérieure à l'apport initial, les produits non autorisés à la commercialisation en France, et certains instruments non admis aux négociations ou non offerts au public. Des actions cotées sur un marché réglementé peuvent être démarchées.",
+   "pourquoi_faux": [
+    "Les offres non enregistrées par l'AMF ne peuvent être démarchées.",
+    "Les produits dont la perte peut excéder l'apport sont exclus du démarchage.",
+    "Un produit non autorisé à la commercialisation en France ne peut être démarché.",
+    ""
+   ],
+   "rappel_cours": "Démarchage interdit : risque maximal inconnu ou perte > apport, produits non autorisés en France.",
+   "source": "C. mon. fin., art. L. 341-10",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-020",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Vente à distance",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un client souscrit à distance, par internet et sans démarchage préalable, un contrat d'assurance vie. De quel délai de renonciation dispose-t-il ?",
+   "propositions": [
+    "30 jours calendaires",
+    "14 jours calendaires",
+    "48 heures",
+    "7 jours ouvrés"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Pour les contrats d'assurance vie et de retraite, le délai de renonciation est de 30 jours calendaires révolus à compter du moment où le souscripteur est informé de la conclusion du contrat. Le délai de droit commun en vente à distance de services financiers est de 14 jours.",
+   "pourquoi_faux": [
+    "",
+    "14 jours est le délai de droit commun de la vente à distance ; l'assurance vie bénéficie d'un délai plus long.",
+    "48 heures est un délai de réflexion propre au démarchage pour certains services.",
+    "Ce délai ne correspond à aucun régime."
+   ],
+   "rappel_cours": "Vente à distance : 14 jours en principe ; assurance vie et retraite : 30 jours.",
+   "source": "C. assur., art. L. 132-5-1 ; C. consom., art. L. 222-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-021",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Vente à distance",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "En vente à distance de services financiers, le droit de rétractation de 14 jours s'applique-t-il à un ordre d'achat d'actions cotées ?",
+   "propositions": [
+    "Oui, mais le délai est réduit à 7 jours",
+    "Non, sauf si le client est un consommateur",
+    "Oui, comme pour tout service financier vendu à distance",
+    "Non, car son prix dépend des fluctuations du marché"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le droit de rétractation ne s'applique pas aux services financiers dont le prix dépend de fluctuations du marché échappant au contrôle du fournisseur, comme les opérations sur instruments financiers. Sinon, le client pourrait spéculer sans risque.",
+   "pourquoi_faux": [
+    "Aucun délai réduit à 7 jours n'est prévu.",
+    "L'exclusion vaut aussi pour les consommateurs, qui sont justement les clients protégés par ce régime.",
+    "Les instruments financiers dont le prix fluctue sur le marché sont exclus de la rétractation.",
+    ""
+   ],
+   "rappel_cours": "Pas de rétractation sur les opérations dont le prix dépend du marché.",
+   "source": "C. consom., art. L. 222-9 ; Directive 2002/65/CE",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-022",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Vente à distance",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans la vente à distance de services financiers à un consommateur, quand le fournisseur doit-il remettre les informations précontractuelles ?",
+   "propositions": [
+    "Avant qu'il ne soit lié, en principe sur un support durable",
+    "Uniquement à la demande du consommateur, après la signature",
+    "Dans le mois qui suit la conclusion du contrat",
+    "Jamais, l'information étant réservée au démarchage physique"
+   ],
+   "bonne_reponse": 0,
+   "explication": "En vente à distance, le consommateur doit recevoir en temps utile, avant d'être lié, les informations précontractuelles (identité du fournisseur, caractéristiques du service, prix, droit de rétractation…), sur papier ou un autre support durable. Si le contrat est conclu à sa demande par un moyen qui ne le permet pas, comme le téléphone, la remise intervient immédiatement après la conclusion.",
+   "pourquoi_faux": [
+    "",
+    "L'information précontractuelle est due d'office, avant tout engagement.",
+    "Elle doit précéder l'engagement, pas le suivre.",
+    "La vente à distance a son propre régime d'information."
+   ],
+   "rappel_cours": "Vente à distance : informations précontractuelles sur support durable, avant l'engagement.",
+   "source": "C. consom., art. L. 222-5 et L. 222-6",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-023",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Document d'informations clés (PRIIPs)",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui est responsable de la rédaction du document d'informations clés (DIC) d'un produit PRIIPs ?",
+   "propositions": [
+    "L'AMF, qui le rédige pour chaque produit",
+    "Le distributeur qui le commercialise",
+    "L'initiateur du produit",
+    "L'investisseur, qui le complète avant souscription"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'initiateur du PRIIP (producteur, émetteur ou société de gestion) rédige le DIC, le publie sur son site et le réexamine. La personne qui conseille ou vend le produit le remet gratuitement à l'investisseur de détail en temps utile, avant qu'il ne soit lié.",
+   "pourquoi_faux": [
+    "L'AMF ne rédige pas les DIC.",
+    "Le distributeur remet le DIC, mais ne le rédige pas.",
+    "",
+    "L'investisseur reçoit le DIC, il ne le rédige pas."
+   ],
+   "rappel_cours": "Initiateur : rédige et met à jour. Vendeur ou conseiller : remet avant la souscription.",
+   "source": "Règlement (UE) n° 1286/2014 (PRIIPs), art. 5 et 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-024",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Document d'informations clés (PRIIPs)",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces titres n'est pas une rubrique obligatoire du DIC PRIIPs ?",
+   "propositions": [
+    "« Que va me coûter cet investissement ? »",
+    "« Combien de temps dois-je le conserver, et puis-je retirer de l'argent de façon anticipée ? »",
+    "« Comment puis-je formuler une réclamation ? »",
+    "« Quelle a été la rémunération du gérant ? »"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le DIC comprend notamment les rubriques : « En quoi consiste ce produit ? », « Quels sont les risques et qu'est-ce que je pourrais obtenir en retour ? », « Que se passe-t-il si l'initiateur n'est pas en mesure d'effectuer les versements ? », « Que va me coûter cet investissement ? », « Combien de temps dois-je le conserver… ? », « Comment puis-je formuler une réclamation ? » et « Autres informations pertinentes ». La rémunération du gérant n'en fait pas partie.",
+   "pourquoi_faux": [
+    "Les coûts sont une rubrique obligatoire.",
+    "La période de détention recommandée est une rubrique obligatoire.",
+    "Le traitement des réclamations est une rubrique obligatoire.",
+    ""
+   ],
+   "rappel_cours": "DIC : produit, risques et performances, défaut de l'initiateur, coûts, durée, réclamations, autres informations.",
+   "source": "Règlement (UE) n° 1286/2014, art. 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-025",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Document d'informations clés (PRIIPs)",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Depuis le 1er janvier 2023, quel document d'information est remis à un investisseur de détail pour un OPCVM ?",
+   "propositions": [
+    "Le prospectus complet de l'OPCVM uniquement",
+    "Le DIC PRIIPs, qui a remplacé le DICI",
+    "Aucun document, l'OPCVM étant un produit simple",
+    "Le DICI OPCVM, qui reste seul applicable"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La période d'exemption dont bénéficiaient les OPCVM a pris fin le 31 décembre 2022. Depuis le 1er janvier 2023, les OPCVM et les FIA commercialisés auprès d'investisseurs de détail fournissent un DIC PRIIPs à la place du DICI.",
+   "pourquoi_faux": [
+    "Le prospectus est disponible mais ne remplace pas le document d'informations clés.",
+    "",
+    "Une information précontractuelle synthétique reste obligatoire.",
+    "Le DICI a été remplacé par le DIC PRIIPs pour les investisseurs de détail."
+   ],
+   "rappel_cours": "2023 : fin du DICI pour la clientèle de détail, remplacé par le DIC PRIIPs.",
+   "source": "Règlement (UE) 2021/2259 ; Règlement (UE) n° 1286/2014, art. 32",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-026",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Document d'informations clés (PRIIPs)",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Combien de scénarios de performance le DIC PRIIPs présente-t-il ?",
+   "propositions": [
+    "Trois : défavorable, intermédiaire, favorable",
+    "Deux : pessimiste et optimiste",
+    "Quatre, dont un scénario de tensions",
+    "Un seul scénario, dit central"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le DIC présente quatre scénarios de performance : tensions, défavorable, intermédiaire et favorable, pour la période de détention recommandée et, le cas échéant, des périodes intermédiaires.",
+   "pourquoi_faux": [
+    "Depuis la réforme de 2023, un scénario de tensions s'ajoute aux trois scénarios défavorable, intermédiaire et favorable.",
+    "Le DIC ne se limite pas à deux scénarios.",
+    "",
+    "Un scénario unique ne montrerait pas l'éventail des résultats possibles."
+   ],
+   "rappel_cours": "Scénarios PRIIPs : tensions, défavorable, intermédiaire, favorable.",
+   "source": "Règlement délégué (UE) 2017/653 modifié par le Règlement délégué (UE) 2021/2268",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-027",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Prospectus",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société souhaite lever des fonds en proposant ses titres exclusivement à des investisseurs qualifiés. Au regard du règlement Prospectus :",
+   "propositions": [
+    "L'offre est interdite sans l'accord préalable de la Banque de France",
+    "L'offre est dispensée de prospectus",
+    "Seul un DIC PRIIPs est exigé",
+    "Un prospectus approuvé par l'AMF est obligatoire"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le règlement Prospectus dispense notamment de prospectus les offres adressées uniquement à des investisseurs qualifiés, et les offres adressées à moins de 150 personnes, autres que des investisseurs qualifiés, par État membre.",
+   "pourquoi_faux": [
+    "La Banque de France n'intervient pas dans les offres de titres.",
+    "",
+    "Le DIC PRIIPs concerne les produits packagés vendus aux investisseurs de détail, pas les actions.",
+    "Une offre réservée aux investisseurs qualifiés bénéficie d'une dispense de prospectus."
+   ],
+   "rappel_cours": "Dispenses : investisseurs qualifiés seuls ; moins de 150 personnes non qualifiées par État membre ; petites offres sous le seuil national.",
+   "source": "Règlement (UE) 2017/1129, art. 1(4)",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-028",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Prospectus",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Une offre au public est faite à 120 investisseurs particuliers français, non qualifiés, sans autre destinataire. Au regard du règlement Prospectus, l'offre :",
+   "propositions": [
+    "Est interdite aux particuliers",
+    "Est dispensée : moins de 150 personnes non qualifiées par État membre",
+    "Requiert un prospectus, car elle vise des particuliers",
+    "Requiert un prospectus, car le seuil de la dispense est de 100 personnes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le prospectus n'est pas exigé pour une offre adressée à moins de 150 personnes physiques ou morales par État membre, autres que des investisseurs qualifiés. Les règles d'information et de commercialisation (MIF 2) restent applicables.",
+   "pourquoi_faux": [
+    "L'offre n'est pas interdite.",
+    "",
+    "S'adresser à des particuliers n'oblige pas à publier un prospectus si moins de 150 personnes sont visées par État membre.",
+    "Le seuil est de 150 personnes, pas 100."
+   ],
+   "rappel_cours": "Moins de 150 personnes non qualifiées par État membre : pas de prospectus.",
+   "source": "Règlement (UE) 2017/1129, art. 1(4)(b)",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-029",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Prospectus",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Après l'approbation d'un prospectus, survient un fait nouveau significatif susceptible d'influer sur l'évaluation des titres avant la clôture de l'offre. Que doit faire l'émetteur ?",
+   "propositions": [
+    "Informer uniquement les investisseurs ayant déjà souscrit, par courrier",
+    "Publier un supplément au prospectus, approuvé par l'autorité compétente",
+    "Annuler l'offre et en relancer une nouvelle",
+    "Rien : le prospectus approuvé est figé jusqu'à la clôture"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Tout fait nouveau significatif, erreur ou inexactitude substantielle qui survient ou est constaté entre l'approbation du prospectus et la clôture de l'offre ou le début des négociations doit être mentionné dans un supplément. Ce supplément est approuvé par l'autorité compétente puis publié. Les investisseurs ayant déjà accepté de souscrire disposent alors d'un droit de retrait.",
+   "pourquoi_faux": [
+    "L'information doit être publique, via un supplément approuvé.",
+    "",
+    "L'annulation n'est pas exigée : un supplément suffit.",
+    "Le prospectus doit être complété en cas de fait nouveau significatif."
+   ],
+   "rappel_cours": "Fait nouveau significatif → supplément approuvé + droit de retrait des souscripteurs.",
+   "source": "Règlement (UE) 2017/1129, art. 23",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-030",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Prospectus",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle est la durée de validité d'un prospectus approuvé, sous réserve de suppléments éventuels ?",
+   "propositions": [
+    "6 mois après son approbation",
+    "24 mois après son approbation",
+    "12 mois après son approbation",
+    "Illimitée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un prospectus, complété le cas échéant par des suppléments, reste valide 12 mois après son approbation pour des offres au public ou des admissions aux négociations sur un marché réglementé.",
+   "pourquoi_faux": [
+    "La validité est de 12 mois, pas de 6.",
+    "La validité n'est pas de 24 mois.",
+    "",
+    "Le prospectus n'a pas une validité illimitée."
+   ],
+   "rappel_cours": "Validité du prospectus : 12 mois.",
+   "source": "Règlement (UE) 2017/1129, art. 12",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-007",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Plateformes de négociation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qui distingue un système organisé de négociation (OTF) d'un marché réglementé ou d'un SMN ?",
+   "propositions": [
+    "Il n'est accessible qu'aux investisseurs particuliers",
+    "L'exécution des ordres y est discrétionnaire",
+    "Il échappe à toute obligation de transparence",
+    "Il est exploité directement par l'AMF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les marchés réglementés et les SMN fonctionnent selon des règles non discrétionnaires. L'OTF, créé par MIF 2 pour les obligations, produits structurés, quotas d'émission et dérivés (pas les actions), permet à son gestionnaire d'exercer un pouvoir discrétionnaire dans l'exécution des ordres.",
+   "pourquoi_faux": [
+    "Un OTF n'est pas réservé aux particuliers.",
+    "",
+    "Un OTF est soumis à des obligations de transparence.",
+    "Un OTF est exploité par un PSI ou un opérateur de marché, pas par l'AMF."
+   ],
+   "rappel_cours": "MR et SMN : règles non discrétionnaires. OTF : exécution discrétionnaire, instruments autres que les actions.",
+   "source": "Directive 2014/65/UE, art. 4(1)(23) et 20",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-008",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Plateformes de négociation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un internalisateur systématique ?",
+   "propositions": [
+    "Un système multilatéral réunissant de multiples acheteurs et vendeurs de titres",
+    "Un marché réglementé réservé aux transactions des banques entre elles",
+    "Le service de conformité chargé de surveiller les ordres internes",
+    "Un PSI qui négocie pour compte propre face aux ordres de ses clients, de façon systématique"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'internalisateur systématique est un PSI qui, de façon organisée, fréquente, systématique et substantielle, négocie pour compte propre en exécutant les ordres de clients en dehors d'une plateforme de négociation. Il n'est pas une plateforme multilatérale et a des obligations de cotation et de transparence.",
+   "pourquoi_faux": [
+    "Un internalisateur systématique n'est pas multilatéral : il négocie bilatéralement pour compte propre.",
+    "Ce n'est pas un marché réglementé.",
+    "C'est un mode d'exécution, pas une fonction de contrôle.",
+    ""
+   ],
+   "rappel_cours": "IS : bilatéral, compte propre, hors plateforme, de façon systématique.",
+   "source": "Directive 2014/65/UE, art. 4(1)(20)",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-009",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Meilleure exécution",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lorsqu'un PSI exécute l'ordre d'un client non professionnel, quel critère détermine principalement le meilleur résultat possible ?",
+   "propositions": [
+    "La rapidité d'exécution uniquement",
+    "Le coût total : prix et coûts liés à l'exécution",
+    "Le volume de titres traités sur la plateforme la veille",
+    "La plateforme qui verse la meilleure rémunération au PSI"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour un client non professionnel, le meilleur résultat possible est déterminé sur la base du coût total : le prix de l'instrument et les coûts liés à l'exécution (frais de la plateforme, de compensation, de règlement, commissions). Les autres facteurs (rapidité, probabilité d'exécution, taille…) comptent dans la mesure où ils améliorent ce coût total.",
+   "pourquoi_faux": [
+    "La rapidité est un facteur, mais pas le critère déterminant pour un client non professionnel.",
+    "",
+    "Ce n'est pas le critère retenu par la réglementation.",
+    "Les rémunérations reçues des plateformes ne peuvent pas guider le choix ; elles posent un problème de conflit d'intérêts."
+   ],
+   "rappel_cours": "Meilleure exécution d'un client de détail = coût total (prix + coûts).",
+   "source": "Directive 2014/65/UE, art. 27(1)",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-010",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Meilleure exécution",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI souhaite pouvoir exécuter certains ordres de ses clients en dehors d'une plateforme de négociation. Que doit-il faire ?",
+   "propositions": [
+    "Obtenir une autorisation de l'AMF pour chaque ordre",
+    "Rien, ce choix relève de sa seule politique commerciale",
+    "Obtenir le consentement exprès préalable de ses clients",
+    "Facturer des frais supplémentaires au client concerné"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La politique d'exécution doit mentionner la possibilité d'exécuter des ordres hors plateforme de négociation. Le PSI doit obtenir le consentement exprès préalable de ses clients avant de procéder ainsi.",
+   "pourquoi_faux": [
+    "Aucune autorisation ordre par ordre de l'AMF n'est prévue.",
+    "La réglementation encadre cette possibilité.",
+    "",
+    "Des frais supplémentaires ne sont pas une condition et iraient contre la meilleure exécution."
+   ],
+   "rappel_cours": "Exécution hors plateforme : information dans la politique d'exécution + consentement exprès préalable.",
+   "source": "Directive 2014/65/UE, art. 27(5)",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-011",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Organisation de la cotation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur Euronext Paris, un titre très liquide cote en continu. À quoi sert la phase de pré-ouverture ?",
+   "propositions": [
+    "À permettre des transactions immédiates à prix réduit",
+    "À accumuler les ordres, sans transaction, avant le fixing",
+    "À publier les résultats des sociétés cotées",
+    "À réserver la négociation aux seuls teneurs de marché"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pendant la pré-ouverture, les ordres sont saisis et accumulés dans le carnet sans donner lieu à transaction. Un cours théorique d'équilibre est diffusé. À l'ouverture, un fixing détermine le prix unique qui maximise les quantités échangées, puis la cotation en continu commence.",
+   "pourquoi_faux": [
+    "Aucune transaction n'a lieu pendant la pré-ouverture.",
+    "",
+    "La publication des résultats n'a pas de lien avec la phase de cotation.",
+    "La pré-ouverture est ouverte à tous les membres."
+   ],
+   "rappel_cours": "Continu : pré-ouverture → fixing d'ouverture → continu → pré-clôture → fixing de clôture.",
+   "source": "Règles de marché Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-012",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Organisation de la cotation",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "En séance, le cours d'une action dépasse le seuil de variation autorisé par rapport au cours de référence. Que se passe-t-il en principe sur Euronext ?",
+   "propositions": [
+    "La société est radiée de la cote par l'opérateur",
+    "Toutes les transactions de la journée sont annulées",
+    "L'AMF fixe elle-même un nouveau cours",
+    "Sa cotation est interrompue un temps, puis reprend par un fixing"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Des seuils de réservation, statiques et dynamiques, encadrent les variations de cours. Si un ordre devait entraîner un prix hors de ces seuils, le titre est réservé : la cotation est interrompue quelques minutes, puis reprend par un fixing. Ce mécanisme évite les variations erratiques.",
+   "pourquoi_faux": [
+    "La radiation est une décision tout à fait différente.",
+    "Les transactions conclues ne sont pas annulées.",
+    "L'AMF ne fixe pas les cours.",
+    ""
+   ],
+   "rappel_cours": "Réservation : interruption temporaire lorsque les seuils de variation sont franchis.",
+   "source": "Règles de marché Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-013",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Typologie des ordres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la caractéristique d'un ordre « au marché » ?",
+   "propositions": [
+    "Il garantit l'exécution au cours de clôture de la veille",
+    "Il est prioritaire sur les ordres limités, sans maîtrise du prix",
+    "Il n'est exécuté qu'au fixing de clôture",
+    "Il est exécuté uniquement au prix fixé par le client"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'ordre au marché n'indique pas de prix. Il est prioritaire sur les autres types d'ordres et exécuté aux meilleures conditions disponibles, éventuellement à plusieurs prix successifs. Le client est sûr de l'exécution, pas du prix.",
+   "pourquoi_faux": [
+    "Il n'existe pas de garantie d'exécution au cours de la veille.",
+    "",
+    "L'ordre au marché peut être exécuté pendant toute la séance.",
+    "C'est l'ordre à cours limité qui fixe un prix."
+   ],
+   "rappel_cours": "Au marché : priorité d'exécution, pas de maîtrise du prix.",
+   "source": "Règles de marché Euronext ; AMF, guide des ordres de bourse",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-014",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Typologie des ordres",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un client passe un ordre de vente à cours limité à 40 €. À quel prix cet ordre pourra-t-il être exécuté ?",
+   "propositions": [
+    "Au cours d'ouverture, quel qu'il soit",
+    "À 40 € ou moins",
+    "À 40 € ou plus",
+    "Uniquement à 40 € exactement"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un ordre à cours limité fixe le prix minimal accepté à la vente et le prix maximal accepté à l'achat. Ici, il pourra être exécuté à 40 € ou à un prix supérieur, mais jamais en dessous.",
+   "pourquoi_faux": [
+    "L'ordre à cours limité respecte toujours la limite.",
+    "À la vente, la limite est un prix minimal.",
+    "",
+    "L'exécution peut intervenir à un prix plus favorable que la limite."
+   ],
+   "rappel_cours": "Limité achat : prix maximal. Limité vente : prix minimal.",
+   "source": "AMF, guide des ordres de bourse",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-015",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Typologie des ordres",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un client détient une action achetée 60 € qui cote 70 €. Il veut se protéger d'une baisse en vendant automatiquement si le cours descend à 65 €. Quel ordre est le plus adapté ?",
+   "propositions": [
+    "Un ordre d'achat à cours limité à 65 €",
+    "Un ordre de vente à cours limité à 75 €",
+    "Un ordre de vente au marché passé immédiatement",
+    "Un ordre de vente à seuil de déclenchement à 65 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'ordre à seuil de déclenchement (ordre « stop ») devient un ordre au marché dès que le cours atteint le seuil. À la vente, il sert à limiter les pertes ou à protéger une plus-value. Il ne garantit pas le prix d'exécution, qui peut être inférieur à 65 € en cas de forte baisse.",
+   "pourquoi_faux": [
+    "Il s'agit de vendre, pas d'acheter.",
+    "Un ordre de vente limité à 75 € vise une hausse, pas une protection contre la baisse.",
+    "Vendre immédiatement ne répond pas à l'objectif d'une vente conditionnelle.",
+    ""
+   ],
+   "rappel_cours": "Stop vente : déclenchement si le cours ≤ seuil ; protège une plus-value ou limite une perte.",
+   "source": "AMF, guide des ordres de bourse",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-016",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Typologie des ordres",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un ordre à plage de déclenchement de vente a un seuil à 50 € et une limite à 48 €. Le cours chute brutalement de 51 € à 46 €. Que se passe-t-il ?",
+   "propositions": [
+    "Il est déclenché, mais pas exécuté sous 48 €",
+    "L'ordre est exécuté à 46 €",
+    "L'ordre est annulé automatiquement par le marché",
+    "L'ordre est exécuté à 50 €, quel que soit le cours"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ordre à plage de déclenchement devient, une fois le seuil atteint, un ordre à cours limité. Ici, il reste en carnet avec une limite de 48 € et ne sera exécuté que si le cours remonte à 48 € ou plus. La protection du prix se paie d'un risque de non-exécution.",
+   "pourquoi_faux": [
+    "",
+    "La limite de 48 € empêche une exécution à 46 €.",
+    "L'ordre n'est pas annulé : il reste en carnet à 48 €.",
+    "Le seuil déclenche l'ordre mais ne garantit pas un prix d'exécution."
+   ],
+   "rappel_cours": "Plage de déclenchement : seuil + limite ; prix protégé, exécution non garantie.",
+   "source": "AMF, guide des ordres de bourse",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-017",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Typologie des ordres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un ordre « à la meilleure limite » ?",
+   "propositions": [
+    "Un ordre sans prix qui prend comme limite le meilleur prix de sens opposé du carnet",
+    "Un ordre réservé aux clients professionnels",
+    "Un ordre exécuté au meilleur cours de la journée",
+    "Un ordre qui garantit le meilleur prix de toutes les plateformes européennes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ordre à la meilleure limite ne mentionne pas de prix. À son arrivée, il prend pour limite le meilleur prix de sens opposé présent dans le carnet. S'il n'est que partiellement exécuté, le solde reste dans le carnet à cette limite.",
+   "pourquoi_faux": [
+    "",
+    "Il est accessible à tous les clients.",
+    "Aucun ordre ne garantit le meilleur cours de la journée.",
+    "Il se réfère au carnet de la plateforme où il est transmis."
+   ],
+   "rappel_cours": "Meilleure limite : prend la meilleure offre opposée ; le solde devient un ordre limité à ce prix.",
+   "source": "Règles de marché Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-018",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Validité des ordres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la durée de validité d'un ordre « à révocation » sur Euronext ?",
+   "propositions": [
+    "Il est valable une semaine, puis automatiquement renouvelé",
+    "Il expire à la fin de la séance de bourse du jour",
+    "Jusqu'à exécution ou annulation, dans la limite d'un an",
+    "Il expire à la fin du mois civil en cours"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ordre à révocation reste en carnet jusqu'à son exécution ou son annulation par le client, dans la limite d'un an. Il existe aussi l'ordre « jour », l'ordre « à date déterminée » et des ordres à exécution immédiate (exécuter et annuler).",
+   "pourquoi_faux": [
+    "Aucune validité d'une semaine n'est prévue.",
+    "Un ordre « jour » expire à la fin de la séance.",
+    "",
+    "L'expiration en fin de mois était un ancien usage du service de règlement différé ; ce n'est pas la règle de l'ordre à révocation."
+   ],
+   "rappel_cours": "Validité : jour, date déterminée, à révocation (≤ 1 an).",
+   "source": "Règles de marché Euronext ; AMF, guide des ordres de bourse",
+   "a_verifier": true
+  },
+  {
+   "id": "T09-019",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Validité des ordres",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un client passe un ordre d'achat de 1 000 titres avec la condition « exécuter et annuler » (immediate or cancel). Seuls 600 titres sont disponibles au prix voulu. Que se passe-t-il ?",
+   "propositions": [
+    "Les 600 titres sont achetés et le solde reste en carnet jusqu'à la clôture",
+    "L'ordre reste entièrement en carnet jusqu'à ce que 1 000 titres soient disponibles",
+    "Rien n'est acheté : l'ordre est intégralement annulé",
+    "600 titres sont achetés et le solde de 400 est annulé"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'ordre « exécuter et annuler » est exécuté immédiatement pour la quantité disponible, et le solde non exécuté est annulé. L'ordre « tout ou rien » (fill or kill) est soit exécuté immédiatement en totalité, soit annulé.",
+   "pourquoi_faux": [
+    "Avec cette condition, le solde ne reste pas en carnet.",
+    "L'ordre est exécuté immédiatement pour la quantité disponible.",
+    "C'est le cas d'un ordre « tout ou rien » (fill or kill).",
+    ""
+   ],
+   "rappel_cours": "Exécuter et annuler : exécution partielle possible, solde annulé. Tout ou rien : tout ou rien, immédiatement.",
+   "source": "Règles de marché Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-020",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Transparence",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "En quoi consiste la transparence post-négociation ?",
+   "propositions": [
+    "La publication du prix, du volume et de l'heure des transactions",
+    "La publication des meilleures offres d'achat et de vente en attente",
+    "La publication des résultats annuels des sociétés cotées",
+    "La transmission à l'AMF de l'identité des clients finaux"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La transparence post-négociation impose de rendre publics le prix, le volume et l'heure des transactions exécutées, aussi près que possible du temps réel. Des publications différées sont possibles pour les transactions de taille importante.",
+   "pourquoi_faux": [
+    "",
+    "Les offres en attente relèvent de la transparence pré-négociation.",
+    "Les résultats des sociétés relèvent de l'information financière des émetteurs.",
+    "La déclaration des transactions au régulateur (reporting) n'est pas publique."
+   ],
+   "rappel_cours": "Pré : prix et quantités proposés. Post : prix, volume et heure des transactions faites.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 6, 10, 20 et 21",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-021",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Transparence",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une plateforme peut être dispensée de la transparence pré-négociation pour certains ordres. Lequel de ces cas justifie cette dérogation ?",
+   "propositions": [
+    "Un ordre passé pendant la première heure de séance",
+    "Un ordre portant sur une action du CAC 40",
+    "Un ordre passé par un client particulier",
+    "Un ordre de taille élevée par rapport au marché"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Des dérogations à la transparence pré-négociation existent notamment pour les ordres de taille élevée (large in scale), les systèmes fondés sur un prix de référence, les transactions négociées et les ordres en attente dans un système de gestion des ordres. Ces dérogations protègent les ordres de grande taille de l'impact de marché.",
+   "pourquoi_faux": [
+    "Le moment de la passation de l'ordre ne justifie pas de dérogation.",
+    "L'appartenance à un indice ne justifie pas de dérogation.",
+    "Le statut de particulier ne justifie pas de dérogation.",
+    ""
+   ],
+   "rappel_cours": "Dérogations pré-négociation : taille élevée, prix de référence, transactions négociées, gestion des ordres.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-022",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Transparence",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un PSI négocie de gré à gré une transaction sur actions, hors plateforme. Par quel intermédiaire est-elle rendue publique ?",
+   "propositions": [
+    "Le dépositaire central",
+    "Un dispositif de publication agréé (APA)",
+    "Le bulletin des annonces légales obligatoires (BALO)",
+    "Le site internet de l'émetteur des actions"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les PSI rendent publiques les transactions qu'ils concluent hors plateforme par l'intermédiaire d'un dispositif de publication agréé (Approved Publication Arrangement, APA).",
+   "pourquoi_faux": [
+    "Le dépositaire central assure le règlement-livraison, pas la transparence.",
+    "",
+    "Le BALO publie des informations légales des sociétés, pas les transactions.",
+    "L'émetteur ne publie pas les transactions de gré à gré sur ses titres."
+   ],
+   "rappel_cours": "APA : publication des transactions de gré à gré. ARM : déclaration des transactions au régulateur.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 20 et 21",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-023",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Transparence",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la finalité de la transparence pré-négociation pour un investisseur ?",
+   "propositions": [
+    "Voir les prix et quantités disponibles avant d'agir",
+    "Obtenir la garantie d'un prix d'exécution",
+    "Connaître l'identité des acheteurs et vendeurs",
+    "Connaître les prévisions de résultats de l'émetteur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La transparence pré-négociation permet de connaître les prix acheteurs et vendeurs et la profondeur du carnet, pour évaluer les conditions d'exécution avant de passer un ordre. Elle contribue à la formation des prix.",
+   "pourquoi_faux": [
+    "",
+    "La transparence n'offre aucune garantie d'exécution.",
+    "L'identité des intervenants n'est pas publiée.",
+    "Ce n'est pas une information de marché sur les ordres."
+   ],
+   "rappel_cours": "Pré-négociation : prix et profondeur du carnet, sans l'identité des intervenants.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-024",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Participants aux marchés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui peut, en principe, être membre d'un marché réglementé et y passer des ordres directement ?",
+   "propositions": [
+    "Les PSI et banques admis par l'opérateur du marché",
+    "Uniquement les sociétés cotées sur ce marché",
+    "Tout investisseur particulier qui en fait la demande",
+    "Uniquement la Banque de France et le Trésor"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les membres d'un marché réglementé sont principalement des PSI et des établissements de crédit, admis selon les règles non discrétionnaires de l'opérateur. Les investisseurs passent leurs ordres par l'intermédiaire de ces membres.",
+   "pourquoi_faux": [
+    "",
+    "Être coté ne donne pas la qualité de membre.",
+    "Les particuliers passent par un intermédiaire membre.",
+    "La qualité de membre n'est pas réservée à la Banque de France."
+   ],
+   "rappel_cours": "Membres de marché : PSI et banques admis par l'opérateur ; les investisseurs passent par eux.",
+   "source": "Directive 2014/65/UE, art. 53",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-025",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Participants aux marchés",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qui caractérise la négociation algorithmique à haute fréquence ?",
+   "propositions": [
+    "Une négociation manuelle, ordre par ordre, par des opérateurs",
+    "Des algorithmes rapides, à très faible latence et forts débits de messages",
+    "Des opérations réservées aux particuliers sur Internet",
+    "Des transactions réalisées uniquement au fixing de clôture"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La négociation à haute fréquence est une technique de négociation algorithmique utilisant des infrastructures réduisant la latence (colocalisation, accès direct), des algorithmes décidant sans intervention humaine, et des débits intraday de messages élevés. MIF 2 impose des contrôles et l'enregistrement des ordres.",
+   "pourquoi_faux": [
+    "Elle est automatisée, sans intervention humaine ordre par ordre.",
+    "",
+    "Elle est le fait de professionnels dotés d'infrastructures spécifiques.",
+    "La haute fréquence agit tout au long de la séance, pas seulement au fixing."
+   ],
+   "rappel_cours": "HFT : algorithmes, faible latence, nombreux messages ; encadrée par MIF 2.",
+   "source": "Directive 2014/65/UE, art. 4(1)(40) et 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-026",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Participants aux marchés",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Une petite société cotée confie à un PSI un contrat de liquidité. Quel est l'objet de ce contrat ?",
+   "propositions": [
+    "Faire monter le cours avant une augmentation de capital",
+    "Remplacer l'obligation d'information permanente",
+    "Favoriser la liquidité et la régularité des cotations",
+    "Garantir aux actionnaires un cours minimum"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le contrat de liquidité, pratique de marché admise par l'AMF, permet à un PSI d'intervenir au nom de l'émetteur pour favoriser la liquidité et la régularité des cotations. Il ne doit pas entraver le fonctionnement du marché ni orienter les cours.",
+   "pourquoi_faux": [
+    "Orienter les cours serait une manipulation de marché.",
+    "Il ne dispense d'aucune obligation d'information.",
+    "",
+    "Un contrat de liquidité ne garantit aucun cours."
+   ],
+   "rappel_cours": "Contrat de liquidité : pratique de marché admise ; liquidité et régularité, jamais orientation des cours.",
+   "source": "Décision AMF n° 2021-01 relative aux contrats de liquidité ; Règlement (UE) n° 596/2014, art. 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-027",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Données de marché",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que le code ISIN ?",
+   "propositions": [
+    "Le code identifiant une entité juridique dans les transactions",
+    "Le code identifiant une plateforme de négociation",
+    "Un code de 12 caractères identifiant un instrument financier",
+    "Le numéro d'agrément d'un PSI auprès de l'AMF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le code ISIN (International Securities Identification Number), norme ISO 6166, comporte 12 caractères. Les deux premiers indiquent le pays de l'émetteur ou de l'émission (FR pour la France).",
+   "pourquoi_faux": [
+    "L'identifiant d'une entité juridique est le LEI.",
+    "Une plateforme de négociation est identifiée par son code MIC.",
+    "",
+    "Le numéro d'agrément n'est pas le code ISIN."
+   ],
+   "rappel_cours": "ISIN : instrument (12 car.) ; LEI : entité (20 car.) ; MIC : plateforme (4 car.).",
+   "source": "Norme ISO 6166",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-028",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Données de marché",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quoi sert le LEI (Legal Entity Identifier) ?",
+   "propositions": [
+    "À identifier un instrument financier",
+    "À mesurer la liquidité d'un titre sur ses plateformes",
+    "À donner la note de crédit d'un émetteur d'obligations",
+    "À identifier une entité juridique de manière unique"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le LEI est un code de 20 caractères (norme ISO 17442) qui identifie de façon unique une entité juridique. Il est requis notamment dans les déclarations de transactions MiFIR et EMIR. Un client personne morale doit en disposer pour qu'un PSI puisse exécuter ses ordres.",
+   "pourquoi_faux": [
+    "Un instrument est identifié par son code ISIN.",
+    "Le LEI n'est pas un indicateur de liquidité.",
+    "Le LEI n'est pas une notation.",
+    ""
+   ],
+   "rappel_cours": "Pas de LEI, pas de transaction pour une personne morale (« no LEI, no trade »).",
+   "source": "Norme ISO 17442 ; Règlement (UE) n° 600/2014, art. 26",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-029",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Données de marché",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Que désigne la « déclaration des transactions » (transaction reporting) imposée aux PSI par MiFIR ?",
+   "propositions": [
+    "L'envoi au client d'un avis d'opéré",
+    "La transmission de leurs transactions au régulateur, au plus tard à J+1",
+    "La publication annuelle des cinq premières plateformes utilisées",
+    "La publication en temps réel des transactions au public"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les PSI qui exécutent des transactions sur instruments financiers en déclarent le détail (instrument, prix, quantité, identification du client et du décideur…) à l'autorité compétente aussi vite que possible, au plus tard à la fin du jour ouvré suivant. Ils peuvent passer par un mécanisme de déclaration agréé (ARM). Ces données servent à la surveillance des abus de marché.",
+   "pourquoi_faux": [
+    "L'avis d'opéré est une information du client.",
+    "",
+    "La publication des principales plateformes est une autre obligation, qui a d'ailleurs été supprimée.",
+    "La publication au public relève de la transparence post-négociation."
+   ],
+   "rappel_cours": "Reporting MiFIR : J+1 au régulateur, éventuellement via un ARM.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 26",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-030",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Données de marché",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur un site d'information grand public, les cours de bourse sont souvent affichés avec un décalage de 15 minutes. Pourquoi ?",
+   "propositions": [
+    "Le temps réel est payant ; le différé est gratuit",
+    "Les sociétés cotées l'exigent pour éviter la spéculation",
+    "L'AMF interdit la diffusion de cours en temps réel aux particuliers",
+    "Le cours n'est connu qu'au fixing de clôture"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les données de marché sont commercialisées par les plateformes et des fournisseurs de données. MiFIR impose de les fournir à des conditions commerciales raisonnables, et de les mettre gratuitement à disposition 15 minutes après leur publication.",
+   "pourquoi_faux": [
+    "",
+    "Les émetteurs n'imposent pas ce différé.",
+    "L'AMF n'interdit pas l'accès au temps réel.",
+    "Le cours est connu en continu pendant la séance."
+   ],
+   "rappel_cours": "Données en temps réel : payantes ; gratuites après un différé de 15 minutes.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-007",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Bilan",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Dans un bilan, où figurent les immobilisations corporelles (terrains, bâtiments, machines) ?",
+   "propositions": [
+    "À l'actif, parmi les éléments durables",
+    "Dans les capitaux propres",
+    "Dans le compte de résultat, en charges",
+    "Au passif, parmi les dettes à long terme"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'actif recense ce que l'entreprise possède ou contrôle : actif immobilisé (immobilisations incorporelles, corporelles et financières) et actif circulant (stocks, créances, trésorerie). Le passif recense les ressources : capitaux propres et dettes.",
+   "pourquoi_faux": [
+    "",
+    "Les capitaux propres sont une ressource, au passif.",
+    "Seul leur amortissement figure en charge au compte de résultat.",
+    "Le passif retrace les ressources, pas les biens."
+   ],
+   "rappel_cours": "Actif = emplois (ce que l'on possède). Passif = ressources (capitaux propres + dettes).",
+   "source": "Plan comptable général",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-008",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Compte de résultat",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure l'excédent brut d'exploitation (EBE) ?",
+   "propositions": [
+    "Le résultat de l'exploitation avant amortissements, frais financiers et impôt",
+    "La trésorerie disponible en fin d'exercice",
+    "Le bénéfice net revenant aux actionnaires",
+    "Le total des ventes de l'exercice, hors taxes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'EBE est un solde intermédiaire de gestion : valeur ajoutée + subventions d'exploitation − impôts et taxes − charges de personnel. Il mesure la performance de l'exploitation indépendamment des choix de financement, d'amortissement et de la fiscalité. Il est proche de l'EBITDA.",
+   "pourquoi_faux": [
+    "",
+    "L'EBE n'est pas un solde de trésorerie au bilan.",
+    "Le bénéfice net vient après amortissements, résultat financier et impôt.",
+    "Le total des ventes est le chiffre d'affaires."
+   ],
+   "rappel_cours": "EBE ≈ EBITDA : avant dotations aux amortissements, résultat financier et impôt.",
+   "source": "Plan comptable général, soldes intermédiaires de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-009",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Ratios financiers",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société a un résultat net de 12 M€ et des capitaux propres de 80 M€. Quelle est sa rentabilité des capitaux propres (ROE) ?",
+   "propositions": [
+    "6,7 %",
+    "80 %",
+    "12 %",
+    "15 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "ROE = résultat net / capitaux propres = 12 / 80 = 15 %. Il mesure la rentabilité des fonds apportés par les actionnaires.",
+   "pourquoi_faux": [
+    "C'est l'inverse du bon ratio (80/12 ≈ 6,7), exprimé à tort en pourcentage.",
+    "Ce chiffre ne correspond à aucun calcul pertinent.",
+    "12 % correspond au résultat rapporté à 100, sans lien avec les capitaux propres.",
+    ""
+   ],
+   "rappel_cours": "ROE = résultat net / capitaux propres.",
+   "source": "Analyse financière, ratios usuels",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-010",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Ratios financiers",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une action cote 40 € et la société verse un dividende de 1,60 € par action. Quel est le rendement de l'action ?",
+   "propositions": [
+    "1,6 %",
+    "2,5 %",
+    "25 %",
+    "4 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Rendement = dividende / cours = 1,60 / 40 = 4 %.",
+   "pourquoi_faux": [
+    "1,6 est le montant du dividende en euros.",
+    "2,5 % ne correspond pas au rapport dividende / cours.",
+    "25 est le rapport cours / dividende, pas un rendement.",
+    ""
+   ],
+   "rappel_cours": "Rendement de l'action = dividende par action / cours.",
+   "source": "Analyse financière, ratios usuels",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-011",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Bilan",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'appelle-t-on l'endettement net (ou dette nette) d'une société ?",
+   "propositions": [
+    "Les dettes envers les fournisseurs",
+    "Le total du passif inscrit au bilan",
+    "Les dettes financières moins la trésorerie",
+    "Les capitaux propres diminués du résultat net"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Dette nette = dettes financières (emprunts bancaires, obligataires…) − trésorerie et équivalents. Rapportée aux capitaux propres, elle donne le gearing ; rapportée à l'EBE, elle mesure la capacité de remboursement.",
+   "pourquoi_faux": [
+    "Les dettes fournisseurs sont des dettes d'exploitation, non financières.",
+    "Le total du passif inclut les capitaux propres.",
+    "",
+    "Ce calcul n'a pas de sens financier."
+   ],
+   "rappel_cours": "Dette nette = dettes financières − trésorerie. Gearing = dette nette / capitaux propres.",
+   "source": "Analyse financière, ratios usuels",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-012",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Compte de résultat",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société enregistre une forte dotation aux amortissements. Quel est l'effet direct sur sa trésorerie de l'exercice ?",
+   "propositions": [
+    "Une hausse de trésorerie égale à la dotation",
+    "Aucun : c'est une charge calculée, sans décaissement",
+    "Une baisse de trésorerie égale à la moitié de la dotation",
+    "Une baisse de trésorerie égale à la dotation"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La dotation aux amortissements constate la dépréciation d'un actif sur sa durée d'utilisation. Elle réduit le résultat mais ne donne pas lieu à un décaissement : le décaissement a eu lieu lors de l'achat de l'immobilisation. C'est pourquoi on la réintègre pour calculer la capacité d'autofinancement.",
+   "pourquoi_faux": [
+    "Une dotation ne crée pas de trésorerie, même si elle réduit l'impôt.",
+    "",
+    "Ce calcul ne repose sur aucune règle.",
+    "La dotation ne donne lieu à aucun décaissement."
+   ],
+   "rappel_cours": "Amortissement : charge non décaissable, réintégrée dans la CAF.",
+   "source": "Plan comptable général",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-013",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Information périodique",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai une société cotée sur un marché réglementé doit-elle publier son rapport financier semestriel ?",
+   "propositions": [
+    "2 mois après la fin du semestre",
+    "4 mois après la fin du semestre",
+    "3 mois après la fin du semestre",
+    "6 mois après la fin du semestre"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les émetteurs dont les titres sont admis sur un marché réglementé publient leur rapport financier annuel dans les 4 mois suivant la clôture de l'exercice et leur rapport financier semestriel dans les 3 mois suivant la fin du premier semestre.",
+   "pourquoi_faux": [
+    "Le délai est de 3 mois, pas de 2.",
+    "4 mois est le délai du rapport financier annuel.",
+    "",
+    "6 mois serait beaucoup trop tardif."
+   ],
+   "rappel_cours": "RFA : 4 mois. RFS : 3 mois.",
+   "source": "Directive 2004/109/CE (Transparence), art. 4 et 5 ; RG AMF, art. 222-3 et 222-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-014",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Information permanente",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quand un émetteur doit-il, en principe, publier une information privilégiée le concernant ?",
+   "propositions": [
+    "Uniquement si l'AMF le lui demande",
+    "Lors de la publication de ses prochains comptes",
+    "Dans un délai d'un mois",
+    "Dès que possible"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'émetteur rend publique dès que possible toute information privilégiée qui le concerne directement. Il peut, sous sa responsabilité, en différer la publication si celle-ci risque de porter atteinte à ses intérêts légitimes, si le retard n'est pas susceptible d'induire le public en erreur et s'il peut assurer la confidentialité de l'information.",
+   "pourquoi_faux": [
+    "L'obligation existe sans demande de l'AMF.",
+    "Attendre les prochains comptes priverait le marché d'une information utile.",
+    "Aucun délai d'un mois n'est prévu.",
+    ""
+   ],
+   "rappel_cours": "Information permanente : publication dès que possible ; différé possible sous conditions strictes.",
+   "source": "Règlement (UE) n° 596/2014 (MAR), art. 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-015",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Franchissements de seuils",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un investisseur franchit à la hausse le seuil de 5 % du capital d'une société cotée sur Euronext Paris. Dans quel délai doit-il le déclarer à la société et à l'AMF ?",
+   "propositions": [
+    "Dans un délai de 15 jours calendaires",
+    "Lors de la prochaine assemblée générale",
+    "Dans le mois suivant le franchissement",
+    "Avant la clôture du 4e jour de négociation suivant"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Toute personne qui franchit, à la hausse ou à la baisse, un des seuils légaux (5 %, 10 %, 15 %, 20 %, 25 %, 30 %, 1/3, 50 %, 2/3, 90 % et 95 % du capital ou des droits de vote) doit en informer la société et l'AMF au plus tard avant la clôture du quatrième jour de négociation suivant le franchissement.",
+   "pourquoi_faux": [
+    "Le délai est de 4 jours de négociation.",
+    "La déclaration ne peut attendre l'assemblée générale.",
+    "Le délai n'est pas d'un mois.",
+    ""
+   ],
+   "rappel_cours": "Seuils légaux à partir de 5 % ; déclaration sous 4 jours de négociation.",
+   "source": "C. com., art. L. 233-7 ; RG AMF, art. 223-14",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-016",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Information périodique",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société cotée sur un marché réglementé établit des comptes consolidés. Selon quel référentiel comptable doit-elle les présenter ?",
+   "propositions": [
+    "Les normes IFRS adoptées par l'Union européenne",
+    "Le plan comptable général français uniquement",
+    "Le référentiel de son choix, mentionné en annexe",
+    "Les normes comptables américaines (US GAAP)"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Depuis 2005, les sociétés dont les titres sont admis sur un marché réglementé de l'Union établissent leurs comptes consolidés selon les normes IFRS adoptées par l'Union européenne. Leurs comptes sociaux restent établis selon les normes nationales.",
+   "pourquoi_faux": [
+    "",
+    "Le plan comptable français régit les comptes sociaux, non les comptes consolidés des sociétés cotées.",
+    "Le choix du référentiel n'est pas libre.",
+    "Les US GAAP ne sont pas le référentiel exigé dans l'Union."
+   ],
+   "rappel_cours": "Sociétés cotées : comptes consolidés en IFRS (UE) ; comptes sociaux en normes françaises.",
+   "source": "Règlement (CE) n° 1606/2002",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-017",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des particuliers",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un particulier perçoit des dividendes d'actions françaises détenues sur un compte-titres ordinaire et opte pour le barème progressif de l'impôt sur le revenu. Quelle affirmation est exacte ?",
+   "propositions": [
+    "L'option ne vaut que pour ce dividende ; ses autres revenus mobiliers restent au PFU",
+    "Ses dividendes sont exonérés d'impôt sur le revenu",
+    "Il échappe aux prélèvements sociaux",
+    "Il bénéficie d'un abattement de 40 % sur ses dividendes"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'option pour le barème progressif est globale (tous les revenus et gains concernés par le PFU de l'année) et annuelle. Elle ouvre droit à l'abattement de 40 % sur les dividendes, qui ne s'applique pas sous le PFU. Les prélèvements sociaux restent dus.",
+   "pourquoi_faux": [
+    "L'option pour le barème est globale : elle s'applique à tous les revenus et plus-values entrant dans le champ du PFU.",
+    "Les dividendes restent imposables au barème.",
+    "Les prélèvements sociaux restent dus quel que soit le mode d'imposition.",
+    ""
+   ],
+   "rappel_cours": "Option barème : globale, annuelle, irrévocable pour l'année ; abattement de 40 % sur les dividendes.",
+   "source": "CGI, art. 200 A et 158, 3-2°",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-018",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des particuliers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un investisseur effectue un premier retrait partiel sur son PEA ouvert depuis 3 ans, hors cas dérogatoires. Quelle est la conséquence ?",
+   "propositions": [
+    "Le plan est clôturé et le gain est imposé",
+    "Le plan reste ouvert, mais les versements sont bloqués pendant un an",
+    "Le gain est exonéré d'impôt sur le revenu, seuls les prélèvements sociaux étant dus",
+    "Rien : les retraits sont libres et sans conséquence après 2 ans"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Avant 5 ans, tout retrait entraîne en principe la clôture du PEA et l'imposition du gain net, sauf exceptions (licenciement, invalidité, retraite anticipée, création ou reprise d'entreprise). Après 5 ans, les retraits sont possibles sans clôture : le gain est exonéré d'impôt sur le revenu et seuls les prélèvements sociaux sont dus.",
+   "pourquoi_faux": [
+    "",
+    "Le blocage des versements n'est pas la sanction d'un retrait avant 5 ans.",
+    "L'exonération d'impôt sur le revenu n'est acquise qu'à partir de 5 ans.",
+    "Avant 5 ans, un retrait non dérogatoire n'est pas sans conséquence."
+   ],
+   "rappel_cours": "PEA : avant 5 ans, retrait = clôture (sauf exceptions) ; après 5 ans, exonération d'IR.",
+   "source": "CGI, art. 150-0 A et 157, 5° bis ; C. mon. fin., art. L. 221-32",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-019",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des particuliers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment sont traitées, en principe, les moins-values de cession de valeurs mobilières réalisées par un particulier sur un compte-titres ordinaire ?",
+   "propositions": [
+    "Elles sont définitivement perdues",
+    "Elles ouvrent droit à un crédit d'impôt de 12,8 %",
+    "Elles s'imputent sur les plus-values de même nature, sur 10 ans",
+    "Elles s'imputent sur le revenu global sans limite"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les moins-values de cession de valeurs mobilières s'imputent sur les plus-values de même nature réalisées la même année, puis sur celles des dix années suivantes. Elles ne s'imputent pas sur le revenu global.",
+   "pourquoi_faux": [
+    "Elles ne sont pas perdues : elles sont reportables.",
+    "Aucun crédit d'impôt n'est attaché aux moins-values.",
+    "",
+    "Elles ne s'imputent pas sur le revenu global."
+   ],
+   "rappel_cours": "Moins-values : imputables sur les plus-values de même nature, report sur 10 ans.",
+   "source": "CGI, art. 150-0 D, 11",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-020",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des particuliers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est l'impôt dû, en principe, par un particulier sur le patrimoine immobilier qu'il détient au-delà d'un certain seuil ?",
+   "propositions": [
+    "L'impôt sur la fortune immobilière (IFI)",
+    "Le prélèvement forfaitaire unique",
+    "La taxe sur les transactions financières",
+    "L'impôt de solidarité sur la fortune (ISF), qui porte sur tous ses actifs"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Depuis 2018, l'IFI remplace l'ISF. Il ne porte que sur les actifs immobiliers, détenus directement ou indirectement, lorsque leur valeur nette dépasse 1,3 M€. Les placements financiers (actions, obligations) n'y entrent pas, sauf leur fraction représentative d'immobilier.",
+   "pourquoi_faux": [
+    "",
+    "Le PFU concerne les revenus et plus-values mobiliers.",
+    "La taxe sur les transactions financières frappe certaines acquisitions d'actions, pas la détention d'un patrimoine.",
+    "L'ISF a été supprimé et remplacé par l'IFI en 2018."
+   ],
+   "rappel_cours": "IFI : patrimoine immobilier net > 1,3 M€ ; les valeurs mobilières non immobilières sont exclues.",
+   "source": "CGI, art. 964 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-021",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des particuliers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel avantage fiscal offre un contrat d'assurance vie de plus de 8 ans lors d'un rachat ?",
+   "propositions": [
+    "Une déduction des primes versées du revenu imposable",
+    "Aucun : la fiscalité ne dépend pas de la durée du contrat",
+    "Un abattement annuel sur les produits rachetés",
+    "Une exonération totale des prélèvements sociaux"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Après 8 ans, les produits rachetés bénéficient d'un abattement annuel de 4 600 € (personne seule) ou 9 200 € (couple soumis à imposition commune). Au-delà, ils sont imposés à 7,5 % ou 12,8 % selon l'encours des primes, ou au barème sur option. Les prélèvements sociaux restent dus.",
+   "pourquoi_faux": [
+    "Les primes versées sur un contrat d'assurance vie classique ne sont pas déductibles du revenu.",
+    "La durée du contrat détermine au contraire la fiscalité des rachats.",
+    "",
+    "Les prélèvements sociaux restent dus sur les produits."
+   ],
+   "rappel_cours": "Assurance vie > 8 ans : abattement de 4 600 / 9 200 € ; puis 7,5 % (ou 12,8 % au-delà de 150 000 € de primes).",
+   "source": "CGI, art. 125-0 A et 200 A",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-022",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des particuliers",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est le plafond de versements d'un PEA-PME ?",
+   "propositions": [
+    "75 000 €, indépendant du PEA classique",
+    "225 000 €, plafond commun avec le PEA classique",
+    "150 000 €, en plus des versements sur le PEA classique",
+    "Il n'existe aucun plafond"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PEA-PME est plafonné à 225 000 € de versements. Ce plafond est commun avec celui du PEA classique (150 000 €) : le total des versements sur les deux plans ne peut pas dépasser 225 000 €.",
+   "pourquoi_faux": [
+    "Ce plafond n'existe plus et le PEA-PME n'est pas indépendant du PEA.",
+    "",
+    "150 000 € est le plafond du PEA classique.",
+    "Le PEA-PME est plafonné."
+   ],
+   "rappel_cours": "PEA : 150 000 €. PEA-PME : 225 000 €, plafond global commun.",
+   "source": "C. mon. fin., art. L. 221-32-1 ; CGI, art. 163 quinquies D",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-023",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des sociétés",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Une PME éligible réalise un bénéfice imposable de 100 000 €. Comment ce bénéfice est-il imposé à l'impôt sur les sociétés ?",
+   "propositions": [
+    "À 15 % sur la totalité",
+    "À 15 % jusqu'à 42 500 €, puis à 25 %",
+    "À 33 1/3 % sur la totalité",
+    "À 25 % sur la totalité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les PME dont le chiffre d'affaires est inférieur à 10 M€, au capital entièrement libéré et détenu à au moins 75 % par des personnes physiques, bénéficient d'un taux réduit de 15 % jusqu'à 42 500 € de bénéfice. Le taux normal de 25 % s'applique au-delà. Impôt : 42 500 × 15 % + 57 500 × 25 % = 6 375 + 14 375 = 20 750 €.",
+   "pourquoi_faux": [
+    "Le taux réduit est plafonné à 42 500 € de bénéfice.",
+    "",
+    "L'ancien taux de 33 1/3 % ne s'applique plus.",
+    "Les PME éligibles bénéficient d'un taux réduit sur la première tranche."
+   ],
+   "rappel_cours": "IS : 25 % ; taux réduit PME de 15 % jusqu'à 42 500 €.",
+   "source": "CGI, art. 219",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-024",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des sociétés",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une société mère détient depuis 3 ans 10 % du capital d'une filiale. Sous le régime mère-fille, comment sont imposés les dividendes reçus ?",
+   "propositions": [
+    "Ils sont totalement exonérés, sans aucune réintégration",
+    "Ils sont exonérés, sauf une quote-part de 5 %",
+    "Ils sont imposés à l'IS au taux normal",
+    "Ils sont imposés au PFU"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le régime mère-fille s'applique aux participations d'au moins 5 % du capital, conservées au moins 2 ans. Les dividendes sont exonérés d'IS, à l'exception d'une quote-part de frais et charges de 5 % (réduite à 1 % dans certains cas d'intégration fiscale). Il évite la double imposition économique.",
+   "pourquoi_faux": [
+    "Une quote-part de frais et charges est réintégrée.",
+    "",
+    "Le régime mère-fille évite justement cette imposition au taux normal.",
+    "Le PFU concerne les particuliers."
+   ],
+   "rappel_cours": "Mère-fille : ≥ 5 %, 2 ans ; exonération sauf quote-part de 5 %.",
+   "source": "CGI, art. 145 et 216",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-025",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des sociétés",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société soumise à l'IS cède des titres de participation détenus depuis plus de 2 ans. Comment est traitée la plus-value à long terme ?",
+   "propositions": [
+    "Elle est exonérée, sauf une quote-part de 12 %",
+    "Elle est imposée au PFU de 12,8 %",
+    "Elle est imposée au taux normal de 25 %",
+    "Elle est imposée au taux de 15 % sur la totalité"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les plus-values à long terme sur titres de participation détenus depuis au moins 2 ans sont exonérées, à l'exception d'une quote-part de frais et charges de 12 % du montant brut, imposée au taux normal (« niche Copé »).",
+   "pourquoi_faux": [
+    "",
+    "Le PFU est un régime des particuliers.",
+    "Un régime de faveur s'applique aux titres de participation détenus plus de 2 ans.",
+    "Le taux de 15 % est le taux réduit des PME."
+   ],
+   "rappel_cours": "Titres de participation > 2 ans : exonération, sauf quote-part de 12 %.",
+   "source": "CGI, art. 219, I-a quinquies",
    "a_verifier": false
   }
  ]

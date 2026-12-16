@@ -5,10 +5,10 @@
 |---|---|
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
-| 2. Banque de questions (500) | en cours : 418/500 (lots 1 à 5 faits) |
+| 2. Banque de questions (500) | en cours : 467/500 (lots 1 à 7 faits ; lot 8 T12 en relecture) |
 | 3. Finitions | 🟡 Script de validation déjà créé (`tools/valider.py`) ; guides restants |
 
-**Prochaine action :** lot 6 : **thème 5** (5.1 gouvernance produits, démarchage, vente à distance — catégorie A ; 5.2 prospectus et DIC — catégorie C), +24 questions, avec durcissement des exemples (T05-003 et T05-004 à vérifier). Ensuite T9 (+24), T12 (+19), T10 (+10) et T11 (+5), puis l'étape 3.
+**Prochaine action :** terminer le lot 8 (**T12**, 25 questions, relecture à l'aveugle en cours), puis le lot 9 : T10 (+10 : 10.1 acteurs du post-marché, 10.2 organisation) et T11 (+5 : 11.1 primaire, 11.2 introductions en bourse et placements), puis l'étape 3 (guides).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -94,15 +94,15 @@
 | T2 | 30 | exemples (durcis) + lot 5 |
 | T3 | 20 | exemples (durcis) + lot 5 |
 | T4 | 15 | exemples (durcis) + lot 5 |
-| T5 | 6 | exemples |
+| T5 | 30 | exemples (durcis) + lot 6 |
 | T6 | 95 | exemples + lot 1 |
 | T7 | 80 | exemples (durcis) + lot 3 |
 | T8 | 95 | exemples (durcis) + lot 2 |
-| T9 | 6 | exemples |
+| T9 | 30 | exemples (durcis) + lot 7 |
 | T10 | 5 | exemples |
 | T11 | 5 | exemples |
-| T12 | 6 | exemples |
-| **Total** | **418** (132 A, 286 C) | |
+| T12 | 25 | exemples (durcis) + lot 8 |
+| **Total** | **485** (155 A, 330 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -155,6 +155,17 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - T02-012 : bonne réponse reformulée en « refuser, ou à défaut signaler à la conformité ».
   - T03-006 : explication complétée par le critère des groupes.
 - Incertitudes : T02-017 et T04-014 restent « à vérifier ».
+
+## Lot 6 : thème 5 (24 nouvelles questions) et lot 7 : thème 9 (24 nouvelles questions)
+- T5 : 6 → 30.
+  - 5.1 (catégorie A, 20 questions) : gouvernance des produits (marché cible positif et négatif, 5 critères ESMA, vente hors marché cible, remontées d'information, réexamen) ; démarchage (définition, exclusions, personnes habilitées, informations, fonds, produits interdits, rétractation, délai de réflexion de 48 h) ; vente à distance.
+  - 5.2 (catégorie C, 10 questions) : DIC PRIIPs (rédaction, rubriques, fin du DICI en 2023, 4 scénarios) ; Prospectus (dispenses, seuil de 150 personnes, supplément, validité de 12 mois).
+  - Le marqueur « à vérifier » est retiré sur T05-003 et T05-004.
+  - Relecture à l'aveugle : 30/30. Retouches : T05-001 (accord grammatical), T05-016 (le distracteur « aucun délai » est remplacé, pour éviter l'ambiguïté), T05-026 (énoncé simplifié).
+  - Restent « à vérifier » : T05-014 (seuils des personnes morales, D. 341-1), T05-016 (délai de réflexion de 48 h) et T05-018 (interdiction de recevoir des espèces), Légifrance étant inaccessible.
+- T9 : 6 → 30. Plateformes (OTF, internalisateur systématique), meilleure exécution, cotation Euronext (pré-ouverture, réservation), ordres (au marché, limité, stop, plage, meilleure limite), validité (« exécuter et annuler »), transparence pré- et post-négociation, dérogations, APA, participants (membres, trading à haute fréquence, contrat de liquidité), données (ISIN, LEI, reporting MiFIR, différé de 15 minutes).
+  - Relecture à l'aveugle : 30/30. Retouche : T09-013 (portée de la priorité précisée). Reste « à vérifier » : T09-018 (validité maximale d'un an de l'ordre à révocation).
+- Biais de longueur : T5 à 0 % pour la bonne réponse la plus longue et 13 % pour la plus courte ; T9 à 0 % / 0 %.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
