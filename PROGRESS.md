@@ -3,12 +3,14 @@
 ## État
 | Étape | Statut |
 |---|---|
-| 0. Recherche | ✅ Terminée, **en attente de validation** |
+| 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ⏳ À faire (plan à proposer, puis accord) |
 | 2. Banque de questions (500) | ⏳ À faire |
 | 3. Finitions | ⏳ À faire |
 
-**Prochaine action :** attendre l'accord sur l'étape 0, puis proposer le plan de l'étape 1.
+**Prochaine action :** pousser sur GitHub (connexion GitHub en attente), puis proposer le plan de l'étape 1. Étape 0 validée par l'utilisateur.
+
+**Dépôt :** https://github.com/55y6m57rs2-code/amf-entrainement (commit + push après chaque lot)
 
 ---
 
