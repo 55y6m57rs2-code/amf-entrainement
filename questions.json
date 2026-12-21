@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-7"
+  "lot": "theme-8"
  },
  "questions": [
   {
@@ -20793,6 +20793,1194 @@
    ],
    "rappel_cours": "ART ou EMT importants : supervision par l'ABE.",
    "source": "Règlement (UE) 2023/1114 (MiCA), art. 43 et 117",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-096",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Société de gestion",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel capital initial minimal est exigé, en principe, d'une société de gestion de portefeuille gérant des OPCVM ou des FIA ?",
+   "propositions": [
+    "50 000 €",
+    "125 000 €",
+    "5 000 000 €",
+    "1 000 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une société de gestion d'OPCVM ou de FIA doit disposer d'un capital initial d'au moins 125 000 €, complété de 0,02 % des encours dépassant 250 M€, dans la limite de 10 M€.",
+   "pourquoi_faux": [
+    "50 000 € est un montant sans rapport avec cette exigence.",
+    "",
+    "5 000 000 € dépasse largement l'exigence de base.",
+    "1 000 000 € dépasse l'exigence de base."
+   ],
+   "rappel_cours": "SGP : 125 000 € + 0,02 % au-delà de 250 M€ d'encours.",
+   "source": "Directive 2009/65/CE, art. 7 ; directive 2011/61/UE, art. 9 ; RG AMF, art. 317-2",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-097",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Valorisateur",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel acteur calcule, en pratique, la valeur liquidative d'un OPC ?",
+   "propositions": [
+    "Le commissaire aux comptes",
+    "L'AMF",
+    "Le distributeur",
+    "Le valorisateur, pour la société de gestion"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le calcul de la valeur liquidative est souvent délégué à un valorisateur (administrateur de fonds). La société de gestion en reste responsable, et le dépositaire contrôle la régularité du calcul.",
+   "pourquoi_faux": [
+    "Le commissaire aux comptes certifie les comptes, il ne calcule pas la VL.",
+    "L'AMF ne calcule pas les VL.",
+    "Le distributeur commercialise les parts.",
+    ""
+   ],
+   "rappel_cours": "VL : calculée par le valorisateur, contrôlée par le dépositaire.",
+   "source": "RG AMF, art. 411-64 et 323-18",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-098",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Dépositaire",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Des titres conservés par le dépositaire d'un OPCVM sont perdus chez un sous-conservateur. Quelle est l'obligation du dépositaire ?",
+   "propositions": [
+    "Aucune, la perte est imputable au sous-conservateur",
+    "Restituer sans retard les titres ou leur valeur",
+    "Attendre une décision de l'AMF",
+    "Informer les porteurs, sans plus"
+   ],
+   "bonne_reponse": 1,
+   "explication": "En cas de perte d'un instrument financier conservé, le dépositaire d'un OPCVM doit restituer sans retard un instrument identique ou le montant correspondant, même si la conservation a été déléguée. Il ne s'exonère qu'en cas d'événement extérieur échappant à son contrôle.",
+   "pourquoi_faux": [
+    "La délégation n'exonère pas le dépositaire.",
+    "",
+    "Le dépositaire n'attend pas une décision de l'AMF.",
+    "Une simple information ne suffit pas."
+   ],
+   "rappel_cours": "Dépositaire : obligation de restitution, même en cas de délégation.",
+   "source": "Directive 2009/65/CE, art. 24",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-099",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Conformité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Au sein d'une société de gestion, qui contrôle le respect des règles de bonne conduite et de la réglementation ?",
+   "propositions": [
+    "Le gérant financier de chaque fonds",
+    "Le dépositaire de l'OPC",
+    "Le commissaire aux comptes de la société",
+    "Le RCCI"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le RCCI, titulaire d'une carte professionnelle délivrée par l'AMF, est chargé de la fonction de conformité et du contrôle interne de la société de gestion. Il doit être indépendant des activités opérationnelles.",
+   "pourquoi_faux": [
+    "Le gérant ne se contrôle pas lui-même.",
+    "Le dépositaire contrôle les fonds, pas l'organisation de la société.",
+    "Le commissaire aux comptes certifie les comptes.",
+    ""
+   ],
+   "rappel_cours": "RCCI : carte AMF, fonction conformité indépendante.",
+   "source": "RG AMF, art. 313-66 et 321-30",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-100",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Distribution",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Une banque commercialise les fonds d'une société de gestion extérieure et perçoit une partie des frais de gestion. Comment s'appelle cette rémunération ?",
+   "propositions": [
+    "Un droit de garde",
+    "Une commission de surperformance",
+    "Une rétrocession",
+    "Un frais de sortie acquis au fonds"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La rétrocession est la part des frais de gestion reversée par la société de gestion au distributeur. Elle constitue un avantage qui doit améliorer la qualité du service et être communiquée au client.",
+   "pourquoi_faux": [
+    "Le droit de garde rémunère la conservation des titres.",
+    "La surperformance rémunère le gérant.",
+    "",
+    "Un frais acquis au fonds ne rémunère pas le distributeur."
+   ],
+   "rappel_cours": "Rétrocession : part des frais de gestion reversée au distributeur.",
+   "source": "RG AMF, art. 314-13 ; directive 2014/65/UE, art. 24 § 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-101",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Promotion du secteur",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quelle association représente les professionnels français de la gestion d'actifs ?",
+   "propositions": [
+    "La FBF (Fédération bancaire française)",
+    "L'AMF, par délégation",
+    "L'AFG",
+    "France Assureurs, pour la gestion"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'AFG représente et promeut les acteurs de la gestion pour compte de tiers. Elle élabore des codes de déontologie et des recommandations professionnelles.",
+   "pourquoi_faux": [
+    "La FBF représente les banques.",
+    "L'AMF est un régulateur, pas une association professionnelle.",
+    "",
+    "France Assureurs représente les assureurs."
+   ],
+   "rappel_cours": "AFG : association des gérants d'actifs.",
+   "source": "AFG",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-102",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Diversification",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel risque la diversification d'un portefeuille actions ne permet-elle pas d'éliminer ?",
+   "propositions": [
+    "Le risque d'un secteur particulier",
+    "Le risque de marché (systématique)",
+    "Le risque de faillite d'un émetteur isolé",
+    "Le risque propre à chaque société"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La diversification élimine le risque spécifique (diversifiable) mais laisse subsister le risque systématique, commun à l'ensemble du marché, que seul le bêta mesure.",
+   "pourquoi_faux": [
+    "Le risque sectoriel se réduit en diversifiant les secteurs.",
+    "",
+    "Le risque d'un émetteur isolé est dilué par la diversification.",
+    "Le risque propre à chaque société est réduit par la diversification."
+   ],
+   "rappel_cours": "Diversification : élimine le risque spécifique, pas le systématique.",
+   "source": "Théorie moderne du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-103",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Rééquilibrage",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un portefeuille visant 50 % d'actions en compte 60 % après une hausse des marchés. Que fait un gérant qui rééquilibre ?",
+   "propositions": [
+    "Il vend toutes ses actions",
+    "Il achète des actions pour atteindre 70 %",
+    "Il ne fait rien",
+    "Il vend des actions pour revenir à 50 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le rééquilibrage consiste à revenir périodiquement à l'allocation cible : on vend les classes d'actifs qui ont surperformé et on achète celles qui ont sous-performé. Il maintient le niveau de risque choisi.",
+   "pourquoi_faux": [
+    "Tout vendre ne correspond pas à l'allocation cible.",
+    "Acheter s'éloignerait encore de la cible.",
+    "Ne rien faire laisse dériver l'allocation.",
+    ""
+   ],
+   "rappel_cours": "Rééquilibrage : retour à l'allocation cible.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-104",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Core-satellite",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'une gestion de type « cœur-satellite » ?",
+   "propositions": [
+    "Un cœur passif complété de poches actives",
+    "Une gestion exclusivement monétaire",
+    "Un portefeuille investi dans un seul titre",
+    "Un fonds réservé aux satellites de télécommunication"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le cœur, souvent indiciel et peu coûteux, assure l'exposition principale au marché ; les satellites, plus actifs ou thématiques, cherchent la surperformance. Cette approche maîtrise les frais et le risque relatif.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une gestion monétaire.",
+    "Ce n'est pas une concentration sur un titre.",
+    "Le nom ne renvoie pas à un secteur."
+   ],
+   "rappel_cours": "Cœur passif + satellites actifs.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-105",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Frontière efficiente",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Deux portefeuilles ont la même volatilité ; le premier a un rendement attendu supérieur. Comment qualifier le second ?",
+   "propositions": [
+    "De portefeuille efficient",
+    "De portefeuille sans risque",
+    "De portefeuille dominé",
+    "De portefeuille de marché"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un portefeuille est dominé lorsqu'un autre offre un meilleur rendement pour le même risque, ou un risque plus faible pour le même rendement. Les portefeuilles efficients forment la frontière efficiente.",
+   "pourquoi_faux": [
+    "Un portefeuille efficient offre le meilleur rendement pour son risque.",
+    "Il a une volatilité, il n'est pas sans risque.",
+    "",
+    "Le portefeuille de marché est un portefeuille particulier de la frontière."
+   ],
+   "rappel_cours": "Dominé : même risque, rendement inférieur.",
+   "source": "Markowitz",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-106",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Gestion pilotée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans un PER en gestion pilotée, comment l'allocation évolue-t-elle à l'approche de la retraite ?",
+   "propositions": [
+    "La part des actifs risqués diminue progressivement",
+    "La part des actions augmente",
+    "Elle devient entièrement investie en crypto-actifs",
+    "Elle reste fixe jusqu'au départ"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La gestion pilotée à horizon désensibilise progressivement le portefeuille : la part des actifs à faible risque augmente à l'approche de la retraite, selon une grille définie (prudent, équilibré, dynamique).",
+   "pourquoi_faux": [
+    "",
+    "Augmenter les actions accroîtrait le risque en fin de parcours.",
+    "Les crypto-actifs ne servent pas à sécuriser l'épargne.",
+    "L'allocation évolue selon l'horizon."
+   ],
+   "rappel_cours": "Gestion pilotée : désensibilisation à l'approche de l'échéance.",
+   "source": "C. mon. fin., art. L. 224-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-107",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Profil de risque",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un client de 30 ans épargne pour sa retraite et accepte des fluctuations. Quelle allocation correspond le mieux à sa situation ?",
+   "propositions": [
+    "Une seule action, pour maximiser le gain",
+    "Un placement intégralement monétaire",
+    "Une allocation dynamique, surtout en actions",
+    "Un placement exclusivement en livret A"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un horizon long permet de supporter la volatilité des actions et de bénéficier de leur rendement supérieur à long terme. L'adéquation doit toutefois tenir compte de la tolérance au risque et de la capacité à subir des pertes.",
+   "pourquoi_faux": [
+    "Une seule action crée un risque de concentration.",
+    "Le monétaire est peu adapté à un horizon aussi long.",
+    "",
+    "Le livret ne permet pas de profiter de la prime de risque."
+   ],
+   "rappel_cours": "Horizon long : allocation actions plus importante possible.",
+   "source": "RG AMF, art. 314-44 ; règlement délégué 2017/565, art. 54",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-108",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Ratio d'information",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un fonds surperforme son indice de 2 % par an, avec une tracking error de 4 %. Quel est son ratio d'information ?",
+   "propositions": [
+    "0,5",
+    "2",
+    "1,75",
+    "8"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ratio d'information = surperformance / tracking error = 2 / 4 = 0,5. Il mesure la régularité de la surperformance par rapport au risque relatif pris.",
+   "pourquoi_faux": [
+    "",
+    "2 inverse le numérateur et le dénominateur.",
+    "1,75 ne correspond à aucun calcul pertinent.",
+    "8 multiplie au lieu de diviser."
+   ],
+   "rappel_cours": "Ratio d'information = (R − R indice) / tracking error.",
+   "source": "Analyse de performance",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-109",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Alpha de Jensen",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que mesure l'alpha de Jensen d'un fonds ?",
+   "propositions": [
+    "Sa sensibilité aux taux",
+    "Ses frais courants",
+    "Sa surperformance ajustée de son bêta",
+    "Sa volatilité totale"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'alpha de Jensen compare la performance du fonds à celle prévue par le MEDAF selon son bêta. Un alpha positif traduit une valeur ajoutée du gérant.",
+   "pourquoi_faux": [
+    "La sensibilité est un indicateur obligataire.",
+    "Les frais ne sont pas l'alpha.",
+    "",
+    "La volatilité n'est pas l'alpha."
+   ],
+   "rappel_cours": "Alpha : performance excédentaire ajustée du bêta.",
+   "source": "MEDAF",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-110",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Ratio de Treynor",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un fonds rapporte 10 %, le taux sans risque est de 2 % et son bêta de 0,8. Quel est son ratio de Treynor ?",
+   "propositions": [
+    "12,5 %",
+    "8 %",
+    "10 %",
+    "6,4 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Treynor = (rendement − taux sans risque) / bêta = (10 − 2) / 0,8 = 10 %. Il rapporte la prime de risque au risque systématique et non à la volatilité totale.",
+   "pourquoi_faux": [
+    "12,5 % divise le rendement brut par le bêta.",
+    "8 % est l'excès de rendement non divisé par le bêta.",
+    "",
+    "6,4 % multiplie au lieu de diviser."
+   ],
+   "rappel_cours": "Treynor = (R − Rf) / β.",
+   "source": "Analyse de performance",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-111",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Ratio de Sortino",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "En quoi le ratio de Sortino diffère-t-il du ratio de Sharpe ?",
+   "propositions": [
+    "Il mesure les frais",
+    "Il ne retient que la volatilité à la baisse",
+    "Il ignore le taux sans risque",
+    "Il utilise le bêta au lieu de la volatilité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le ratio de Sortino divise l'excès de rendement par la seule volatilité des rendements négatifs (semi-volatilité), considérant que seules les baisses représentent un risque pour l'investisseur.",
+   "pourquoi_faux": [
+    "Il ne mesure pas les frais.",
+    "",
+    "Il retranche un rendement minimal acceptable.",
+    "C'est le ratio de Treynor qui utilise le bêta."
+   ],
+   "rappel_cours": "Sortino : volatilité à la baisse au dénominateur.",
+   "source": "Analyse de performance",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-112",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Volatilité annualisée",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "La volatilité mensuelle d'un fonds est de 2 %. Quelle est, environ, sa volatilité annualisée ?",
+   "propositions": [
+    "24 %",
+    "6,9 %",
+    "2 %",
+    "0,6 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La volatilité s'annualise en multipliant par la racine carrée du nombre de périodes : 2 % × √12 ≈ 2 % × 3,46 ≈ 6,9 %.",
+   "pourquoi_faux": [
+    "24 % multiplie par 12 au lieu de √12.",
+    "",
+    "2 % est la volatilité mensuelle.",
+    "0,6 % divise au lieu de multiplier."
+   ],
+   "rappel_cours": "Volatilité annuelle = volatilité mensuelle × √12.",
+   "source": "Statistique financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-113",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Performance annualisée",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un fonds a progressé de 21 % en 2 ans. Quelle est sa performance annualisée ?",
+   "propositions": [
+    "21 %",
+    "10 %",
+    "11 %",
+    "10,5 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Performance annualisée = (1,21)^(1/2) − 1 = 1,10 − 1 = 10 %. Les performances se composent : 1,10 × 1,10 = 1,21.",
+   "pourquoi_faux": [
+    "21 % est la performance sur 2 ans.",
+    "",
+    "11 % ne correspond à aucun calcul pertinent.",
+    "10,5 % est une moyenne arithmétique qui ignore la capitalisation."
+   ],
+   "rappel_cours": "Performance annualisée = (1 + R)^(1/n) − 1.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-114",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "SRI",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Sur quels éléments repose l'indicateur synthétique de risque (SRI) du DIC PRIIPs ?",
+   "propositions": [
+    "La seule taille du fonds",
+    "L'ancienneté de la société de gestion",
+    "Les risques de marché et de crédit",
+    "Les frais et la fiscalité"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le SRI, sur une échelle de 1 à 7, combine une mesure du risque de marché (fondée sur la volatilité) et une mesure du risque de crédit. Il peut être relevé pour tenir compte d'autres risques, comme la liquidité.",
+   "pourquoi_faux": [
+    "La taille du fonds n'est pas un critère.",
+    "L'ancienneté n'est pas un critère.",
+    "",
+    "Les frais sont présentés séparément."
+   ],
+   "rappel_cours": "SRI = risque de marché + risque de crédit, de 1 à 7.",
+   "source": "Règlement délégué (UE) 2017/653, annexe II",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-115",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Délai de recouvrement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure le délai de recouvrement d'un fonds ?",
+   "propositions": [
+    "Le temps d'agrément du fonds",
+    "Le délai de règlement d'un rachat",
+    "La durée de placement recommandée",
+    "Le temps pour retrouver son plus haut"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le délai de recouvrement complète la perte maximale : il indique combien de temps le fonds a mis à retrouver son niveau antérieur après sa plus forte baisse.",
+   "pourquoi_faux": [
+    "L'agrément n'est pas une mesure de risque.",
+    "Le délai de règlement est une donnée opérationnelle.",
+    "La durée recommandée figure au DIC, c'est autre chose.",
+    ""
+   ],
+   "rappel_cours": "Délai de recouvrement : temps pour effacer une baisse.",
+   "source": "Analyse de performance",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-116",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Rapports périodiques",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans quel délai un OPCVM doit-il publier son rapport annuel après la clôture de l'exercice ?",
+   "propositions": [
+    "12 mois",
+    "15 jours",
+    "2 mois",
+    "4 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le rapport annuel d'un OPCVM est publié dans les 4 mois suivant la clôture de l'exercice, le rapport semestriel dans les 2 mois suivant la fin du semestre. Ils sont fournis sans frais aux investisseurs qui le demandent.",
+   "pourquoi_faux": [
+    "12 mois est trop long.",
+    "15 jours est trop court.",
+    "2 mois est le délai du rapport semestriel.",
+    ""
+   ],
+   "rappel_cours": "OPCVM : rapport annuel sous 4 mois, semestriel sous 2 mois.",
+   "source": "Directive 2009/65/CE, art. 68 et 74",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-117",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Rémunération",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Selon les directives OPCVM V et AIFM, comment doit être versée une partie significative de la rémunération variable des gérants preneurs de risques ?",
+   "propositions": [
+    "Uniquement en espèces",
+    "En partie différée",
+    "En totalité et immédiatement",
+    "Avant la fin de l'exercice"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les politiques de rémunération imposent de différer une partie de la rémunération variable, en général au moins 40 %, sur 3 ans au moins, et d'en verser une partie en parts du fonds ou en instruments équivalents, afin d'aligner les intérêts des gérants et des investisseurs.",
+   "pourquoi_faux": [
+    "Une partie doit être versée en instruments, par exemple en parts de fonds.",
+    "",
+    "Les directives imposent un étalement.",
+    "Le report vise au contraire les années suivantes."
+   ],
+   "rappel_cours": "Rémunération variable : en partie différée, en partie en instruments.",
+   "source": "Directive 2014/91/UE, art. 14 ter ; directive 2011/61/UE, annexe II",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-118",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "DIC",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Combien de scénarios de performance le DIC d'un produit PRIIPs présente-t-il ?",
+   "propositions": [
+    "Dix scénarios",
+    "Un seul scénario central",
+    "Deux : hausse et baisse",
+    "Quatre scénarios"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le DIC présente quatre scénarios de performance : tension, défavorable, intermédiaire et favorable, à différentes durées de détention. Ils ne constituent pas une prévision.",
+   "pourquoi_faux": [
+    "Le règlement n'en prévoit pas dix.",
+    "Un scénario unique ne montre pas la dispersion des résultats.",
+    "Les scénarios ne se limitent pas à hausse et baisse.",
+    ""
+   ],
+   "rappel_cours": "DIC : 4 scénarios de performance.",
+   "source": "Règlement délégué (UE) 2017/653, art. 3 et annexe IV",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-119",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "DIC",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "À quelle fréquence minimale le DIC d'un produit doit-il être réexaminé ?",
+   "propositions": [
+    "Tous les 12 mois",
+    "Jamais, une fois publié",
+    "Tous les 5 ans",
+    "Tous les jours"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'initiateur réexamine le DIC au moins tous les 12 mois, et le révise sans délai si le réexamen révèle des changements significatifs, par exemple un changement de classe de risque.",
+   "pourquoi_faux": [
+    "",
+    "Un réexamen régulier est obligatoire.",
+    "5 ans est trop long.",
+    "Un réexamen quotidien n'est pas exigé."
+   ],
+   "rappel_cours": "DIC : réexamen au moins annuel.",
+   "source": "Règlement délégué (UE) 2017/653, art. 15",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-120",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Fonds professionnels",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle souscription initiale minimale est exigée, en principe, d'un investisseur non professionnel pour accéder à un fonds professionnel de capital investissement (FPCI) ?",
+   "propositions": [
+    "1 000 €",
+    "10 000 €",
+    "1 000 000 €",
+    "100 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les fonds professionnels (FPCI, FPS) sont réservés aux investisseurs professionnels et aux investisseurs souscrivant au moins 100 000 €, ou 30 000 € sous certaines conditions de compétence. Ils sont soumis à des règles d'investissement allégées.",
+   "pourquoi_faux": [
+    "1 000 € serait accessible au grand public.",
+    "10 000 € est inférieur au seuil.",
+    "1 000 000 € est supérieur au seuil de principe.",
+    ""
+   ],
+   "rappel_cours": "Fonds professionnels : souscription de 100 000 € au moins en principe.",
+   "source": "RG AMF, art. 423-27 et 423-49",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-121",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "ELTIF",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un ELTIF ?",
+   "propositions": [
+    "Un livret d'épargne européen",
+    "Un fonds européen de long terme",
+    "Un ETF à effet de levier",
+    "Un fonds monétaire européen à court terme"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'ELTIF est un FIA européen investi dans des actifs de long terme (infrastructures, PME non cotées, immobilier). Le règlement révisé dit « ELTIF 2.0 », applicable depuis 2024, en a facilité l'accès aux investisseurs particuliers.",
+   "pourquoi_faux": [
+    "Ce n'est pas un produit bancaire.",
+    "",
+    "Ce n'est pas un ETF.",
+    "Ce n'est pas un fonds monétaire."
+   ],
+   "rappel_cours": "ELTIF : FIA de long terme, accessible aux particuliers.",
+   "source": "Règlement (UE) 2015/760 modifié par le règlement (UE) 2023/606",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-122",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Délégation",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une société de gestion délègue la gestion financière d'un fonds à un gérant tiers. Qui reste responsable à l'égard des porteurs ?",
+   "propositions": [
+    "Le délégataire seul",
+    "Le dépositaire du fonds",
+    "L'AMF, qui a agréé le fonds",
+    "La société de gestion"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La délégation n'exonère pas la société de gestion de sa responsabilité. Elle doit sélectionner le délégataire avec soin, le contrôler et pouvoir reprendre la gestion à tout moment.",
+   "pourquoi_faux": [
+    "La délégation ne transfère pas la responsabilité.",
+    "Le dépositaire n'est pas responsable de la gestion.",
+    "L'AMF n'est pas responsable de la gestion.",
+    ""
+   ],
+   "rappel_cours": "Délégation : la responsabilité demeure chez le délégant.",
+   "source": "Directive 2011/61/UE, art. 20 ; RG AMF, art. 318-58",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-123",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Agrément des OPCVM",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle autorité agrée un OPCVM de droit français ?",
+   "propositions": [
+    "L'ESMA",
+    "L'AMF",
+    "Le ministère de l'Économie",
+    "La Banque de France"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'AMF agrée les OPCVM et la plupart des FIA de droit français, ainsi que leurs sociétés de gestion. L'agrément porte notamment sur le prospectus, la société de gestion et le dépositaire.",
+   "pourquoi_faux": [
+    "L'ESMA n'agrée pas les fonds nationaux.",
+    "",
+    "Le ministère n'agrée pas les fonds.",
+    "La Banque de France n'agrée pas les OPCVM."
+   ],
+   "rappel_cours": "OPCVM français : agréé par l'AMF.",
+   "source": "C. mon. fin., art. L. 214-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-124",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Emprunts",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans quelle limite un OPCVM peut-il emprunter des espèces, à titre temporaire ?",
+   "propositions": [
+    "10 % de son actif",
+    "50 % de son actif",
+    "Sans limite",
+    "Il ne peut jamais emprunter"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un OPCVM peut emprunter des espèces dans la limite de 10 % de son actif, à condition que l'emprunt soit temporaire. Il ne peut pas recourir à l'emprunt pour créer un effet de levier durable.",
+   "pourquoi_faux": [
+    "",
+    "50 % dépasse la limite.",
+    "L'emprunt est encadré.",
+    "Un emprunt temporaire est autorisé."
+   ],
+   "rappel_cours": "OPCVM : emprunt temporaire, 10 % de l'actif au plus.",
+   "source": "Directive 2009/65/CE, art. 83 ; C. mon. fin., art. R. 214-29",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-125",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "OPCI",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle part minimale de l'actif d'un OPCI grand public doit être investie dans l'immobilier ?",
+   "propositions": [
+    "60 %",
+    "100 %",
+    "10 %",
+    "30 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'OPCI grand public investit au moins 60 % de son actif dans l'immobilier, dont 51 % en immobilier physique ou non coté, et conserve au moins 5 % de liquidités pour faire face aux rachats.",
+   "pourquoi_faux": [
+    "",
+    "L'OPCI détient aussi des actifs liquides.",
+    "10 % ferait de l'OPCI un fonds peu immobilier.",
+    "30 % est inférieur au seuil."
+   ],
+   "rappel_cours": "OPCI : 60 % immobilier au moins, 5 % de liquidités.",
+   "source": "C. mon. fin., art. L. 214-36 et R. 214-92",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-126",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "FCPR",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel quota minimal de titres non cotés un FCPR doit-il respecter ?",
+   "propositions": [
+    "50 % de son actif",
+    "10 % de son actif",
+    "Aucun quota",
+    "90 % de son actif"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le fonds commun de placement à risques (FCPR) doit investir au moins 50 % de son actif dans des titres non cotés, ou dans certaines sociétés cotées de petite taille.",
+   "pourquoi_faux": [
+    "",
+    "10 % est trop faible.",
+    "Un quota existe.",
+    "90 % n'est pas le quota légal."
+   ],
+   "rappel_cours": "FCPR : 50 % de titres non cotés au moins.",
+   "source": "C. mon. fin., art. L. 214-28",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-127",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "FIP",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle part de son actif un fonds d'investissement de proximité (FIP) doit-il investir dans des PME régionales ?",
+   "propositions": [
+    "20 %",
+    "70 %",
+    "100 %",
+    "50 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le FIP doit investir au moins 70 % de son actif dans des PME exerçant principalement leur activité dans une zone géographique limitée, en contrepartie d'un avantage fiscal à l'entrée.",
+   "pourquoi_faux": [
+    "20 % est trop faible.",
+    "",
+    "100 % n'est pas exigé.",
+    "50 % est le quota des FCPR."
+   ],
+   "rappel_cours": "FIP : 70 % de PME régionales.",
+   "source": "C. mon. fin., art. L. 214-31",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-128",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Maître-nourricier",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle part minimale de son actif un OPCVM nourricier investit-il dans son OPCVM maître ?",
+   "propositions": [
+    "10 %",
+    "51 %",
+    "100 %",
+    "85 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un OPCVM nourricier investit au moins 85 % de son actif dans les parts d'un seul OPCVM maître. Le solde peut être placé en liquidités ou en instruments dérivés de couverture.",
+   "pourquoi_faux": [
+    "10 % correspond aux limites des fonds de fonds classiques.",
+    "51 % n'est pas le seuil.",
+    "Le nourricier peut garder jusqu'à 15 % d'autres actifs.",
+    ""
+   ],
+   "rappel_cours": "Nourricier : 85 % au moins dans le maître.",
+   "source": "Directive 2009/65/CE, art. 58",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-129",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Capitalisation ou distribution",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un épargnant souhaite percevoir chaque année les revenus de son fonds. Quelle catégorie de parts doit-il choisir, et en quoi diffère-t-elle de l'autre ?",
+   "propositions": [
+    "Distribution : elle verse les revenus, l'autre les réinvestit",
+    "Capitalisation : elle verse les revenus",
+    "Capitalisation : elle est cotée en continu",
+    "Distribution : elle garantit le capital"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une part de capitalisation réinvestit les revenus dans le fonds, ce qui augmente sa valeur liquidative. Une part de distribution les verse périodiquement aux porteurs. Un même fonds peut proposer les deux.",
+   "pourquoi_faux": [
+    "",
+    "La part de capitalisation réinvestit les revenus.",
+    "Le mode d'affectation des revenus n'a pas de lien avec la cotation.",
+    "Aucune part n'est garantie par nature."
+   ],
+   "rappel_cours": "Capitalisation : réinvestit ; distribution : verse.",
+   "source": "C. mon. fin., art. L. 214-17-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-130",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "FCPE",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel organe représente les porteurs de parts d'un FCPE d'épargne salariale ?",
+   "propositions": [
+    "L'assemblée générale des actionnaires",
+    "Le comité d'audit de l'AMF",
+    "Le conseil de surveillance",
+    "Le commissaire aux comptes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Chaque FCPE dispose d'un conseil de surveillance, composé de représentants des salariés porteurs de parts et, le cas échéant, de l'entreprise. Il examine la gestion et exerce les droits de vote attachés aux titres.",
+   "pourquoi_faux": [
+    "Le FCPE n'a pas d'actionnaires.",
+    "L'AMF n'a pas de comité représentant les porteurs.",
+    "",
+    "Le commissaire aux comptes ne représente pas les porteurs."
+   ],
+   "rappel_cours": "FCPE : conseil de surveillance.",
+   "source": "C. mon. fin., art. L. 214-164",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-131",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Compartiments",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un OPC à compartiments ?",
+   "propositions": [
+    "Un fonds garanti par compartiment",
+    "Un fonds investi dans des coffres-forts",
+    "Un fonds fermé aux rachats",
+    "Un OPC aux politiques de gestion distinctes"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un OPC peut comporter plusieurs compartiments, chacun avec sa politique de gestion, ses actifs et ses porteurs. Les actifs d'un compartiment ne répondent que des dettes de ce compartiment.",
+   "pourquoi_faux": [
+    "Les compartiments ne sont pas garantis.",
+    "Le terme ne désigne pas un type d'actif.",
+    "Les compartiments sont en général ouverts aux rachats.",
+    ""
+   ],
+   "rappel_cours": "Compartiments : politiques distinctes, patrimoines séparés.",
+   "source": "C. mon. fin., art. L. 214-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-132",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds daté",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment fonctionne un fonds obligataire daté ?",
+   "propositions": [
+    "Il ne détient que des actions",
+    "Il garantit le capital à l'échéance",
+    "Il change de stratégie chaque mois",
+    "Il porte ses obligations jusqu'à son échéance"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le fonds daté achète des obligations dont l'échéance est proche de la sienne et les conserve jusqu'au remboursement (stratégie de portage). Son rendement est assez prévisible en l'absence de défaut, mais il n'est pas garanti.",
+   "pourquoi_faux": [
+    "Il est investi en obligations.",
+    "Un fonds daté ne garantit pas le capital.",
+    "Sa stratégie de portage est stable.",
+    ""
+   ],
+   "rappel_cours": "Fonds daté : portage jusqu'à l'échéance, sans garantie.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-133",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Réplication synthétique",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Quel risque spécifique présente un ETF à réplication synthétique ?",
+   "propositions": [
+    "Le risque de contrepartie",
+    "Une garantie de l'indice",
+    "Aucun risque de marché",
+    "L'absence de cotation en continu"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un ETF synthétique obtient la performance de l'indice par un contrat d'échange (swap) avec une banque. Il est exposé au risque de défaut de cette contrepartie, limité par la réglementation à 10 % de l'actif et par des garanties.",
+   "pourquoi_faux": [
+    "",
+    "L'indice n'est pas garanti.",
+    "L'ETF reste exposé au marché.",
+    "Un ETF est coté par nature."
+   ],
+   "rappel_cours": "ETF synthétique : swap, risque de contrepartie encadré.",
+   "source": "Directive 2009/65/CE, art. 52 ; orientations ESMA 2012/832",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-134",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion sous mandat",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle différence existe-t-il entre la gestion sous mandat et le conseil en investissement ?",
+   "propositions": [
+    "En conseil, le prestataire décide seul",
+    "Le mandat est réservé aux entreprises",
+    "Aucune différence",
+    "Sous mandat, le gérant décide"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Dans la gestion sous mandat, le client délègue les décisions d'investissement au prestataire, dans le cadre d'un mandat écrit. Dans le conseil, le prestataire recommande, et le client décide et transmet ses ordres.",
+   "pourquoi_faux": [
+    "En conseil, la décision finale revient au client.",
+    "Le mandat est aussi proposé aux particuliers.",
+    "Les rôles diffèrent.",
+    ""
+   ],
+   "rappel_cours": "Mandat : le gérant décide. Conseil : le client décide.",
+   "source": "C. mon. fin., art. D. 321-1 ; RG AMF, art. 314-60",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-135",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion croissance",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelles actions privilégie une gestion de style « croissance » (growth) ?",
+   "propositions": [
+    "Celles qui semblent sous-évaluées",
+    "Celles de sociétés en difficulté",
+    "Des sociétés à forte croissance des bénéfices",
+    "Celles qui versent les dividendes les plus élevés"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le style croissance sélectionne des sociétés dont les bénéfices devraient croître plus vite que la moyenne, même si leurs valorisations, comme le PER, sont élevées. Il s'oppose au style value.",
+   "pourquoi_faux": [
+    "Les titres sous-évalués relèvent du style value.",
+    "Les sociétés en difficulté relèvent du style retournement.",
+    "",
+    "Les dividendes élevés relèvent du style rendement."
+   ],
+   "rappel_cours": "Growth : forte croissance attendue des bénéfices.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-136",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Bottom-up",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'une approche de gestion « bottom-up » ?",
+   "propositions": [
+    "Une réplication d'indice",
+    "Une gestion de trésorerie",
+    "Une sélection partant de chaque société",
+    "Une sélection fondée sur l'analyse macroéconomique"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'approche bottom-up part de l'analyse fondamentale des entreprises (résultats, management, valorisation) pour construire le portefeuille, sans partir de choix géographiques ou sectoriels.",
+   "pourquoi_faux": [
+    "La réplication est une gestion passive.",
+    "Ce n'est pas une gestion monétaire.",
+    "",
+    "L'analyse macroéconomique caractérise l'approche top-down."
+   ],
+   "rappel_cours": "Bottom-up : stock picking par l'analyse des sociétés.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-137",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion quantitative",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quoi repose la gestion quantitative ?",
+   "propositions": [
+    "La seule analyse des dirigeants",
+    "L'intuition du gérant",
+    "Des modèles mathématiques",
+    "La réplication d'un indice"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La gestion quantitative construit le portefeuille à partir de modèles systématiques qui exploitent des données (facteurs, signaux, tendances). Elle supporte un risque de modèle.",
+   "pourquoi_faux": [
+    "L'analyse qualitative des dirigeants n'est pas centrale.",
+    "Elle limite au contraire la part de jugement discrétionnaire.",
+    "",
+    "Elle n'est pas nécessairement indicielle."
+   ],
+   "rappel_cours": "Gestion quantitative : modèles systématiques, risque de modèle.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-138",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion flexible",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qui caractérise un fonds de gestion flexible ?",
+   "propositions": [
+    "Une garantie du capital",
+    "Une exposition aux actions très variable",
+    "Un investissement exclusif en obligations",
+    "Une allocation fixe de 50 % en actions"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un fonds flexible fait varier librement, dans des fourchettes larges (par exemple de 0 à 100 % d'actions), son exposition aux différentes classes d'actifs selon les anticipations du gérant.",
+   "pourquoi_faux": [
+    "La flexibilité n'implique pas de garantie.",
+    "",
+    "Il peut investir sur plusieurs classes d'actifs.",
+    "L'allocation n'est pas fixe."
+   ],
+   "rappel_cours": "Flexible : allocation largement variable.",
+   "source": "Pratique de la gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-139",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Smart beta",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'une gestion « smart beta » ?",
+   "propositions": [
+    "Une gestion indicielle à pondération alternative",
+    "Un placement monétaire",
+    "Une gestion exclusivement discrétionnaire",
+    "Une gestion à capital garanti"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le smart beta construit des indices pondérés selon des facteurs (volatilité minimale, value, équipondération, dividende) plutôt que selon la capitalisation boursière. C'est une approche intermédiaire entre gestion passive et active.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas un placement monétaire.",
+    "Il repose sur des règles systématiques.",
+    "Le smart beta ne garantit pas le capital."
+   ],
+   "rappel_cours": "Smart beta : indice à pondération alternative.",
+   "source": "Pratique de la gestion",
    "a_verifier": false
   }
  ]
