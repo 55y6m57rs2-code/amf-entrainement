@@ -6,10 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
-| 2 bis. Extension à 1 000 questions | en cours : 723/1000 (lots 10 à 12 faits ; lot 13 T7 : A en relecture) |
+| 2 bis. Extension à 1 000 questions | en cours : 770/1000 (lots 10 à 13 faits) |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** lot 13 (T7 +80) : sous-lot A (7.1 à 7.3, T07-081 à 113) intégré, relecture à l'aveugle en cours ; puis sous-lot B (7.4 +8, 7.5 +8, 7.6 +8) et sous-lot C (7.7 +5, 7.8 +6, 7.9 +4, 7.10 +8). Ensuite T8 (+95).
+**Prochaine action :** lot 14 : **T8** (+95) en 3 sous-lots (A : 8.1 à 8.6 ; B et C : 8.7, finance durable, +51). Ensuite T1 (+55), T9 (+30), T12 (+25), T10 (+15) et T11 (+10).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -97,13 +97,13 @@
 | T4 | 30 | exemples (durcis) + lot 5 + lot 10 |
 | T5 | 60 | exemples (durcis) + lot 6 + lot 11 |
 | T6 | 190 | exemples + lot 1 + lot 12 |
-| T7 | 113 | exemples (durcis) + lot 3 + lot 13 |
+| T7 | 160 | exemples (durcis) + lot 3 + lot 13 |
 | T8 | 95 | exemples (durcis) + lot 2 |
 | T9 | 30 | exemples (durcis) + lot 7 |
 | T10 | 15 | exemples (durcis) + lot 9 |
 | T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **723** (301 A, 422 C) | |
+| **Total** | **770** (301 A, 469 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -233,6 +233,23 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - sous-lot B : T06-124, T06-137, T06-144 ;
   - sous-lot C : T06-166 (distracteur trop proche de la bonne réponse), T06-169 (« titres cotés »), T06-157 (date du 30/06/2026), T06-161.
 - À vérifier : T06-146, T06-169, T06-180, T06-182.
+
+## Extension, lot 13 : T7 +80 (T07-081 à 160), thème 7 complet (160 questions)
+- A (7.1 à 7.3) :
+  - volatilité, Sharpe, corrélation, bêta, −50 % puis +50 %, intérêts composés, risque de réinvestissement, drawdown, VaR, rendement pondéré, concentration ;
+  - actions : détachement du dividende, majorité et quorum de l'AGE, split, PBR, rendement total, flottant, responsabilité limitée aux apports, nominatif pur, dividende majoré, autodétention de 10 % au plus ;
+  - obligations : coupon couru, sensibilité, callable, spread, high yield, in fine ou amortissable, masse des obligataires, AFT, covered bonds, convexité, taux variable.
+- B (7.4 à 7.6) :
+  - monétaire : calcul en base 360, €STR et Euribor, notation court terme, repo, dématérialisation, rendement d'un titre précompté, STEP, risque de crédit ;
+  - structurés : participation, effet mémoire, indices à décrément, dividendes non perçus, reverse convertible, warrant, tracker, barrières ;
+  - épargne : LDDS, LEP, articles 990 I et 757 B, PER (déduction, déblocage), contrat de capitalisation, compte à terme.
+- C (7.7 à 7.10) :
+  - dérivés : put, valeur intrinsèque, future ou forward, couverture, options européennes ou américaines ;
+  - OPC : valeur liquidative, cours inconnu, gates, swing pricing, écart de suivi des ETF, FCP ou SICAV ;
+  - biens divers : enregistrement, champ, listes noires, signaux d'alerte ;
+  - crypto-actifs : jeton utilitaire, NFT, livre blanc notifié, passeport PSCA, conservation, abus de marché, seuil fiscal de 305 €, ART importants.
+- Relecture à l'aveugle : 33/33, 24/24 et 23/23. Retouches : T07-106, T07-119, T07-142, T07-147 (réécrit, car il doublait T08-085), T07-152.
+- À vérifier : T07-130, T07-159.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.

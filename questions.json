@@ -19200,7 +19200,7 @@
    ],
    "rappel_cours": "Dividende majoré : 10 % au plus, nominatif depuis 2 ans, 0,5 % du capital par actionnaire.",
    "source": "C. com., art. L. 232-14",
-   "a_verifier": true
+   "a_verifier": false
   },
   {
    "id": "T07-102",
@@ -19320,7 +19320,7 @@
    "difficulte": 2,
    "enonce": "Que mesure le spread de crédit d'une obligation d'entreprise ?",
    "propositions": [
-    "L'écart de rendement avec l'État",
+    "L'écart avec un emprunt d'État de même durée",
     "Le délai de règlement-livraison",
     "La commission du placeur",
     "Le coupon annuel versé"
@@ -19524,6 +19524,1275 @@
    ],
    "rappel_cours": "Taux variable : faible sensibilité aux taux, prix proche du pair.",
    "source": "Théorie obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-114",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Calcul monétaire",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un investisseur place 1 000 000 € sur un titre monétaire à 3 % l'an, pour 90 jours, intérêts calculés sur la base de 360 jours. Combien d'intérêts perçoit-il ?",
+   "propositions": [
+    "30 000 €",
+    "7 500 €",
+    "7 397 €",
+    "2 500 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Intérêts = 1 000 000 × 3 % × 90/360 = 7 500 €. Le marché monétaire en euros utilise la convention exact/360.",
+   "pourquoi_faux": [
+    "30 000 € correspond à une année entière.",
+    "",
+    "7 397 € utilise la base 365, alors que le marché monétaire en euros utilise la base 360.",
+    "2 500 € correspond à un mois."
+   ],
+   "rappel_cours": "Monétaire : intérêts = capital × taux × jours / 360.",
+   "source": "Conventions du marché monétaire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-115",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Taux de référence",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre l'€STR et l'Euribor ?",
+   "propositions": [
+    "L'€STR ne concerne que les particuliers",
+    "L'un est au jour le jour, l'autre à terme",
+    "L'Euribor est fixé par l'AMF",
+    "Ce sont deux noms du même taux"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'€STR, publié par la BCE, mesure le coût des emprunts au jour le jour non garantis des banques. L'Euribor, administré par l'EMMI, est un taux interbancaire à terme (1 semaine à 12 mois), très utilisé pour les crédits à taux variable.",
+   "pourquoi_faux": [
+    "L'€STR reflète les emprunts des banques.",
+    "",
+    "L'Euribor est administré par l'EMMI, pas par l'AMF.",
+    "Ce sont deux indices distincts."
+   ],
+   "rappel_cours": "€STR : jour le jour (BCE). Euribor : à terme (EMMI).",
+   "source": "Règlement (UE) 2016/1011 (Benchmark)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-116",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Notation court terme",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur l'échelle de notation court terme de S&P, quelle est la meilleure note ?",
+   "propositions": [
+    "A-1+",
+    "AAA",
+    "P-1+",
+    "A+"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les titres de court terme, comme les NEU CP, reçoivent des notes spécifiques : A-1+ à C chez S&P, P-1 à P-3 chez Moody's, F1+ chez Fitch.",
+   "pourquoi_faux": [
+    "",
+    "AAA est une note de long terme.",
+    "P-1 est l'échelle court terme de Moody's.",
+    "A n'est pas une note court terme de S&P."
+   ],
+   "rappel_cours": "Court terme : A-1+ (S&P), P-1 (Moody's), F1+ (Fitch).",
+   "source": "Échelles de notation des agences",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-117",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Pension livrée",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'une pension livrée (repo) ?",
+   "propositions": [
+    "Une cession de titres avec rachat convenu",
+    "Un prêt sans garantie entre particuliers",
+    "Un fonds de pension américain",
+    "Une retraite versée par une banque"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Dans une pension livrée, une partie cède des titres à une autre et s'engage à les racheter à une date et à un prix convenus. Économiquement, c'est un prêt d'espèces garanti par des titres. Les banques et la BCE l'utilisent couramment.",
+   "pourquoi_faux": [
+    "",
+    "Les titres servent justement de garantie.",
+    "Ce n'est pas un fonds de pension.",
+    "Ce n'est pas un produit de retraite."
+   ],
+   "rappel_cours": "Repo : prêt d'espèces garanti par la cession temporaire de titres.",
+   "source": "C. mon. fin., art. L. 211-27",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-118",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Forme des TCN",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sous quelle forme les titres négociables à court terme sont-ils émis ?",
+   "propositions": [
+    "Sous forme de chèques",
+    "Sous forme de certificats papier au porteur",
+    "Sous forme de lettres de change",
+    "Dématérialisés, inscrits en compte"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les NEU CP et NEU MTN sont des titres dématérialisés, inscrits en compte auprès d'un dépositaire central. Ils se négocient de gré à gré, principalement entre investisseurs institutionnels et fonds monétaires.",
+   "pourquoi_faux": [
+    "Ce ne sont pas des moyens de paiement.",
+    "Les titres papier ont disparu.",
+    "Ce ne sont pas des effets de commerce.",
+    ""
+   ],
+   "rappel_cours": "TCN : dématérialisés, négociés de gré à gré.",
+   "source": "C. mon. fin., art. L. 213-1 A et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-119",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Taux précompté",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un titre de nominal 100 000 € à 1 an est acheté 97 000 €. Quel est son rendement, rapporté au prix payé ?",
+   "propositions": [
+    "97 %",
+    "2,91 %",
+    "3,09 %",
+    "3 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Rendement = gain / prix payé = 3 000 / 97 000 ≈ 3,09 %. Le taux d'escompte (3 %) est calculé sur le nominal ; le rendement se calcule sur le montant investi.",
+   "pourquoi_faux": [
+    "97 % est le prix exprimé en pourcentage du nominal.",
+    "2,91 % ne correspond à aucun calcul pertinent.",
+    "",
+    "3 % rapporte l'escompte au nominal, et non au prix payé."
+   ],
+   "rappel_cours": "Titre précompté : rendement = (nominal − prix) / prix.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-120",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Label STEP",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que signifie le label STEP attribué à certains titres de court terme européens ?",
+   "propositions": [
+    "Le respect de standards d'information",
+    "Une notation AAA de l'émetteur",
+    "Une exonération fiscale des intérêts",
+    "Une garantie de l'État émetteur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le label STEP (Short-Term European Paper) certifie que le programme d'émission respecte des standards communs de documentation, d'information et de publication de données. Il ne garantit pas la qualité de crédit de l'émetteur.",
+   "pourquoi_faux": [
+    "",
+    "Il ne s'agit pas d'une notation.",
+    "Il n'a pas de portée fiscale.",
+    "Le label n'est pas une garantie publique."
+   ],
+   "rappel_cours": "STEP : label de transparence, pas de garantie de crédit.",
+   "source": "Initiative STEP (ACI-ECB)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-121",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Risque des TCN",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quel risque principal supporte le détenteur d'un NEU CP émis par une entreprise ?",
+   "propositions": [
+    "Le risque de change, systématiquement",
+    "Le risque de crédit de l'émetteur",
+    "Aucun, les TCN sont garantis par la Banque de France",
+    "Le risque de dilution"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le NEU CP est un titre de créance : son détenteur est exposé au risque de défaut de l'émetteur. Sa durée courte limite le risque de taux, mais pas le risque de crédit.",
+   "pourquoi_faux": [
+    "Le change n'intervient que pour les émissions en devises.",
+    "",
+    "La Banque de France ne garantit pas les TCN.",
+    "La dilution concerne les actionnaires."
+   ],
+   "rappel_cours": "NEU CP : risque de crédit de l'émetteur, faible risque de taux.",
+   "source": "C. mon. fin., art. L. 213-1 A",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-122",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Taux de participation",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un produit structuré offre à l'échéance 80 % de la hausse d'un indice, avec capital garanti. L'indice monte de 25 %. Quel est le gain ?",
+   "propositions": [
+    "25 %",
+    "20 %",
+    "5 %",
+    "80 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Gain = taux de participation × hausse = 80 % × 25 % = 20 %. Le taux de participation inférieur à 100 % est le prix de la garantie du capital.",
+   "pourquoi_faux": [
+    "25 % est la hausse totale, sans application du taux de participation.",
+    "",
+    "5 % est la part de hausse non perçue.",
+    "80 % est le taux de participation."
+   ],
+   "rappel_cours": "Gain = participation × performance du sous-jacent.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-123",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Effet mémoire",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans un produit structuré à coupons conditionnels, que signifie l'« effet mémoire » ?",
+   "propositions": [
+    "Le produit garde en mémoire le plus haut de l'indice",
+    "Les frais sont remboursés à l'échéance",
+    "Le rattrapage ultérieur des coupons manqués",
+    "Le capital est automatiquement réinvesti"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Avec l'effet mémoire, si un coupon n'a pas été versé parce que la condition n'était pas remplie, il est payé plus tard, avec le coupon de la date où la condition est de nouveau satisfaite.",
+   "pourquoi_faux": [
+    "Ce n'est pas un mécanisme de cliquet sur le plus haut.",
+    "Il ne concerne pas les frais.",
+    "",
+    "Il ne s'agit pas d'un réinvestissement du capital."
+   ],
+   "rappel_cours": "Effet mémoire : rattrapage des coupons non versés.",
+   "source": "Pratique des produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-124",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Indices à décrément",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un produit structuré est indexé sur un indice « à décrément » (ou à dividende synthétique). Quel point de vigilance l'AMF souligne-t-elle ?",
+   "propositions": [
+    "L'indice intègre deux fois les dividendes",
+    "Un retrait forfaitaire annuel peut le faire sous-performer",
+    "L'indice n'est pas calculé quotidiennement",
+    "L'indice garantit le capital"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un indice à décrément réinvestit les dividendes puis retranche un montant fixe annuel (par exemple 50 points ou 5 %). Si les dividendes réels sont inférieurs au décrément, il sous-performe l'indice classique, ce qui rend les barrières plus faciles à franchir à la baisse.",
+   "pourquoi_faux": [
+    "Il retranche un montant, il n'ajoute pas les dividendes deux fois.",
+    "",
+    "Il est calculé quotidiennement.",
+    "L'indice ne garantit pas le capital."
+   ],
+   "rappel_cours": "Indice à décrément : retrait forfaitaire annuel, risque de sous-performance.",
+   "source": "AMF, alertes sur les indices à décrément",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-125",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Dividendes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un produit structuré est indexé sur l'indice CAC 40 « dividendes non réinvestis ». Que perd l'investisseur par rapport à une détention directe des actions ?",
+   "propositions": [
+    "Les dividendes des sociétés",
+    "Le droit de vendre avant l'échéance",
+    "Toute protection du capital",
+    "Le droit à l'information annuelle"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un indice dividendes non réinvestis ne capte que la variation des cours. Sur longue période, les dividendes représentent une part importante de la performance totale des actions : leur abandon finance une partie de la protection ou des coupons.",
+   "pourquoi_faux": [
+    "",
+    "La revente avant l'échéance reste possible, dans les conditions du marché secondaire.",
+    "La perte des dividendes n'implique pas l'absence de protection.",
+    "Le droit à l'information demeure."
+   ],
+   "rappel_cours": "Indice prix : dividendes perdus, qui financent la structure.",
+   "source": "Pratique des produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-126",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Reverse convertible",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment fonctionne une obligation « reverse convertible » ?",
+   "propositions": [
+    "Conversion en actions au choix de l'investisseur",
+    "Capital toujours garanti, sans coupon",
+    "Coupon élevé, mais risque d'être remboursé en actions",
+    "Remboursement en or physique"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'investisseur reçoit un coupon élevé, en échange de la vente implicite d'une option de vente. Si l'action sous-jacente baisse sous un seuil, il est remboursé en actions, ou en espèces pour leur valeur, et subit la baisse.",
+   "pourquoi_faux": [
+    "C'est l'émetteur, et non l'investisseur, qui détient l'option.",
+    "Le capital n'est pas garanti.",
+    "",
+    "Le remboursement ne se fait pas en or."
+   ],
+   "rappel_cours": "Reverse convertible : coupon élevé contre un risque de remboursement en actions dépréciées.",
+   "source": "Pratique des produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-127",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Warrants",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un warrant (bon d'option) coté ?",
+   "propositions": [
+    "Une obligation à capital garanti",
+    "Une option cotée, à effet de levier",
+    "Un dépôt à terme rémunéré",
+    "Une part d'OPCVM indiciel"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un warrant donne le droit, et non l'obligation, d'acheter (call) ou de vendre (put) un sous-jacent à un prix fixé, jusqu'à une échéance. Il présente un fort effet de levier et peut perdre toute sa valeur.",
+   "pourquoi_faux": [
+    "Le warrant n'offre aucune garantie du capital.",
+    "",
+    "Ce n'est pas un dépôt.",
+    "Ce n'est pas un OPC."
+   ],
+   "rappel_cours": "Warrant : option cotée, levier, perte totale possible.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-128",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Tracker",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un certificat « tracker » ?",
+   "propositions": [
+    "Un compte à terme bancaire",
+    "Un produit à capital garanti",
+    "Un titre qui suit son sous-jacent",
+    "Une option à fort effet de levier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le certificat tracker suit à la hausse comme à la baisse un sous-jacent (indice, matière première), à raison de 1 pour 1. Il expose au risque de marché et au risque de crédit de l'émetteur.",
+   "pourquoi_faux": [
+    "Ce n'est pas un produit bancaire de dépôt.",
+    "Un tracker n'offre pas de garantie.",
+    "",
+    "Un tracker n'a pas de levier."
+   ],
+   "rappel_cours": "Tracker : réplication 1:1 + risque émetteur.",
+   "source": "Pratique des produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-129",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Barrières",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Pour un produit à barrière de protection, quelle différence y a-t-il entre une barrière observée à l'échéance et une barrière observée en continu ?",
+   "propositions": [
+    "Les deux garantissent le capital",
+    "La barrière à l'échéance est plus risquée",
+    "La barrière continue est plus risquée",
+    "Aucune différence"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Avec une observation à l'échéance (européenne), seul le niveau final compte. Avec une observation continue (américaine), un seul franchissement pendant la vie du produit suffit à faire perdre la protection.",
+   "pourquoi_faux": [
+    "Aucune barrière ne garantit le capital.",
+    "C'est l'observation continue qui est la plus risquée.",
+    "",
+    "Le mode d'observation change le risque."
+   ],
+   "rappel_cours": "Barrière continue plus risquée que barrière à l'échéance.",
+   "source": "Pratique des produits structurés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-130",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Livrets réglementés",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est le plafond des versements sur un LDDS ?",
+   "propositions": [
+    "10 000 €",
+    "7 700 €",
+    "22 950 €",
+    "12 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le livret de développement durable et solidaire (LDDS) est plafonné à 12 000 € de versements. Ses intérêts sont exonérés d'impôt sur le revenu et de prélèvements sociaux.",
+   "pourquoi_faux": [
+    "10 000 € ne correspond pas au plafond.",
+    "7 700 € ne correspond pas au plafond du LDDS.",
+    "22 950 € est le plafond du livret A.",
+    ""
+   ],
+   "rappel_cours": "LDDS : 12 000 € ; livret A : 22 950 €.",
+   "source": "C. mon. fin., art. L. 221-27 et D. 221-103",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-131",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Livrets réglementés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui peut ouvrir un livret d'épargne populaire (LEP) ?",
+   "propositions": [
+    "Uniquement les mineurs émancipés",
+    "Uniquement les entreprises individuelles",
+    "Toute personne, sans condition",
+    "Les personnes sous plafond de revenus"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le LEP est réservé aux personnes physiques domiciliées fiscalement en France dont le revenu fiscal de référence n'excède pas un plafond. Il offre un taux supérieur à celui du livret A, avec la même exonération fiscale.",
+   "pourquoi_faux": [
+    "Il n'est pas réservé aux mineurs.",
+    "Le LEP est réservé aux personnes physiques.",
+    "L'ouverture est soumise à condition.",
+    ""
+   ],
+   "rappel_cours": "LEP : sous condition de ressources ; taux supérieur au livret A.",
+   "source": "C. mon. fin., art. L. 221-13 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-132",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Assurance vie et succession",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un assuré décède à 75 ans. Il avait versé toutes ses primes avant 70 ans. Quel abattement s'applique à chaque bénéficiaire, hors conjoint, sur les capitaux reçus ?",
+   "propositions": [
+    "Aucun abattement",
+    "30 500 € pour l'ensemble des bénéficiaires",
+    "100 000 € par bénéficiaire",
+    "152 500 € par bénéficiaire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pour les primes versées avant 70 ans, chaque bénéficiaire profite d'un abattement de 152 500 €, puis d'un prélèvement de 20 % jusqu'à 700 000 € et de 31,25 % au-delà (art. 990 I). C'est l'âge au versement des primes qui compte, et non l'âge au décès. Le conjoint et le partenaire de PACS sont exonérés.",
+   "pourquoi_faux": [
+    "Un abattement s'applique.",
+    "30 500 € concerne les primes versées après 70 ans.",
+    "100 000 € est l'abattement en ligne directe sur les successions.",
+    ""
+   ],
+   "rappel_cours": "Primes avant 70 ans : 152 500 € par bénéficiaire (990 I).",
+   "source": "CGI, art. 990 I",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-133",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Assurance vie et succession",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Pour les primes versées après 70 ans sur un contrat d'assurance vie, quel abattement s'applique ?",
+   "propositions": [
+    "30 500 € pour tous les bénéficiaires",
+    "500 000 € par contrat",
+    "Aucun abattement n'est prévu",
+    "152 500 € par bénéficiaire"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Pour les primes versées après 70 ans, un abattement global de 30 500 € est réparti entre les bénéficiaires ; au-delà, les primes sont soumises aux droits de succession. Les intérêts et plus-values produits par ces primes sont exonérés (art. 757 B).",
+   "pourquoi_faux": [
+    "",
+    "Ce montant n'existe pas.",
+    "Un abattement existe.",
+    "152 500 € concerne les primes versées avant 70 ans."
+   ],
+   "rappel_cours": "Primes après 70 ans : abattement global de 30 500 € (757 B), gains exonérés.",
+   "source": "CGI, art. 757 B",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-134",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Plan d'épargne retraite",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le principal avantage fiscal des versements volontaires sur un plan d'épargne retraite (PER) individuel ?",
+   "propositions": [
+    "Ils donnent droit à un crédit d'impôt de 50 %",
+    "Ils sont exonérés de toute imposition à la sortie",
+    "Ils sont exonérés de prélèvements sociaux",
+    "Ils sont déductibles du revenu, sous plafond"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les versements volontaires sont, sauf renonciation, déductibles du revenu imposable dans la limite d'un plafond. En contrepartie, le capital correspondant est imposé au barème à la sortie, et les gains au PFU.",
+   "pourquoi_faux": [
+    "Aucun crédit d'impôt de ce type n'est prévu.",
+    "La sortie est imposée en cas de déduction à l'entrée.",
+    "Les gains supportent les prélèvements sociaux.",
+    ""
+   ],
+   "rappel_cours": "PER : déduction à l'entrée, imposition à la sortie.",
+   "source": "CGI, art. 163 quatervicies",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-135",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Plan d'épargne retraite",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Dans quel cas un titulaire de PER peut-il débloquer son épargne avant la retraite ?",
+   "propositions": [
+    "Pour financer des vacances",
+    "L'achat de sa résidence principale",
+    "Pour acheter une voiture neuve",
+    "À tout moment, sans motif"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PER est bloqué jusqu'à la retraite, sauf cas de déblocage anticipé : acquisition de la résidence principale (hors versements obligatoires), décès du conjoint, invalidité, surendettement, fin des droits au chômage, cessation d'activité après liquidation judiciaire.",
+   "pourquoi_faux": [
+    "Les vacances ne sont pas un cas de déblocage.",
+    "",
+    "L'achat d'une voiture n'est pas un cas de déblocage.",
+    "Le PER est bloqué jusqu'à la retraite, sauf exceptions."
+   ],
+   "rappel_cours": "PER : déblocage anticipé, dont l'achat de la résidence principale.",
+   "source": "C. mon. fin., art. L. 224-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-136",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Contrat de capitalisation",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qui distingue un contrat de capitalisation d'un contrat d'assurance vie ?",
+   "propositions": [
+    "Il ne se dénoue pas au décès",
+    "Il ne peut contenir que des actions",
+    "Il est réservé aux seuls mineurs",
+    "Il est garanti par l'État"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le contrat de capitalisation ne comporte pas d'aléa lié à la durée de la vie humaine : il ne se dénoue pas au décès et entre dans la succession. Il peut être donné ou transmis, ce qui en fait un outil de transmission. Sa fiscalité en cas de rachat est proche de celle de l'assurance vie.",
+   "pourquoi_faux": [
+    "",
+    "Il peut comporter un fonds en euros et des unités de compte.",
+    "Il n'est pas réservé aux mineurs.",
+    "Il n'est pas garanti par l'État."
+   ],
+   "rappel_cours": "Capitalisation : pas de bénéficiaire, transmissible, intégré à la succession.",
+   "source": "C. assur., art. L. 131-1 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-137",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Compte à terme",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un client veut récupérer ses fonds avant l'échéance de son compte à terme. Que se passe-t-il en général ?",
+   "propositions": [
+    "Il perçoit les intérêts prévus en totalité",
+    "Il perd la totalité de son capital",
+    "Des pénalités réduisent les intérêts",
+    "Le retrait est impossible dans tous les cas"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le compte à terme bloque les fonds pour une durée déterminée, à un taux fixé. Un retrait anticipé, lorsqu'il est prévu, entraîne des pénalités, sous la forme d'une réduction des intérêts. Le capital reste garanti par le FGDR dans la limite de 100 000 €.",
+   "pourquoi_faux": [
+    "Les intérêts sont en général réduits en cas de retrait anticipé.",
+    "Le capital est conservé.",
+    "",
+    "Le retrait anticipé est souvent possible, selon le contrat."
+   ],
+   "rappel_cours": "Compte à terme : retrait anticipé pénalisé, capital préservé.",
+   "source": "Conditions contractuelles ; C. mon. fin., art. L. 312-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-138",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Options",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la perte maximale de l'acheteur d'une option de vente (put) ?",
+   "propositions": [
+    "La valeur du sous-jacent",
+    "La prime payée",
+    "Le prix d'exercice",
+    "Illimitée"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'acheteur d'une option, d'achat ou de vente, ne peut perdre que la prime payée : si l'option n'est pas intéressante à exercer, il l'abandonne.",
+   "pourquoi_faux": [
+    "L'acheteur ne perd pas la valeur du sous-jacent.",
+    "",
+    "Le prix d'exercice n'est pas la perte maximale de l'acheteur.",
+    "La perte de l'acheteur d'option est limitée."
+   ],
+   "rappel_cours": "Acheteur d'option : perte limitée à la prime.",
+   "source": "Théorie des options",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-139",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Options",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un put a un prix d'exercice de 60 €. L'action sous-jacente cote 52 €. Quelle est la valeur intrinsèque du put ?",
+   "propositions": [
+    "8 €",
+    "112 €",
+    "0 €",
+    "52 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Valeur intrinsèque d'un put = prix d'exercice − cours du sous-jacent, si positive = 60 − 52 = 8 €. La prime comprend en outre une valeur temps.",
+   "pourquoi_faux": [
+    "",
+    "112 € additionne le prix d'exercice et le cours.",
+    "Le put est dans la monnaie : sa valeur intrinsèque est positive.",
+    "52 € est le cours du sous-jacent."
+   ],
+   "rappel_cours": "Put : VI = max(K − S ; 0).",
+   "source": "Théorie des options",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-140",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Contrats à terme",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre un contrat future et un contrat forward ?",
+   "propositions": [
+    "Ils sont identiques",
+    "Le future est standardisé et coté",
+    "Le forward est toujours compensé par une CCP",
+    "Le future ne comporte aucune obligation"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le future est un contrat à terme standardisé, négocié sur un marché organisé et compensé par une chambre de compensation, avec des appels de marge quotidiens. Le forward est un contrat de gré à gré, sur mesure, qui expose au risque de contrepartie.",
+   "pourquoi_faux": [
+    "Leur mode de négociation diffère.",
+    "",
+    "Le forward est un contrat de gré à gré, généralement non compensé.",
+    "Le future engage ferme les deux parties."
+   ],
+   "rappel_cours": "Future : organisé, standardisé, compensé. Forward : gré à gré.",
+   "source": "Théorie des produits dérivés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-141",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Couverture",
+   "type": "mise_en_situation",
+   "difficulte": 3,
+   "enonce": "Un gérant détient un portefeuille d'actions françaises et craint une baisse temporaire du marché, sans vouloir vendre ses titres. Que peut-il faire ?",
+   "propositions": [
+    "Vendre des futures sur le CAC 40",
+    "Acheter des futures sur le CAC 40",
+    "Vendre des puts sur le CAC 40",
+    "Acheter des calls sur le CAC 40"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La vente de futures sur indice génère un gain si le marché baisse, ce qui compense la perte sur le portefeuille. L'achat de puts serait une autre couverture possible.",
+   "pourquoi_faux": [
+    "",
+    "Acheter des futures augmenterait son exposition.",
+    "Vendre des puts augmenterait l'exposition à la baisse.",
+    "Acheter des calls augmenterait l'exposition à la hausse."
+   ],
+   "rappel_cours": "Couverture contre la baisse : vente de futures ou achat de puts.",
+   "source": "Théorie des produits dérivés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-142",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Options",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre une option européenne et une option américaine ?",
+   "propositions": [
+    "Elles ne diffèrent que par la devise",
+    "L'américaine n'a pas de prix d'exercice",
+    "L'américaine s'exerce jusqu'à l'échéance",
+    "L'européenne n'est négociée qu'en Europe"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'option européenne ne peut être exercée qu'à l'échéance ; l'option américaine peut l'être à tout moment jusqu'à l'échéance. Ces termes ne désignent pas un lieu de négociation.",
+   "pourquoi_faux": [
+    "Elles diffèrent par les dates d'exercice.",
+    "Toute option a un prix d'exercice.",
+    "",
+    "La dénomination ne renvoie pas au lieu de négociation."
+   ],
+   "rappel_cours": "Européenne : exercice à l'échéance. Américaine : à tout moment.",
+   "source": "Théorie des options",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-143",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Valeur liquidative",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Un fonds a un actif net de 50 M€ et 400 000 parts en circulation. Quelle est sa valeur liquidative ?",
+   "propositions": [
+    "80 €",
+    "1 250 €",
+    "12,50 €",
+    "125 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Valeur liquidative = actif net / nombre de parts = 50 000 000 / 400 000 = 125 €.",
+   "pourquoi_faux": [
+    "80 € est l'inverse du rapport, multiplié par un million.",
+    "1 250 € résulte d'une erreur d'un facteur 10.",
+    "12,50 € résulte d'une erreur d'un facteur 10.",
+    ""
+   ],
+   "rappel_cours": "VL = actif net / nombre de parts.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-144",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Cours inconnu",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Pourquoi les souscriptions et rachats de parts d'OPCVM se font-ils, en principe, à cours inconnu ?",
+   "propositions": [
+    "Pour empêcher d'exploiter une valeur déjà connue",
+    "Pour permettre de garantir le capital",
+    "Parce que la valeur liquidative est secrète",
+    "Parce que l'AMF fixe le prix après coup"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les ordres reçus avant l'heure limite sont exécutés sur la prochaine valeur liquidative, encore inconnue. Cela protège les porteurs contre les pratiques d'arbitrage sur une valeur déjà connue (market timing).",
+   "pourquoi_faux": [
+    "",
+    "Le cours inconnu ne garantit pas le capital.",
+    "La valeur liquidative est publiée.",
+    "L'AMF ne fixe pas les prix."
+   ],
+   "rappel_cours": "Cours inconnu : protection contre le market timing.",
+   "source": "RG AMF, art. 411-65 ; prospectus des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-145",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Outils de gestion de la liquidité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un mécanisme de plafonnement des rachats (gate) dans un fonds ?",
+   "propositions": [
+    "Une garantie de liquidité",
+    "La fermeture définitive du fonds",
+    "Une pénalité de souscription",
+    "L'étalement temporaire des rachats"
+   ],
+   "bonne_reponse": 3,
+   "explication": "En cas de demandes de rachat massives dépassant un seuil prévu par le prospectus, la société de gestion peut étaler temporairement leur exécution sur plusieurs valeurs liquidatives. Ce mécanisme protège l'égalité de traitement des porteurs.",
+   "pourquoi_faux": [
+    "Elle limite la liquidité, elle ne la garantit pas.",
+    "La gate est temporaire.",
+    "Elle concerne les rachats, pas les souscriptions.",
+    ""
+   ],
+   "rappel_cours": "Gate : étalement des rachats au-delà d'un seuil.",
+   "source": "RG AMF, art. 411-20-1 ; directive (UE) 2024/927",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-146",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Swing pricing",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quoi sert le mécanisme de swing pricing dans un fonds ?",
+   "propositions": [
+    "Imputer les coûts de transaction aux porteurs entrants ou sortants",
+    "À supprimer les frais de gestion",
+    "À fixer un rendement minimal",
+    "À garantir une valeur liquidative minimale"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le swing pricing ajuste la valeur liquidative en cas de flux importants de souscriptions ou de rachats, afin que les coûts de réaménagement du portefeuille soient supportés par les porteurs entrants ou sortants et non par ceux qui restent.",
+   "pourquoi_faux": [
+    "",
+    "Il ne concerne pas les frais de gestion.",
+    "Il ne fixe aucun rendement.",
+    "Il ne garantit aucune valeur liquidative."
+   ],
+   "rappel_cours": "Swing pricing : coûts de transaction imputés aux porteurs à l'origine des flux.",
+   "source": "RG AMF, art. 411-46-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-147",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "ETF – écart de suivi",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que mesure l'écart de suivi (tracking error) d'un ETF ?",
+   "propositions": [
+    "Ses frais de gestion annuels",
+    "L'écart entre prix d'achat et de vente",
+    "Sa performance absolue sur un an",
+    "La dispersion des écarts de performance avec l'indice"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'écart de suivi est l'écart-type des différences de performance entre l'ETF et son indice de référence. Plus il est faible, plus la réplication est fidèle. Il résulte notamment des frais, des modalités de réplication (physique ou synthétique) et du traitement des dividendes.",
+   "pourquoi_faux": [
+    "Les frais sont une cause d'écart, pas sa mesure.",
+    "C'est la fourchette de cotation, liée à la liquidité.",
+    "La performance absolue ne mesure pas la fidélité à l'indice.",
+    ""
+   ],
+   "rappel_cours": "Tracking error = volatilité de l'écart de performance ETF − indice.",
+   "source": "Orientations ESMA sur les ETF ; Directive 2009/65/CE",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-148",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "FCP et SICAV",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle différence y a-t-il entre un FCP et une SICAV ?",
+   "propositions": [
+    "La SICAV est réservée aux professionnels",
+    "Le FCP est garanti par l'État",
+    "Le FCP a des actionnaires, la SICAV des porteurs de parts",
+    "La SICAV a la personnalité morale, le FCP non"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La SICAV est une société dotée de la personnalité morale : ses investisseurs sont actionnaires et peuvent voter en assemblée. Le FCP est une copropriété de valeurs mobilières sans personnalité morale, représentée par sa société de gestion.",
+   "pourquoi_faux": [
+    "La SICAV n'est pas réservée aux professionnels.",
+    "Aucune garantie de l'État n'est attachée au FCP.",
+    "C'est l'inverse : la SICAV a des actionnaires, le FCP des porteurs de parts.",
+    ""
+   ],
+   "rappel_cours": "SICAV : société, actionnaires. FCP : copropriété, porteurs de parts.",
+   "source": "C. mon. fin., art. L. 214-7 et L. 214-8",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-149",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Biens divers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel rôle joue l'AMF pour une offre d'investissement en biens divers ?",
+   "propositions": [
+    "Elle achète les biens pour le compte des épargnants",
+    "Elle n'intervient pas",
+    "Elle enregistre le document d'information",
+    "Elle garantit le rendement promis"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'intermédiaire en biens divers doit faire enregistrer par l'AMF un document d'information avant toute communication à caractère promotionnel ou tout démarchage. L'enregistrement ne vaut pas approbation de l'opportunité de l'opération.",
+   "pourquoi_faux": [
+    "Elle n'achète pas de biens.",
+    "L'enregistrement par l'AMF est obligatoire.",
+    "",
+    "L'AMF ne garantit aucun rendement."
+   ],
+   "rappel_cours": "Biens divers : enregistrement du document d'information, sans jugement d'opportunité.",
+   "source": "C. mon. fin., art. L. 551-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-150",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Biens divers",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une personne achète un lingot d'or chez un négociant, sans aucun mandat de gestion ni promesse de rendement. Cette opération relève-t-elle du régime des biens divers ?",
+   "propositions": [
+    "Oui, tout achat d'or en relève",
+    "Non, sans gestion ni promesse de rendement",
+    "Oui, si le paiement se fait en espèces",
+    "Oui, si le lingot dépasse 1 kg"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le régime des biens divers vise les offres proposant d'acquérir des droits sur des biens avec la promesse d'un rendement financier ou un effet économique similaire, lorsque l'acquéreur n'en assure pas lui-même la gestion. Un simple achat d'or physique sans gestion ni promesse de rendement n'en relève pas.",
+   "pourquoi_faux": [
+    "Le régime ne vise pas toute acquisition d'or.",
+    "",
+    "Le mode de paiement n'est pas un critère.",
+    "Le poids n'est pas un critère."
+   ],
+   "rappel_cours": "Biens divers : rendement financier promis + gestion par l'intermédiaire.",
+   "source": "C. mon. fin., art. L. 551-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-151",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Biens divers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment l'AMF alerte-t-elle le public sur des offres de placements atypiques non autorisées ?",
+   "propositions": [
+    "En indemnisant les victimes",
+    "En suspendant les comptes bancaires des épargnants",
+    "En publiant des listes noires et des mises en garde",
+    "Elle n'a aucun rôle d'alerte"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'AMF publie des listes noires de sites et d'entités proposant sans autorisation des placements atypiques (biens divers, forex, crypto-actifs…) et des mises en garde. Elle peut aussi demander le blocage judiciaire de sites frauduleux.",
+   "pourquoi_faux": [
+    "L'AMF n'indemnise pas les victimes.",
+    "Elle ne suspend pas les comptes des épargnants.",
+    "",
+    "L'alerte du public fait partie de ses missions."
+   ],
+   "rappel_cours": "Listes noires et mises en garde de l'AMF.",
+   "source": "C. mon. fin., art. L. 621-13-5 ; site de l'AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-152",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Biens divers",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Une offre de placement en terres rares promet 12 % par an, sans risque. Que penser de cette offre ?",
+   "propositions": [
+    "Elle est sûre si le vendeur est étranger",
+    "Elle est sûre si le site est bien conçu",
+    "Elle est sûre",
+    "Elle doit alerter"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Rendement et risque sont liés : une promesse de rendement élevé sans risque est le signe classique d'une escroquerie. Avant d'investir, il faut vérifier les listes noires et l'enregistrement de l'offre auprès de l'AMF.",
+   "pourquoi_faux": [
+    "Un vendeur étranger peut échapper aux contrôles.",
+    "La présentation du site n'est pas un gage de sérieux.",
+    "Aucun placement n'offre un rendement élevé sans risque.",
+    ""
+   ],
+   "rappel_cours": "Rendement élevé sans risque : signal d'alerte.",
+   "source": "AMF, mises en garde sur les placements atypiques",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-153",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Crypto-actifs",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un jeton utilitaire (utility token) au sens de MiCA ?",
+   "propositions": [
+    "Un titre financier donnant droit à des dividendes",
+    "Une monnaie émise par une banque centrale",
+    "Un jeton adossé à une monnaie officielle",
+    "Un jeton donnant accès à un service de l'émetteur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le jeton utilitaire est destiné uniquement à donner accès à un bien ou à un service fourni par son émetteur. Il entre dans la catégorie des crypto-actifs autres que les EMT et les ART.",
+   "pourquoi_faux": [
+    "Un jeton donnant droit à des dividendes relève plutôt des titres financiers.",
+    "Une monnaie de banque centrale n'est pas un crypto-actif.",
+    "Un jeton adossé à une monnaie officielle est un EMT.",
+    ""
+   ],
+   "rappel_cours": "Jeton utilitaire : accès à un bien ou service de l'émetteur.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 3(1)(9)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-154",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Crypto-actifs",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Les jetons non fongibles (NFT), uniques et non interchangeables, relèvent-ils en principe de MiCA ?",
+   "propositions": [
+    "Oui, s'ils sont adossés à l'euro",
+    "Oui, comme tous les crypto-actifs",
+    "Non, ils sont en principe exclus",
+    "Oui, s'ils sont vendus en France"
+   ],
+   "bonne_reponse": 2,
+   "explication": "MiCA ne s'applique pas aux crypto-actifs uniques et non fongibles. Un jeton émis en grande série ou en collection fractionnée peut toutefois être requalifié comme fongible et relever de MiCA.",
+   "pourquoi_faux": [
+    "Ce critère ne fait pas entrer un NFT dans MiCA.",
+    "MiCA exclut en principe les NFT.",
+    "",
+    "Le lieu de vente ne détermine pas le champ de MiCA."
+   ],
+   "rappel_cours": "NFT : exclus de MiCA, sauf fongibilité de fait.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 2(3) et considérant 10",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-155",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Livre blanc",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pour une offre au public d'un crypto-actif autre qu'un EMT ou un ART, quel est le rôle de l'AMF face au livre blanc ?",
+   "propositions": [
+    "Elle rédige le livre blanc",
+    "Elle l'approuve, comme un prospectus",
+    "Elle reçoit sa notification, sans l'approuver",
+    "Elle garantit la valeur du jeton"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'offreur rédige un livre blanc, le notifie à l'autorité compétente et le publie. Il n'y a pas d'approbation préalable, mais l'autorité peut exiger des modifications ou suspendre l'offre. L'offreur est responsable des informations du livre blanc.",
+   "pourquoi_faux": [
+    "Le livre blanc est rédigé par l'offreur.",
+    "Le livre blanc des autres crypto-actifs n'est pas soumis à une approbation préalable.",
+    "",
+    "L'AMF ne garantit pas la valeur."
+   ],
+   "rappel_cours": "Autres crypto-actifs : livre blanc notifié, pas approuvé ; responsabilité de l'offreur.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 6, 8 et 15",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-156",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "PSCA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un prestataire de services sur crypto-actifs (PSCA) agréé en France peut-il servir des clients dans les autres États de l'Union ?",
+   "propositions": [
+    "Oui, par le passeport européen",
+    "Non, MiCA ne prévoit aucun passeport",
+    "Oui, mais seulement dans les pays limitrophes",
+    "Non, il doit être agréé dans chaque État"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'agrément MiCA d'un PSCA vaut dans toute l'Union. Le prestataire notifie son intention de fournir des services dans d'autres États membres par l'intermédiaire de son autorité d'origine.",
+   "pourquoi_faux": [
+    "",
+    "MiCA prévoit un passeport.",
+    "Le passeport vaut pour toute l'Union.",
+    "Le passeport évite un nouvel agrément."
+   ],
+   "rappel_cours": "PSCA : agrément unique et passeport européen.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 59 et 65",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-157",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Conservation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment un PSCA qui conserve les crypto-actifs de ses clients doit-il les traiter ?",
+   "propositions": [
+    "Les utiliser pour son propre compte",
+    "Les prêter sans accord",
+    "Les séparer de ses propres actifs",
+    "Les convertir en euros chaque soir"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le PSCA chargé de la conservation tient un registre des positions, sépare les crypto-actifs des clients de ses propres actifs et ne peut pas les utiliser pour son propre compte. En cas de faillite, ils sont protégés des créanciers du prestataire.",
+   "pourquoi_faux": [
+    "Il ne peut pas les utiliser pour son propre compte.",
+    "Il ne peut pas les prêter sans accord.",
+    "",
+    "Aucune conversion quotidienne n'est prévue."
+   ],
+   "rappel_cours": "Conservation : ségrégation, interdiction d'utilisation, registre.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 70 et 75",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-158",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Abus de marché",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Les manipulations de cours sur des crypto-actifs sont-elles encadrées par MiCA ?",
+   "propositions": [
+    "Oui, MiCA a son propre régime",
+    "Oui, mais seulement pour les EMT",
+    "Non, aucune règle ne s'applique",
+    "Non, seul le droit pénal général s'applique"
+   ],
+   "bonne_reponse": 0,
+   "explication": "MiCA interdit les opérations d'initiés, la divulgation illicite d'informations privilégiées et les manipulations de marché sur les crypto-actifs admis à la négociation, sur le modèle du règlement MAR.",
+   "pourquoi_faux": [
+    "",
+    "Le régime vise tous les crypto-actifs admis à la négociation.",
+    "MiCA comporte des règles d'abus de marché.",
+    "MiCA prévoit un régime spécifique."
+   ],
+   "rappel_cours": "MiCA : régime d'abus de marché sur le modèle de MAR.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 86 à 92",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-159",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Fiscalité",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un particulier français cède des crypto-actifs contre des euros. En dessous de quel montant total annuel de cessions la plus-value est-elle exonérée ?",
+   "propositions": [
+    "10 000 €",
+    "305 €",
+    "Aucun seuil",
+    "3 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les plus-values de cession d'actifs numériques par les particuliers sont exonérées lorsque le montant total des cessions de l'année ne dépasse pas 305 €. Au-delà, elles sont imposées au PFU (ou au barème sur option). Les échanges entre crypto-actifs sont neutres fiscalement.",
+   "pourquoi_faux": [
+    "10 000 € ne correspond pas au seuil.",
+    "",
+    "Un seuil d'exonération existe.",
+    "3 000 € ne correspond pas au seuil."
+   ],
+   "rappel_cours": "Crypto-actifs : exonération jusqu'à 305 € de cessions par an ; échanges crypto contre crypto neutres.",
+   "source": "CGI, art. 150 VH bis",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-160",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "ART significatifs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle autorité supervise un jeton se référant à des actifs (ART) qualifié d'« important » ?",
+   "propositions": [
+    "L'AMF seule",
+    "L'Autorité bancaire européenne (ABE)",
+    "Aucune autorité",
+    "La Banque centrale européenne seule"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les ART et les EMT qualifiés d'importants, en raison de leur taille ou de leur usage, sont supervisés par l'ABE (EBA), avec des exigences renforcées de fonds propres, de liquidité et de gouvernance.",
+   "pourquoi_faux": [
+    "Les ART importants relèvent d'une supervision européenne.",
+    "",
+    "Ils sont supervisés.",
+    "La BCE intervient pour avis, mais ce n'est pas elle qui supervise."
+   ],
+   "rappel_cours": "ART ou EMT importants : supervision par l'ABE.",
+   "source": "Règlement (UE) 2023/1114 (MiCA), art. 43 et 117",
    "a_verifier": false
   }
  ]
