@@ -6,9 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
+| 2 bis. Extension à 1 000 questions | en cours : 500/1000 |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** projet terminé. Pistes : confirmer les questions « à vérifier » (liste affichée par tools/valider.py) ; mettre à jour T10-003 après le passage à T+1 (11/10/2027) ; vérifier les taux de prélèvements sociaux 2026 (T12-005).
+**Prochaine action :** extension, lot 10 : **T2, T3, T4** (+30, +20, +15), avec de nouveaux angles et sans doublon avec les questions existantes.
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -103,6 +104,18 @@
 | T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
 | **Total** | **500** (155 A, 345 C) | |
+
+## Extension à 1 000 questions (demande du 21/12/2026)
+- Règle : chaque paragraphe double (objectif = 2 × le nombre actuel), ce qui conserve la pondération officielle.
+- Objectifs par thème : T1 110 · T2 60 · T3 40 · T4 30 · T5 60 · T6 190 · T7 160 · T8 190 · T9 60 · T10 30 · T11 20 · T12 50.
+- Ordre des lots : T2-T3-T4 → T5 → T6 (3 sous-lots) → T7 (3) → T8 (3) → T1 (2) → T9 → T12 → T10-T11.
+- Méthode inchangée :
+  - nouveaux angles (cas pratiques, calculs, pièges) ;
+  - contrôle des doublons par `valider.py` ;
+  - biais de longueur surveillé ;
+  - relecture à l'aveugle ;
+  - commit et push après chaque lot.
+- Identifiants : la numérotation de chaque thème continue (par exemple T02-031).
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
