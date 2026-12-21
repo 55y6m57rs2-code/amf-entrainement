@@ -6,10 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
-| 2 bis. Extension à 1 000 questions | en cours : 595/1000 (lot 10 fait, lot 11 T5 en relecture) |
+| 2 bis. Extension à 1 000 questions | en cours : 651/1000 (lots 10 et 11 faits ; lot 12 T6 : A fait, B en relecture, C à faire) |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** terminer le lot 11 (**T5** +30, intégré, relecture à l'aveugle en cours), puis le lot 12 : **T6** (+95, en 3 sous-lots).
+**Prochaine action :** lot 12, sous-lot **C** du thème 6 : 6.3 +1, 6.4 +11, 6.5 +8, 6.6 +4, 6.7 +4, 6.8 +7, 6.9 +4 (39 questions, T06-152 et suivants). Traiter ensuite le retour de la relecture du sous-lot B. Puis T7 (+80).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -96,14 +96,14 @@
 | T3 | 40 | exemples (durcis) + lot 5 + lot 10 |
 | T4 | 30 | exemples (durcis) + lot 5 + lot 10 |
 | T5 | 60 | exemples (durcis) + lot 6 + lot 11 |
-| T6 | 95 | exemples + lot 1 |
+| T6 | 151 | exemples + lot 1 + lot 12 |
 | T7 | 80 | exemples (durcis) + lot 3 |
 | T8 | 95 | exemples (durcis) + lot 2 |
 | T9 | 30 | exemples (durcis) + lot 7 |
 | T10 | 15 | exemples (durcis) + lot 9 |
 | T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **595** (240 A, 355 C) | |
+| **Total** | **651** (289 A, 362 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -199,6 +199,23 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - T4 : spoofing, marking the close, wash trades, recommandations, peines, aiguillage, liste d'initiés, différé, étapes intermédiaires, rachat d'actions (25 %), ventes à découvert (0,1 % et 0,5 %), STOR, Commission des sanctions, composition administrative, indices.
 - Relecture à l'aveugle : 65/65. Retouches : T02-052 (précision « selon la doctrine de l'AMF »), T03-040 (la Commission des sanctions est désignée comme l'organe qui sanctionne).
 - À vérifier : T02-037 (assouplissements sur la recherche), T03-021 (seuil COSI), T03-034 (plafonds en espèces), T03-035 (seuil du change manuel).
+
+## Extension, lot 11 : T5 +30 (T05-031 à 060)
+- 5.1 (20 questions) :
+  - gouvernance : producteur hors MIF 2, quick fix, durabilité dans le marché cible, champ, ventes hors cible, stratégie de distribution ;
+  - publicité : exigences générales, performances passées sur 5 ans, équilibre entre avantages et risques, interdiction électronique (Sapin 2) ;
+  - démarchage : responsabilité du mandant, point de départ de la rétractation, recueil d'informations, RTO et délai de réflexion de 48 h, SGP, clients existants ;
+  - vente à distance : 14 jours, paiement au prorata, bouton de rétractation (directive 2023/2673), exclusions.
+- 5.2 (10 questions) : champ PRIIPs, réexamen annuel, SRI (MRM + CRM), avertissement de compréhension, responsabilité de l'initiateur, résumé de 7 pages, prospectus en anglais, passeport, DEU, portée de l'approbation.
+- Relecture à l'aveugle : 30/30. Retouches : T05-050 (l'interdiction est attribuée à la loi Sapin 2 et non à l'AMF), T05-059 et T05-060 (réponses précisées).
+- À vérifier : T05-038, T05-041, T05-043, T05-046, T05-056.
+
+## Extension, lot 12 (T6 +95) : sous-lot A (27 questions, T06-096 à 122) et sous-lot B (29 questions, T06-123 à 151)
+- A (6.1.1 et 6.1.2) : client représenté, auto-évaluation, tolérance au risque et capacité de perte, préférences de durabilité, adéquation sous mandat, exécution simple (crédit, actions non cotées), contreparties éligibles, procédure d'option, protection plus élevée, robo-advisor, absence de produit adapté, inapproprié avec insistance du client, diversification, conseil non suivi, objectifs, catégorisation, profil périmé, secret non opposable, RGPD (base légale, droit d'accès, minimisation), conservation 5 ans, collectivités locales.
+  - Relecture à l'aveugle : 27/27. Retouche : T06-102 (« nouveau crédit »).
+- B (6.2 et 6.3) : définition du conseil, recommandation diffusée au public, conseil indépendant (gamme, séparation, honoraires), CIF (statut, DER, lettre de mission), rapport d'adéquation, information sur le PSI, compte global, format électronique par défaut, allègement des coûts pour les professionnels, information ex post, produits composés, compréhensibilité, rémunération des vendeurs, produits équivalents, mise en garde, obligation de moyens, clients vulnérables, agent lié, objectifs commerciaux, rétrocessions et biais.
+  - Relecture à l'aveugle en cours. 6.3 compte 10 questions sur 11 : la question manquante est reportée au sous-lot C.
+- Correction du script de fusion : seules les nouvelles questions sont mélangées, les autres gardent leur ordre.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
