@@ -6,10 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
-| 2 bis. Extension à 1 000 questions | en cours : 651/1000 (lots 10 et 11 faits ; lot 12 T6 : A fait, B en relecture, C à faire) |
+| 2 bis. Extension à 1 000 questions | en cours : 723/1000 (lots 10 à 12 faits ; lot 13 T7 : A en relecture) |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** lot 12, sous-lot **C** du thème 6 : 6.3 +1, 6.4 +11, 6.5 +8, 6.6 +4, 6.7 +4, 6.8 +7, 6.9 +4 (39 questions, T06-152 et suivants). Traiter ensuite le retour de la relecture du sous-lot B. Puis T7 (+80).
+**Prochaine action :** lot 13 (T7 +80) : sous-lot A (7.1 à 7.3, T07-081 à 113) intégré, relecture à l'aveugle en cours ; puis sous-lot B (7.4 +8, 7.5 +8, 7.6 +8) et sous-lot C (7.7 +5, 7.8 +6, 7.9 +4, 7.10 +8). Ensuite T8 (+95).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -96,14 +96,14 @@
 | T3 | 40 | exemples (durcis) + lot 5 + lot 10 |
 | T4 | 30 | exemples (durcis) + lot 5 + lot 10 |
 | T5 | 60 | exemples (durcis) + lot 6 + lot 11 |
-| T6 | 151 | exemples + lot 1 + lot 12 |
-| T7 | 80 | exemples (durcis) + lot 3 |
+| T6 | 190 | exemples + lot 1 + lot 12 |
+| T7 | 113 | exemples (durcis) + lot 3 + lot 13 |
 | T8 | 95 | exemples (durcis) + lot 2 |
 | T9 | 30 | exemples (durcis) + lot 7 |
 | T10 | 15 | exemples (durcis) + lot 9 |
 | T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **651** (289 A, 362 C) | |
+| **Total** | **723** (301 A, 422 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -216,6 +216,23 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - B (6.2 et 6.3) : définition du conseil, recommandation diffusée au public, conseil indépendant (gamme, séparation, honoraires), CIF (statut, DER, lettre de mission), rapport d'adéquation, information sur le PSI, compte global, format électronique par défaut, allègement des coûts pour les professionnels, information ex post, produits composés, compréhensibilité, rémunération des vendeurs, produits équivalents, mise en garde, obligation de moyens, clients vulnérables, agent lié, objectifs commerciaux, rétrocessions et biais.
   - Relecture à l'aveugle en cours. 6.3 compte 10 questions sur 11 : la question manquante est reportée au sous-lot C.
 - Correction du script de fusion : seules les nouvelles questions sont mélangées, les autres gardent leur ordre.
+
+## Extension, lot 12 C : T6 +39 (T06-152 à 190), thème 6 complet (190 questions)
+- 6.3 : frais non prévus.
+- 6.4 :
+  - politique d'exécution : contenu, modifications, surveillance ;
+  - rapport RTS 28 supprimé ; interdiction du PFOF ;
+  - ordres limités rendus publics ; front running ;
+  - meilleure exécution pour les clients professionnels ; lieu d'exécution unique ; prix équitable de gré à gré ; instructions spécifiques.
+- 6.5 : calculs (frais de gestion, de sortie, effet cumulé, courtage minimum), frais d'entrée maximum, transfert de PEA, commission de mouvement, coûts liés aux produits.
+- 6.6 : curatelle, mineurs, sauvegarde de justice, mandat de protection future.
+- 6.7 : rétablissement personnel, FICP, redressement et liquidation, déclaration de créances.
+- 6.8 : dépôts exceptionnels (500 000 €), indemnisation sous 7 jours, livrets A, LDDS et LEP garantis séparément, FGAP (70 000 €), prêt des titres des clients, fonds des clients, limites de la garantie des titres.
+- 6.9 : intervention sur les produits, CFD (levier 2:1 sur crypto-actifs, solde négatif, avertissement).
+- Relecture à l'aveugle : 39/39. Retouches :
+  - sous-lot B : T06-124, T06-137, T06-144 ;
+  - sous-lot C : T06-166 (distracteur trop proche de la bonne réponse), T06-169 (« titres cotés »), T06-157 (date du 30/06/2026), T06-161.
+- À vérifier : T06-146, T06-169, T06-180, T06-182.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.

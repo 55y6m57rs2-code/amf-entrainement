@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-6"
+  "lot": "theme-7"
  },
  "questions": [
   {
@@ -16839,7 +16839,7 @@
     "Oui, car les destinataires sont des clients",
     "Non, car le courriel n'est pas un support durable",
     "Oui, car un instrument précis est recommandé",
-    "Non, elle est diffusée au public sans personnalisation"
+    "Non, le message est diffusé au public sans personnalisation"
    ],
    "bonne_reponse": 3,
    "explication": "Une recommandation exclusivement diffusée au public, par des canaux de distribution, n'est pas une recommandation personnalisée. Elle peut toutefois relever des règles sur les recommandations d'investissement (MAR) et sur les communications publicitaires.",
@@ -17187,7 +17187,7 @@
    "difficulte": 2,
    "enonce": "Un conseiller bancaire ne recommande que les fonds de la société de gestion de son groupe. Est-ce permis ?",
    "propositions": [
-    "Oui, si le client en est informé",
+    "Oui, s'il informe le client que son conseil est non indépendant et restreint",
     "Non, c'est interdit dans tous les cas",
     "Oui, mais seulement aux clients professionnels",
     "Oui, et cela peut être présenté comme indépendant"
@@ -17374,7 +17374,7 @@
    "sous_theme": "Devoir de mise en garde",
    "type": "definition",
    "difficulte": 2,
-   "enonce": "Selon la jurisprudence française, envers quel client le banquier a-t-il un devoir de mise en garde renforcé sur les risques d'une opération ?",
+   "enonce": "Selon la jurisprudence française, envers quel client le banquier est-il tenu d'un devoir de mise en garde sur les risques d'une opération ?",
    "propositions": [
     "Le client averti",
     "Le client professionnel par nature",
@@ -17580,6 +17580,1950 @@
    ],
    "rappel_cours": "Compétences : qualification + expérience + formation continue, revue annuelle.",
    "source": "Orientations ESMA sur l'évaluation des connaissances et des compétences (ESMA/2015/1886)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-152",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Frais non prévus",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un PSI prélève sur le compte d'un client des frais qui ne figurent ni dans la convention ni dans la grille tarifaire. Qu'en penser ?",
+   "propositions": [
+    "C'est régulier si le client ne réclame pas dans le mois",
+    "C'est régulier si le montant est faible",
+    "C'est irrégulier",
+    "C'est régulier si les frais sont habituels sur le marché"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les coûts et frais doivent être portés à la connaissance du client avant la fourniture du service. Prélever des frais non prévus contractuellement est contraire à l'obligation d'agir de manière honnête et loyale ; le client peut en demander le remboursement.",
+   "pourquoi_faux": [
+    "Le silence du client ne vaut pas acceptation.",
+    "Le montant ne rend pas licite un frais non prévu.",
+    "",
+    "Un usage de marché ne remplace pas l'information et l'accord du client."
+   ],
+   "rappel_cours": "Pas de frais sans information préalable et base contractuelle.",
+   "source": "Directive 2014/65/UE, art. 24(1) et 24(4)(c)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-153",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Politique d'exécution",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que doit notamment contenir la politique d'exécution des ordres d'un PSI ?",
+   "propositions": [
+    "Les rémunérations de ses traders",
+    "Les lieux d'exécution et le poids des facteurs",
+    "Les cours historiques des titres",
+    "La liste nominative de ses clients actifs"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La politique d'exécution indique, pour chaque catégorie d'instruments, les lieux d'exécution sur lesquels le PSI s'appuie et les facteurs qui orientent leur choix, avec leur importance relative. Elle est communiquée au client sous une forme résumée.",
+   "pourquoi_faux": [
+    "Les rémunérations individuelles n'y figurent pas.",
+    "",
+    "Les cours historiques ne sont pas un élément de la politique.",
+    "Les clients ne sont pas listés dans la politique."
+   ],
+   "rappel_cours": "Politique d'exécution : lieux, facteurs, importance relative, par catégorie d'instruments.",
+   "source": "Directive 2014/65/UE, art. 27(5) ; Règlement délégué (UE) 2017/565, art. 66",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-154",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Politique d'exécution",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un PSI modifie de façon importante sa politique d'exécution. Que doit-il faire ?",
+   "propositions": [
+    "Obtenir l'accord de l'AMF",
+    "Rien, la modification est interne",
+    "Faire voter ses clients",
+    "En informer ses clients"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI informe ses clients de toute modification importante de ses dispositions en matière d'exécution des ordres ou de sa politique d'exécution.",
+   "pourquoi_faux": [
+    "L'accord de l'AMF n'est pas requis.",
+    "Les clients doivent être informés des modifications importantes.",
+    "Les clients n'approuvent pas la politique par un vote.",
+    ""
+   ],
+   "rappel_cours": "Modification importante de la politique : information des clients.",
+   "source": "Directive 2014/65/UE, art. 27(7)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-155",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Surveillance de l'exécution",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle obligation pèse sur un PSI après l'adoption de sa politique d'exécution ?",
+   "propositions": [
+    "La republier chaque mois dans la presse",
+    "Aucune, jusqu'au contrôle de l'AMF",
+    "En surveiller l'efficacité",
+    "La faire certifier par un notaire"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le PSI surveille régulièrement l'efficacité de ses dispositions et de sa politique d'exécution, afin d'en déceler et d'en corriger les éventuelles lacunes, et les réexamine au moins une fois par an.",
+   "pourquoi_faux": [
+    "Aucune publication mensuelle dans la presse n'est exigée.",
+    "Le PSI n'attend pas un contrôle de l'AMF.",
+    "",
+    "Aucune certification notariale n'est prévue."
+   ],
+   "rappel_cours": "Surveillance continue + réexamen annuel.",
+   "source": "Directive 2014/65/UE, art. 27(7)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-156",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Rapports de qualité d'exécution",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI doit-il encore publier chaque année le classement des cinq premiers lieux d'exécution qu'il utilise (rapport « RTS 28 ») ?",
+   "propositions": [
+    "Oui, chaque trimestre",
+    "Oui, mais seulement sur demande de l'AMF",
+    "Oui, chaque année et par catégorie de clients",
+    "Non, cette obligation a été supprimée"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le quick fix de 2021 a suspendu ce rapport, puis la révision de MIF 2 de 2024 (directive (UE) 2024/790) l'a supprimé. Le PSI doit en revanche toujours pouvoir démontrer à ses clients qu'il respecte sa politique d'exécution.",
+   "pourquoi_faux": [
+    "Aucun rythme trimestriel n'est prévu.",
+    "Elle n'existe plus, même sur demande.",
+    "L'obligation a été suspendue puis supprimée.",
+    ""
+   ],
+   "rappel_cours": "Rapport « top 5 » supprimé ; démonstration de la meilleure exécution toujours exigée.",
+   "source": "Directive (UE) 2024/790, modifiant l'art. 27 de la directive 2014/65/UE",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-157",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Paiement pour flux d'ordres",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le paiement pour flux d'ordres (PFOF) consiste, pour un intermédiaire, à recevoir une rémunération d'un exécutant en échange des ordres de ses clients. Quel est son régime dans l'Union ?",
+   "propositions": [
+    "Il est autorisé uniquement en France",
+    "Il est interdit, au plus tard depuis le 30 juin 2026",
+    "Il est obligatoire pour les courtiers en ligne",
+    "Il est autorisé sans condition"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le règlement (UE) 2024/791 interdit aux PSI agissant pour des clients non professionnels de recevoir des paiements pour l'acheminement de leurs ordres vers un lieu d'exécution donné. Une période transitoire, au plus tard jusqu'au 30 juin 2026, a été laissée aux États qui le pratiquaient.",
+   "pourquoi_faux": [
+    "La France ne l'a jamais autorisé.",
+    "",
+    "Il n'a jamais été obligatoire.",
+    "La révision de MiFIR l'interdit."
+   ],
+   "rappel_cours": "PFOF interdit dans l'Union (fin de la transition le 30/06/2026).",
+   "source": "Règlement (UE) n° 600/2014, art. 39 bis, issu du Règlement (UE) 2024/791",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-158",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Ordres à cours limité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un client passe un ordre à cours limité sur une action cotée, qui n'est pas exécuté immédiatement. Que doit faire le PSI, sauf instruction contraire du client ?",
+   "propositions": [
+    "Le rendre public",
+    "L'annuler",
+    "L'exécuter au marché",
+    "Le conserver sans le transmettre"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Sauf instruction contraire du client, le PSI prend des mesures pour faciliter l'exécution la plus rapide possible d'un ordre à cours limité sur des actions non exécuté immédiatement, en le rendant public, par exemple en le transmettant à une plateforme de négociation.",
+   "pourquoi_faux": [
+    "",
+    "Annuler l'ordre serait contraire à l'instruction du client.",
+    "Exécuter au marché ne respecterait pas la limite fixée.",
+    "Conserver l'ordre sans le transmettre nuirait à son exécution."
+   ],
+   "rappel_cours": "Ordre limité sur actions non exécuté : publication sauf instruction contraire.",
+   "source": "Directive 2014/65/UE, art. 28(2)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-159",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Traitement des ordres",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un vendeur connaît un ordre important d'un client en attente d'exécution et passe d'abord un ordre pour son propre compte dans le même sens. Comment qualifie-t-on ce comportement ?",
+   "propositions": [
+    "Un front running interdit",
+    "Un ordre groupé autorisé",
+    "Une pratique de marché admise",
+    "Une couverture légitime"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI prend toutes les mesures pour empêcher l'utilisation abusive d'informations relatives aux ordres en attente des clients. Utiliser cette information pour son propre compte est une faute professionnelle et peut constituer un abus de marché.",
+   "pourquoi_faux": [
+    "",
+    "Il ne s'agit pas d'un regroupement d'ordres équitable.",
+    "Ce n'est pas une pratique de marché admise.",
+    "Il ne couvre aucun risque, il exploite l'ordre du client."
+   ],
+   "rappel_cours": "Front running : utilisation abusive des ordres en attente, interdite.",
+   "source": "Règlement délégué (UE) 2017/565, art. 67(3)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-160",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Clients professionnels",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pour un client professionnel, comment le PSI détermine-t-il la meilleure exécution ?",
+   "propositions": [
+    "Uniquement en fonction de la rapidité",
+    "Il n'a aucune obligation de meilleure exécution",
+    "En pondérant tous les facteurs",
+    "Uniquement en fonction du prix obtenu"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pour les clients professionnels, le PSI tient compte de tous les facteurs (prix, coût, rapidité, probabilité d'exécution et de règlement, taille, nature), pondérés selon sa politique et les caractéristiques du client et de l'ordre. Le coût total n'est déterminant que pour les non-professionnels.",
+   "pourquoi_faux": [
+    "La rapidité n'est qu'un facteur.",
+    "L'obligation s'applique aussi aux clients professionnels.",
+    "",
+    "Le seul prix n'est pas le critère pour un professionnel."
+   ],
+   "rappel_cours": "Professionnels : pondération de tous les facteurs ; non-professionnels : coût total.",
+   "source": "Règlement délégué (UE) 2017/565, art. 64",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-161",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Lieu d'exécution unique",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI peut-il ne retenir qu'un seul lieu d'exécution dans sa politique ?",
+   "propositions": [
+    "Non, sauf accord de l'AMF",
+    "Oui, s'il obtient ainsi le meilleur résultat de façon constante",
+    "Oui, mais seulement pour les clients professionnels",
+    "Non, au moins trois lieux sont obligatoires"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un PSI peut recourir à un seul lieu d'exécution s'il est en mesure de démontrer que cela lui permet d'obtenir, de façon constante, le meilleur résultat possible pour ses clients.",
+   "pourquoi_faux": [
+    "L'accord de l'AMF n'est pas requis.",
+    "",
+    "Ce n'est pas réservé aux professionnels.",
+    "Aucun nombre minimal de lieux n'est fixé."
+   ],
+   "rappel_cours": "Lieu unique possible si le meilleur résultat est démontré de façon constante.",
+   "source": "Orientations ESMA ; Règlement délégué (UE) 2017/565, art. 66",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-162",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Produits de gré à gré",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un PSI vend à un client un produit structuré de gré à gré qu'il a lui-même conçu. Comment respecte-t-il la meilleure exécution ?",
+   "propositions": [
+    "En fixant librement le prix, sans contrôle",
+    "En reprenant le prix du jour précédent",
+    "En vérifiant que le prix est équitable",
+    "Il n'y est pas tenu pour ce type de produit"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pour les instruments négociés de gré à gré, y compris les produits sur mesure, le PSI vérifie le caractère équitable du prix proposé au client, en recueillant les données de marché utilisées pour estimer le prix et, si possible, en le comparant à des produits similaires.",
+   "pourquoi_faux": [
+    "La liberté de prix ne dispense pas de vérifier son caractère équitable.",
+    "Le prix de la veille n'est pas un contrôle pertinent.",
+    "",
+    "La meilleure exécution s'applique aussi au gré à gré."
+   ],
+   "rappel_cours": "Gré à gré : contrôle du caractère équitable du prix.",
+   "source": "Règlement délégué (UE) 2017/565, art. 64(4)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-163",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Information sur l'exécution",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel avertissement le PSI doit-il donner au client sur les instructions spécifiques ?",
+   "propositions": [
+    "Elles peuvent l'empêcher d'appliquer sa politique",
+    "Elles sont facturées au double du tarif",
+    "Elles sont interdites",
+    "Elles annulent automatiquement l'ordre"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI avertit clairement le client que toute instruction spécifique de sa part peut l'empêcher de prendre, pour les éléments couverts par cette instruction, les mesures prévues par sa politique pour obtenir le meilleur résultat possible.",
+   "pourquoi_faux": [
+    "",
+    "Aucune facturation double n'est prévue.",
+    "Les instructions spécifiques sont autorisées.",
+    "Elles n'annulent pas l'ordre."
+   ],
+   "rappel_cours": "Instruction spécifique : avertissement sur la limite de la meilleure exécution.",
+   "source": "Règlement délégué (UE) 2017/565, art. 66(3)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-164",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais de gestion",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Un client détient 20 000 € de parts d'un fonds dont les frais de gestion sont de 1,5 % par an. Quel montant approximatif de frais supporte-t-il sur un an, à valeur constante ?",
+   "propositions": [
+    "30 €",
+    "150 €",
+    "1 500 €",
+    "300 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "20 000 × 1,5 % = 300 €. Ces frais sont prélevés directement sur l'actif du fonds et réduisent la valeur liquidative ; ils ne sont pas facturés séparément.",
+   "pourquoi_faux": [
+    "30 € correspondrait à 0,15 %.",
+    "150 € correspondrait à 0,75 %.",
+    "1 500 € correspondrait à 7,5 %.",
+    ""
+   ],
+   "rappel_cours": "Frais de gestion : prélevés sur l'actif, réduisent la valeur liquidative.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-165",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais de sortie",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Un client demande le rachat de 15 000 € de parts d'un fonds. Des frais de sortie de 1 % s'appliquent. Quel montant net perçoit-il ?",
+   "propositions": [
+    "13 500 €",
+    "15 150 €",
+    "14 850 €",
+    "14 985 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Frais de sortie = 15 000 × 1 % = 150 €. Montant net = 15 000 − 150 = 14 850 €.",
+   "pourquoi_faux": [
+    "13 500 € correspond à des frais de 10 %.",
+    "15 150 € ajoute les frais au lieu de les retrancher.",
+    "",
+    "14 985 € correspond à des frais de 0,1 %."
+   ],
+   "rappel_cours": "Frais de sortie : retranchés du montant racheté.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-166",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Effet des frais",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un client investit 10 000 € avec 2 % de frais d'entrée, puis supporte 1,5 % de frais annuels. Le fonds ne gagne ni ne perd rien avant frais. Combien vaut son placement au bout d'un an (arrondi à l'euro) ?",
+   "propositions": [
+    "9 500 €",
+    "9 700 €",
+    "9 653 €",
+    "9 800 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Après frais d'entrée : 10 000 × 0,98 = 9 800 €. Après frais annuels : 9 800 × 0,985 = 9 653 €. L'effet des frais se cumule dans le temps.",
+   "pourquoi_faux": [
+    "9 500 € surestime les frais.",
+    "9 700 € sous-estime l'effet des frais : 2 % puis 1,5 % s'appliquent successivement.",
+    "",
+    "9 800 € oublie les frais annuels."
+   ],
+   "rappel_cours": "Effet cumulé des frais : composer les pourcentages.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-167",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais d'entrée",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Le prospectus d'un fonds indique des frais d'entrée « 3 % maximum ». Que signifie cette mention ?",
+   "propositions": [
+    "Le distributeur peut appliquer moins, voire rien",
+    "Les frais peuvent dépasser 3 % si le client accepte",
+    "Les frais sont toujours de 3 %",
+    "Les 3 % sont garantis par l'AMF"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les frais d'entrée mentionnés dans la documentation d'un OPC sont des maximums. Le distributeur peut en appliquer une partie seulement, ou y renoncer ; ils sont souvent négociables.",
+   "pourquoi_faux": [
+    "",
+    "Le plafond ne peut pas être dépassé.",
+    "Il s'agit d'un plafond, pas d'un taux fixe.",
+    "L'AMF ne garantit pas les frais."
+   ],
+   "rappel_cours": "Frais d'entrée : maximum, négociables.",
+   "source": "Documentation réglementaire des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-168",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais de courtage",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un courtier facture 0,50 % du montant avec un minimum de 8 € par ordre. Un client achète pour 1 000 € d'actions. Quels frais paie-t-il ?",
+   "propositions": [
+    "13 €",
+    "8 €",
+    "0,50 €",
+    "5 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "0,50 % × 1 000 = 5 €, inférieur au minimum de 8 €. Le client paie donc 8 €, soit 0,8 % du montant. Les minimums pèsent davantage sur les petits ordres.",
+   "pourquoi_faux": [
+    "Le minimum ne s'ajoute pas au pourcentage.",
+    "",
+    "0,50 € confond le taux avec un montant.",
+    "5 € est inférieur au minimum de 8 €."
+   ],
+   "rappel_cours": "Courtage : appliquer le minimum par ordre.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-169",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Transfert de PEA",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un client transfère vers un autre établissement un PEA composé uniquement de titres cotés. Les frais de transfert sont plafonnés. À combien au total, au maximum ?",
+   "propositions": [
+    "Ils sont libres",
+    "500 €",
+    "50 €",
+    "150 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Depuis 2020, les frais de transfert d'un PEA sont plafonnés à 15 € par ligne de titres cotés, dans la limite de 150 € au total, et à 50 € par ligne de titres non cotés.",
+   "pourquoi_faux": [
+    "Les frais de transfert du PEA sont réglementés.",
+    "500 € dépasse le plafond.",
+    "50 € correspond au plafond par ligne de titres non cotés.",
+    ""
+   ],
+   "rappel_cours": "Transfert de PEA : 15 €/ligne cotée, 50 €/ligne non cotée, 150 € au total.",
+   "source": "C. mon. fin., art. D. 221-111-1",
+   "a_verifier": true
+  },
+  {
+   "id": "T06-170",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Commissions de mouvement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans un OPC, qu'est-ce qu'une commission de mouvement ?",
+   "propositions": [
+    "Une commission versée au client en cas de baisse",
+    "Une commission payée par le client à chaque souscription",
+    "Un frais de déménagement de la société de gestion",
+    "Une commission prélevée sur chaque transaction du portefeuille"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La commission de mouvement est prélevée sur l'actif de l'OPC lors des opérations d'achat et de vente effectuées dans le portefeuille. Elle peut être perçue par la société de gestion ou le dépositaire, et doit figurer dans la documentation de l'OPC.",
+   "pourquoi_faux": [
+    "Aucune commission n'est versée au client en cas de baisse.",
+    "Les frais liés à la souscription sont des frais d'entrée.",
+    "Ce n'est pas un frais logistique.",
+    ""
+   ],
+   "rappel_cours": "Commission de mouvement : liée aux transactions du portefeuille.",
+   "source": "RG AMF ; doctrine AMF sur les frais des OPC",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-171",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Coûts des produits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans l'information sur les coûts, que recouvrent les coûts « liés aux produits » ?",
+   "propositions": [
+    "Uniquement les droits de garde du compte",
+    "Les frais prélevés dans l'instrument",
+    "Uniquement l'impôt sur les plus-values",
+    "Les frais de déplacement du conseiller"
+   ],
+   "bonne_reponse": 1,
+   "explication": "MIF 2 distingue les coûts liés aux services (courtage, droits de garde, conseil) et ceux liés aux instruments (frais d'entrée et de sortie, frais de gestion, frais de transaction dans le fonds). Le client reçoit une information agrégée sur l'ensemble.",
+   "pourquoi_faux": [
+    "Les droits de garde sont des coûts de service.",
+    "",
+    "L'impôt n'est pas un coût du produit au sens de MIF 2.",
+    "Les frais du conseiller ne sont pas des coûts du produit."
+   ],
+   "rappel_cours": "Coûts : services + instruments, présentés de façon agrégée.",
+   "source": "Règlement délégué (UE) 2017/565, art. 50 et annexe II",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-172",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Curatelle",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une personne placée sous curatelle simple souhaite vendre son portefeuille-titres. Que faut-il ?",
+   "propositions": [
+    "Rien, elle agit seule",
+    "L'accord du juge pour chaque ordre",
+    "L'accord de ses enfants",
+    "L'assistance de son curateur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "En curatelle, la personne protégée accomplit seule les actes d'administration, mais elle doit être assistée de son curateur pour les actes de disposition, comme la vente d'un portefeuille de titres. En tutelle, le tuteur représente la personne.",
+   "pourquoi_faux": [
+    "La vente d'un portefeuille est un acte de disposition, qui requiert l'assistance du curateur.",
+    "Le juge n'autorise pas chaque ordre en curatelle simple.",
+    "Les enfants n'ont pas de pouvoir à ce titre.",
+    ""
+   ],
+   "rappel_cours": "Curatelle : assistance pour les actes de disposition. Tutelle : représentation.",
+   "source": "C. civ., art. 467 ; décret n° 2008-1484",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-173",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Mineur",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui gère en principe le compte-titres d'un enfant mineur ?",
+   "propositions": [
+    "Le juge des tutelles dans tous les cas",
+    "La banque, sans intervention des parents",
+    "Ses parents, administrateurs légaux",
+    "L'enfant seul, à partir de 12 ans"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les biens du mineur sont gérés par ses parents, administrateurs légaux. Certains actes graves, notamment ceux qui peuvent appauvrir significativement le patrimoine du mineur, requièrent l'autorisation du juge des tutelles.",
+   "pourquoi_faux": [
+    "Le juge n'intervient que pour certains actes graves.",
+    "La banque agit sur instruction des représentants légaux.",
+    "",
+    "Un mineur non émancipé n'a pas la capacité de gérer seul."
+   ],
+   "rappel_cours": "Mineur : administration légale des parents ; actes graves sous contrôle du juge.",
+   "source": "C. civ., art. 382 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-174",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Sauvegarde de justice",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une personne est placée sous sauvegarde de justice. Peut-elle passer elle-même des ordres de bourse ?",
+   "propositions": [
+    "Non, ses comptes sont gelés",
+    "Oui, mais avec l'accord de la banque",
+    "Non, elle est représentée par un tuteur",
+    "Oui, elle conserve en principe sa capacité"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sous sauvegarde de justice, la personne conserve l'exercice de ses droits. Ses actes peuvent toutefois être annulés ou réduits en cas d'excès ou de lésion. Un mandataire spécial peut être désigné pour certains actes.",
+   "pourquoi_faux": [
+    "Ses comptes ne sont pas gelés.",
+    "L'accord de la banque n'est pas une condition légale.",
+    "Elle n'est pas représentée comme en tutelle.",
+    ""
+   ],
+   "rappel_cours": "Sauvegarde de justice : capacité conservée, actes contestables en cas d'excès.",
+   "source": "C. civ., art. 435",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-175",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Mandat de protection future",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un mandat de protection future ?",
+   "propositions": [
+    "Une assurance contre les pertes boursières",
+    "Un contrat de gestion de portefeuille",
+    "Une procuration valable après le décès",
+    "Une désignation anticipée de son représentant"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le mandat de protection future permet à une personne d'organiser sa propre protection en désignant un mandataire. Celui-ci la représentera lorsqu'elle ne pourra plus pourvoir seule à ses intérêts, ce qui évite une mesure judiciaire.",
+   "pourquoi_faux": [
+    "Ce n'est pas une assurance.",
+    "Ce n'est pas un contrat de gestion financière.",
+    "Les procurations cessent au décès.",
+    ""
+   ],
+   "rappel_cours": "Mandat de protection future : protection organisée à l'avance.",
+   "source": "C. civ., art. 477 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-176",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Surendettement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une commission de surendettement constate qu'un débiteur est dans une situation irrémédiablement compromise et qu'il n'a pas de patrimoine. Quelle mesure peut être imposée ?",
+   "propositions": [
+    "Un rétablissement personnel avec effacement des dettes",
+    "La prison pour dettes",
+    "Une liquidation judiciaire de société",
+    "Une procédure de sauvegarde"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Lorsque la situation est irrémédiablement compromise, la commission peut imposer un rétablissement personnel sans liquidation judiciaire si le débiteur n'a pas de biens saisissables, ce qui entraîne l'effacement des dettes non professionnelles. Sinon, le juge peut ouvrir une procédure avec liquidation judiciaire.",
+   "pourquoi_faux": [
+    "",
+    "La contrainte par corps pour dettes civiles n'existe plus.",
+    "La liquidation judiciaire concerne les entreprises.",
+    "La sauvegarde concerne les entreprises."
+   ],
+   "rappel_cours": "Situation compromise : rétablissement personnel, avec ou sans liquidation.",
+   "source": "C. consom., art. L. 724-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-177",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Surendettement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pendant l'exécution d'un plan de surendettement, à quel fichier le débiteur est-il inscrit ?",
+   "propositions": [
+    "Au FICP (fichier des incidents de crédit)",
+    "Au fichier des démarcheurs",
+    "Au FICOBA",
+    "Au registre des bénéficiaires effectifs"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le débiteur surendetté est inscrit au fichier national des incidents de remboursement des crédits aux particuliers (FICP), tenu par la Banque de France, pendant la durée du plan, dans la limite de 7 ans.",
+   "pourquoi_faux": [
+    "",
+    "Ce fichier n'a pas de lien avec le surendettement.",
+    "FICOBA recense les comptes bancaires.",
+    "Le RBE concerne les sociétés."
+   ],
+   "rappel_cours": "Surendettement : inscription au FICP (7 ans au plus).",
+   "source": "C. consom., art. L. 752-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-178",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Procédures collectives",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle différence y a-t-il entre redressement et liquidation judiciaires ?",
+   "propositions": [
+    "Aucune, ce sont deux noms d'une même procédure",
+    "Le redressement est réservé aux banques",
+    "Le premier poursuit l'activité, la seconde la cesse",
+    "La liquidation concerne les particuliers"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le redressement judiciaire s'ouvre en cas de cessation des paiements lorsque le redressement est possible : il vise la poursuite de l'activité, le maintien de l'emploi et l'apurement du passif. La liquidation s'ouvre lorsque le redressement est manifestement impossible et met fin à l'activité.",
+   "pourquoi_faux": [
+    "Ce sont deux procédures différentes.",
+    "Le redressement concerne toutes les entreprises en cessation des paiements.",
+    "",
+    "La liquidation judiciaire concerne les entreprises."
+   ],
+   "rappel_cours": "Redressement : continuer. Liquidation : cesser et réaliser l'actif.",
+   "source": "C. com., art. L. 631-1 et L. 640-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-179",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Déclaration de créances",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Une banque est créancière d'une entreprise placée en redressement judiciaire. Dans quel délai doit-elle déclarer sa créance ?",
+   "propositions": [
+    "1 an après le jugement",
+    "2 mois après la publication au BODACC",
+    "Aucune déclaration n'est nécessaire",
+    "15 jours après le jugement d'ouverture"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les créanciers déclarent leurs créances au mandataire judiciaire dans un délai de 2 mois à compter de la publication du jugement d'ouverture au BODACC (4 mois pour les créanciers domiciliés hors de France métropolitaine). À défaut, ils peuvent être forclos.",
+   "pourquoi_faux": [
+    "Un an est trop long pour un créancier établi en France.",
+    "",
+    "Les créanciers doivent déclarer leurs créances.",
+    "Le délai n'est pas de 15 jours."
+   ],
+   "rappel_cours": "Déclaration de créances : 2 mois après la publication au BODACC.",
+   "source": "C. com., art. R. 622-24",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-180",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Garantie des dépôts",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un client reçoit un héritage de 300 000 €, déposé sur son compte un mois avant la défaillance de sa banque. Quelle garantie peut-il obtenir ?",
+   "propositions": [
+    "300 000 €, sans limite de durée",
+    "Aucune garantie pour les héritages",
+    "100 000 € seulement, sans exception",
+    "Jusqu'à 500 000 €, pendant 3 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Certains dépôts exceptionnels et temporaires (vente d'un logement, héritage, indemnités…) bénéficient d'une garantie complémentaire, jusqu'à 500 000 €, pendant 3 mois après leur inscription au compte.",
+   "pourquoi_faux": [
+    "La garantie temporaire est plafonnée.",
+    "Les héritages font partie des dépôts exceptionnels couverts.",
+    "Des dépôts exceptionnels bénéficient d'une garantie temporaire supplémentaire.",
+    ""
+   ],
+   "rappel_cours": "Dépôts exceptionnels : jusqu'à 500 000 €, pendant 3 mois.",
+   "source": "C. mon. fin., art. L. 312-4 ; arrêté du 27 octobre 2015",
+   "a_verifier": true
+  },
+  {
+   "id": "T06-181",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Garantie des dépôts",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "En cas de défaillance d'une banque, dans quel délai le FGDR indemnise-t-il en principe les déposants ?",
+   "propositions": [
+    "Aucun délai n'est prévu",
+    "7 jours ouvrables",
+    "3 mois",
+    "1 an"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le FGDR indemnise les déposants dans un délai de 7 jours ouvrables à compter de la défaillance de l'établissement, sans démarche de leur part pour la garantie de base.",
+   "pourquoi_faux": [
+    "Un délai est prévu.",
+    "",
+    "3 mois est la durée de garantie des dépôts exceptionnels.",
+    "Un an est trop long."
+   ],
+   "rappel_cours": "FGDR dépôts : indemnisation sous 7 jours ouvrables.",
+   "source": "C. mon. fin., art. L. 312-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-182",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Garantie des dépôts",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un client détient 100 000 € sur un compte courant et 22 950 € sur un livret A dans la même banque défaillante. Combien est garanti au total ?",
+   "propositions": [
+    "Rien",
+    "22 950 €",
+    "100 000 €",
+    "122 950 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les sommes déposées sur un livret A, un LDDS et un LEP sont garanties séparément, dans la limite de 100 000 € pour ces livrets réunis, en plus de la garantie de 100 000 € des autres dépôts.",
+   "pourquoi_faux": [
+    "Ces dépôts sont garantis.",
+    "Le compte courant est aussi garanti.",
+    "Le livret A bénéficie d'un plafond distinct.",
+    ""
+   ],
+   "rappel_cours": "Livrets A, LDDS et LEP : plafond spécifique de 100 000 €, distinct des autres dépôts.",
+   "source": "C. mon. fin., art. L. 312-4 et L. 221-38",
+   "a_verifier": true
+  },
+  {
+   "id": "T06-183",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Garantie des assurances",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel organisme garantit les contrats d'assurance vie en cas de défaillance de l'assureur, et jusqu'à quel montant ?",
+   "propositions": [
+    "Le FGDR, jusqu'à 100 000 €",
+    "Aucun organisme de garantie",
+    "Le FGAP, jusqu'à 70 000 €",
+    "L'AMF, sans aucune limite"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Fonds de garantie des assurances de personnes (FGAP) garantit les contrats d'assurance vie et de capitalisation jusqu'à 70 000 € par assuré et par entreprise d'assurance, tous contrats confondus.",
+   "pourquoi_faux": [
+    "Le FGDR garantit les dépôts et les titres, pas l'assurance vie.",
+    "Un fonds de garantie existe.",
+    "",
+    "L'AMF ne garantit pas les contrats."
+   ],
+   "rappel_cours": "FGAP : 70 000 € par assuré et par assureur.",
+   "source": "C. assur., art. L. 423-1 et R. 423-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-184",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Utilisation des titres des clients",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un PSI souhaite prêter à des tiers les titres de ses clients. Que doit-il obtenir ?",
+   "propositions": [
+    "Rien, s'il en a besoin pour sa trésorerie",
+    "L'accord du dépositaire central",
+    "Le consentement exprès et préalable du client",
+    "L'accord de l'AMF pour chaque opération"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un PSI ne peut pas conclure d'accords de financement sur titres portant sur les instruments de ses clients, ni les utiliser, sans le consentement exprès et préalable du client, matérialisé par une signature ou un équivalent, et selon des conditions précises.",
+   "pourquoi_faux": [
+    "Utiliser les titres des clients pour son propre compte sans accord est interdit.",
+    "Le dépositaire central n'autorise pas ces opérations.",
+    "",
+    "Aucune autorisation de l'AMF n'est exigée pour chaque opération."
+   ],
+   "rappel_cours": "Prêt des titres des clients : consentement exprès et préalable.",
+   "source": "Règlement délégué (UE) 2017/565, art. 63 ; Directive déléguée (UE) 2017/593, art. 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-185",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Fonds des clients",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment un PSI qui n'est pas un établissement de crédit doit-il traiter les fonds de ses clients ?",
+   "propositions": [
+    "Les placer sur son propre compte",
+    "Les convertir en actions de sa société",
+    "Les utiliser pour sa trésorerie",
+    "Les déposer sur des comptes distincts"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les fonds des clients sont déposés auprès d'une banque centrale, d'un établissement de crédit ou d'un fonds monétaire qualifié, sur des comptes distincts de ceux du PSI. Les avoirs des clients sont ainsi protégés en cas de défaillance du PSI.",
+   "pourquoi_faux": [
+    "La confusion des patrimoines est interdite.",
+    "Cette conversion est interdite.",
+    "Le PSI ne peut pas utiliser ces fonds pour son propre compte.",
+    ""
+   ],
+   "rappel_cours": "Fonds des clients : comptes séparés, protection en cas de faillite.",
+   "source": "Directive déléguée (UE) 2017/593, art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-186",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Garantie des titres",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Le mécanisme de garantie des titres du FGDR couvre-t-il les pertes dues à la baisse du cours d'une action ?",
+   "propositions": [
+    "Non, il ne couvre pas le risque de marché",
+    "Oui, dans la limite de 70 000 €",
+    "Oui, sans aucune limite de montant",
+    "Oui, dans la limite de 100 000 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La garantie des titres indemnise l'investisseur, dans la limite de 70 000 €, lorsque l'établissement défaillant ne peut pas lui restituer ses titres. Elle ne couvre jamais les pertes liées à l'évolution des marchés.",
+   "pourquoi_faux": [
+    "",
+    "La garantie ne couvre pas la baisse des cours.",
+    "Le risque de marché n'est jamais couvert.",
+    "Le plafond de 70 000 € concerne la restitution des titres."
+   ],
+   "rappel_cours": "Garantie des titres : restitution, pas risque de marché.",
+   "source": "C. mon. fin., art. L. 322-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-187",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Intervention sur les produits",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel pouvoir MiFIR confère-t-il à l'AMF à l'égard de produits financiers jugés dangereux pour les investisseurs ?",
+   "propositions": [
+    "Interdire ou restreindre leur commercialisation",
+    "Indemniser les investisseurs à leur place",
+    "Rien, seule la Commission européenne peut agir",
+    "Les nationaliser"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les autorités nationales peuvent interdire ou restreindre la commercialisation, la distribution ou la vente de certains instruments s'ils suscitent des préoccupations importantes en matière de protection des investisseurs. L'ESMA dispose d'un pouvoir comparable, temporaire.",
+   "pourquoi_faux": [
+    "",
+    "Elle n'indemnise pas les investisseurs.",
+    "Les autorités nationales disposent de ce pouvoir.",
+    "L'AMF ne nationalise pas des produits."
+   ],
+   "rappel_cours": "Intervention sur les produits : AMF (permanent) et ESMA (temporaire).",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 40 et 42",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-188",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "CFD",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel effet de levier maximal s'applique aux CFD sur crypto-actifs vendus à des clients non professionnels ?",
+   "propositions": [
+    "2:1",
+    "30:1",
+    "Aucune limite",
+    "10:1"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les limites de levier vont de 30:1 pour les principales paires de devises à 2:1 pour les crypto-actifs, en passant par 20:1, 10:1 et 5:1 selon les sous-jacents.",
+   "pourquoi_faux": [
+    "",
+    "30:1 concerne les principales paires de devises.",
+    "Une limite est prévue.",
+    "10:1 concerne les matières premières autres que l'or et les indices non majeurs."
+   ],
+   "rappel_cours": "CFD : de 30:1 (devises majeures) à 2:1 (crypto-actifs).",
+   "source": "Décision ESMA (UE) 2018/796 ; décision AMF de 2019",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-189",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "CFD",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que garantit la protection contre le solde négatif imposée aux CFD vendus aux particuliers ?",
+   "propositions": [
+    "Que le courtier rembourse toutes les pertes",
+    "Qu'il ne perd pas plus que son compte CFD",
+    "Que le client ne peut pas perdre d'argent",
+    "Qu'un rendement minimal est servi"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La protection contre le solde négatif limite la perte du client non professionnel aux fonds déposés sur son compte de négociation de CFD. S'y ajoutent la clôture des positions dès que la marge tombe à 50 % du minimum requis et un avertissement standardisé sur les risques.",
+   "pourquoi_faux": [
+    "Le courtier ne rembourse pas les pertes.",
+    "",
+    "Le client peut perdre, mais dans la limite de son compte.",
+    "Aucun rendement n'est garanti."
+   ],
+   "rappel_cours": "CFD : solde négatif protégé, clôture à 50 % de marge, avertissement.",
+   "source": "Décision ESMA (UE) 2018/796 ; décision AMF de 2019",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-190",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "CFD",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle information doit figurer dans l'avertissement standardisé sur les CFD ?",
+   "propositions": [
+    "Le nom des clients gagnants du mois",
+    "La part de comptes de particuliers perdants",
+    "La performance garantie du produit",
+    "Le salaire des dirigeants du courtier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'avertissement standardisé indique que les CFD sont des instruments complexes au risque de perte rapide élevé en raison de l'effet de levier, et précise le pourcentage de comptes d'investisseurs particuliers qui perdent de l'argent avec ce fournisseur.",
+   "pourquoi_faux": [
+    "L'identité des clients n'est pas publiée.",
+    "",
+    "Aucune performance n'est garantie.",
+    "Ce n'est pas une information sur le risque du produit."
+   ],
+   "rappel_cours": "Avertissement CFD : % de comptes de particuliers perdants.",
+   "source": "Décision ESMA (UE) 2018/796 ; décision AMF de 2019",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-081",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Volatilité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure la volatilité d'un placement ?",
+   "propositions": [
+    "Sa liquidité sur le marché",
+    "L'ampleur de ses variations",
+    "Son rendement moyen",
+    "Son niveau de frais annuels"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La volatilité, mesurée par l'écart-type des rendements, indique l'ampleur des variations autour de la moyenne. Plus elle est élevée, plus le placement est risqué.",
+   "pourquoi_faux": [
+    "La liquidité concerne la facilité de revente.",
+    "",
+    "Le rendement moyen est une autre mesure.",
+    "Les frais ne mesurent pas le risque."
+   ],
+   "rappel_cours": "Volatilité = écart-type des rendements.",
+   "source": "Théorie financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-082",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Ratio de Sharpe",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un fonds a un rendement de 7 %, le taux sans risque est de 2 % et la volatilité du fonds de 10 %. Quel est son ratio de Sharpe ?",
+   "propositions": [
+    "0,7",
+    "0,2",
+    "5",
+    "0,5"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Ratio de Sharpe = (rendement − taux sans risque) / volatilité = (7 − 2) / 10 = 0,5. Il mesure la rémunération obtenue par unité de risque.",
+   "pourquoi_faux": [
+    "0,7 oublie de retrancher le taux sans risque.",
+    "0,2 divise le taux sans risque par la volatilité.",
+    "5 confond l'excès de rendement en points avec le ratio.",
+    ""
+   ],
+   "rappel_cours": "Sharpe = (R − Rf) / σ.",
+   "source": "Théorie financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-083",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Corrélation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pour réduire au mieux le risque d'un portefeuille, quels actifs faut-il associer ?",
+   "propositions": [
+    "Des actifs faiblement corrélés",
+    "Des actifs du même émetteur",
+    "Des actifs parfaitement corrélés",
+    "Des actifs d'un même secteur"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La diversification est d'autant plus efficace que les actifs sont faiblement, voire négativement, corrélés : les baisses des uns sont compensées par la stabilité ou la hausse des autres.",
+   "pourquoi_faux": [
+    "",
+    "Un même émetteur concentre le risque.",
+    "Des actifs parfaitement corrélés évoluent ensemble : aucune réduction du risque.",
+    "Un même secteur augmente la concentration."
+   ],
+   "rappel_cours": "Diversification efficace = faible corrélation.",
+   "source": "Théorie moderne du portefeuille (Markowitz)",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-084",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Bêta",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une action a un bêta de 1,5 par rapport à son indice. L'indice baisse de 4 %. Quelle variation de l'action peut-on attendre, toutes choses égales par ailleurs ?",
+   "propositions": [
+    "−4 %",
+    "−6 %",
+    "+6 %",
+    "−2,7 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Variation attendue = bêta × variation de l'indice = 1,5 × (−4 %) = −6 %. Un bêta supérieur à 1 indique une action plus sensible que le marché.",
+   "pourquoi_faux": [
+    "−4 % correspondrait à un bêta de 1.",
+    "",
+    "Un bêta positif fait varier l'action dans le même sens que l'indice.",
+    "−2,7 % divise au lieu de multiplier."
+   ],
+   "rappel_cours": "Bêta > 1 : amplification des variations du marché.",
+   "source": "MEDAF",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-085",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Perte et gain",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un placement perd 50 % la première année, puis gagne 50 % la seconde. Quel est le résultat sur deux ans ?",
+   "propositions": [
+    "−50 %",
+    "+25 %",
+    "0 %",
+    "−25 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "100 × 0,5 = 50, puis 50 × 1,5 = 75. Le placement a perdu 25 %. Après une perte de 50 %, il faut un gain de 100 % pour revenir au point de départ.",
+   "pourquoi_faux": [
+    "Ce n'est pas une perte totale de 50 %.",
+    "Le résultat est une perte.",
+    "Un gain de 50 % sur une base réduite ne compense pas une perte de 50 %.",
+    ""
+   ],
+   "rappel_cours": "Rendements successifs : se multiplient, ne s'additionnent pas.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-086",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Intérêts composés",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un capital de 10 000 € est placé 2 ans à 5 % par an, intérêts capitalisés. Que vaut-il au terme ?",
+   "propositions": [
+    "10 500 €",
+    "11 500 €",
+    "11 000 €",
+    "11 025 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "10 000 × 1,05² = 11 025 €. Les intérêts de la première année produisent eux-mêmes des intérêts la seconde année.",
+   "pourquoi_faux": [
+    "10 500 € correspond à une seule année.",
+    "11 500 € surestime les intérêts.",
+    "11 000 € correspond à des intérêts simples.",
+    ""
+   ],
+   "rappel_cours": "Intérêts composés : C × (1 + t)ⁿ.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-087",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de réinvestissement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un investisseur détient une obligation à coupons élevés alors que les taux baissent. Quel risque supporte-t-il sur ses coupons ?",
+   "propositions": [
+    "Le risque de contrepartie",
+    "Le risque de réinvestissement",
+    "Le risque de change sur l'euro",
+    "Le risque de liquidité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Quand les taux baissent, les coupons reçus ne peuvent être réinvestis qu'à des taux plus faibles, ce qui réduit le rendement effectif. Ce risque s'oppose au risque de prix : la valeur de l'obligation monte quand les taux baissent.",
+   "pourquoi_faux": [
+    "La contrepartie concerne la défaillance d'un cocontractant.",
+    "",
+    "Le change n'est pas en cause pour une obligation en euros.",
+    "La liquidité concerne la revente du titre."
+   ],
+   "rappel_cours": "Risque de réinvestissement : coupons replacés à des taux plus bas.",
+   "source": "Théorie obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-088",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Perte maximale",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que mesure la « perte maximale » (maximum drawdown) d'un fonds ?",
+   "propositions": [
+    "Sa plus forte baisse d'un sommet au creux suivant",
+    "La perte moyenne annuelle",
+    "Les frais maximaux",
+    "Le rendement minimal garanti"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La perte maximale mesure la baisse la plus forte, en pourcentage, entre un point haut et le point bas qui suit, sur une période donnée. Elle illustre le risque de perte qu'un investisseur aurait pu subir.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une moyenne.",
+    "Ce n'est pas un indicateur de frais.",
+    "Ce n'est pas une garantie."
+   ],
+   "rappel_cours": "Max drawdown : plus forte baisse d'un sommet au creux suivant.",
+   "source": "Analyse de performance",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-089",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Value at Risk",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un portefeuille a une VaR à 1 mois de 50 000 € avec un niveau de confiance de 95 %. Que signifie-t-elle ?",
+   "propositions": [
+    "La perte maximale possible est de 50 000 €",
+    "Il y a 95 % de chances de perdre 50 000 €",
+    "Une perte supérieure à 50 000 € a 5 % de probabilité",
+    "Le gain attendu est de 50 000 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La VaR est la perte potentielle qui ne devrait pas être dépassée, sur un horizon donné, avec un niveau de confiance donné. Ici, la perte dépasse 50 000 € dans 5 % des cas.",
+   "pourquoi_faux": [
+    "La VaR n'est pas une perte maximale : elle peut être dépassée.",
+    "95 % est la probabilité de ne pas dépasser la perte indiquée.",
+    "",
+    "La VaR mesure une perte, pas un gain."
+   ],
+   "rappel_cours": "VaR : perte non dépassée avec une probabilité donnée, sur un horizon donné.",
+   "source": "Gestion des risques",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-090",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Rendement espéré",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un portefeuille est investi à 60 % en actions (rendement attendu 8 %) et à 40 % en obligations (rendement attendu 3 %). Quel est son rendement attendu ?",
+   "propositions": [
+    "4,8 %",
+    "11 %",
+    "6 %",
+    "5,5 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Rendement attendu = 0,6 × 8 % + 0,4 × 3 % = 4,8 % + 1,2 % = 6 %.",
+   "pourquoi_faux": [
+    "4,8 % n'intègre que la part actions.",
+    "11 % additionne les rendements.",
+    "",
+    "5,5 % est la moyenne simple, non pondérée."
+   ],
+   "rappel_cours": "Rendement d'un portefeuille = moyenne pondérée des rendements.",
+   "source": "Théorie du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-091",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque de concentration",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un salarié détient 80 % de son épargne en actions de son employeur. Quel risque principal supporte-t-il ?",
+   "propositions": [
+    "Un risque d'inflation uniquement",
+    "Un risque de concentration",
+    "Un risque de change",
+    "Aucun, s'il connaît bien son entreprise"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Concentrer son épargne sur une seule action, de surcroît celle de son employeur, cumule le risque spécifique du titre et le risque sur ses revenus du travail : en cas de difficulté, il peut perdre à la fois son emploi et son épargne.",
+   "pourquoi_faux": [
+    "L'inflation n'est pas le risque principal.",
+    "",
+    "Le change n'est pas en cause pour une entreprise française.",
+    "Connaître l'entreprise n'élimine pas le risque spécifique."
+   ],
+   "rappel_cours": "Concentration : risque spécifique non diversifié.",
+   "source": "Théorie du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-092",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Dividendes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Le jour du détachement d'un dividende, que se passe-t-il en principe pour le cours de l'action ?",
+   "propositions": [
+    "Il augmente du montant du dividende",
+    "La cotation est suspendue",
+    "Il reste inchangé ce jour-là",
+    "Il baisse d'environ le dividende"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le jour du détachement, l'action cote « ex-dividende » : son cours s'ajuste théoriquement à la baisse du montant du dividende, qui sort de la société. Seuls les détenteurs à la veille du détachement perçoivent le dividende.",
+   "pourquoi_faux": [
+    "La valeur de la société diminue du dividende versé, le cours ne monte pas mécaniquement.",
+    "La cotation n'est pas suspendue.",
+    "Le cours s'ajuste.",
+    ""
+   ],
+   "rappel_cours": "Détachement : baisse théorique du cours égale au dividende.",
+   "source": "Règles de marché Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-093",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Assemblée générale",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans une société anonyme, à quelle majorité l'assemblée générale extraordinaire statue-t-elle ?",
+   "propositions": [
+    "À la majorité simple des voix exprimées",
+    "Aux deux tiers des voix exprimées",
+    "À l'unanimité",
+    "Aux trois quarts des actionnaires présents"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'AGE, compétente pour modifier les statuts, statue à la majorité des deux tiers des voix exprimées. L'AGO statue à la majorité des voix exprimées. Les abstentions ne sont pas comptées comme des voix exprimées.",
+   "pourquoi_faux": [
+    "La majorité simple vaut pour l'assemblée ordinaire.",
+    "",
+    "L'unanimité n'est requise que pour certaines décisions, comme l'augmentation des engagements des actionnaires.",
+    "Ce n'est pas la règle applicable."
+   ],
+   "rappel_cours": "AGO : majorité simple ; AGE : deux tiers des voix exprimées.",
+   "source": "C. com., art. L. 225-96 et L. 225-98",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-094",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Assemblée générale",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel quorum est requis, sur première convocation, pour une assemblée générale extraordinaire de société anonyme ?",
+   "propositions": [
+    "La moitié des actions votantes",
+    "Aucun quorum n'est requis",
+    "Le cinquième des actions votantes",
+    "Le quart des actions votantes"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'AGE ne délibère valablement que si les actionnaires présents ou représentés possèdent au moins le quart des actions ayant le droit de vote sur première convocation, et le cinquième sur deuxième convocation. L'AGO requiert un cinquième sur première convocation et aucun quorum sur deuxième.",
+   "pourquoi_faux": [
+    "La moitié n'est pas exigée.",
+    "Un quorum est requis sur première convocation.",
+    "Un cinquième est le quorum de l'AGO sur première convocation.",
+    ""
+   ],
+   "rappel_cours": "Quorum AGE : 1/4 puis 1/5 ; AGO : 1/5 puis aucun.",
+   "source": "C. com., art. L. 225-96 et L. 225-98",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-095",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Division du nominal",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une société divise par 10 la valeur nominale de ses actions : chaque action ancienne devient 10 actions nouvelles. Quel est l'effet sur la valeur du portefeuille d'un actionnaire ?",
+   "propositions": [
+    "Aucun, toutes choses égales par ailleurs",
+    "Elle augmente du montant du dividende",
+    "Elle est divisée par 10",
+    "Elle est multipliée par 10"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La division du nominal multiplie le nombre d'actions et divise d'autant le cours. La valeur du portefeuille et la capitalisation sont inchangées ; l'opération vise à rendre le titre plus accessible.",
+   "pourquoi_faux": [
+    "",
+    "Une division n'a pas de lien avec le dividende.",
+    "Le nombre de titres augmente, mais le cours baisse d'autant.",
+    "Le cours est divisé par 10 en même temps que le nombre d'actions est multiplié."
+   ],
+   "rappel_cours": "Split : nombre × n, cours ÷ n, valeur inchangée.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-096",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Valorisation",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société a des capitaux propres de 400 M€ et une capitalisation boursière de 600 M€. Quel est son ratio cours sur actif net (price to book) ?",
+   "propositions": [
+    "2,5",
+    "200",
+    "1,5",
+    "0,67"
+   ],
+   "bonne_reponse": 2,
+   "explication": "PBR = capitalisation / capitaux propres = 600 / 400 = 1,5. La société est valorisée 1,5 fois sa valeur comptable.",
+   "pourquoi_faux": [
+    "2,5 ne correspond à aucun calcul pertinent.",
+    "200 est la différence en millions d'euros.",
+    "",
+    "0,67 est le ratio inverse."
+   ],
+   "rappel_cours": "PBR = capitalisation / capitaux propres.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-097",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Rendement total",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un investisseur achète une action 40 €, perçoit 2 € de dividende et la revend 42 € un an plus tard. Quel est son rendement total ?",
+   "propositions": [
+    "2 %",
+    "5 %",
+    "10 %",
+    "4,8 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Rendement total = (dividende + plus-value) / prix d'achat = (2 + 2) / 40 = 10 %.",
+   "pourquoi_faux": [
+    "2 % confond le dividende en euros avec un pourcentage.",
+    "5 % ne retient que la hausse du cours ou le dividende seul.",
+    "",
+    "4,8 % divise par le prix de vente au lieu du prix d'achat."
+   ],
+   "rappel_cours": "Rendement total = (dividendes + variation du cours) / prix d'achat.",
+   "source": "Calcul financier",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-098",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Flottant",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que le flottant d'une société cotée ?",
+   "propositions": [
+    "Les actions détenues par les dirigeants",
+    "La part du capital détenue par l'État",
+    "La part du capital échangeable en bourse",
+    "La trésorerie disponible de la société"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le flottant est la part du capital détenue par le public et réellement disponible à l'échange, hors blocs stables (fondateurs, État, autocontrôle). Les grands indices, comme le CAC 40, pondèrent les sociétés par leur capitalisation flottante.",
+   "pourquoi_faux": [
+    "Les blocs des dirigeants sont exclus du flottant.",
+    "Les blocs de l'État sont en général exclus du flottant.",
+    "",
+    "La trésorerie n'a pas de lien avec le flottant."
+   ],
+   "rappel_cours": "Flottant : capital disponible à l'échange ; base de pondération des indices.",
+   "source": "Règles des indices Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-099",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Responsabilité de l'actionnaire",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Dans une société anonyme, jusqu'à quel montant l'actionnaire est-il responsable des dettes de la société ?",
+   "propositions": [
+    "À hauteur de ses apports",
+    "À hauteur du double de ses apports",
+    "Il n'est jamais exposé aux pertes",
+    "Sans limite, sur tout son patrimoine"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Dans une SA ou une SAS, la responsabilité des actionnaires est limitée au montant de leurs apports. Leur perte maximale correspond donc à la valeur de leurs actions.",
+   "pourquoi_faux": [
+    "",
+    "Il n'existe pas de règle du double des apports.",
+    "Il peut perdre ses apports.",
+    "La responsabilité n'est pas illimitée dans une SA."
+   ],
+   "rappel_cours": "SA : responsabilité limitée aux apports.",
+   "source": "C. com., art. L. 225-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-100",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Nominatif pur",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel avantage le nominatif pur offre-t-il à un actionnaire ?",
+   "propositions": [
+    "Un dividende garanti",
+    "Un lien direct avec l'émetteur, sans droits de garde en général",
+    "Un droit de vote triple",
+    "Une exonération d'impôt sur les dividendes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Au nominatif pur, l'actionnaire est inscrit directement dans les registres de l'émetteur, qui tient son compte sans droits de garde dans la plupart des cas. Il reçoit directement les convocations et informations. Une inscription nominative de 2 ans ouvre souvent un droit de vote double.",
+   "pourquoi_faux": [
+    "Aucun dividende n'est garanti.",
+    "",
+    "Le droit de vote double peut être lié à l'inscription au nominatif pendant 2 ans, mais pas un droit triple.",
+    "Le mode de détention ne change pas la fiscalité."
+   ],
+   "rappel_cours": "Nominatif pur : lien direct avec l'émetteur, pas de droits de garde en général.",
+   "source": "C. com., art. L. 228-1 et L. 225-123",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-101",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Égalité des actionnaires",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société peut-elle verser un dividende plus élevé à certains porteurs d'actions ordinaires qu'à d'autres ?",
+   "propositions": [
+    "Oui, pour les actionnaires présents à l'assemblée",
+    "Non, sauf dividende majoré statutaire",
+    "Oui, librement, sur décision du conseil d'administration",
+    "Non, aucune exception n'existe"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les actions ordinaires confèrent des droits égaux. Les statuts peuvent toutefois prévoir un dividende majoré, de 10 % au plus, pour les actionnaires inscrits au nominatif depuis au moins 2 ans, dans la limite de 0,5 % du capital par actionnaire.",
+   "pourquoi_faux": [
+    "La présence à l'assemblée n'est pas un critère.",
+    "",
+    "Le conseil ne peut pas décider librement d'une inégalité.",
+    "Le code de commerce prévoit une exception."
+   ],
+   "rappel_cours": "Dividende majoré : 10 % au plus, nominatif depuis 2 ans, 0,5 % du capital par actionnaire.",
+   "source": "C. com., art. L. 232-14",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-102",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Rachat d'actions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans quelle limite une société cotée peut-elle détenir ses propres actions ?",
+   "propositions": [
+    "25 % de son capital",
+    "50 % de son capital",
+    "10 % de son capital",
+    "Sans limite"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une société ne peut détenir, directement ou indirectement, plus de 10 % de son propre capital. Les actions autodétenues sont privées du droit de vote et du droit aux dividendes.",
+   "pourquoi_faux": [
+    "25 % dépasse la limite légale.",
+    "50 % dépasse la limite légale.",
+    "",
+    "Une limite est fixée par la loi."
+   ],
+   "rappel_cours": "Autodétention : 10 % du capital au plus ; pas de droit de vote ni de dividende.",
+   "source": "C. com., art. L. 22-10-62 et L. 225-210",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-103",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Coupon couru",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une obligation de nominal 1 000 € verse un coupon annuel de 6 %. Elle est achetée 4 mois après le dernier détachement. Quel est le coupon couru, environ ?",
+   "propositions": [
+    "60 €",
+    "40 €",
+    "20 €",
+    "24 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Coupon couru ≈ 60 € × 4/12 = 20 €. L'acheteur paie ce montant en plus du prix « pied de coupon », car il percevra le coupon entier à la prochaine échéance.",
+   "pourquoi_faux": [
+    "60 € est le coupon annuel entier.",
+    "40 € correspond à 8 mois.",
+    "",
+    "24 € ne correspond à aucun calcul pertinent."
+   ],
+   "rappel_cours": "Coupon couru = coupon annuel × durée écoulée / 12 mois.",
+   "source": "Calcul obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-104",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Sensibilité",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une obligation a une sensibilité de 7. Les taux de marché montent de 0,5 point. Quelle variation de prix peut-on estimer ?",
+   "propositions": [
+    "−3,5 %",
+    "−0,5 %",
+    "−7 %",
+    "+3,5 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Variation de prix ≈ − sensibilité × variation des taux = −7 × 0,5 = −3,5 %.",
+   "pourquoi_faux": [
+    "",
+    "−0,5 % reprend la variation des taux.",
+    "−7 % correspond à une hausse d'un point.",
+    "Une hausse des taux fait baisser le prix."
+   ],
+   "rappel_cours": "Δ prix ≈ − S × Δ taux.",
+   "source": "Calcul obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-105",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Obligation remboursable par anticipation",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une obligation comporte une option de remboursement anticipé au gré de l'émetteur (callable). Quand l'émetteur l'exercera-t-il en principe ?",
+   "propositions": [
+    "Quand les taux auront monté",
+    "Jamais",
+    "Quand les taux auront baissé",
+    "Seulement s'il fait faillite"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Si les taux baissent, l'émetteur rembourse par anticipation pour se refinancer moins cher. L'investisseur subit alors un risque de réinvestissement. En contrepartie, une obligation callable offre en principe un rendement plus élevé.",
+   "pourquoi_faux": [
+    "Si les taux montent, l'émetteur a intérêt à garder sa dette moins chère.",
+    "L'option a de la valeur pour l'émetteur.",
+    "",
+    "Une faillite empêche au contraire le remboursement."
+   ],
+   "rappel_cours": "Callable : rachetée par l'émetteur si les taux baissent ; rendement supérieur en compensation.",
+   "source": "Théorie obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-106",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Spread de crédit",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure le spread de crédit d'une obligation d'entreprise ?",
+   "propositions": [
+    "L'écart de rendement avec l'État",
+    "Le délai de règlement-livraison",
+    "La commission du placeur",
+    "Le coupon annuel versé"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le spread de crédit est l'écart entre le rendement de l'obligation et celui d'un emprunt d'État de référence de même maturité. Il rémunère le risque de défaut de l'émetteur et s'élargit quand ce risque augmente.",
+   "pourquoi_faux": [
+    "",
+    "Le délai de règlement n'est pas un rendement.",
+    "La commission du placeur n'est pas le spread de crédit.",
+    "Le coupon n'est pas un écart."
+   ],
+   "rappel_cours": "Spread = rendement de l'obligation − rendement de l'État ; prime de risque de crédit.",
+   "source": "Théorie obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-107",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Notation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À partir de quelle note de S&P ou Fitch une obligation est-elle classée « haut rendement » (high yield, spéculative) ?",
+   "propositions": [
+    "A et en dessous",
+    "CCC et en dessous seulement",
+    "BBB− et en dessous",
+    "BB+ et en dessous"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La catégorie « investissement » va de AAA à BBB−. À partir de BB+, les titres sont dits spéculatifs ou à haut rendement : le risque de défaut est plus élevé et le rendement aussi.",
+   "pourquoi_faux": [
+    "La note A appartient à la catégorie investissement.",
+    "La catégorie spéculative commence bien plus haut que CCC.",
+    "BBB− est la dernière note de la catégorie investissement.",
+    ""
+   ],
+   "rappel_cours": "Investment grade : AAA à BBB− ; high yield : BB+ et en dessous.",
+   "source": "Échelles de notation S&P et Fitch",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-108",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Remboursement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre une obligation remboursable in fine et une obligation amortissable ?",
+   "propositions": [
+    "Remboursement en une fois ou par fractions",
+    "L'obligation amortissable est perpétuelle",
+    "Aucune",
+    "L'obligation in fine ne verse pas de coupon"
+   ],
+   "bonne_reponse": 0,
+   "explication": "In fine, le capital est remboursé en totalité à l'échéance. Une obligation amortissable rembourse le capital progressivement, par annuités constantes ou par amortissements constants ; sa durée de vie moyenne est donc plus courte.",
+   "pourquoi_faux": [
+    "",
+    "Une obligation amortissable a une échéance.",
+    "Les modes de remboursement diffèrent.",
+    "Une obligation in fine verse des coupons."
+   ],
+   "rappel_cours": "In fine : capital à l'échéance ; amortissable : capital remboursé progressivement.",
+   "source": "Théorie obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-109",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Masse des obligataires",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "En droit français, comment les porteurs d'obligations d'une même émission défendent-ils leurs intérêts communs ?",
+   "propositions": [
+    "Ils votent à l'assemblée générale des actionnaires",
+    "Ils saisissent l'AMF pour chaque décision",
+    "Ils n'ont aucun moyen collectif d'action",
+    "Ils forment une masse, avec un représentant"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les porteurs d'obligations d'une même émission sont regroupés de plein droit en une masse dotée de la personnalité civile. Elle agit par un ou plusieurs représentants et se réunit en assemblée générale des obligataires.",
+   "pourquoi_faux": [
+    "Les obligataires ne votent pas aux assemblées d'actionnaires.",
+    "L'AMF ne gère pas leurs intérêts collectifs.",
+    "Le droit prévoit une organisation collective.",
+    ""
+   ],
+   "rappel_cours": "Obligataires : masse, représentant, assemblée des obligataires.",
+   "source": "C. com., art. L. 228-46 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-110",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Emprunts d'État",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel organisme gère l'émission des obligations assimilables du Trésor (OAT) ?",
+   "propositions": [
+    "La Banque de France",
+    "L'AMF, sur visa",
+    "Euronext Paris",
+    "L'Agence France Trésor"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'Agence France Trésor, rattachée au ministère de l'Économie, gère la dette de l'État et émet les OAT (moyen et long terme) et les BTF (court terme), principalement par adjudication auprès des spécialistes en valeurs du Trésor.",
+   "pourquoi_faux": [
+    "La Banque de France n'émet pas les OAT.",
+    "L'AMF n'émet pas de titres.",
+    "Euronext est un opérateur de marché.",
+    ""
+   ],
+   "rappel_cours": "OAT et BTF : émis par l'Agence France Trésor.",
+   "source": "Agence France Trésor",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-111",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Obligations sécurisées",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qui caractérise une obligation sécurisée (covered bond), comme une obligation foncière ?",
+   "propositions": [
+    "Elle ne verse aucun coupon annuel",
+    "Elle est adossée à des actifs dédiés",
+    "Elle est convertible en actions",
+    "Elle est garantie par l'État français"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'investisseur dispose d'une double protection : une créance sur l'émetteur et un privilège sur un portefeuille d'actifs de couverture de qualité (prêts immobiliers, prêts au secteur public), ce qui lui vaut en général une excellente notation.",
+   "pourquoi_faux": [
+    "Elle verse des coupons.",
+    "",
+    "Elle n'est pas convertible.",
+    "L'État ne garantit pas les obligations sécurisées."
+   ],
+   "rappel_cours": "Covered bond : double recours, émetteur + actifs de couverture.",
+   "source": "Directive (UE) 2019/2162 ; C. mon. fin., art. L. 513-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-112",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Convexité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pourquoi la sensibilité ne donne-t-elle qu'une approximation de la variation de prix d'une obligation ?",
+   "propositions": [
+    "Parce que le prix n'est pas linéaire en fonction des taux",
+    "Parce que le prix ne dépend pas des taux",
+    "Parce que la sensibilité ignore le coupon",
+    "Parce que la sensibilité ne vaut que pour les actions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La courbe prix-taux est convexe. Pour de fortes variations de taux, la sensibilité surestime la baisse de prix en cas de hausse des taux et sous-estime la hausse en cas de baisse. La convexité corrige cette approximation.",
+   "pourquoi_faux": [
+    "",
+    "Le prix dépend des taux.",
+    "Le coupon entre dans le calcul de la sensibilité.",
+    "La sensibilité est un indicateur obligataire."
+   ],
+   "rappel_cours": "Convexité : correction de second ordre de la sensibilité.",
+   "source": "Théorie obligataire",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-113",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Taux variable",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un investisseur craint une forte volatilité des taux et souhaite que la valeur de son obligation reste proche du pair. Quel type d'obligation lui convient le mieux ?",
+   "propositions": [
+    "Une obligation zéro-coupon à 30 ans",
+    "Une obligation à taux fixe à 20 ans",
+    "Une obligation perpétuelle à taux fixe",
+    "Une obligation à taux variable"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le coupon d'une obligation à taux variable s'ajuste périodiquement aux taux de marché, ce qui maintient son prix proche du pair (hors évolution du risque de crédit). Sa sensibilité aux taux est faible.",
+   "pourquoi_faux": [
+    "Un zéro-coupon long est très sensible aux taux.",
+    "Un taux fixe long est très sensible aux taux.",
+    "Une perpétuelle à taux fixe est très sensible aux taux.",
+    ""
+   ],
+   "rappel_cours": "Taux variable : faible sensibilité aux taux, prix proche du pair.",
+   "source": "Théorie obligataire",
    "a_verifier": false
   }
  ]
