@@ -6,10 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
-| 2 bis. Extension à 1 000 questions | en cours : 500/1000 |
+| 2 bis. Extension à 1 000 questions | en cours : 595/1000 (lot 10 fait, lot 11 T5 en relecture) |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** extension, lot 10 : **T2, T3, T4** (+30, +20, +15), avec de nouveaux angles et sans doublon avec les questions existantes.
+**Prochaine action :** terminer le lot 11 (**T5** +30, intégré, relecture à l'aveugle en cours), puis le lot 12 : **T6** (+95, en 3 sous-lots).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -92,10 +92,10 @@
 | Thème | Questions | Lots |
 |---|---|---|
 | T1 | 55 | exemples (durcis) + lot 4 |
-| T2 | 30 | exemples (durcis) + lot 5 |
-| T3 | 20 | exemples (durcis) + lot 5 |
-| T4 | 15 | exemples (durcis) + lot 5 |
-| T5 | 30 | exemples (durcis) + lot 6 |
+| T2 | 60 | exemples (durcis) + lot 5 + lot 10 |
+| T3 | 40 | exemples (durcis) + lot 5 + lot 10 |
+| T4 | 30 | exemples (durcis) + lot 5 + lot 10 |
+| T5 | 60 | exemples (durcis) + lot 6 + lot 11 |
 | T6 | 95 | exemples + lot 1 |
 | T7 | 80 | exemples (durcis) + lot 3 |
 | T8 | 95 | exemples (durcis) + lot 2 |
@@ -103,19 +103,7 @@
 | T10 | 15 | exemples (durcis) + lot 9 |
 | T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **500** (155 A, 345 C) | |
-
-## Extension à 1 000 questions (demande du 21/12/2026)
-- Règle : chaque paragraphe double (objectif = 2 × le nombre actuel), ce qui conserve la pondération officielle.
-- Objectifs par thème : T1 110 · T2 60 · T3 40 · T4 30 · T5 60 · T6 190 · T7 160 · T8 190 · T9 60 · T10 30 · T11 20 · T12 50.
-- Ordre des lots : T2-T3-T4 → T5 → T6 (3 sous-lots) → T7 (3) → T8 (3) → T1 (2) → T9 → T12 → T10-T11.
-- Méthode inchangée :
-  - nouveaux angles (cas pratiques, calculs, pièges) ;
-  - contrôle des doublons par `valider.py` ;
-  - biais de longueur surveillé ;
-  - relecture à l'aveugle ;
-  - commit et push après chaque lot.
-- Identifiants : la numérotation de chaque thème continue (par exemple T02-031).
+| **Total** | **595** (240 A, 355 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -201,6 +189,16 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 ## Étape 3 : finitions
 - `GUIDE.md` : lancement local, déploiement gratuit (GitHub Pages, Netlify, Vercel), modèle de question et procédure d'ajout, mise à jour du programme.
 - `tools/valider.py` : champs, doublons, couverture, biais de longueur, liste des questions « à vérifier ».
+
+## Extension, lot 10 : T2 +30, T3 +20, T4 +15 (T02-031 à 060, T03-021 à 040, T04-016 à 030)
+- T2 :
+  - 2.1 : rétrocessions en conseil indépendant ou non, avantages mineurs, barattage, ordres groupés, transactions personnelles exemptées, recherche, information annuelle, conflits en dernier recours, secret professionnel.
+  - 2.2 : enregistrements (5 à 7 ans), externalisation, rapport de conformité, indépendance, trois lignes de défense, PCA et DORA, approbation des produits, gestion des risques, certification acquise (confirmée par la position Q&R DOC-2009-29), loi Waserman.
+  - 2.3 : réclamation orale, point de départ des délais, procédure, point d'entrée unique, saisine du médiateur sous 1 an, avis en 90 jours, suspension de la prescription, compétence, information, causes récurrentes.
+- T3 : COSI, interdiction de divulgation, immunité du déclarant, infractions sous-jacentes, peines, tiers introducteur, vigilance constante, PPE (1 an, autorisation), RBE, gel, déclarant et correspondant TRACFIN, cartographie, espèces, clients occasionnels, financement du terrorisme, travel rule, Sapin 2, trafic d'influence, sanction.
+- T4 : spoofing, marking the close, wash trades, recommandations, peines, aiguillage, liste d'initiés, différé, étapes intermédiaires, rachat d'actions (25 %), ventes à découvert (0,1 % et 0,5 %), STOR, Commission des sanctions, composition administrative, indices.
+- Relecture à l'aveugle : 65/65. Retouches : T02-052 (précision « selon la doctrine de l'AMF »), T03-040 (la Commission des sanctions est désignée comme l'organe qui sanctionne).
+- À vérifier : T02-037 (assouplissements sur la recherche), T03-021 (seuil COSI), T03-034 (plafonds en espèces), T03-035 (seuil du change manuel).
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
