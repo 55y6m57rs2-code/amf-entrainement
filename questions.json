@@ -21982,6 +21982,1383 @@
    "rappel_cours": "Smart beta : indice à pondération alternative.",
    "source": "Pratique de la gestion",
    "a_verifier": false
+  },
+  {
+   "id": "T08-140",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Accord de Paris",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Quel objectif de limitation du réchauffement l'accord de Paris de 2015 a-t-il fixé ?",
+   "propositions": [
+    "Moins de 4 °C",
+    "Exactement 3 °C",
+    "Aucun objectif chiffré précis",
+    "Nettement sous 2 °C, voire 1,5 °C"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'accord de Paris vise à contenir l'élévation de la température moyenne nettement en dessous de 2 °C par rapport aux niveaux préindustriels, et à poursuivre l'action pour la limiter à 1,5 °C.",
+   "pourquoi_faux": [
+    "4 °C est très au-dessus de l'objectif.",
+    "Aucun objectif de 3 °C n'a été fixé.",
+    "L'accord comporte un objectif chiffré.",
+    ""
+   ],
+   "rappel_cours": "Accord de Paris : < 2 °C, idéalement 1,5 °C.",
+   "source": "Accord de Paris, art. 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-141",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "CSRD",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est l'objet de la directive CSRD ?",
+   "propositions": [
+    "Le reporting de durabilité",
+    "La classification des fonds durables",
+    "La fiscalité des fonds verts",
+    "Le label ISR des fonds"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La directive CSRD impose aux entreprises concernées de publier des informations de durabilité selon des normes européennes (ESRS), auditées par un tiers. Ces données alimentent les publications des investisseurs au titre de SFDR et de la taxonomie. Son champ et son calendrier ont été revus par le paquet « Omnibus ».",
+   "pourquoi_faux": [
+    "",
+    "La classification des fonds relève de SFDR.",
+    "La CSRD n'est pas un texte fiscal.",
+    "Le label ISR est français."
+   ],
+   "rappel_cours": "CSRD : reporting de durabilité, normes ESRS.",
+   "source": "Directive (UE) 2022/2464",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-142",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Double matérialité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que signifie le principe de « double matérialité » retenu par la CSRD ?",
+   "propositions": [
+    "Seuls les impacts financiers sont publiés",
+    "Publier ses impacts et ses risques de durabilité",
+    "L'entreprise publie deux bilans comptables",
+    "Les informations sont auditées deux fois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La double matérialité combine la matérialité d'impact (effets de l'entreprise sur l'environnement et la société) et la matérialité financière (effets des enjeux de durabilité sur la performance de l'entreprise).",
+   "pourquoi_faux": [
+    "La CSRD couvre aussi les impacts sur l'environnement et la société.",
+    "",
+    "Il ne s'agit pas de deux bilans.",
+    "La double matérialité ne vise pas un double audit."
+   ],
+   "rappel_cours": "Double matérialité : impact + financière.",
+   "source": "Directive (UE) 2022/2464 ; ESRS 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-143",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Risque de responsabilité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une entreprise pétrolière est poursuivie en justice par des victimes d'événements climatiques. De quel type de risque s'agit-il ?",
+   "propositions": [
+    "Un risque de change sur le dollar",
+    "Un risque de liquidité",
+    "Un risque de taux d'intérêt",
+    "Un risque de responsabilité"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Outre les risques physiques et de transition, les acteurs financiers analysent le risque de responsabilité : actions en justice visant à obtenir réparation des dommages liés au climat ou à l'environnement.",
+   "pourquoi_faux": [
+    "Le change n'est pas en cause.",
+    "La liquidité n'est pas en cause.",
+    "Les taux ne sont pas en cause.",
+    ""
+   ],
+   "rappel_cours": "Risques climatiques : physiques, de transition, de responsabilité.",
+   "source": "Banque de France / ACPR ; TCFD",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-144",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Écoblanchiment",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'appelle-t-on l'écoblanchiment (greenwashing) ?",
+   "propositions": [
+    "Le recyclage des documents d'un fonds",
+    "Le blanchiment de capitaux par des fonds verts",
+    "L'investissement dans les énergies renouvelables",
+    "Des allégations environnementales trompeuses"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'écoblanchiment consiste à présenter un produit ou une entreprise comme plus respectueux de l'environnement qu'il ne l'est réellement. Le régulateur sanctionne les communications trompeuses ; la doctrine AMF et les orientations ESMA sur les noms de fonds visent à le prévenir.",
+   "pourquoi_faux": [
+    "Il ne s'agit pas de recyclage.",
+    "Le blanchiment de capitaux est une infraction distincte.",
+    "Investir dans les renouvelables n'est pas de l'écoblanchiment.",
+    ""
+   ],
+   "rappel_cours": "Greenwashing : allégations environnementales trompeuses.",
+   "source": "AMF ; ESMA, orientations sur les noms de fonds",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-145",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Émissions de scope 2",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que recouvrent les émissions de gaz à effet de serre de « scope 2 » d'une entreprise ?",
+   "propositions": [
+    "Les émissions de ses clients",
+    "Les émissions de ses concurrents",
+    "Celles de l'énergie qu'elle achète",
+    "Ses émissions directes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Scope 1 : émissions directes. Scope 2 : émissions indirectes liées à la production de l'électricité, de la chaleur ou de la vapeur achetées. Scope 3 : autres émissions indirectes de la chaîne de valeur, en amont et en aval.",
+   "pourquoi_faux": [
+    "Les émissions des clients relèvent du scope 3.",
+    "Les concurrents ne font pas partie du périmètre.",
+    "",
+    "Les émissions directes relèvent du scope 1."
+   ],
+   "rappel_cours": "Scope 1 direct, scope 2 énergie achetée, scope 3 chaîne de valeur.",
+   "source": "GHG Protocol",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-146",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Indices climat",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Par rapport à son univers, de combien un indice « aligné sur l'accord de Paris » (PAB) doit-il réduire au minimum son intensité carbone dès sa création ?",
+   "propositions": [
+    "50 %",
+    "30 %",
+    "100 %",
+    "10 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les indices de référence « transition climatique » (CTB) réduisent l'intensité carbone d'au moins 30 % par rapport à leur univers, les indices « accord de Paris » (PAB) d'au moins 50 %. Tous deux visent ensuite une décarbonation d'au moins 7 % par an.",
+   "pourquoi_faux": [
+    "",
+    "30 % est le seuil des indices « transition climatique » (CTB).",
+    "Une réduction totale n'est pas exigée.",
+    "10 % est insuffisant."
+   ],
+   "rappel_cours": "CTB : −30 % ; PAB : −50 % ; puis −7 % par an.",
+   "source": "Règlement délégué (UE) 2020/1818",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-147",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Engagement actionnarial",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Selon la directive « droits des actionnaires » (SRD II), que doivent publier les sociétés de gestion ?",
+   "propositions": [
+    "Leurs résultats financiers trimestriels",
+    "Une politique d'engagement et son bilan",
+    "La liste nominative de leurs clients",
+    "Leurs prévisions de cours"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les gestionnaires d'actifs publient une politique d'engagement décrivant leur dialogue avec les sociétés détenues et l'exercice des droits de vote, ainsi qu'un compte rendu annuel de sa mise en œuvre, ou expliquent pourquoi ils ne le font pas (comply or explain).",
+   "pourquoi_faux": [
+    "Ce ne sont pas leurs résultats trimestriels.",
+    "",
+    "La liste des clients est confidentielle.",
+    "Elles ne publient pas de prévisions de cours."
+   ],
+   "rappel_cours": "SRD II : politique d'engagement + compte rendu annuel.",
+   "source": "Directive (UE) 2017/828 ; C. mon. fin., art. L. 533-22",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-148",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "PRI",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que sont les Principes pour l'investissement responsable (PRI) ?",
+   "propositions": [
+    "Une initiative volontaire soutenue par l'ONU",
+    "Une agence de notation",
+    "Un règlement européen contraignant",
+    "Un label français"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Lancés en 2006 avec le soutien de l'ONU, les PRI comptent six principes auxquels les investisseurs signataires s'engagent volontairement, notamment intégrer les critères ESG dans leurs analyses et être des actionnaires actifs.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une agence de notation.",
+    "Ce n'est pas un texte européen.",
+    "Ce n'est pas un label."
+   ],
+   "rappel_cours": "PRI : six principes, adhésion volontaire, soutien de l'ONU.",
+   "source": "PRI",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-149",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Exclusion sectorielle",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un fonds écarte toutes les entreprises du tabac et des armes controversées. Quelle approche applique-t-il ?",
+   "propositions": [
+    "L'investissement à impact",
+    "Le best-in-class",
+    "Une exclusion sectorielle",
+    "L'engagement actionnarial"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'exclusion sectorielle écarte des secteurs entiers jugés contraires aux valeurs ou aux objectifs du fonds (tabac, armes, charbon). Elle se distingue de l'exclusion normative, qui vise les violations de normes internationales.",
+   "pourquoi_faux": [
+    "L'impact vise des effets positifs mesurables.",
+    "Le best-in-class sélectionne les meilleurs de chaque secteur, sans exclure de secteur.",
+    "",
+    "L'engagement consiste à dialoguer avec les sociétés."
+   ],
+   "rappel_cours": "Exclusion sectorielle : secteurs entiers écartés.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-150",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Fonds thématique",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un fonds thématique durable ?",
+   "propositions": [
+    "Un fonds qui exclut toutes les actions",
+    "Un fonds garanti par l'État",
+    "Un fonds réservé aux associations",
+    "Un fonds axé sur un enjeu, comme l'eau"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un fonds thématique sélectionne les entreprises dont l'activité répond à un enjeu de développement durable : énergies renouvelables, eau, santé, efficacité énergétique. Il peut être plus concentré, donc plus volatil.",
+   "pourquoi_faux": [
+    "Il peut investir en actions.",
+    "Il n'est pas garanti.",
+    "Il n'est pas réservé aux associations.",
+    ""
+   ],
+   "rappel_cours": "Fonds thématique : exposition à un enjeu durable.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-151",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Green Bond Principles",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle est la nature des Green Bond Principles publiés par l'ICMA ?",
+   "propositions": [
+    "Une garantie de l'émission",
+    "Un règlement européen contraignant",
+    "Une loi française de 2019",
+    "Des lignes directrices volontaires"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les Green Bond Principles de l'ICMA sont des recommandations de place, d'application volontaire, articulées autour de quatre piliers : utilisation des fonds, sélection des projets, gestion des fonds et reporting. Elles se distinguent du standard européen EuGB.",
+   "pourquoi_faux": [
+    "Ils ne garantissent rien.",
+    "Le standard européen est l'EuGB, distinct.",
+    "Ce n'est pas une loi.",
+    ""
+   ],
+   "rappel_cours": "GBP (ICMA) : 4 piliers, application volontaire.",
+   "source": "ICMA, Green Bond Principles",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-152",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Obligations sociales",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quoi les fonds levés par une obligation sociale (social bond) sont-ils affectés ?",
+   "propositions": [
+    "Au paiement des salaires de l'émetteur",
+    "À des projets à bénéfice social",
+    "À tout usage, sans restriction",
+    "Au rachat d'actions"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les fonds d'une obligation sociale financent des projets ayant un impact social positif : logement abordable, accès aux soins, éducation, emploi. Les Social Bond Principles de l'ICMA encadrent ces émissions.",
+   "pourquoi_faux": [
+    "Payer ses salaires n'est pas un projet social au sens de ces principes.",
+    "",
+    "Les fonds sont fléchés.",
+    "Un rachat d'actions n'est pas un projet social."
+   ],
+   "rappel_cours": "Social bond : fonds fléchés vers des projets sociaux.",
+   "source": "ICMA, Social Bond Principles",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-153",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "SFDR entités",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que doit publier sur son site internet, au titre de l'article 3 de SFDR, une société de gestion ?",
+   "propositions": [
+    "Le nom de ses clients",
+    "Ses prévisions de rendement",
+    "Sa politique sur les risques de durabilité",
+    "Son chiffre d'affaires mensuel"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Au niveau de l'entité, SFDR impose de publier les politiques relatives à l'intégration des risques de durabilité dans le processus de décision (art. 3), la prise en compte des principales incidences négatives (art. 4) et leur lien avec la rémunération (art. 5).",
+   "pourquoi_faux": [
+    "Le nom des clients est confidentiel.",
+    "Elle ne publie pas de prévisions.",
+    "",
+    "Ce n'est pas une obligation SFDR."
+   ],
+   "rappel_cours": "SFDR entité : art. 3 risques, art. 4 PAI, art. 5 rémunération.",
+   "source": "Règlement (UE) 2019/2088, art. 3 à 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-154",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Notations ESG",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que prévoit le règlement européen sur les notations ESG ?",
+   "propositions": [
+    "La notation obligatoire de tous les fonds",
+    "Une note unique fixée par l'AMF",
+    "La supervision des agences de notation ESG",
+    "L'interdiction des notations ESG"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le règlement sur les activités de notation ESG soumet les fournisseurs de notations à un agrément et à la supervision de l'ESMA, et exige transparence sur leurs méthodes et gestion des conflits d'intérêts. Il s'applique à partir du 2 juillet 2026.",
+   "pourquoi_faux": [
+    "Les fonds ne sont pas tous notés.",
+    "L'AMF ne fixe pas de note unique.",
+    "",
+    "Il n'interdit pas les notations."
+   ],
+   "rappel_cours": "Notations ESG : agrément et supervision par l'ESMA.",
+   "source": "Règlement (UE) 2024/3005",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-155",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Engagement collaboratif",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Plusieurs investisseurs s'unissent pour demander à des entreprises très émettrices de réduire leurs émissions. Comment qualifier cette démarche ?",
+   "propositions": [
+    "D'engagement collaboratif",
+    "De best-in-universe",
+    "D'exclusion normative",
+    "De gestion indicielle durable"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'engagement collaboratif réunit des investisseurs pour peser davantage dans le dialogue avec les entreprises, par exemple au sein de l'initiative Climate Action 100+. Il peut aller jusqu'au dépôt de résolutions en assemblée générale.",
+   "pourquoi_faux": [
+    "",
+    "Le best-in-universe est une méthode de sélection.",
+    "L'exclusion écarte les sociétés au lieu de dialoguer.",
+    "La gestion indicielle réplique un indice."
+   ],
+   "rappel_cours": "Engagement collaboratif : dialogue mené à plusieurs.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-156",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Intégration ESG",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que signifie, pour un gérant, l'« intégration ESG » ?",
+   "propositions": [
+    "Obtenir automatiquement le label ISR",
+    "Intégrer l'ESG à l'analyse financière",
+    "Exclure toutes les entreprises industrielles",
+    "Investir uniquement dans des fonds labellisés"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'intégration ESG consiste à tenir compte des critères environnementaux, sociaux et de gouvernance dans l'analyse et la décision d'investissement, à côté des critères financiers. Elle ne contraint pas, à elle seule, la composition du portefeuille.",
+   "pourquoi_faux": [
+    "Le label suppose d'autres exigences.",
+    "",
+    "Elle n'impose pas d'exclure l'industrie.",
+    "L'intégration ne se limite pas aux fonds labellisés."
+   ],
+   "rappel_cours": "Intégration ESG : critères ESG dans l'analyse, sans contrainte de sélection.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-157",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Compensation carbone",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une entreprise se dit « neutre en carbone » parce qu'elle achète des crédits carbone, sans réduire ses émissions. Quel est le principal point de vigilance ?",
+   "propositions": [
+    "Les crédits carbone sont interdits en France",
+    "Elle doit être labellisée ISR",
+    "La compensation ne vaut pas réduction",
+    "Aucun, l'allégation est toujours exacte"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La qualité des crédits carbone est variable, et la compensation ne réduit pas les émissions de l'entreprise. Les allégations de neutralité carbone fondées sur la seule compensation sont encadrées et peuvent constituer de l'écoblanchiment.",
+   "pourquoi_faux": [
+    "Les crédits carbone ne sont pas interdits.",
+    "Une entreprise n'obtient pas de label ISR.",
+    "",
+    "L'allégation peut être trompeuse."
+   ],
+   "rappel_cours": "Neutralité carbone : la compensation ne remplace pas la réduction.",
+   "source": "Directive (UE) 2024/825 ; C. env., art. L. 229-68",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-158",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Intensité carbone",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment s'exprime couramment l'intensité carbone d'une entreprise ?",
+   "propositions": [
+    "En tonnes de CO₂ par M€ de chiffre d'affaires",
+    "En pourcentage du capital",
+    "En nombre de sites industriels",
+    "En euros par salarié"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'intensité carbone rapporte les émissions de gaz à effet de serre à une mesure d'activité, le plus souvent le chiffre d'affaires. Elle permet de comparer des entreprises de tailles différentes.",
+   "pourquoi_faux": [
+    "",
+    "Le capital n'est pas une mesure d'émissions.",
+    "Le nombre de sites ne mesure pas les émissions.",
+    "Ce n'est pas une mesure d'émissions."
+   ],
+   "rappel_cours": "Intensité carbone : tCO₂e / M€ de chiffre d'affaires.",
+   "source": "Règlement délégué (UE) 2022/1288, annexe I",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-159",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Température",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que signifie la « température » d'un portefeuille annoncée à 2,5 °C ?",
+   "propositions": [
+    "Un alignement sur un réchauffement de 2,5 °C",
+    "Il est investi à 2,5 % en énergies renouvelables",
+    "Il a perdu 2,5 % en un an",
+    "Il est exposé à 2,5 % de risque physique"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La température d'un portefeuille estime le réchauffement qui résulterait si l'économie entière suivait la trajectoire d'émissions de ses émetteurs. À 2,5 °C, il n'est pas aligné sur l'accord de Paris.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une part d'investissement.",
+    "Ce n'est pas une performance financière.",
+    "Ce n'est pas une mesure du risque physique."
+   ],
+   "rappel_cours": "Température : alignement climatique estimé du portefeuille.",
+   "source": "Méthodologies d'alignement (SBTi, etc.)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-160",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "ODD",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Combien d'objectifs de développement durable (ODD) l'ONU a-t-elle adoptés en 2015 ?",
+   "propositions": [
+    "6",
+    "3",
+    "10",
+    "17"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'agenda 2030 de l'ONU comporte 17 objectifs de développement durable, comme l'élimination de la pauvreté, l'accès à l'eau potable ou la lutte contre le changement climatique. Les gérants y rattachent souvent leurs fonds thématiques ou à impact.",
+   "pourquoi_faux": [
+    "6 est le nombre d'objectifs environnementaux de la taxonomie.",
+    "3 correspond aux piliers E, S et G.",
+    "10 ne correspond pas au nombre d'ODD.",
+    ""
+   ],
+   "rappel_cours": "17 ODD (ONU, 2015).",
+   "source": "ONU, Agenda 2030",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-161",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Critère social",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Lequel de ces éléments relève du pilier « S » (social) des critères ESG ?",
+   "propositions": [
+    "Les émissions de CO₂",
+    "L'indépendance du conseil d'administration",
+    "La sécurité des salariés",
+    "La rémunération du dirigeant"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le pilier social couvre notamment les conditions de travail, la santé et la sécurité, le respect des droits humains dans la chaîne d'approvisionnement et les relations avec les parties prenantes.",
+   "pourquoi_faux": [
+    "Les émissions relèvent de l'environnement.",
+    "L'indépendance du conseil relève de la gouvernance.",
+    "",
+    "La rémunération du dirigeant relève de la gouvernance."
+   ],
+   "rappel_cours": "S : salariés, droits humains, parties prenantes.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-162",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Conseillers en vote",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est le rôle des agences de conseil en vote (proxy advisors) ?",
+   "propositions": [
+    "Voter à la place des actionnaires, sans mandat",
+    "Délivrer le label ISR",
+    "Recommander des votes en assemblée",
+    "Certifier les comptes des sociétés"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les agences de conseil en vote analysent les résolutions des assemblées générales et formulent des recommandations de vote pour les investisseurs institutionnels. SRD II leur impose un code de conduite et des obligations de transparence.",
+   "pourquoi_faux": [
+    "Elles ne votent pas sans mandat.",
+    "Elles ne délivrent pas de label.",
+    "",
+    "Elles ne certifient pas les comptes."
+   ],
+   "rappel_cours": "Proxy advisors : recommandations de vote, transparence (SRD II).",
+   "source": "Directive (UE) 2017/828, art. 3 undecies ; C. com., art. L. 22-10-77",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-163",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Pacte vert",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel objectif de neutralité climatique l'Union européenne s'est-elle fixé ?",
+   "propositions": [
+    "Aucun objectif",
+    "La neutralité climatique en 2050",
+    "La neutralité climatique en 2100",
+    "La neutralité climatique en 2030"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La loi européenne sur le climat fixe un objectif juridiquement contraignant de neutralité climatique d'ici 2050, avec un objectif intermédiaire de réduction d'au moins 55 % des émissions nettes d'ici 2030 par rapport à 1990.",
+   "pourquoi_faux": [
+    "L'objectif est fixé par la loi européenne sur le climat.",
+    "",
+    "2100 n'est pas l'échéance retenue.",
+    "2030 est l'échéance d'un objectif intermédiaire de réduction."
+   ],
+   "rappel_cours": "UE : neutralité en 2050 ; −55 % en 2030.",
+   "source": "Règlement (UE) 2021/1119",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-164",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Label ISR",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui est à l'origine du label ISR public français ?",
+   "propositions": [
+    "L'AMF, en 2016",
+    "Le ministère de l'Économie",
+    "Une association de consommateurs",
+    "L'ESMA, à Paris"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le label ISR a été créé en 2016 par le ministère de l'Économie et des Finances. Il est attribué par des organismes certificateurs accrédités, au terme d'un audit, et son référentiel a été renforcé en 2024.",
+   "pourquoi_faux": [
+    "L'AMF n'a pas créé le label.",
+    "",
+    "Le label n'émane pas d'une association de consommateurs.",
+    "L'ESMA ne délivre pas de label national."
+   ],
+   "rappel_cours": "Label ISR : créé par le ministère de l'Économie (2016), attribué par des certificateurs.",
+   "source": "Décret n° 2016-10 ; référentiel du label ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-165",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Désinvestissement",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un investisseur hésite entre vendre ses titres d'une entreprise polluante et dialoguer avec elle pour qu'elle change. Quelle est la principale limite de la vente pure et simple ?",
+   "propositions": [
+    "Il perd toute influence sur l'entreprise",
+    "Elle est interdite",
+    "Elle garantit une perte",
+    "Elle supprime les émissions de l'entreprise"
+   ],
+   "bonne_reponse": 0,
+   "explication": "En se désengageant, l'investisseur ne peut plus peser sur la stratégie de l'entreprise, dont les titres passent à d'autres actionnaires. L'engagement, avec le désinvestissement comme ultime recours, est souvent présenté comme plus efficace.",
+   "pourquoi_faux": [
+    "",
+    "La vente est autorisée.",
+    "Elle ne garantit pas de perte.",
+    "Vendre ne supprime pas les émissions de l'entreprise."
+   ],
+   "rappel_cours": "Désinvestissement : perte du levier d'influence.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-166",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Devoir de vigilance",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Selon la loi française de 2017 sur le devoir de vigilance, quelles sociétés doivent établir un plan de vigilance ?",
+   "propositions": [
+    "Celles d'au moins 5 000 salariés en France",
+    "Toutes les PME",
+    "Uniquement les banques",
+    "Les sociétés de plus de 50 salariés"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les sociétés employant au moins 5 000 salariés en France, ou 10 000 en France et à l'étranger, avec leurs filiales, établissent et publient un plan de vigilance couvrant les atteintes graves aux droits humains, à la santé et à l'environnement, y compris chez leurs sous-traitants et fournisseurs.",
+   "pourquoi_faux": [
+    "",
+    "Les PME ne sont pas visées.",
+    "La loi ne vise pas que les banques.",
+    "Le seuil de 50 salariés est bien trop bas."
+   ],
+   "rappel_cours": "Devoir de vigilance : 5 000 salariés en France ou 10 000 dans le monde.",
+   "source": "C. com., art. L. 225-102-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-167",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "CSDDD",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est l'objet de la directive européenne CSDDD ?",
+   "propositions": [
+    "Un devoir de vigilance européen",
+    "Le label européen des obligations vertes",
+    "Le classement des fonds en articles 6, 8 et 9",
+    "La fiscalité des crypto-actifs"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La directive CSDDD impose aux grandes entreprises d'identifier, de prévenir et de réparer les incidences négatives de leurs activités et de leurs chaînes d'activités sur les droits humains et l'environnement. Son champ et son calendrier ont été allégés par le paquet « Omnibus ».",
+   "pourquoi_faux": [
+    "",
+    "Les obligations vertes relèvent du règlement EuGB.",
+    "Le classement des fonds relève de SFDR.",
+    "Elle n'a pas de portée fiscale."
+   ],
+   "rappel_cours": "CSDDD : devoir de vigilance européen.",
+   "source": "Directive (UE) 2024/1760",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-168",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "ISSB",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que sont les normes IFRS S1 et S2 publiées par l'ISSB ?",
+   "propositions": [
+    "Des normes comptables sur les instruments dérivés",
+    "Des règles européennes de commercialisation",
+    "Des labels de fonds",
+    "Des normes d'information de durabilité"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'ISSB, créé par la Fondation IFRS, a publié en 2023 la norme IFRS S1 (informations générales sur la durabilité) et la norme IFRS S2 (informations liées au climat), inspirées des recommandations de la TCFD.",
+   "pourquoi_faux": [
+    "Elles ne portent pas sur les dérivés.",
+    "Ce ne sont pas des règles de commercialisation.",
+    "Ce ne sont pas des labels.",
+    ""
+   ],
+   "rappel_cours": "ISSB : IFRS S1 (durabilité) et S2 (climat).",
+   "source": "Fondation IFRS, ISSB",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-169",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "TCFD",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Autour de quels piliers les recommandations de la TCFD sont-elles organisées ?",
+   "propositions": [
+    "Atténuation, adaptation, biodiversité",
+    "Gouvernance, stratégie, risques, indicateurs",
+    "Environnement, social, gouvernance",
+    "Actions, obligations, monétaire, immobilier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La TCFD recommande de publier les informations climatiques selon quatre piliers : gouvernance, stratégie, gestion des risques, et indicateurs et objectifs. Ce cadre a été repris par l'ISSB.",
+   "pourquoi_faux": [
+    "Ce sont des objectifs environnementaux de la taxonomie.",
+    "",
+    "Ce sont les trois piliers ESG.",
+    "Ce sont des classes d'actifs."
+   ],
+   "rappel_cours": "TCFD : 4 piliers.",
+   "source": "TCFD, recommandations de 2017",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-170",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Say on climate",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'une résolution « say on climate » ?",
+   "propositions": [
+    "Un label de fonds",
+    "Une notation climatique de l'AMF",
+    "Un vote du Parlement sur une taxe carbone",
+    "Un vote des actionnaires sur le climat"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le say on climate soumet au vote de l'assemblée générale, souvent à titre consultatif, la stratégie climatique de la société et sa mise en œuvre. Il permet aux actionnaires d'exprimer leur position.",
+   "pourquoi_faux": [
+    "Ce n'est pas un label.",
+    "L'AMF ne note pas le climat des sociétés.",
+    "Il ne s'agit pas d'un vote parlementaire.",
+    ""
+   ],
+   "rappel_cours": "Say on climate : vote en AG sur la stratégie climat.",
+   "source": "Pratique de gouvernance",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-171",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Biodiversité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel cadre international guide la publication d'informations sur les risques liés à la nature ?",
+   "propositions": [
+    "La TNFD",
+    "Le label Greenfin",
+    "La TCFD",
+    "Le règlement MiCA"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La TNFD (Taskforce on Nature-related Financial Disclosures) a publié en 2023 des recommandations sur la publication des dépendances, impacts, risques et opportunités liés à la nature, sur le modèle de la TCFD.",
+   "pourquoi_faux": [
+    "",
+    "Greenfin est un label de fonds.",
+    "La TCFD porte sur le climat.",
+    "MiCA porte sur les crypto-actifs."
+   ],
+   "rappel_cours": "TNFD : cadre de publication pour la nature.",
+   "source": "TNFD, recommandations de 2023",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-172",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "OAT verte",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel État a émis en 2017 l'une des premières grandes obligations souveraines vertes ?",
+   "propositions": [
+    "Le Japon",
+    "La France",
+    "L'Allemagne",
+    "Les États-Unis"
+   ],
+   "bonne_reponse": 1,
+   "explication": "En janvier 2017, la France a émis une OAT verte de 7 milliards d'euros, à l'époque la plus importante obligation verte souveraine. Ses fonds financent des dépenses vertes du budget de l'État.",
+   "pourquoi_faux": [
+    "Le Japon n'a pas émis en premier.",
+    "",
+    "L'Allemagne a émis plus tard.",
+    "Les États-Unis n'ont pas émis d'obligation verte souveraine fédérale à cette date."
+   ],
+   "rappel_cours": "OAT verte : France, 2017.",
+   "source": "Agence France Trésor",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-173",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Entreprises solidaires",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel agrément identifie les entreprises solidaires dans lesquelles investissent les fonds solidaires ?",
+   "propositions": [
+    "L'agrément ESUS",
+    "L'agrément AMF",
+    "Le label Greenfin",
+    "Le label ISR"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'agrément « entreprise solidaire d'utilité sociale » (ESUS), délivré par l'administration, identifie les entreprises poursuivant une utilité sociale. Les fonds solidaires y consacrent entre 5 et 10 % de leur actif.",
+   "pourquoi_faux": [
+    "",
+    "L'AMF n'agrée pas les entreprises solidaires.",
+    "Greenfin concerne les fonds verts.",
+    "Le label ISR concerne les fonds."
+   ],
+   "rappel_cours": "ESUS : agrément des entreprises solidaires.",
+   "source": "C. trav., art. L. 3332-17-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-174",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Notation extra-financière",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une entreprise est notée AAA par une agence de notation financière. Que peut-on en déduire sur sa notation ESG ?",
+   "propositions": [
+    "Rien de particulier",
+    "Elle est obligatoirement labellisée ISR",
+    "Elle est forcément excellente aussi",
+    "Elle est forcément mauvaise"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La notation financière mesure la capacité de remboursement ; la notation extra-financière évalue les pratiques environnementales, sociales et de gouvernance. Les deux peuvent diverger fortement.",
+   "pourquoi_faux": [
+    "",
+    "Une entreprise n'est pas labellisée ISR.",
+    "La qualité de crédit ne préjuge pas de la notation ESG.",
+    "Rien ne permet de conclure à une mauvaise note."
+   ],
+   "rappel_cours": "Notation de crédit ≠ notation ESG.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-175",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Controverses",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'appelle-t-on une « controverse » dans l'analyse ESG ?",
+   "propositions": [
+    "Une modification des statuts",
+    "Un désaccord entre deux gérants",
+    "Un incident public mettant en cause l'entreprise",
+    "Une hausse brutale du cours"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une controverse est un événement public (pollution, accident, corruption, atteinte aux droits humains) qui révèle une défaillance de l'entreprise. Les gérants suivent leur gravité, pouvant aller jusqu'à l'exclusion.",
+   "pourquoi_faux": [
+    "Une modification statutaire n'en est pas une.",
+    "Un désaccord interne n'est pas une controverse ESG.",
+    "",
+    "Une variation de cours n'en est pas une."
+   ],
+   "rappel_cours": "Controverse : incident ESG public.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-176",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Actifs échoués",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un « actif échoué » (stranded asset) ?",
+   "propositions": [
+    "Une créance remboursée",
+    "Un titre non coté",
+    "Un navire immobilisé dans un port",
+    "Un actif déprécié par la transition"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un actif échoué subit une dépréciation prématurée en raison de la transition énergétique : réserves fossiles inexploitables, centrales à charbon fermées. C'est une manifestation du risque de transition.",
+   "pourquoi_faux": [
+    "Une créance remboursée n'a plus de risque.",
+    "Un titre non coté n'est pas forcément échoué.",
+    "Le sens est financier, pas maritime.",
+    ""
+   ],
+   "rappel_cours": "Actif échoué : dépréciation liée à la transition.",
+   "source": "Pratique de la finance climatique",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-177",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Transition juste",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que désigne la « transition juste » ?",
+   "propositions": [
+    "Une transition limitée à l'Europe",
+    "Une transition socialement équitable",
+    "Une transition sans coût",
+    "Une transition décidée par un juge"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La transition juste vise à ce que la transition écologique soit socialement équitable : accompagnement des salariés et des territoires dépendant des secteurs carbonés, accès à l'énergie. Elle relie les piliers E et S.",
+   "pourquoi_faux": [
+    "La notion n'est pas géographique.",
+    "",
+    "Aucune transition n'est sans coût.",
+    "Ce n'est pas une notion judiciaire."
+   ],
+   "rappel_cours": "Transition juste : transition écologique socialement équitable.",
+   "source": "Accord de Paris ; Fonds européen pour une transition juste",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-178",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Risque de durabilité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment SFDR définit-il le « risque en matière de durabilité » ?",
+   "propositions": [
+    "Le risque de perdre le label ISR",
+    "La part d'actifs verts d'un fonds",
+    "L'impact négatif d'un investissement sur l'environnement",
+    "Un événement ESG pouvant déprécier l'investissement"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le risque de durabilité est un événement ou une situation ESG qui, s'il survient, pourrait avoir une incidence négative importante sur la valeur de l'investissement. Il s'oppose aux PAI, qui mesurent l'impact de l'investissement sur l'extérieur.",
+   "pourquoi_faux": [
+    "Ce n'est pas un risque de label.",
+    "Ce n'est pas une part d'actifs.",
+    "L'impact sur l'environnement relève des principales incidences négatives.",
+    ""
+   ],
+   "rappel_cours": "Risque de durabilité : effet de l'ESG sur la valeur ; PAI : effet de l'investissement sur l'ESG.",
+   "source": "Règlement (UE) 2019/2088, art. 2(22)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-179",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Taxonomie sociale",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "L'Union européenne a-t-elle adopté une taxonomie sociale, équivalente à la taxonomie environnementale ?",
+   "propositions": [
+    "Oui, depuis 2020",
+    "Non, pas à ce jour",
+    "Oui, elle remplace la taxonomie environnementale",
+    "Oui, elle est réservée aux fonds article 9"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Seule la taxonomie environnementale a été adoptée (règlement 2020/852). Une plateforme d'experts a publié en 2022 un rapport sur une taxonomie sociale, sans suite réglementaire à ce jour.",
+   "pourquoi_faux": [
+    "Le texte de 2020 est la taxonomie environnementale.",
+    "",
+    "Elle ne remplace rien.",
+    "Elle n'existe pas sous forme réglementaire."
+   ],
+   "rappel_cours": "Taxonomie sociale : pas adoptée.",
+   "source": "Plateforme sur la finance durable, rapport de 2022",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-180",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Révision de SFDR",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que prévoit la proposition de révision de SFDR présentée par la Commission européenne fin 2025 ?",
+   "propositions": [
+    "La suppression de toute information de durabilité",
+    "Un label unique délivré par l'AMF",
+    "Des catégories de produits",
+    "L'interdiction des fonds article 9"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La proposition remplace la distinction articles 8 et 9 par des catégories de produits (transition, ESG de base, durable), avec des critères minimaux et des exclusions, et allège les publications. Elle reste en discussion.",
+   "pourquoi_faux": [
+    "La proposition maintient des obligations d'information.",
+    "Elle ne crée pas de label AMF.",
+    "",
+    "Elle ne vise pas une interdiction."
+   ],
+   "rappel_cours": "Révision de SFDR : catégories de produits proposées.",
+   "source": "Commission européenne, proposition de novembre 2025",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-181",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Données ESG",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est l'une des principales limites des données ESG ?",
+   "propositions": [
+    "Elles sont toutes auditées par l'AMF",
+    "Leur hétérogénéité selon les fournisseurs",
+    "Elles ne concernent que les banques",
+    "Elles sont identiques d'une agence à l'autre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les méthodes, pondérations et sources des fournisseurs de données ESG diffèrent, ce qui explique la faible corrélation entre leurs notations. La CSRD et le règlement sur les notations ESG visent à améliorer leur qualité et leur comparabilité.",
+   "pourquoi_faux": [
+    "L'AMF n'audite pas les données ESG.",
+    "",
+    "Elles concernent toutes les entreprises.",
+    "Les notations divergent souvent fortement."
+   ],
+   "rappel_cours": "Données ESG : hétérogènes, notations peu corrélées.",
+   "source": "Pratique de l'ISR",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-182",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Émissions financées",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pour une banque ou un gérant, que désignent les « émissions financées » ?",
+   "propositions": [
+    "Les émissions de ses salariés en déplacement",
+    "Celles des entreprises financées",
+    "Ses émissions de bureaux",
+    "Les émissions des imprimeurs de ses rapports"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les émissions financées, rattachées au scope 3 (catégorie 15 « investissements »), correspondent à la part des émissions des entreprises financées ou détenues. Elles représentent l'essentiel de l'empreinte carbone d'un acteur financier.",
+   "pourquoi_faux": [
+    "Les déplacements sont des émissions indirectes mineures.",
+    "",
+    "Les bureaux relèvent de ses émissions propres.",
+    "Ce poste est marginal."
+   ],
+   "rappel_cours": "Émissions financées : scope 3, catégorie 15.",
+   "source": "GHG Protocol ; PCAF",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-183",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Marché du carbone",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment fonctionne le système européen d'échange de quotas d'émission (SEQE) ?",
+   "propositions": [
+    "Il garantit un prix du carbone stable",
+    "Les émetteurs restituent des quotas",
+    "Il impose une taxe fixe sur l'essence des particuliers",
+    "Il ne s'applique qu'aux banques"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le SEQE plafonne les émissions des secteurs couverts. Les entreprises reçoivent ou achètent des quotas qu'elles peuvent échanger, et doivent restituer chaque année des quotas équivalents à leurs émissions. Le plafond baisse progressivement.",
+   "pourquoi_faux": [
+    "Le prix fluctue selon l'offre et la demande.",
+    "",
+    "Ce n'est pas une taxe sur les particuliers.",
+    "Il vise l'industrie, l'énergie et l'aviation, pas les banques."
+   ],
+   "rappel_cours": "SEQE : plafond et échange de quotas.",
+   "source": "Directive 2003/87/CE",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-184",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "MACF",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est l'objet du mécanisme d'ajustement carbone aux frontières (MACF) de l'Union européenne ?",
+   "propositions": [
+    "Taxer le carbone importé",
+    "Taxer les transferts de capitaux",
+    "Subventionner les exportations",
+    "Interdire toute importation d'acier"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le MACF impose aux importateurs de certains produits (acier, ciment, aluminium, engrais, électricité, hydrogène) d'acheter des certificats reflétant le prix du carbone, pour éviter les fuites de carbone. Sa phase définitive s'applique depuis 2026.",
+   "pourquoi_faux": [
+    "",
+    "Il ne vise pas les capitaux.",
+    "Ce n'est pas une subvention.",
+    "Il ne s'agit pas d'une interdiction."
+   ],
+   "rappel_cours": "MACF : prix du carbone sur certaines importations.",
+   "source": "Règlement (UE) 2023/956",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-185",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Obligation de transition",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'une obligation de transition ?",
+   "propositions": [
+    "Une obligation émise lors d'un changement de dirigeant",
+    "Une obligation convertible en actions",
+    "Une obligation à taux variable",
+    "Une obligation finançant la décarbonation"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'obligation de transition finance des projets permettant à des secteurs difficiles à décarboner (acier, ciment, transport) de réduire leurs émissions, alors que ces projets ne remplissent pas toujours les critères d'une obligation verte.",
+   "pourquoi_faux": [
+    "Ce n'est pas lié au dirigeant.",
+    "Elle n'est pas forcément convertible.",
+    "Le type de taux n'est pas en cause.",
+    ""
+   ],
+   "rappel_cours": "Obligation de transition : décarbonation des secteurs émetteurs.",
+   "source": "ICMA, Climate Transition Finance Handbook",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-186",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Gouvernance",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces éléments est un critère de bonne gouvernance couramment analysé ?",
+   "propositions": [
+    "Les administrateurs indépendants",
+    "Le niveau des émissions de CO₂",
+    "Le taux d'accidents du travail",
+    "Le nombre de sites industriels"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'analyse de la gouvernance porte notamment sur l'indépendance et la diversité du conseil, la séparation des pouvoirs, la rémunération des dirigeants, l'éthique des affaires et les droits des actionnaires minoritaires.",
+   "pourquoi_faux": [
+    "",
+    "Les émissions relèvent du pilier E.",
+    "Les accidents relèvent du pilier S.",
+    "Les sites ne sont pas un critère de gouvernance."
+   ],
+   "rappel_cours": "G : conseil, rémunération, éthique, droits des minoritaires.",
+   "source": "Pratique de l'ISR ; code AFEP-MEDEF",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-187",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Diversité des conseils",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle proportion minimale de chaque sexe la loi Copé-Zimmermann impose-t-elle dans les conseils d'administration des sociétés cotées ?",
+   "propositions": [
+    "20 %",
+    "10 %",
+    "40 %",
+    "50 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La proportion des administrateurs de chaque sexe ne peut être inférieure à 40 % dans les conseils des sociétés cotées et de certaines grandes sociétés non cotées. Une nomination contraire est nulle.",
+   "pourquoi_faux": [
+    "20 % était un palier intermédiaire.",
+    "10 % est trop faible.",
+    "",
+    "La loi n'impose pas une stricte parité."
+   ],
+   "rappel_cours": "Copé-Zimmermann : 40 % de chaque sexe au moins.",
+   "source": "C. com., art. L. 225-18-1 et L. 22-10-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-188",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Égalité professionnelle",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Sous quelle note de l'index de l'égalité professionnelle une entreprise d'au moins 50 salariés doit-elle prendre des mesures correctives ?",
+   "propositions": [
+    "90 sur 100",
+    "20 sur 20",
+    "75 sur 100",
+    "50 sur 100"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'index de l'égalité professionnelle est noté sur 100 et publié chaque année. En dessous de 75 points, l'entreprise doit prendre des mesures correctives dans un délai de 3 ans, sous peine de pénalité. La transposition de la directive européenne de 2023 sur la transparence salariale doit le faire évoluer.",
+   "pourquoi_faux": [
+    "90 est supérieur au seuil.",
+    "L'index est noté sur 100.",
+    "",
+    "50 n'est pas le seuil légal."
+   ],
+   "rappel_cours": "Index égalité : mesures correctives sous 75/100.",
+   "source": "C. trav., art. L. 1142-8 et L. 1142-9",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-189",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Fonds de partage",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un fonds de partage ?",
+   "propositions": [
+    "Un fonds dont les parts sont partagées entre héritiers",
+    "Un fonds investi uniquement en actions françaises",
+    "Un fonds réservé aux salariés",
+    "Un fonds qui donne à des associations"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Dans un fonds de partage, le porteur et/ou la société de gestion abandonnent une partie des revenus ou des frais de gestion au profit d'associations ou de fondations. Ce don peut ouvrir droit à une réduction d'impôt.",
+   "pourquoi_faux": [
+    "Le partage ne vise pas une succession.",
+    "Le partage ne vise pas l'univers d'investissement.",
+    "Il n'est pas réservé aux salariés.",
+    ""
+   ],
+   "rappel_cours": "Fonds de partage : revenus ou frais reversés à des associations.",
+   "source": "Pratique de la finance solidaire",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-190",
+   "theme": 8,
+   "paragraphe": "8.7",
+   "categorie": "C",
+   "sous_theme": "Biodiversité",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Selon le cadre mondial pour la biodiversité de Kunming-Montréal (COP15), quelle part des terres et des mers doit être protégée d'ici 2030 ?",
+   "propositions": [
+    "100 %",
+    "50 %",
+    "30 %",
+    "10 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le cadre adopté en décembre 2022 fixe 23 cibles, dont la protection d'au moins 30 % des terres et des mers d'ici 2030 (objectif « 30x30 »). Il incite aussi les grandes entreprises et institutions financières à publier leurs impacts sur la biodiversité.",
+   "pourquoi_faux": [
+    "Une protection totale n'est pas prévue.",
+    "50 % n'est pas l'objectif retenu.",
+    "",
+    "10 % est inférieur à l'objectif."
+   ],
+   "rappel_cours": "COP15 : « 30x30 ».",
+   "source": "Cadre mondial de Kunming-Montréal (2022)",
+   "a_verifier": false
   }
  ]
 }
