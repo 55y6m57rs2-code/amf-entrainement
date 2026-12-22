@@ -23395,7 +23395,7 @@
    "sous_theme": "Sanctions",
    "type": "chiffre",
    "difficulte": 3,
-   "enonce": "Quel est le montant maximal de la sanction pécuniaire que la Commission des sanctions de l'AMF peut infliger à un professionnel ?",
+   "enonce": "Quel est, en règle générale, le plafond de la sanction pécuniaire que la Commission des sanctions de l'AMF peut infliger à un professionnel ?",
    "propositions": [
     "10 000 €",
     "1 M€",
@@ -23746,7 +23746,7 @@
    "sous_theme": "Supervision directe",
    "type": "definition",
    "difficulte": 2,
-   "enonce": "Quels acteurs l'ESMA supervise-t-elle directement ?",
+   "enonce": "Parmi ces acteurs, lesquels l'ESMA supervise-t-elle directement ?",
    "propositions": [
     "Toutes les banques européennes",
     "Tous les CIF",
@@ -24222,6 +24222,627 @@
    ],
    "rappel_cours": "SGP : gestion collective, mandat, conseil et RTO sous conditions.",
    "source": "C. mon. fin., art. L. 532-9",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-088",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Récession",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Comment définit-on couramment une récession technique ?",
+   "propositions": [
+    "Deux trimestres de baisse du PIB",
+    "Une baisse de la bourse de 20 %",
+    "Une inflation supérieure à 2 %",
+    "Une hausse du chômage sur un mois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une récession technique correspond à au moins deux trimestres consécutifs de recul du PIB. Une baisse de 20 % d'un indice boursier depuis son plus haut caractérise un marché baissier (bear market).",
+   "pourquoi_faux": [
+    "",
+    "Une baisse de 20 % de la bourse définit un marché baissier.",
+    "L'inflation ne définit pas la récession.",
+    "Un mois de hausse du chômage ne suffit pas."
+   ],
+   "rappel_cours": "Récession : 2 trimestres de PIB en baisse.",
+   "source": "Convention économique",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-089",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Taux réel",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Le taux nominal d'un placement est de 5 % et l'inflation de 3 %. Quel est, approximativement, son taux réel ?",
+   "propositions": [
+    "1,67 %",
+    "2 %",
+    "8 %",
+    "5 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Taux réel ≈ taux nominal − inflation = 5 − 3 = 2 %. La formule exacte de Fisher donne (1,05 / 1,03) − 1 ≈ 1,94 %.",
+   "pourquoi_faux": [
+    "1,67 % divise au lieu de soustraire.",
+    "",
+    "8 % additionne au lieu de soustraire.",
+    "5 % est le taux nominal."
+   ],
+   "rappel_cours": "Taux réel ≈ nominal − inflation.",
+   "source": "Relation de Fisher",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-090",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Critères de Maastricht",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quels plafonds de déficit public et de dette publique, en pourcentage du PIB, le pacte de stabilité fixe-t-il ?",
+   "propositions": [
+    "3 % et 60 %",
+    "1 % et 30 %",
+    "5 % et 100 %",
+    "2 % et 90 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les règles budgétaires européennes, issues du traité de Maastricht et réformées en 2024, retiennent les valeurs de référence de 3 % du PIB pour le déficit public et de 60 % pour la dette publique.",
+   "pourquoi_faux": [
+    "",
+    "1 % et 30 % ne sont pas les références.",
+    "5 % et 100 % ne sont pas les références.",
+    "2 % et 90 % ne sont pas les références."
+   ],
+   "rappel_cours": "Déficit ≤ 3 % du PIB ; dette ≤ 60 %.",
+   "source": "TFUE, art. 126 et protocole n° 12",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-091",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Inflation sous-jacente",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure l'inflation sous-jacente ?",
+   "propositions": [
+    "La hausse des salaires",
+    "L'inflation hors énergie et alimentation",
+    "L'inflation prévue dans 10 ans",
+    "L'inflation des seuls produits importés"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'inflation sous-jacente exclut les prix les plus volatils (énergie, alimentation non transformée) et les effets des mesures fiscales. Elle reflète mieux la tendance durable de l'inflation.",
+   "pourquoi_faux": [
+    "Ce n'est pas un indicateur de salaires.",
+    "",
+    "Ce n'est pas une prévision.",
+    "Elle ne se limite pas aux produits importés."
+   ],
+   "rappel_cours": "Inflation sous-jacente : hors énergie et alimentation.",
+   "source": "BCE ; INSEE",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-092",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Indicateurs avancés",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pourquoi les indices PMI des directeurs d'achat sont-ils suivis par les marchés ?",
+   "propositions": [
+    "Ils mesurent l'inflation officielle",
+    "Ils fixent les taux directeurs",
+    "Ce sont des indicateurs avancés",
+    "Ils mesurent la dette publique"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les PMI, issus d'enquêtes mensuelles auprès des directeurs d'achat, anticipent l'évolution de l'activité. Au-dessus de 50, ils signalent une expansion, en dessous une contraction.",
+   "pourquoi_faux": [
+    "L'inflation officielle est mesurée par l'IPC ou l'IPCH.",
+    "Les taux directeurs sont fixés par la BCE.",
+    "",
+    "Ils ne mesurent pas la dette."
+   ],
+   "rappel_cours": "PMI : indicateur avancé, seuil de 50.",
+   "source": "Convention économique",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-093",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Chômage",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Selon le Bureau international du travail (BIT), qui est considéré comme chômeur ?",
+   "propositions": [
+    "Tout retraité",
+    "Toute personne travaillant à temps partiel",
+    "Une personne sans emploi qui en cherche un",
+    "Toute personne inscrite à France Travail"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Au sens du BIT, un chômeur est une personne en âge de travailler qui n'a pas travaillé pendant la semaine de référence, est disponible dans les 2 semaines et a recherché activement un emploi au cours du dernier mois.",
+   "pourquoi_faux": [
+    "Un retraité n'est pas chômeur.",
+    "Un salarié à temps partiel a un emploi.",
+    "",
+    "L'inscription à France Travail ne suffit pas, et n'est pas nécessaire."
+   ],
+   "rappel_cours": "Chômage BIT : sans emploi, disponible, en recherche.",
+   "source": "BIT ; INSEE",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-094",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Indépendance de la BCE",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel organe de la BCE fixe les taux directeurs de la zone euro ?",
+   "propositions": [
+    "Le Conseil Ecofin",
+    "Le conseil des gouverneurs",
+    "Le Parlement européen",
+    "La Commission européenne"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le conseil des gouverneurs, composé des membres du directoire et des gouverneurs des banques centrales nationales de la zone euro, fixe la politique monétaire. La BCE est indépendante et ne peut recevoir d'instructions des gouvernements.",
+   "pourquoi_faux": [
+    "Les ministres des Finances ne fixent pas les taux.",
+    "",
+    "Le Parlement ne fixe pas les taux.",
+    "La Commission n'est pas compétente."
+   ],
+   "rappel_cours": "Taux directeurs : conseil des gouverneurs de la BCE, indépendant.",
+   "source": "TFUE, art. 130 et 283",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-095",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Déflation",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre désinflation et déflation ?",
+   "propositions": [
+    "La désinflation est une baisse des salaires",
+    "La déflation est une hausse rapide des prix",
+    "Ce sont deux termes identiques",
+    "L'une ralentit la hausse, l'autre baisse les prix"
+   ],
+   "bonne_reponse": 3,
+   "explication": "En désinflation, les prix continuent de monter, mais moins vite (par exemple de 5 % à 2 %). En déflation, le niveau général des prix baisse durablement, ce qui peut freiner la consommation et l'investissement.",
+   "pourquoi_faux": [
+    "La désinflation concerne les prix, pas les salaires.",
+    "Une hausse rapide des prix est une forte inflation.",
+    "Les deux termes diffèrent.",
+    ""
+   ],
+   "rappel_cours": "Désinflation : hausse plus lente ; déflation : baisse des prix.",
+   "source": "Convention économique",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-096",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Change",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un investisseur reçoit 1 000 USD alors que l'EUR/USD vaut 1,25. Combien d'euros obtient-il en les convertissant ?",
+   "propositions": [
+    "800 €",
+    "1 250 €",
+    "750 €",
+    "1 000 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'EUR/USD indique le nombre de dollars pour un euro. Montant en euros = 1 000 / 1,25 = 800 €.",
+   "pourquoi_faux": [
+    "",
+    "1 250 € multiplie au lieu de diviser.",
+    "750 € ne correspond à aucun calcul pertinent.",
+    "1 000 € ignore le taux de change."
+   ],
+   "rappel_cours": "Euros = dollars / cours EUR/USD.",
+   "source": "Convention de cotation",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-097",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Marché des changes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle caractéristique distingue le marché des changes (Forex) ?",
+   "propositions": [
+    "Il ne fonctionne qu'une heure par jour",
+    "C'est un marché réglementé unique situé à Paris",
+    "Il est fermé aux banques",
+    "C'est le plus grand marché, de gré à gré"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le marché des changes traite plusieurs milliers de milliards de dollars par jour. Il fonctionne de gré à gré, en continu du lundi au vendredi, entre les grandes places (Londres, New York, Tokyo).",
+   "pourquoi_faux": [
+    "Il fonctionne en continu en semaine.",
+    "Il n'est pas centralisé en un lieu unique.",
+    "Les banques en sont les principaux acteurs.",
+    ""
+   ],
+   "rappel_cours": "Forex : plus grand marché, gré à gré, en continu.",
+   "source": "BRI, enquête triennale",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-098",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Portage de devises",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "En quoi consiste une stratégie de « carry trade » ?",
+   "propositions": [
+    "Couvrir un portefeuille contre la baisse",
+    "Acheter des actions à dividendes",
+    "Emprunter à taux bas, placer à taux élevé",
+    "Vendre des options d'achat"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le carry trade exploite le différentiel de taux d'intérêt entre deux devises. Il est exposé au risque de change : une appréciation brutale de la devise empruntée peut effacer le gain.",
+   "pourquoi_faux": [
+    "Ce n'est pas une couverture.",
+    "Elle ne porte pas sur les dividendes.",
+    "",
+    "Elle ne repose pas sur des options."
+   ],
+   "rappel_cours": "Carry trade : différentiel de taux, risque de change.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-099",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Spread souverain",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que traduit un élargissement de l'écart de taux entre l'OAT française et le Bund allemand à 10 ans ?",
+   "propositions": [
+    "Une baisse du dollar",
+    "Une hausse de la note de la France",
+    "Un risque accru perçu sur la France",
+    "Une baisse de l'inflation en Allemagne"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Bund sert de référence sans risque dans la zone euro. Un écart croissant signifie que les investisseurs exigent une prime plus élevée pour détenir la dette française, en raison du risque budgétaire ou politique perçu.",
+   "pourquoi_faux": [
+    "Le spread ne mesure pas le dollar.",
+    "Une hausse de la note réduirait plutôt l'écart.",
+    "",
+    "Le spread ne mesure pas l'inflation allemande."
+   ],
+   "rappel_cours": "Spread OAT-Bund : prime de risque de la dette française.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-100",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Fuite vers la qualité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "En période de crise, les investisseurs vendent des actifs risqués et achètent des emprunts d'État très bien notés. Comment appelle-t-on ce mouvement ?",
+   "propositions": [
+    "Une introduction en bourse",
+    "Un carry trade",
+    "Une fuite vers la qualité",
+    "Une opération de portage"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La fuite vers la qualité (flight to quality) fait monter le prix et baisser le rendement des actifs refuges (Bund, Treasuries, or), tandis que les actifs risqués chutent.",
+   "pourquoi_faux": [
+    "Une introduction en bourse est une émission d'actions.",
+    "Le carry trade est une prise de risque.",
+    "",
+    "Le portage consiste à conserver un titre."
+   ],
+   "rappel_cours": "Flight to quality : vers les actifs refuges.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-101",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Marchés primaire et secondaire",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'est-ce qui distingue le marché primaire du marché secondaire ?",
+   "propositions": [
+    "Le secondaire est réservé aux obligations",
+    "Émission d'un côté, échanges de l'autre",
+    "Il n'y a aucune différence",
+    "Le primaire est réservé aux actions"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le marché primaire est le « marché du neuf » : l'émetteur y lève des fonds. Le marché secondaire est le « marché de l'occasion » : les investisseurs s'échangent des titres existants, ce qui assure leur liquidité.",
+   "pourquoi_faux": [
+    "Le secondaire concerne tous les titres cotés.",
+    "",
+    "Ils diffèrent par leur fonction.",
+    "Le primaire concerne actions et obligations."
+   ],
+   "rappel_cours": "Primaire : émission ; secondaire : échanges.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-102",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "MES",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est le rôle du mécanisme européen de stabilité (MES) ?",
+   "propositions": [
+    "Prêter aux États en difficulté",
+    "Fixer les taux directeurs",
+    "Superviser les banques",
+    "Délivrer les agréments des PSI"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Créé en 2012 après la crise des dettes souveraines, le MES peut accorder des prêts aux États de la zone euro, sous conditions, et sert de filet de sécurité au Fonds de résolution unique.",
+   "pourquoi_faux": [
+    "",
+    "Les taux relèvent de la BCE.",
+    "La supervision bancaire relève de la BCE et des autorités nationales.",
+    "Les agréments relèvent des autorités nationales."
+   ],
+   "rappel_cours": "MES : assistance financière aux États, depuis 2012.",
+   "source": "Traité instituant le MES",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-103",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Couverture de change",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un exportateur français attend 1 M USD dans 6 mois et craint une baisse du dollar. Comment peut-il se couvrir ?",
+   "propositions": [
+    "Ne rien faire",
+    "Acheter des dollars à terme",
+    "Acheter des actions américaines",
+    "Vendre ces dollars à terme"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La vente à terme de devises fixe dès aujourd'hui le cours auquel il convertira ses dollars dans 6 mois, ce qui supprime le risque de change, au prix de renoncer à un éventuel gain.",
+   "pourquoi_faux": [
+    "Ne rien faire le laisse exposé.",
+    "Acheter des dollars augmenterait son exposition.",
+    "Des actions américaines accroissent l'exposition au dollar.",
+    ""
+   ],
+   "rappel_cours": "Recette future en devise : vente à terme.",
+   "source": "Pratique des changes",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-104",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Titres financiers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelles sont les trois catégories de titres financiers ?",
+   "propositions": [
+    "Livrets, comptes à terme, assurance vie",
+    "Contrats à terme, options, swaps",
+    "Actions, devises, matières premières",
+    "Capital, créance, parts d'OPC"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les titres financiers comprennent les titres de capital émis par les sociétés par actions, les titres de créance et les parts ou actions d'OPC. Avec les contrats financiers, ils forment les instruments financiers.",
+   "pourquoi_faux": [
+    "Ce sont des produits bancaires ou d'assurance.",
+    "Ce sont des contrats financiers.",
+    "Les devises et les matières premières ne sont pas des titres financiers.",
+    ""
+   ],
+   "rappel_cours": "Titres financiers : capital, créance, OPC.",
+   "source": "C. mon. fin., art. L. 211-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-105",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Parts sociales",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Les parts sociales d'une SARL sont-elles des titres financiers ?",
+   "propositions": [
+    "Oui, si la SARL a plus de 10 associés",
+    "Oui, si elles sont cotées",
+    "Oui, comme les actions",
+    "Non, elles ne sont pas négociables"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les parts sociales de SARL ne sont pas des titres financiers : elles sont cessibles selon les règles du code civil et du code de commerce (agrément, acte de cession), mais non négociables.",
+   "pourquoi_faux": [
+    "Le nombre d'associés ne change pas leur nature.",
+    "Elles ne peuvent pas être cotées.",
+    "Contrairement aux actions, elles ne sont pas négociables.",
+    ""
+   ],
+   "rappel_cours": "Parts de SARL : pas des titres financiers.",
+   "source": "C. mon. fin., art. L. 211-1 ; C. com., art. L. 223-12",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-106",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "RTO",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "En quoi consiste le service de réception et transmission d'ordres (RTO) ?",
+   "propositions": [
+    "Exécuter l'ordre pour son propre compte",
+    "Transmettre l'ordre pour exécution",
+    "Conserver les titres du client",
+    "Conseiller le client sur un placement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le prestataire de RTO reçoit les ordres de ses clients et les transmet à un prestataire chargé de les exécuter, sans les exécuter lui-même.",
+   "pourquoi_faux": [
+    "L'exécution pour son propre compte relève de la négociation pour compte propre.",
+    "",
+    "La conservation est un service connexe.",
+    "Le conseil est un service distinct."
+   ],
+   "rappel_cours": "RTO : réception et transmission, sans exécution.",
+   "source": "C. mon. fin., art. L. 321-1 et D. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-107",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Prise ferme",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle différence y a-t-il entre la prise ferme et le placement non garanti ?",
+   "propositions": [
+    "En prise ferme, le prestataire porte le risque",
+    "La prise ferme est un service connexe",
+    "Dans le placement non garanti, le prestataire garantit le prix",
+    "Il n'y en a aucune"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Dans la prise ferme, le prestataire souscrit ou acquiert les titres auprès de l'émetteur pour les revendre, et supporte le risque de ne pas les placer. Dans le placement non garanti, il cherche des acquéreurs sans garantir le montant levé.",
+   "pourquoi_faux": [
+    "",
+    "La prise ferme est un service d'investissement.",
+    "C'est l'inverse : le placement non garanti n'apporte aucune garantie.",
+    "Les deux services diffèrent."
+   ],
+   "rappel_cours": "Prise ferme : risque de placement assumé ; placement non garanti : sans engagement.",
+   "source": "C. mon. fin., art. L. 321-1 et D. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-108",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Systèmes multilatéraux",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'exploitation d'un système multilatéral de négociation (SMN) est-elle un service d'investissement ?",
+   "propositions": [
+    "Non, c'est une activité non réglementée",
+    "Non, c'est un service connexe",
+    "Non, c'est une activité bancaire",
+    "Oui"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'exploitation d'un SMN (MTF) et celle d'un système organisé de négociation (OTF) font partie des services d'investissement. Elles sont soumises à agrément.",
+   "pourquoi_faux": [
+    "Elle est réglementée.",
+    "Ce n'est pas un service connexe.",
+    "Ce n'est pas une activité bancaire.",
+    ""
+   ],
+   "rappel_cours": "Exploiter un SMN ou un OTF : service d'investissement.",
+   "source": "C. mon. fin., art. L. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-109",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "DEEP",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un dispositif d'enregistrement électronique partagé (DEEP) ?",
+   "propositions": [
+    "Un registre de type blockchain",
+    "Un compte d'épargne numérique",
+    "Un fichier bancaire des incidents de paiement",
+    "Un registre de l'AMF des sanctions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le droit français permet d'inscrire certains titres financiers, notamment non cotés, dans un DEEP, qui produit les mêmes effets qu'une inscription en compte. Le régime pilote européen autorise aussi des infrastructures de marché fondées sur ces technologies.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas un compte d'épargne.",
+    "Ce n'est pas le FICP ni le FCC.",
+    "Ce n'est pas un registre de sanctions."
+   ],
+   "rappel_cours": "DEEP : blockchain, inscription des titres valant inscription en compte.",
+   "source": "C. mon. fin., art. L. 211-3 et R. 211-9-7 ; règlement (UE) 2022/858",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-110",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Négociation pour compte propre",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que la négociation pour compte propre ?",
+   "propositions": [
+    "Gérer un portefeuille sous mandat",
+    "Opérer sur ses propres capitaux",
+    "Transmettre les ordres d'un client",
+    "Conserver des titres"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La négociation pour compte propre consiste, pour un prestataire, à conclure des transactions sur instruments financiers en engageant ses propres capitaux. C'est un service d'investissement.",
+   "pourquoi_faux": [
+    "La gestion sous mandat est un autre service.",
+    "",
+    "La transmission d'ordres relève de la RTO.",
+    "La conservation est un service connexe."
+   ],
+   "rappel_cours": "Compte propre : transactions sur ses propres capitaux.",
+   "source": "C. mon. fin., art. L. 321-1 et D. 321-1",
    "a_verifier": false
   }
  ]
