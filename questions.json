@@ -33983,7 +33983,7 @@
    "propositions": [
     "Le fonds a battu son indice",
     "Il a fait moins que le taux sans risque",
-    "Le fonds n'a aucune volatilité",
+    "Le fonds n'a eu aucune volatilité",
     "Le fonds utilise un effet de levier"
    ],
    "bonne_reponse": 1,
@@ -33995,6 +33995,843 @@
     "Sans rapport."
    ],
    "rappel_cours": "Sharpe < 0 : rendement inférieur au taux sans risque.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-215",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Documents constitutifs",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quel document constitue le cadre juridique d'un FCP ?",
+   "propositions": [
+    "Son rapport annuel",
+    "Son DIC",
+    "Ses statuts",
+    "Son règlement"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le FCP, copropriété sans personnalité morale, est régi par un règlement ; la SICAV, société, par des statuts.",
+   "pourquoi_faux": [
+    "Le rapport annuel rend compte de la gestion.",
+    "Le DIC est un document d'information.",
+    "Les statuts sont ceux d'une SICAV, qui est une société.",
+    ""
+   ],
+   "rappel_cours": "FCP : règlement ; SICAV : statuts.",
+   "source": "C. mon. fin., art. L. 214-8",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-216",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Mutation d'un fonds",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société de gestion modifie profondément la stratégie d'un OPCVM. Que doit-elle offrir aux porteurs ?",
+   "propositions": [
+    "Une information et une sortie sans frais",
+    "Un vote obligatoire de chaque porteur",
+    "Une garantie du capital pendant un an",
+    "Rien, la décision appartient à la seule SGP"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une modification importante (mutation) suppose, selon les cas, l'agrément de l'AMF, une information particulière des porteurs et la possibilité de sortir sans frais.",
+   "pourquoi_faux": [
+    "",
+    "Un vote individuel n'est pas requis pour un FCP.",
+    "Aucune garantie n'est due.",
+    "Les porteurs doivent être informés."
+   ],
+   "rappel_cours": "Mutation : information particulière + sortie sans frais.",
+   "source": "AMF, DOC-2011-19",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-217",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Dépositaire des FIA",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un FIA géré par un gestionnaire soumis à la directive AIFM doit-il avoir un dépositaire ?",
+   "propositions": [
+    "Seulement s'il investit en actions",
+    "Non, seuls les OPCVM en ont un",
+    "Seulement s'il est ouvert aux particuliers",
+    "Oui, un dépositaire unique est obligatoire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La directive AIFM impose la désignation d'un dépositaire unique pour chaque FIA géré, chargé de la conservation, du suivi des flux de liquidités et du contrôle de régularité.",
+   "pourquoi_faux": [
+    "Sans rapport avec la classe d'actifs.",
+    "Les FIA en ont aussi.",
+    "Le dépositaire n'est pas réservé aux fonds grand public.",
+    ""
+   ],
+   "rappel_cours": "FIA : dépositaire unique obligatoire.",
+   "source": "Directive 2011/61/UE, art. 21",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-218",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "ELTIF 2",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'a changé la révision du règlement ELTIF, applicable depuis 2024, pour les investisseurs particuliers ?",
+   "propositions": [
+    "La garantie du capital par l'État",
+    "L'interdiction de toute commercialisation aux particuliers",
+    "La suppression du test d'adéquation",
+    "La suppression du ticket minimal de 10 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La révision (règlement 2023/606) a supprimé l'investissement minimal de 10 000 € et la limite de 10 % pour les particuliers, afin de faciliter leur accès aux ELTIF, l'adéquation restant évaluée.",
+   "pourquoi_faux": [
+    "Aucune garantie de l'État.",
+    "L'accès des particuliers a été élargi.",
+    "Le test d'adéquation reste requis.",
+    ""
+   ],
+   "rappel_cours": "ELTIF 2 : plus de ticket minimal de 10 000 €.",
+   "source": "Règlement (UE) 2023/606",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-219",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Tests de résistance de liquidité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que doivent réaliser régulièrement les gestionnaires d'OPCVM et de FIA ouverts pour gérer la liquidité ?",
+   "propositions": [
+    "Une garantie bancaire des rachats",
+    "Des tests de résistance de liquidité",
+    "Une notation par une agence",
+    "Une cotation quotidienne en bourse"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Selon les orientations de l'ESMA, les gestionnaires réalisent des tests de résistance de liquidité, pour vérifier que le fonds peut faire face aux rachats dans des conditions de marché difficiles.",
+   "pourquoi_faux": [
+    "Aucune garantie bancaire n'est exigée.",
+    "",
+    "Aucune notation n'est exigée.",
+    "Les fonds ne sont pas tous cotés."
+   ],
+   "rappel_cours": "Tests de résistance de liquidité réguliers.",
+   "source": "ESMA, orientations ESMA34-39-897",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-220",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Liquidité des fonds monétaires",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un fonds monétaire court terme à valeur liquidative variable doit détenir des actifs à échéance journalière et hebdomadaire. Quels minima ?",
+   "propositions": [
+    "10 % et 30 %",
+    "7,5 % et 15 %",
+    "5 % et 10 %",
+    "20 % et 50 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un fonds monétaire court terme VNAV détient au moins 7,5 % d'actifs à échéance journalière et 15 % à échéance hebdomadaire ; ces seuils sont de 10 % et 30 % pour les fonds CNAV et LVNAV.",
+   "pourquoi_faux": [
+    "Ce sont les minima des fonds CNAV et LVNAV.",
+    "",
+    "Ce ne sont pas les minima.",
+    "Ce ne sont pas les minima."
+   ],
+   "rappel_cours": "Fonds monétaire VNAV court terme : 7,5 % / 15 %.",
+   "source": "Règlement (UE) 2017/1131, art. 24",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-221",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "Reporting des FIA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À qui le gestionnaire de FIA adresse-t-il régulièrement des informations sur les marchés, les expositions et le levier de ses fonds ?",
+   "propositions": [
+    "Au FGDR, chaque année",
+    "À l'autorité compétente",
+    "Aux seuls porteurs",
+    "À la Banque mondiale"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La directive AIFM impose un reporting régulier à l'autorité compétente (AMF en France) : principaux marchés, expositions, levier, liquidité, risques.",
+   "pourquoi_faux": [
+    "Le FGDR n'a pas ce rôle.",
+    "",
+    "Les porteurs reçoivent d'autres informations.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "AIFM : reporting régulier à l'autorité.",
+   "source": "Directive 2011/61/UE, art. 24",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-222",
+   "theme": 8,
+   "paragraphe": "8.4",
+   "categorie": "C",
+   "sous_theme": "FIA grand public",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces fonds peut être commercialisé auprès du grand public ?",
+   "propositions": [
+    "Un fonds professionnel spécialisé",
+    "Un fonds d'épargne réservé aux investisseurs qualifiés",
+    "Un FCPI",
+    "Un fonds professionnel de capital investissement"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les FCPI, FIP, FCPR agréés, OPCI grand public et FIVG peuvent être proposés au grand public. Les fonds professionnels sont réservés aux investisseurs avertis.",
+   "pourquoi_faux": [
+    "Il est réservé aux investisseurs professionnels.",
+    "Il est réservé aux investisseurs qualifiés.",
+    "",
+    "Il est réservé aux investisseurs professionnels."
+   ],
+   "rappel_cours": "FIA grand public : FCPR, FCPI, FIP, OPCI, FIVG.",
+   "source": "C. mon. fin., art. L. 214-24-24 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-223",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Règle des 5/10/40",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un OPCVM détient 5 lignes représentant chacune 9 % de son actif. Respecte-t-il les règles de division des risques ?",
+   "propositions": [
+    "Non, aucune ligne ne peut dépasser 5 %",
+    "Oui, toute ligne sous 10 % est libre",
+    "Non, ces lignes totalisent 45 %",
+    "Oui, aucune ligne prise isolément ne dépasse 10 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les lignes de plus de 5 % ne peuvent pas dépasser 40 % au total. Ici, 5 × 9 % = 45 % : la règle n'est pas respectée.",
+   "pourquoi_faux": [
+    "Une ligne peut dépasser 5 %, dans la limite de 10 %.",
+    "Le plafond de 40 % s'applique aussi.",
+    "",
+    "Le plafond global de 40 % est dépassé."
+   ],
+   "rappel_cours": "5/10/40 : 40 % au total pour les lignes de plus de 5 %.",
+   "source": "Directive 2009/65/CE, art. 52",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-224",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Titres d'État",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Jusqu'à quelle part de son actif un OPCVM peut-il investir dans des titres émis par un même État de l'Union, s'il détient au moins six émissions différentes ?",
+   "propositions": [
+    "50 %, avec l'accord de l'AMF",
+    "35 %, sans dérogation possible",
+    "10 %, comme pour tout émetteur",
+    "100 %, 30 % au plus par émission"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'OPCVM peut investir jusqu'à 35 % dans des titres d'un même émetteur public ; avec l'accord de l'autorité, jusqu'à 100 % s'il détient au moins six émissions, aucune ne dépassant 30 %.",
+   "pourquoi_faux": [
+    "Ce n'est pas la limite.",
+    "C'est la limite pour un même émetteur public sans cette condition.",
+    "C'est la limite générale par émetteur.",
+    ""
+   ],
+   "rappel_cours": "Titres d'État : 35 %, voire 100 % avec 6 émissions de 30 % au plus.",
+   "source": "Directive 2009/65/CE, art. 52 et 54",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-225",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Dépôts",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle part maximale de son actif un OPCVM peut-il placer en dépôts auprès d'un même établissement de crédit ?",
+   "propositions": [
+    "5 %",
+    "35 %",
+    "20 %",
+    "10 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un OPCVM ne peut pas investir plus de 20 % de ses actifs dans des dépôts placés auprès du même établissement.",
+   "pourquoi_faux": [
+    "Ce n'est pas la limite des dépôts.",
+    "C'est la limite des titres d'un émetteur public.",
+    "",
+    "Ce n'est pas la limite des dépôts."
+   ],
+   "rappel_cours": "OPCVM : dépôts ≤ 20 % par établissement.",
+   "source": "Directive 2009/65/CE, art. 52",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-226",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Prix des parts de SCPI",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans une SCPI à capital variable, dans quelle fourchette le prix de souscription doit-il se situer par rapport à la valeur de reconstitution ?",
+   "propositions": [
+    "À plus ou moins 20 %",
+    "À plus ou moins 10 %",
+    "À plus ou moins 5 %",
+    "Exactement à la valeur de reconstitution"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Tout écart de plus de 10 % entre le prix de souscription et la valeur de reconstitution doit être justifié et notifié à l'AMF.",
+   "pourquoi_faux": [
+    "Ce n'est pas la fourchette légale.",
+    "",
+    "Ce n'est pas la fourchette légale.",
+    "Un écart est admis."
+   ],
+   "rappel_cours": "SCPI : prix à ± 10 % de la valeur de reconstitution.",
+   "source": "C. mon. fin., art. L. 214-94",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-227",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Taux de distribution d'une SCPI",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une part de SCPI vaut 900 € et a distribué 45 € de revenus bruts dans l'année. Quel est son taux de distribution ?",
+   "propositions": [
+    "4,5 %",
+    "0,05 %",
+    "20 %",
+    "5 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Taux de distribution = revenus distribués / prix de la part = 45 / 900 = 5 %.",
+   "pourquoi_faux": [
+    "Erreur de calcul.",
+    "Erreur d'échelle.",
+    "Calcul inversé.",
+    ""
+   ],
+   "rappel_cours": "Taux de distribution = dividende brut / prix de part.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-228",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des SCPI",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment sont imposés les revenus de parts de SCPI détenues en direct par un particulier ?",
+   "propositions": [
+    "Comme des dividendes au PFU",
+    "Comme des bénéfices industriels",
+    "Ils sont exonérés",
+    "Comme des revenus fonciers"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La SCPI est fiscalement transparente : l'associé est imposé sur sa quote-part des loyers, au titre des revenus fonciers ; les revenus financiers suivent leur propre régime.",
+   "pourquoi_faux": [
+    "La SCPI est transparente fiscalement.",
+    "Ce n'est pas le régime.",
+    "Ils sont imposables.",
+    ""
+   ],
+   "rappel_cours": "SCPI en direct : revenus fonciers.",
+   "source": "CGI, art. 8 et 239 septies",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-229",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Délai de jouissance",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que le délai de jouissance d'une part de SCPI ?",
+   "propositions": [
+    "Le délai de rétractation du souscripteur",
+    "La durée minimale de détention",
+    "La période sans revenus au départ",
+    "Le délai de paiement du rachat"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le délai de jouissance est la période entre la souscription et le moment où la part commence à produire des revenus, souvent plusieurs mois.",
+   "pourquoi_faux": [
+    "Ce n'est pas un délai de rétractation.",
+    "Ce n'est pas une durée de détention.",
+    "",
+    "Ce n'est pas un délai de rachat."
+   ],
+   "rappel_cours": "Délai de jouissance : période sans revenus après souscription.",
+   "source": "Pratique des SCPI",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-230",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des FCPR",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quelles conditions un particulier peut-il bénéficier de l'exonération d'impôt sur le revenu des produits et plus-values d'un FCPR fiscal ?",
+   "propositions": [
+    "Garder 5 ans et réinvestir les revenus",
+    "Souscrire plus de 100 000 €",
+    "Détenir les parts 1 an seulement",
+    "Être fiscalement domicilié hors de France"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le porteur s'engage à conserver ses parts au moins 5 ans et à réinvestir les revenus distribués. L'exonération porte sur l'impôt sur le revenu ; les prélèvements sociaux restent dus.",
+   "pourquoi_faux": [
+    "",
+    "Aucun montant minimal de ce type.",
+    "La durée minimale est plus longue.",
+    "Il doit être domicilié en France."
+   ],
+   "rappel_cours": "FCPR fiscal : 5 ans + réinvestissement ; prélèvements sociaux dus.",
+   "source": "CGI, art. 163 quinquies B",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-231",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Déblocage de l'épargne salariale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Les avoirs d'un FCPE de PEE sont bloqués 5 ans. Lequel de ces événements permet un déblocage anticipé ?",
+   "propositions": [
+    "Une forte baisse des marchés financiers",
+    "Un départ en vacances à l'étranger",
+    "L'achat de la résidence principale",
+    "L'achat d'une voiture"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Code du travail prévoit des cas de déblocage anticipé : mariage ou PACS, naissance d'un troisième enfant, acquisition de la résidence principale, rupture du contrat de travail, invalidité, surendettement…",
+   "pourquoi_faux": [
+    "Ce n'est pas un cas de déblocage.",
+    "Ce n'est pas un cas de déblocage.",
+    "",
+    "Ce n'est pas un cas de déblocage."
+   ],
+   "rappel_cours": "PEE : blocage 5 ans, cas de déblocage anticipé limitatifs.",
+   "source": "C. trav., art. R. 3324-22",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-232",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "OPCVM indiciel",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un OPCVM qui réplique un indice peut dépasser la limite de 10 % par émetteur. Jusqu'à quel niveau, en principe ?",
+   "propositions": [
+    "100 %, s'il réplique l'indice",
+    "20 %, voire 35 %",
+    "40 %, comme la règle générale",
+    "50 %, sans autre condition"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un OPCVM indiciel peut investir jusqu'à 20 % dans un même émetteur, et jusqu'à 35 % pour un seul émetteur dans des conditions exceptionnelles de marché.",
+   "pourquoi_faux": [
+    "Ce n'est pas la limite.",
+    "",
+    "C'est le plafond global des lignes de plus de 5 %.",
+    "Ce n'est pas la limite."
+   ],
+   "rappel_cours": "OPCVM indiciel : 20 %, voire 35 %.",
+   "source": "Directive 2009/65/CE, art. 53",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-233",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds monétaires CNAV",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans quoi un fonds monétaire à valeur liquidative constante de dette publique (CNAV) investit-il au moins 99,5 % de ses actifs ?",
+   "propositions": [
+    "Des obligations à haut rendement",
+    "De la dette publique et assimilée",
+    "Des crypto-actifs adossés à l'euro",
+    "Des actions européennes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un fonds CNAV de dette publique investit au moins 99,5 % en instruments de dette publique, prises en pension garanties par de la dette publique et liquidités.",
+   "pourquoi_faux": [
+    "Hors du champ d'un fonds monétaire.",
+    "",
+    "Interdit.",
+    "Interdit pour un fonds monétaire."
+   ],
+   "rappel_cours": "CNAV : au moins 99,5 % de dette publique.",
+   "source": "Règlement (UE) 2017/1131, art. 33",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-234",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "ETC",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle différence majeure présente un ETC sur l'or par rapport à un ETF ?",
+   "propositions": [
+    "Il est réservé aux banques centrales",
+    "C'est un titre de créance",
+    "Il est garanti par l'État",
+    "Il ne peut pas être coté en bourse"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un ETC (exchange traded commodity) est un titre de créance, souvent adossé à des actifs physiques, et non un OPC : l'investisseur supporte notamment le risque sur l'émetteur.",
+   "pourquoi_faux": [
+    "Ils sont accessibles aux investisseurs.",
+    "",
+    "Aucune garantie de l'État.",
+    "Les ETC sont cotés."
+   ],
+   "rappel_cours": "ETC/ETN : titres de créance, pas des fonds.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-235",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Capital variable",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'implique le caractère « à capital variable » d'une SICAV ?",
+   "propositions": [
+    "Elle doit être cotée en bourse en continu",
+    "Son capital est fixé une fois pour toutes",
+    "Ses actions ne peuvent pas être rachetées",
+    "Le capital suit souscriptions et rachats"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le capital d'une SICAV augmente à chaque souscription et diminue à chaque rachat, sans formalité de modification des statuts.",
+   "pourquoi_faux": [
+    "Elle n'est pas cotée.",
+    "C'est l'inverse.",
+    "Le rachat est possible à tout moment.",
+    ""
+   ],
+   "rappel_cours": "SICAV : capital variable.",
+   "source": "C. mon. fin., art. L. 214-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-236",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Fonds éligibles au PEA",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle part minimale d'actions de sociétés européennes un fonds doit-il détenir pour être éligible au PEA ?",
+   "propositions": [
+    "90 %",
+    "60 %",
+    "75 %",
+    "50 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un OPC est éligible au PEA s'il investit en permanence au moins 75 % de ses actifs en titres éligibles, notamment des actions de sociétés de l'Union ou de l'EEE.",
+   "pourquoi_faux": [
+    "Ce n'est pas le seuil.",
+    "C'est le seuil des OPCI pour l'immobilier.",
+    "",
+    "Ce n'est pas le seuil."
+   ],
+   "rappel_cours": "Fonds éligible au PEA : 75 % au moins.",
+   "source": "CGI, art. 150-0 A ; C. mon. fin., art. L. 221-31",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-237",
+   "theme": 8,
+   "paragraphe": "8.5",
+   "categorie": "C",
+   "sous_theme": "Vente à découvert",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un OPCVM peut-il vendre à découvert des titres qu'il ne détient pas ?",
+   "propositions": [
+    "Non, c'est interdit",
+    "Oui, sans limite",
+    "Oui, s'il a emprunté les titres au préalable",
+    "Oui, jusqu'à 50 % de l'actif"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un OPCVM ne peut pas effectuer de ventes à découvert. Il peut toutefois obtenir une exposition vendeuse au moyen d'instruments dérivés, dans les limites prévues.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas possible.",
+    "Les ventes à découvert restent interdites même avec emprunt.",
+    "Aucune limite de ce type."
+   ],
+   "rappel_cours": "OPCVM : ventes à découvert interdites ; exposition vendeuse via dérivés.",
+   "source": "Directive 2009/65/CE, art. 89",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-238",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Buy and hold",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'est-ce qu'une gestion « buy and hold » ?",
+   "propositions": [
+    "Une gestion qui réplique un indice",
+    "Une gestion qui vend chaque jour",
+    "Acheter puis conserver longtemps",
+    "Une stratégie de vente à découvert systématique"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le buy and hold consiste à acheter des titres et à les conserver longtemps, avec peu d'arbitrages, ce qui limite les coûts de transaction.",
+   "pourquoi_faux": [
+    "C'est la gestion indicielle.",
+    "C'est l'inverse.",
+    "",
+    "Ce n'est pas la définition."
+   ],
+   "rappel_cours": "Buy and hold : achat puis conservation.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-239",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Momentum",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'une stratégie « momentum » ?",
+   "propositions": [
+    "Répliquer un indice",
+    "Acheter les titres en forte hausse récente",
+    "Investir uniquement en obligations",
+    "Acheter les titres les moins chers de leur secteur"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le momentum parie sur la poursuite des tendances : il privilégie les titres dont le cours a le plus progressé récemment.",
+   "pourquoi_faux": [
+    "C'est une gestion indicielle.",
+    "",
+    "Sans rapport.",
+    "C'est une approche value."
+   ],
+   "rappel_cours": "Momentum : suivre la tendance.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-240",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Stock picking",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Que désigne le « stock picking » ?",
+   "propositions": [
+    "La couverture contre le change",
+    "La sélection de titres un par un",
+    "La réplication d'un indice",
+    "L'achat de fonds de fonds"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le stock picking désigne la sélection de titres individuels sur la base de l'analyse de chaque société, typique de l'approche bottom-up.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "C'est la gestion indicielle.",
+    "C'est de la multigestion."
+   ],
+   "rappel_cours": "Stock picking : sélection de titres.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-241",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion de conviction",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un fonds concentré sur 25 titres choisis par son gérant, très différents de l'indice, présente en général :",
+   "propositions": [
+    "Une tracking error élevée",
+    "Aucun risque spécifique",
+    "Une tracking error nulle",
+    "Une réplication de l'indice"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un fonds de conviction concentré s'écarte fortement de son indice : sa tracking error est élevée, et son risque spécifique aussi.",
+   "pourquoi_faux": [
+    "",
+    "Le risque spécifique est plus élevé.",
+    "Il s'écarte de l'indice.",
+    "Il ne réplique pas l'indice."
+   ],
+   "rappel_cours": "Conviction : tracking error élevée.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-242",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Multigestion",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que la multigestion ?",
+   "propositions": [
+    "La sélection de fonds gérés par d'autres",
+    "La gestion d'une seule classe d'actifs",
+    "La gestion par un robot",
+    "La gestion d'un seul titre"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La multigestion consiste à construire un portefeuille de fonds de différentes sociétés de gestion, sélectionnés pour leurs qualités.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas la définition.",
+    "Ce n'est pas la définition.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Multigestion : sélection de fonds externes.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-243",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion pilotée en assurance vie",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans un contrat d'assurance vie en gestion pilotée, qui décide des arbitrages entre supports ?",
+   "propositions": [
+    "L'ACPR",
+    "Le bénéficiaire",
+    "L'assuré, à chaque opération",
+    "Le gestionnaire mandaté"
+   ],
+   "bonne_reponse": 3,
+   "explication": "En gestion pilotée (ou sous mandat), l'assuré délègue les arbitrages à un gestionnaire selon une orientation choisie.",
+   "pourquoi_faux": [
+    "L'ACPR ne gère pas les contrats.",
+    "Le bénéficiaire n'intervient pas.",
+    "En gestion libre, c'est l'assuré.",
+    ""
+   ],
+   "rappel_cours": "Gestion pilotée : arbitrages délégués.",
+   "source": "C. assur., gestion sous mandat",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-244",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Mandat de gestion",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans un mandat de gestion de portefeuille, qui est propriétaire des titres ?",
+   "propositions": [
+    "Le client mandant",
+    "L'AMF",
+    "La société de gestion",
+    "Le dépositaire"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le client reste propriétaire des titres, inscrits sur son compte ; le gérant décide des opérations dans le respect des orientations du mandat.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Elle gère, mais n'est pas propriétaire.",
+    "Il ne fait que conserver."
+   ],
+   "rappel_cours": "Mandat : le client reste propriétaire.",
+   "source": "RG AMF, gestion de portefeuille pour compte de tiers",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-245",
+   "theme": 8,
+   "paragraphe": "8.6",
+   "categorie": "C",
+   "sous_theme": "Gestion indicielle améliorée",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est l'objectif d'une gestion indicielle améliorée (enhanced indexing) ?",
+   "propositions": [
+    "Battre un peu l'indice, avec peu d'écart",
+    "Investir sans aucune contrainte de référence",
+    "Répliquer exactement l'indice",
+    "Obtenir une performance absolue"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'indicielle améliorée vise une légère surperformance de l'indice, avec une tracking error faible.",
+   "pourquoi_faux": [
+    "",
+    "C'est la gestion flexible.",
+    "C'est la gestion indicielle pure.",
+    "C'est la gestion de performance absolue."
+   ],
+   "rappel_cours": "Indicielle améliorée : légère surperformance, faible TE.",
    "source": "Notions de gestion",
    "a_verifier": false
   }
