@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-6"
+  "lot": "theme-7"
  },
  "questions": [
   {
@@ -27958,7 +27958,7 @@
    "sous_theme": "Gestion : information opération par opération",
    "type": "chiffre",
    "difficulte": 3,
-   "enonce": "Le client d'un mandat de gestion choisit d'être informé de chaque transaction exécutée. Le relevé périodique reste dû : à quelle fréquence minimale ?",
+   "enonce": "Le client d'un mandat de gestion sans effet de levier choisit d'être informé de chaque transaction exécutée. Le relevé périodique reste dû : à quelle fréquence minimale ?",
    "propositions": [
     "Tous les 6 mois",
     "Tous les 24 mois",
@@ -28390,7 +28390,7 @@
    "sous_theme": "Certification : durée de validité",
    "type": "piege",
    "difficulte": 2,
-   "enonce": "Un collaborateur a réussi l'examen certifié AMF il y a douze ans. Doit-il le repasser ?",
+   "enonce": "Un collaborateur a réussi l'examen certifié AMF il y a douze ans. Doit-il le repasser au titre de la vérification des connaissances minimales ?",
    "propositions": [
     "Oui, s'il change d'établissement employeur",
     "Oui, à chaque révision du programme de l'examen",
@@ -30513,6 +30513,1059 @@
    ],
    "rappel_cours": "Promesse de récupérer des fonds perdus contre frais = escroquerie.",
    "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-161",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Rendement réel exact",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un placement rapporte 6 % sur un an, avec une inflation de 4 %. Quel est son rendement réel exact ?",
+   "propositions": [
+    "Environ 2,08 %",
+    "Environ 1,92 %",
+    "Exactement 2 %",
+    "Environ 10,24 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Rendement réel = (1 + taux nominal) / (1 + inflation) − 1 = 1,06 / 1,04 − 1 ≈ 1,92 %. La différence 6 % − 4 % = 2 % n'est qu'une approximation.",
+   "pourquoi_faux": [
+    "Ce n'est pas le résultat de la formule.",
+    "",
+    "2 % est l'approximation par différence.",
+    "Les taux ne s'additionnent pas."
+   ],
+   "rappel_cours": "Rendement réel exact = (1 + n) / (1 + i) − 1.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-162",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Corrélation parfaite",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un portefeuille combine deux actifs parfaitement corrélés (coefficient de +1). Quel est l'effet de la diversification sur le risque ?",
+   "propositions": [
+    "Un risque divisé par deux",
+    "Aucune réduction du risque",
+    "Une réduction maximale du risque",
+    "Une suppression totale du risque"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Avec une corrélation de +1, les actifs évoluent exactement ensemble : la volatilité du portefeuille est la moyenne pondérée des volatilités, sans gain de diversification.",
+   "pourquoi_faux": [
+    "Aucune réduction mécanique de ce type.",
+    "",
+    "La réduction maximale suppose une corrélation de −1.",
+    "Le risque n'est pas supprimé."
+   ],
+   "rappel_cours": "Corrélation +1 : pas de diversification ; −1 : réduction maximale.",
+   "source": "Théorie du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-163",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Taux sans risque",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel taux sert en général de référence au « taux sans risque » dans les calculs financiers en zone euro ?",
+   "propositions": [
+    "Le taux du livret A",
+    "Le rendement moyen du CAC 40",
+    "Celui d'un emprunt d'État bien noté",
+    "Le taux d'un crédit immobilier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "On retient généralement le taux d'un titre d'État bien noté de même horizon, ou un taux monétaire comme l'€STR pour le court terme.",
+   "pourquoi_faux": [
+    "C'est un taux réglementé, non un taux de marché.",
+    "Les actions sont risquées.",
+    "",
+    "C'est un taux d'emprunt pour un particulier."
+   ],
+   "rappel_cours": "Taux sans risque : emprunt d'État bien noté ou taux monétaire.",
+   "source": "Notions de finance",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-164",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Risque spécifique",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Une grève paralyse une seule entreprise et fait baisser son cours. De quel type de risque s'agit-il ?",
+   "propositions": [
+    "Un risque de taux",
+    "Un risque de change",
+    "Un risque spécifique",
+    "Un risque systématique"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le risque spécifique est propre à un émetteur ; la diversification permet de le réduire. Le risque systématique, ou de marché, affecte tous les titres.",
+   "pourquoi_faux": [
+    "Les taux ne sont pas en cause.",
+    "Il n'y a pas de devise en jeu.",
+    "",
+    "Le risque systématique touche tout le marché."
+   ],
+   "rappel_cours": "Risque spécifique (diversifiable) ≠ risque systématique.",
+   "source": "Théorie du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-165",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Rendement annualisé",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un placement a gagné 21 % en 2 ans. Quel est son rendement annualisé ?",
+   "propositions": [
+    "11 %",
+    "10,5 %",
+    "10 %",
+    "21 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Rendement annualisé = (1,21)^(1/2) − 1 = 1,10 − 1 = 10 %.",
+   "pourquoi_faux": [
+    "Ce n'est pas le résultat.",
+    "La moyenne arithmétique ignore la capitalisation.",
+    "",
+    "C'est le rendement cumulé."
+   ],
+   "rappel_cours": "Rendement annualisé = (1 + R)^(1/n) − 1.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-166",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Intérêts simples",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Un capital de 10 000 € est placé 3 ans à 4 % par an, en intérêts simples. Quel est le montant total des intérêts ?",
+   "propositions": [
+    "400 €",
+    "1 600 €",
+    "1 200 €",
+    "1 249 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En intérêts simples, les intérêts sont calculés sur le seul capital initial : 10 000 × 4 % × 3 = 1 200 €.",
+   "pourquoi_faux": [
+    "C'est une seule année.",
+    "Ce n'est pas le résultat.",
+    "",
+    "C'est le résultat avec intérêts composés."
+   ],
+   "rappel_cours": "Intérêts simples = C × t × n.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-167",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Actualisation",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Avec un taux de 5 % par an, quelle est la valeur actuelle d'une somme de 11 025 € reçue dans 2 ans ?",
+   "propositions": [
+    "10 000 €",
+    "9 975 €",
+    "10 500 €",
+    "10 025 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Valeur actuelle = 11 025 / 1,05² = 11 025 / 1,1025 = 10 000 €.",
+   "pourquoi_faux": [
+    "",
+    "Erreur de calcul.",
+    "Ce montant n'actualise que sur un an.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Valeur actuelle = flux / (1 + t)ⁿ.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-168",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Écart achat-vente",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'écart entre le meilleur prix à l'achat et le meilleur prix à la vente d'un titre est très large. Qu'indique-t-il en général ?",
+   "propositions": [
+    "Un faible risque de crédit",
+    "Une faible liquidité",
+    "Un dividende élevé",
+    "Une forte rentabilité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un écart achat-vente (fourchette) large traduit une faible liquidité : acheter puis revendre coûte cher.",
+   "pourquoi_faux": [
+    "Il ne renseigne pas sur le crédit.",
+    "",
+    "Il ne renseigne pas sur le dividende.",
+    "L'écart ne mesure pas la rentabilité."
+   ],
+   "rappel_cours": "Fourchette large = liquidité faible.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-169",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Coefficient de corrélation",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Entre quelles valeurs le coefficient de corrélation entre deux actifs est-il compris ?",
+   "propositions": [
+    "Entre −1 et +1",
+    "Entre 0 et 1",
+    "Entre 0 et 100",
+    "Entre −100 et +100"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le coefficient de corrélation varie de −1 (évolutions opposées) à +1 (évolutions identiques) ; 0 traduit l'absence de lien linéaire.",
+   "pourquoi_faux": [
+    "",
+    "Il peut être négatif.",
+    "Ce n'est pas l'échelle.",
+    "Ce n'est pas l'échelle."
+   ],
+   "rappel_cours": "Corrélation : de −1 à +1.",
+   "source": "Statistique",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-170",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Rendement d'un portefeuille",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un portefeuille est investi à 50 % dans un actif qui rapporte 6 %, à 30 % dans un actif à 2 % et à 20 % dans un actif qui perd 5 %. Quel est son rendement ?",
+   "propositions": [
+    "3,6 %",
+    "1 %",
+    "4,6 %",
+    "2,6 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Rendement = 0,5 × 6 % + 0,3 × 2 % + 0,2 × (−5 %) = 3 % + 0,6 % − 1 % = 2,6 %.",
+   "pourquoi_faux": [
+    "Erreur de signe sur l'actif perdant.",
+    "C'est la moyenne simple des trois rendements.",
+    "Ce n'est pas le résultat.",
+    ""
+   ],
+   "rappel_cours": "Rendement d'un portefeuille = moyenne pondérée.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-171",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Érosion monétaire",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Avec une inflation de 2 % par an pendant 10 ans, que vaut en pouvoir d'achat d'aujourd'hui une somme de 100 € conservée sans rémunération ?",
+   "propositions": [
+    "Environ 90 €",
+    "Environ 80 €",
+    "Environ 82 €",
+    "Environ 98 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pouvoir d'achat = 100 / 1,02¹⁰ ≈ 100 / 1,219 ≈ 82 €.",
+   "pourquoi_faux": [
+    "Erreur de calcul.",
+    "C'est l'approximation linéaire.",
+    "",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Inflation : pouvoir d'achat = montant / (1 + i)ⁿ.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-172",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Horizon et risque",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment évolue en général la probabilité de perte d'un placement en actions diversifié quand l'horizon de détention s'allonge ?",
+   "propositions": [
+    "Elle augmente",
+    "Elle ne dépend pas de l'horizon",
+    "Elle devient nulle au-delà de 5 ans",
+    "Elle diminue, sans devenir nulle"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sur longue période, les fluctuations tendent à se compenser et la probabilité de perte diminue, sans jamais être nulle.",
+   "pourquoi_faux": [
+    "L'allongement de l'horizon la réduit.",
+    "L'horizon joue un rôle.",
+    "Elle n'est jamais nulle.",
+    ""
+   ],
+   "rappel_cours": "Horizon long : probabilité de perte réduite, jamais nulle.",
+   "source": "Notions de finance",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-173",
+   "theme": 7,
+   "paragraphe": "7.1",
+   "categorie": "C",
+   "sous_theme": "Effet de la volatilité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Deux placements ont le même rendement moyen arithmétique annuel, mais l'un est beaucoup plus volatil. Lequel a en général le meilleur rendement composé ?",
+   "propositions": [
+    "Le moins volatil",
+    "Ils ont le même rendement composé",
+    "Cela dépend du taux sans risque",
+    "Le plus volatil"
+   ],
+   "bonne_reponse": 0,
+   "explication": "À moyenne arithmétique égale, la volatilité réduit le rendement géométrique : une baisse exige une hausse plus forte pour être compensée.",
+   "pourquoi_faux": [
+    "",
+    "Le rendement composé diffère.",
+    "Le taux sans risque n'intervient pas.",
+    "La volatilité pénalise le rendement composé."
+   ],
+   "rappel_cours": "Plus de volatilité = rendement composé plus faible, à moyenne égale.",
+   "source": "Notions de finance",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-174",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Bénéfice par action",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Une société réalise un résultat net de 120 M€ et compte 40 millions d'actions. Quel est son bénéfice par action ?",
+   "propositions": [
+    "4,80 €",
+    "30 €",
+    "3 €",
+    "0,33 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "BPA = résultat net / nombre d'actions = 120 / 40 = 3 €.",
+   "pourquoi_faux": [
+    "Ce n'est pas le résultat.",
+    "Erreur de virgule.",
+    "",
+    "Calcul inversé."
+   ],
+   "rappel_cours": "BPA = résultat net / nombre d'actions.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-175",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Regroupement d'actions",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une action cote 2 €. La société regroupe ses actions : 10 anciennes donnent 1 nouvelle. Quel est le cours théorique de l'action nouvelle ?",
+   "propositions": [
+    "12 €",
+    "0,20 €",
+    "20 €",
+    "2 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le regroupement réduit le nombre d'actions et multiplie le cours dans la même proportion : 2 × 10 = 20 €. La valeur du portefeuille est inchangée.",
+   "pourquoi_faux": [
+    "Ce n'est pas le résultat.",
+    "Calcul inversé : c'est une division.",
+    "",
+    "Le cours change."
+   ],
+   "rappel_cours": "Regroupement : moins d'actions, cours plus élevé, valeur inchangée.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-176",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Droit au dividende",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Jusqu'à quand un investisseur doit-il acheter une action pour percevoir le prochain dividende ?",
+   "propositions": [
+    "Au plus tard la veille du détachement",
+    "Le jour de la mise en paiement",
+    "Avant la clôture de l'exercice",
+    "Le jour de l'assemblée générale"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'acheteur perçoit le dividende s'il achète au plus tard la veille de la date de détachement (ex-date). À partir de cette date, l'action cote sans le dividende.",
+   "pourquoi_faux": [
+    "",
+    "Le jour du paiement est trop tard.",
+    "Ce n'est pas le critère.",
+    "L'assemblée vote le dividende, mais ce n'est pas la date utile."
+   ],
+   "rappel_cours": "Dividende : acheter au plus tard la veille du détachement.",
+   "source": "Euronext, calendrier des opérations sur titres",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-177",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Acompte sur dividende",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une société peut-elle verser un acompte sur dividende avant l'approbation des comptes de l'exercice ?",
+   "propositions": [
+    "Oui, librement, sur décision du directeur financier",
+    "Oui, mais seulement aux actionnaires inscrits au nominatif pur",
+    "Oui, au vu d'un bilan certifié bénéficiaire",
+    "Non, aucun versement n'est possible avant l'assemblée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un acompte peut être distribué si un bilan établi en cours ou en fin d'exercice, certifié par un commissaire aux comptes, fait apparaître un bénéfice distribuable suffisant.",
+   "pourquoi_faux": [
+    "Il est encadré.",
+    "Il bénéficie à tous les actionnaires.",
+    "",
+    "L'acompte est prévu par la loi."
+   ],
+   "rappel_cours": "Acompte sur dividende : bilan certifié avec bénéfice distribuable.",
+   "source": "C. com., art. L. 232-12",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-178",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Dividende en actions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui peut proposer aux actionnaires de recevoir leur dividende en actions plutôt qu'en numéraire ?",
+   "propositions": [
+    "L'AMF",
+    "Chaque actionnaire, de sa propre initiative",
+    "Le dépositaire central",
+    "L'assemblée générale"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'assemblée générale peut offrir à chaque actionnaire l'option entre un paiement en numéraire ou en actions, si les statuts le permettent.",
+   "pourquoi_faux": [
+    "L'AMF ne décide pas des dividendes.",
+    "L'option doit être ouverte par l'assemblée.",
+    "Le dépositaire central n'a pas ce rôle.",
+    ""
+   ],
+   "rappel_cours": "Dividende en actions : option ouverte par l'assemblée générale.",
+   "source": "C. com., art. L. 232-18",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-179",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Délai de paiement du dividende",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai maximal après la clôture de l'exercice le dividende doit-il être mis en paiement, sauf prolongation par le juge ?",
+   "propositions": [
+    "6 mois",
+    "3 mois",
+    "12 mois",
+    "9 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La mise en paiement des dividendes doit intervenir dans un délai maximal de 9 mois après la clôture de l'exercice, sauf prolongation par décision de justice.",
+   "pourquoi_faux": [
+    "C'est le délai de tenue de l'assemblée annuelle.",
+    "Délai trop court.",
+    "Délai trop long.",
+    ""
+   ],
+   "rappel_cours": "Dividende : payé dans les 9 mois de la clôture.",
+   "source": "C. com., art. L. 232-13",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-180",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Réserve légale",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Une société anonyme doit doter sa réserve légale d'un pourcentage de son bénéfice. Lequel, et jusqu'à quel niveau ?",
+   "propositions": [
+    "5 % du bénéfice, jusqu'à 10 % du capital",
+    "20 % du bénéfice, sans plafond",
+    "10 % du bénéfice, jusqu'à 5 % du capital",
+    "5 % du bénéfice, jusqu'à 50 % du capital"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La société prélève au moins 5 % du bénéfice de l'exercice, diminué des pertes antérieures, pour doter la réserve légale, jusqu'à ce qu'elle atteigne 10 % du capital.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas la règle.",
+    "Les deux taux sont inversés.",
+    "Le plafond est de 10 % du capital."
+   ],
+   "rappel_cours": "Réserve légale : 5 % du bénéfice jusqu'à 10 % du capital.",
+   "source": "C. com., art. L. 232-10",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-181",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Taux de distribution",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société affiche un bénéfice par action de 5 € et verse un dividende de 2 € par action. Quel est son taux de distribution ?",
+   "propositions": [
+    "60 %",
+    "2,5 %",
+    "40 %",
+    "250 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Taux de distribution = dividende / BPA = 2 / 5 = 40 %. Le reste (60 %) est mis en réserve.",
+   "pourquoi_faux": [
+    "C'est la part mise en réserve.",
+    "Ce n'est pas le résultat.",
+    "",
+    "Calcul inversé."
+   ],
+   "rappel_cours": "Taux de distribution = dividende / BPA.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-182",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Valeur nominale",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'est-ce que la valeur nominale d'une action ?",
+   "propositions": [
+    "Son prix d'introduction en bourse",
+    "La part du capital qu'elle représente",
+    "Sa valeur comptable par action",
+    "Son dernier cours de bourse"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La valeur nominale est la part du capital social représentée par chaque action (capital / nombre d'actions). Elle est sans lien direct avec le cours.",
+   "pourquoi_faux": [
+    "Le prix d'introduction est un prix de marché ponctuel.",
+    "",
+    "La valeur comptable est fondée sur les capitaux propres.",
+    "Le cours est la valeur de marché."
+   ],
+   "rappel_cours": "Valeur nominale = capital social / nombre d'actions.",
+   "source": "Notions de droit des sociétés",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-183",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Programme de rachat",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Pour quelle durée maximale l'assemblée générale peut-elle autoriser un programme de rachat d'actions dans une société cotée ?",
+   "propositions": [
+    "18 mois",
+    "6 mois",
+    "5 ans",
+    "12 mois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'autorisation donnée par l'assemblée pour un programme de rachat porte sur une durée maximale de 18 mois, dans la limite de 10 % du capital.",
+   "pourquoi_faux": [
+    "",
+    "Durée trop courte.",
+    "Durée trop longue.",
+    "Durée trop courte."
+   ],
+   "rappel_cours": "Rachat d'actions : autorisation de 18 mois, 10 % du capital.",
+   "source": "C. com., art. L. 22-10-62",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-184",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Assemblée annuelle",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai après la clôture de l'exercice l'assemblée générale ordinaire annuelle d'une SA doit-elle se réunir, sauf prolongation par le juge ?",
+   "propositions": [
+    "12 mois",
+    "6 mois",
+    "9 mois",
+    "3 mois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'assemblée générale ordinaire se réunit au moins une fois par an, dans les 6 mois de la clôture de l'exercice, pour approuver les comptes.",
+   "pourquoi_faux": [
+    "Délai trop long.",
+    "",
+    "C'est le délai de paiement du dividende.",
+    "Délai trop court."
+   ],
+   "rappel_cours": "AGO annuelle : dans les 6 mois de la clôture.",
+   "source": "C. com., art. L. 225-100",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-185",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Dilution",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société de 1 000 000 d'actions émet 250 000 actions nouvelles. Un actionnaire qui détenait 10 % du capital ne souscrit pas. Quelle part détient-il ensuite ?",
+   "propositions": [
+    "10 %",
+    "8 %",
+    "12,5 %",
+    "7,5 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Il détient 100 000 actions sur 1 250 000, soit 8 %.",
+   "pourquoi_faux": [
+    "Sa part baisse.",
+    "",
+    "Sa part ne peut pas augmenter.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Dilution : nouvelle part = actions détenues / nouveau total.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-186",
+   "theme": 7,
+   "paragraphe": "7.2",
+   "categorie": "C",
+   "sous_theme": "Perte du droit de vote double",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans quel cas une action perd-elle en principe son droit de vote double ?",
+   "propositions": [
+    "Lors de sa conversion au porteur",
+    "Lors du versement d'un dividende",
+    "Lors d'une division du nominal",
+    "Lors d'une succession"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le droit de vote double cesse en cas de conversion au porteur ou de transfert de propriété, sauf exceptions (succession, liquidation de communauté entre époux, donation à un conjoint ou parent successible).",
+   "pourquoi_faux": [
+    "",
+    "Le dividende est sans incidence.",
+    "La division ne fait pas perdre le droit.",
+    "La succession conserve en principe le droit."
+   ],
+   "rappel_cours": "Vote double : perdu en cas de conversion au porteur ou de cession.",
+   "source": "C. com., art. L. 225-124",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-187",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Prix d'un zéro-coupon",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une obligation zéro-coupon de nominal 1 000 € est remboursée dans 2 ans. Le taux de marché est de 4 %. Quel est son prix théorique ?",
+   "propositions": [
+    "920 €",
+    "1 081,60 €",
+    "960 €",
+    "924,56 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Prix = 1 000 / 1,04² = 1 000 / 1,0816 ≈ 924,56 €.",
+   "pourquoi_faux": [
+    "C'est un calcul en intérêts simples.",
+    "C'est la valeur capitalisée, pas le prix.",
+    "Ce n'est pas le résultat.",
+    ""
+   ],
+   "rappel_cours": "Prix d'un zéro-coupon = nominal / (1 + t)ⁿ.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-188",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Rendement courant",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une obligation verse un coupon de 4 % de son nominal et cote 80 %. Quel est son rendement courant (coupon / prix) ?",
+   "propositions": [
+    "4,8 %",
+    "3,2 %",
+    "4 %",
+    "5 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Rendement courant = coupon / prix = 4 / 80 = 5 %.",
+   "pourquoi_faux": [
+    "Ce n'est pas le résultat.",
+    "Calcul inversé.",
+    "C'est le taux du coupon.",
+    ""
+   ],
+   "rappel_cours": "Rendement courant = coupon / prix.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-189",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Duration d'un zéro-coupon",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Quelle est la duration d'une obligation zéro-coupon de maturité 7 ans ?",
+   "propositions": [
+    "Zéro, faute de coupon",
+    "7 ans",
+    "Moins de 7 ans",
+    "Plus de 7 ans"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La duration est la durée de vie moyenne pondérée des flux. Un zéro-coupon n'ayant qu'un flux, à l'échéance, sa duration est égale à sa maturité.",
+   "pourquoi_faux": [
+    "L'absence de coupon n'annule pas la duration.",
+    "",
+    "La duration d'un zéro-coupon n'est pas inférieure à sa maturité.",
+    "Elle ne la dépasse pas."
+   ],
+   "rappel_cours": "Zéro-coupon : duration = maturité.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-190",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Convergence vers le pair",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À l'approche de l'échéance, vers quelle valeur tend le prix d'une obligation à taux fixe non défaillante ?",
+   "propositions": [
+    "Vers son prix d'émission",
+    "Vers son plus haut historique",
+    "Vers zéro",
+    "Vers son prix de remboursement"
+   ],
+   "bonne_reponse": 3,
+   "explication": "À l'échéance, l'obligation est remboursée à son prix de remboursement, en général le pair : son prix converge vers ce montant.",
+   "pourquoi_faux": [
+    "Le prix d'émission n'est pas le prix de remboursement.",
+    "Ce n'est pas le mécanisme.",
+    "Elle sera remboursée.",
+    ""
+   ],
+   "rappel_cours": "Prix d'une obligation : converge vers le remboursement à l'échéance.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-191",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Perte en cas de défaut",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un investisseur détient 100 000 € d'obligations d'un émetteur qui fait défaut. Le taux de recouvrement est de 40 %. Quelle est sa perte ?",
+   "propositions": [
+    "40 000 €",
+    "0 €",
+    "100 000 €",
+    "60 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Perte = exposition × (1 − taux de recouvrement) = 100 000 × 60 % = 60 000 €.",
+   "pourquoi_faux": [
+    "C'est le montant recouvré.",
+    "Il y a une perte.",
+    "Une partie est recouvrée.",
+    ""
+   ],
+   "rappel_cours": "Perte en cas de défaut = exposition × (1 − recouvrement).",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-192",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Aplatissement de la courbe",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'écart entre le taux à 10 ans et le taux à 2 ans passe de 1,5 point à 0,3 point. Comment qualifie-t-on ce mouvement de la courbe des taux ?",
+   "propositions": [
+    "Une pentification",
+    "Un aplatissement",
+    "Une inversion",
+    "Un déplacement parallèle"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'écart entre taux longs et taux courts se réduit : la courbe s'aplatit. Elle se pentifie quand l'écart augmente, et s'inverse quand les taux courts dépassent les taux longs.",
+   "pourquoi_faux": [
+    "La pente augmenterait.",
+    "",
+    "L'écart resterait positif : il n'y a pas d'inversion.",
+    "L'écart entre taux varie, ce n'est pas un déplacement parallèle."
+   ],
+   "rappel_cours": "Aplatissement : l'écart long-court se réduit ; inversion : taux courts > taux longs.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-193",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Coupon variable",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Une obligation verse un coupon égal à l'Euribor 3 mois + 1 %. L'Euribor 3 mois vaut 2,5 %. Quel est le taux du coupon ?",
+   "propositions": [
+    "3,5 %",
+    "1 %",
+    "2,5 %",
+    "2,525 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Coupon = indice + marge = 2,5 % + 1 % = 3,5 % (en base annuelle).",
+   "pourquoi_faux": [
+    "",
+    "C'est la marge seule.",
+    "La marge s'ajoute.",
+    "La marge ne se multiplie pas."
+   ],
+   "rappel_cours": "Taux variable : indice + marge.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-194",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Agences de notation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui enregistre et supervise les agences de notation de crédit dans l'Union européenne ?",
+   "propositions": [
+    "Le FMI",
+    "L'ESMA",
+    "La BCE",
+    "L'AMF seule"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Depuis 2011, l'ESMA enregistre et supervise directement les agences de notation de crédit établies dans l'Union.",
+   "pourquoi_faux": [
+    "Le FMI n'a pas ce rôle.",
+    "",
+    "La BCE ne les supervise pas.",
+    "La supervision est européenne."
+   ],
+   "rappel_cours": "Agences de notation : supervision directe de l'ESMA.",
+   "source": "Règlement (CE) 1060/2009",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-195",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Option de remboursement au gré du porteur",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une obligation à taux fixe permet à son porteur d'en demander le remboursement anticipé (put). Quand cette option est-elle intéressante pour lui ?",
+   "propositions": [
+    "Quand les taux de marché montent",
+    "Jamais, elle profite à l'émetteur",
+    "Quand l'émetteur est mieux noté",
+    "Quand les taux de marché baissent"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Si les taux montent, le prix de l'obligation baisse : le porteur peut se faire rembourser au pair et réinvestir à un meilleur taux. L'option a une valeur, payée par un rendement plus faible.",
+   "pourquoi_faux": [
+    "",
+    "Elle profite au porteur.",
+    "Une meilleure notation fait monter le prix.",
+    "Quand les taux baissent, il préfère garder son coupon élevé."
+   ],
+   "rappel_cours": "Put porteur : utile quand les taux montent.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-196",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Pied de coupon",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Que signifie une cotation « pied de coupon » d'une obligation ?",
+   "propositions": [
+    "Le prix coté inclut le coupon couru",
+    "Le coupon vient d'être détaché",
+    "Le prix est exprimé en euros par titre",
+    "Le prix coté n'inclut pas le coupon couru"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les obligations cotent pied de coupon, en pourcentage du nominal : l'acheteur paie en plus le coupon couru depuis le dernier détachement.",
+   "pourquoi_faux": [
+    "C'est l'inverse.",
+    "Ce n'est pas la définition.",
+    "Le prix est exprimé en pourcentage du nominal.",
+    ""
+   ],
+   "rappel_cours": "Pied de coupon : hors coupon couru.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-197",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Prime de conversion",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une obligation convertible cote 120 € et donne droit à 1 action, qui cote 100 €. Quelle est la prime de conversion ?",
+   "propositions": [
+    "−16,7 %",
+    "20 %",
+    "120 %",
+    "16,7 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Prime de conversion = (prix de l'obligation − valeur de conversion) / valeur de conversion = (120 − 100) / 100 = 20 %.",
+   "pourquoi_faux": [
+    "La prime est positive ici.",
+    "",
+    "Ce n'est pas le résultat.",
+    "Calcul rapporté au prix de l'obligation."
+   ],
+   "rappel_cours": "Prime de conversion = (prix OC − parité × cours) / (parité × cours).",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-198",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Prix au-dessus du pair",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une obligation à taux fixe cote 105 % de son nominal. Comment se situe son taux actuariel par rapport à son taux de coupon ?",
+   "propositions": [
+    "Il est nul",
+    "Il est supérieur",
+    "Il est inférieur",
+    "Il est égal"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un prix supérieur au pair signifie que les taux de marché sont inférieurs au coupon : le rendement actuariel est inférieur au taux du coupon.",
+   "pourquoi_faux": [
+    "Ce n'est pas le cas.",
+    "C'est le cas d'une obligation sous le pair.",
+    "",
+    "Il serait égal si elle cotait au pair."
+   ],
+   "rappel_cours": "Prix > 100 % : taux actuariel < coupon.",
+   "source": "Mathématiques financières",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-199",
+   "theme": 7,
+   "paragraphe": "7.3",
+   "categorie": "C",
+   "sous_theme": "Coupon progressif",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'une obligation à coupon progressif (step-up) ?",
+   "propositions": [
+    "Une obligation dont le coupon augmente comme prévu",
+    "Une obligation qui ne verse aucun coupon avant l'échéance",
+    "Une obligation remboursée par tranches croissantes",
+    "Une obligation dont le nominal augmente avec l'inflation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le coupon d'une obligation step-up augmente à des dates prévues ou si une condition se réalise, par exemple une dégradation de la note de l'émetteur.",
+   "pourquoi_faux": [
+    "",
+    "C'est un zéro-coupon.",
+    "C'est un mode d'amortissement.",
+    "C'est une obligation indexée."
+   ],
+   "rappel_cours": "Step-up : coupon croissant prévu au contrat.",
+   "source": "Notions de marché",
    "a_verifier": false
   }
  ]

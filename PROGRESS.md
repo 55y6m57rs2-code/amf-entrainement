@@ -8,10 +8,10 @@
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
 | 4. Section Cours (demande du 22/12/2026) | ✅ 12 chapitres, 54/54 paragraphes rédigés, 738 fiches notions couvrant les 1 000 questions |
-| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 130/500 (lots 19-22) |
+| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 169/500 (lots 19-23) ; relecture à l'aveugle des lots 19-22 : 130/130 |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** extension à 1 500 : relecture à l'aveugle des lots 19 à 22, puis lot 23 (T7, § 7.1 à 7.3, 39 questions), puis suivre la répartition de l'étape 5.
+**Prochaine action :** lot 24 (T7, § 7.4 à 7.10, 66 questions), puis relecture à l'aveugle des lots 23-24.
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -390,3 +390,5 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - Répartition des 500 nouvelles questions par thème : T1 +66, T2 +12, T5 +12, T6 +130, T7 +105, T8 +55, T9 +48, T10 +14, T11 +20, T12 +38 (T3 et T4 inchangés).
 - Par paragraphe : 1.1 +8, 1.2.1 +8, 1.2.2 +12, 1.3 +12, 1.5.1 +8, 1.5.2 +8, 1.8 +10, 2.1 +4, 2.2 +4, 2.3 +4, 5.1 +8, 5.2 +4, 6.1.1 +19, 6.1.2 +10, 6.2 +21, 6.3 +13, 6.4 +13, 6.5 +8, 6.6 +12, 6.7 +12, 6.8 +10, 6.9 +12, 7.1 +13, 7.2 +13, 7.3 +13, 7.4 +8, 7.5 +8, 7.6 +8, 7.7 +10, 7.8 +12, 7.9 +12, 7.10 +8, 8.1 +8, 8.2.1 +8, 8.2.2 +8, 8.4 +8, 8.5 +15, 8.6 +8, 9.1 +8, 9.2 +6, 9.3 +10, 9.4 +12, 9.5 +12, 10.1 +4, 10.2 +10, 11.1 +10, 11.2 +10, 12.1 +8, 12.2 +10, 12.3 +8, 12.4 +12.
 - Même méthode qu'aux étapes 2 et 2 bis : rédaction par lot, `fusion.py` (bonne réponse répartie), correction du biais de longueur, relecture à l'aveugle, validateur, commit + push.
+- Lots 19 à 22 (T6 +130, T06-191 à 320) : relecture à l'aveugle 130/130. Précisions d'énoncé : T06-226 (« sans effet de levier »), T06-242 (« au titre de la vérification des connaissances minimales »). À vérifier : T06-267 (plafond des frais du PEA), T06-290 (délai de 3 mois de la commission de surendettement).
+- Lot 23 (T7 +39, T07-161 à 199) : T07-192 réécrit (aplatissement de la courbe), car il doublait T01-041.
