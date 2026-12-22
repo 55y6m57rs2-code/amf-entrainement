@@ -29596,6 +29596,924 @@
    "rappel_cours": "Actes usuels : chaque parent est réputé agir avec l'accord de l'autre.",
    "source": "C. civ., art. 372-2",
    "a_verifier": false
+  },
+  {
+   "id": "T06-287",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Dettes professionnelles",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un artisan entrepreneur individuel ne peut plus payer ses dettes professionnelles. Peut-il saisir la commission de surendettement pour ces dettes ?",
+   "propositions": [
+    "Oui, si ses dettes dépassent 50 000 €",
+    "Oui, après accord de ses créanciers",
+    "Oui, toute personne physique peut le faire",
+    "Non, elles relèvent des procédures collectives"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le surendettement des particuliers concerne les dettes non professionnelles des personnes physiques de bonne foi. Les difficultés liées à une activité professionnelle indépendante relèvent des procédures collectives.",
+   "pourquoi_faux": [
+    "Aucun seuil de ce type n'est prévu.",
+    "L'accord des créanciers n'ouvre pas la procédure.",
+    "Le surendettement vise les dettes non professionnelles.",
+    ""
+   ],
+   "rappel_cours": "Surendettement : dettes non professionnelles ; activité indépendante : procédures collectives.",
+   "source": "C. consom., art. L. 711-1 et L. 711-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-288",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Durée des mesures",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle est en principe la durée maximale d'un plan ou de mesures de traitement du surendettement ?",
+   "propositions": [
+    "3 ans",
+    "10 ans",
+    "7 ans",
+    "5 ans"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La durée totale des mesures ne peut en principe excéder 7 ans, sauf exceptions (notamment pour préserver la résidence principale).",
+   "pourquoi_faux": [
+    "Durée trop courte.",
+    "Durée trop longue.",
+    "",
+    "Ce n'est pas le maximum légal."
+   ],
+   "rappel_cours": "Plan de surendettement : 7 ans au plus en principe.",
+   "source": "C. consom., art. L. 732-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-289",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Dettes non effaçables",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Lors d'un rétablissement personnel, laquelle de ces dettes ne peut pas être effacée ?",
+   "propositions": [
+    "Des loyers impayés",
+    "Un découvert bancaire",
+    "Un crédit à la consommation",
+    "Une pension alimentaire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Certaines dettes sont exclues de l'effacement : dettes alimentaires, réparations pécuniaires allouées aux victimes d'une infraction pénale, amendes pénales, dettes dont le prix a été payé par une caution ou un coobligé personne physique.",
+   "pourquoi_faux": [
+    "Cette dette peut en principe être effacée.",
+    "Cette dette peut être effacée.",
+    "Cette dette peut être effacée.",
+    ""
+   ],
+   "rappel_cours": "Non effaçables : dettes alimentaires, amendes pénales, réparations aux victimes.",
+   "source": "C. consom., art. L. 711-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-290",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Délai d'examen",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai la commission de surendettement doit-elle en principe se prononcer sur la recevabilité et l'orientation d'un dossier, à compter de son dépôt complet ?",
+   "propositions": [
+    "1 an",
+    "1 mois",
+    "6 mois",
+    "3 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La commission dispose de 3 mois à compter du dépôt du dossier pour examiner sa recevabilité et décider de son orientation.",
+   "pourquoi_faux": [
+    "Délai trop long.",
+    "Délai trop court.",
+    "Délai trop long.",
+    ""
+   ],
+   "rappel_cours": "Commission de surendettement : 3 mois pour la recevabilité et l'orientation.",
+   "source": "Banque de France, procédure de surendettement",
+   "a_verifier": true
+  },
+  {
+   "id": "T06-291",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Période d'observation",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans un redressement judiciaire, quelle est la durée maximale de la période d'observation, renouvellement exceptionnel compris ?",
+   "propositions": [
+    "12 mois",
+    "24 mois",
+    "6 mois",
+    "18 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La période d'observation est de 6 mois au plus, renouvelable une fois, et peut être exceptionnellement prolongée à la demande du procureur, sans dépasser 18 mois au total.",
+   "pourquoi_faux": [
+    "Le renouvellement ordinaire porte la durée à 12 mois, mais un renouvellement exceptionnel est possible.",
+    "Durée trop longue.",
+    "C'est la durée initiale.",
+    ""
+   ],
+   "rappel_cours": "Période d'observation : 6 + 6 + 6 mois au plus, soit 18 mois.",
+   "source": "C. com., art. L. 621-3 et L. 631-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-292",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Demande d'ouverture",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai un dirigeant doit-il demander l'ouverture d'une procédure collective après la cessation des paiements, s'il n'a pas demandé de conciliation ?",
+   "propositions": [
+    "6 mois",
+    "15 jours",
+    "45 jours",
+    "3 mois"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le débiteur doit demander l'ouverture d'un redressement ou d'une liquidation judiciaire au plus tard dans les 45 jours qui suivent la cessation des paiements, s'il n'a pas demandé l'ouverture d'une conciliation dans ce délai.",
+   "pourquoi_faux": [
+    "Délai trop long.",
+    "Délai trop court.",
+    "",
+    "Délai trop long."
+   ],
+   "rappel_cours": "Cessation des paiements : demande d'ouverture sous 45 jours.",
+   "source": "C. com., art. L. 631-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-293",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Période suspecte",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Le tribunal peut fixer la date de cessation des paiements avant le jugement d'ouverture. Jusqu'à quelle durée maximale ?",
+   "propositions": [
+    "18 mois avant le jugement",
+    "36 mois avant le jugement",
+    "12 mois avant le jugement",
+    "6 mois avant le jugement"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La date de cessation des paiements peut être reportée jusqu'à 18 mois avant le jugement d'ouverture. La période entre cette date et le jugement est la « période suspecte » : certains actes y sont nuls de droit, comme les donations.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas la limite.",
+    "Ce n'est pas la limite.",
+    "Ce n'est pas la limite."
+   ],
+   "rappel_cours": "Période suspecte : jusqu'à 18 mois ; donations nulles de droit.",
+   "source": "C. com., art. L. 631-8 et L. 632-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-294",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Procédures amiables",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle procédure confidentielle permet à une entreprise en difficulté de négocier avec ses créanciers, si elle n'est pas en cessation des paiements depuis plus de 45 jours ?",
+   "propositions": [
+    "Le redressement judiciaire",
+    "Le rétablissement personnel",
+    "La conciliation",
+    "La liquidation judiciaire"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La conciliation, comme le mandat ad hoc, est une procédure amiable et confidentielle. Elle est ouverte au débiteur qui éprouve des difficultés et n'est pas en cessation des paiements depuis plus de 45 jours.",
+   "pourquoi_faux": [
+    "Ce n'est pas une procédure confidentielle.",
+    "Cette procédure concerne le surendettement des particuliers.",
+    "",
+    "Ce n'est pas une procédure amiable."
+   ],
+   "rappel_cours": "Conciliation : amiable, confidentielle, avant 45 jours de cessation des paiements.",
+   "source": "C. com., art. L. 611-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-295",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Cautions et sauvegarde",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une banque bénéficie de la caution personnelle du dirigeant d'une société placée en sauvegarde. Peut-elle poursuivre la caution pendant la période d'observation ?",
+   "propositions": [
+    "Non, la caution est définitivement libérée",
+    "Non, la caution personne physique est protégée",
+    "Oui, mais seulement pour la moitié de la dette garantie",
+    "Oui, sans aucune restriction"
+   ],
+   "bonne_reponse": 1,
+   "explication": "En sauvegarde, le jugement d'ouverture suspend, jusqu'au jugement arrêtant le plan ou prononçant la liquidation, les actions contre les cautions personnes physiques.",
+   "pourquoi_faux": [
+    "La caution n'est pas libérée définitivement.",
+    "",
+    "Aucun partage de ce type n'est prévu.",
+    "La sauvegarde protège la caution personne physique."
+   ],
+   "rappel_cours": "Sauvegarde : poursuites suspendues contre les cautions personnes physiques.",
+   "source": "C. com., art. L. 622-28",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-296",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Ordre des paiements",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "En liquidation judiciaire, quelles créances sont payées en tout premier lieu ?",
+   "propositions": [
+    "Les créances des fournisseurs",
+    "Les créances des banques garanties par une hypothèque",
+    "Les salaires couverts par le superprivilège",
+    "Les créances fiscales"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le superprivilège des salariés garantit le paiement des dernières rémunérations avant tout autre créancier, avec l'intervention de l'AGS.",
+   "pourquoi_faux": [
+    "Ce sont souvent des créances chirographaires, payées en dernier.",
+    "Elles passent après le superprivilège des salaires.",
+    "",
+    "Elles ne sont pas les premières."
+   ],
+   "rappel_cours": "Superprivilège des salaires : payé en premier.",
+   "source": "C. trav., art. L. 3253-2 ; C. com., art. L. 641-13",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-297",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Rétablissement professionnel",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quel débiteur s'adresse le rétablissement professionnel ?",
+   "propositions": [
+    "À une grande entreprise cotée en difficulté",
+    "À une banque en cours de résolution par l'ACPR",
+    "À un particulier surendetté pour ses dettes personnelles",
+    "À un petit entrepreneur individuel, sans salarié"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le rétablissement professionnel permet l'effacement des dettes d'un entrepreneur individuel en cessation des paiements, sans salarié depuis 6 mois et dont l'actif déclaré est inférieur à 15 000 €.",
+   "pourquoi_faux": [
+    "Cette procédure est réservée à de très petits débiteurs.",
+    "Les banques relèvent de la résolution bancaire.",
+    "Le particulier relève du surendettement.",
+    ""
+   ],
+   "rappel_cours": "Rétablissement professionnel : EI, pas de salarié, actif < 15 000 €.",
+   "source": "C. com., art. L. 645-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-298",
+   "theme": 6,
+   "paragraphe": "6.7",
+   "categorie": "C",
+   "sous_theme": "Patrimoine de l'entrepreneur individuel",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Depuis 2022, sur quels biens les créanciers professionnels d'un entrepreneur individuel peuvent-ils en principe se payer ?",
+   "propositions": [
+    "Sur sa seule résidence principale",
+    "Sur l'ensemble de ses biens, sans distinction",
+    "Sur son patrimoine professionnel",
+    "Sur les biens de son conjoint"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le statut unique de l'entrepreneur individuel sépare automatiquement le patrimoine professionnel et le patrimoine personnel. Les créanciers professionnels ne peuvent en principe saisir que le premier.",
+   "pourquoi_faux": [
+    "La résidence principale est insaisissable par les créanciers professionnels.",
+    "Le patrimoine personnel est protégé, sauf exceptions.",
+    "",
+    "Le patrimoine du conjoint n'est pas en cause."
+   ],
+   "rappel_cours": "EI : séparation automatique des patrimoines depuis 2022.",
+   "source": "C. com., art. L. 526-22",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-299",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Financement du FGDR",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Comment le Fonds de garantie des dépôts et de résolution est-il financé ?",
+   "propositions": [
+    "Par les établissements adhérents",
+    "Par la Banque centrale européenne",
+    "Par le budget général de l'État",
+    "Par une taxe sur les dépôts des épargnants"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le FGDR est financé par les cotisations des banques et des entreprises d'investissement adhérentes.",
+   "pourquoi_faux": [
+    "",
+    "La BCE ne finance pas le FGDR.",
+    "Le FGDR n'est pas financé par l'État.",
+    "Les épargnants ne paient pas de taxe pour cela."
+   ],
+   "rappel_cours": "FGDR : financé par les établissements adhérents.",
+   "source": "C. mon. fin., art. L. 312-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-300",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Dépôts exclus",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces dépôts n'est pas couvert par la garantie des dépôts ?",
+   "propositions": [
+    "Le dépôt d'une autre banque",
+    "Le dépôt d'une PME",
+    "Le dépôt d'une association",
+    "Le dépôt d'un particulier"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Sont notamment exclus les dépôts des établissements de crédit, des entreprises d'investissement, des assureurs, des OPC et des autorités publiques, ainsi que les fonds propres de la banque.",
+   "pourquoi_faux": [
+    "",
+    "Ce dépôt est couvert.",
+    "Ce dépôt est couvert.",
+    "Ce dépôt est couvert."
+   ],
+   "rappel_cours": "Exclus : dépôts des établissements financiers et des autorités publiques.",
+   "source": "C. mon. fin., art. L. 312-4-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-301",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Dépôts en devises",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client détient 20 000 dollars sur un compte en devises dans une banque française défaillante. Ce dépôt est-il couvert ?",
+   "propositions": [
+    "Oui, et il est indemnisé en euros",
+    "Oui, mais il est indemnisé en dollars",
+    "Non, seuls les dépôts en euros sont couverts",
+    "Non, sauf si le client réside à l'étranger"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La garantie couvre les dépôts quelle que soit leur devise ; l'indemnisation est versée en euros.",
+   "pourquoi_faux": [
+    "",
+    "L'indemnisation est versée en euros.",
+    "Les dépôts en devises sont aussi couverts.",
+    "La résidence n'est pas en cause."
+   ],
+   "rappel_cours": "Dépôts en devises : couverts, indemnisés en euros.",
+   "source": "FGDR ; C. mon. fin., art. L. 312-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-302",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Garantie des cautions",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que couvre la garantie des cautions du FGDR ?",
+   "propositions": [
+    "Les dépôts de garantie des locations",
+    "Les cautions personnelles données par les particuliers",
+    "Certains engagements de caution donnés par les banques",
+    "Les pertes sur les obligations"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La garantie des cautions protège les bénéficiaires de certaines cautions délivrées par les banques au titre d'obligations légales (par exemple pour les constructeurs, agents immobiliers ou administrateurs de biens).",
+   "pourquoi_faux": [
+    "Ce n'est pas l'objet de cette garantie.",
+    "Elle ne vise pas les cautions des particuliers.",
+    "",
+    "Les pertes de marché ne sont pas couvertes."
+   ],
+   "rappel_cours": "Garantie des cautions : cautions légales délivrées par les banques.",
+   "source": "C. mon. fin., art. L. 313-50",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-303",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Espèces d'un compte-titres",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un client a 15 000 € d'espèces en attente d'investissement, associées à son compte-titres. En cas de défaillance de la banque, quelle garantie s'applique à ces espèces ?",
+   "propositions": [
+    "La garantie des dépôts, jusqu'à 100 000 €",
+    "Aucune, les espèces d'un compte-titres étant exclues",
+    "La garantie des cautions",
+    "La garantie des titres, jusqu'à 70 000 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les espèces associées à un compte-titres sont des dépôts couverts par la garantie des dépôts (100 000 €). La garantie des titres (70 000 €) ne couvre que les titres.",
+   "pourquoi_faux": [
+    "",
+    "Elles sont couvertes.",
+    "La garantie des cautions ne s'applique pas.",
+    "Les espèces relèvent de la garantie des dépôts."
+   ],
+   "rappel_cours": "Espèces du compte-titres : garantie des dépôts.",
+   "source": "FGDR ; C. mon. fin., art. L. 312-4 et L. 322-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-304",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Intervention préventive",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le FGDR peut-il intervenir avant la défaillance d'un établissement ?",
+   "propositions": [
+    "Oui, mais seulement à la demande des déposants",
+    "Oui, à titre préventif ou en résolution",
+    "Non, il n'intervient qu'après la faillite",
+    "Non, seule la BCE peut intervenir à ce stade"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Outre l'indemnisation, le FGDR peut intervenir à titre préventif, sur proposition de l'ACPR, et contribuer au financement des mesures de résolution.",
+   "pourquoi_faux": [
+    "Les déposants ne déclenchent pas son intervention.",
+    "",
+    "Il dispose d'autres modes d'intervention.",
+    "Le FGDR a aussi un rôle préventif."
+   ],
+   "rappel_cours": "FGDR : indemnisation, intervention préventive, résolution.",
+   "source": "C. mon. fin., art. L. 312-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-305",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Déclenchement de l'indemnisation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui déclenche l'indemnisation des déposants par le FGDR ?",
+   "propositions": [
+    "Le ministre de l'Économie, par décret",
+    "L'AMF, après avoir reçu des réclamations",
+    "L'ACPR, qui constate l'indisponibilité",
+    "Les déposants, par une demande collective"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ACPR constate que l'établissement n'est plus en mesure de restituer les dépôts et saisit le FGDR, qui indemnise automatiquement.",
+   "pourquoi_faux": [
+    "Aucun décret n'est nécessaire.",
+    "L'AMF ne déclenche pas l'indemnisation des dépôts.",
+    "",
+    "Les déposants n'ont pas à agir collectivement."
+   ],
+   "rappel_cours": "Déclenchement : ACPR, qui constate l'indisponibilité des dépôts.",
+   "source": "C. mon. fin., art. L. 312-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-306",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Responsable de la protection des avoirs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle mesure d'organisation MIF 2 impose-t-elle aux PSI pour protéger les avoirs des clients ?",
+   "propositions": [
+    "Souscrire une assurance couvrant toute perte de marché",
+    "Désigner un responsable de la protection des avoirs",
+    "Conserver les titres de leurs clients sous forme papier",
+    "Faire valider chaque mouvement de titres par l'AMF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PSI désigne un responsable unique, disposant des compétences et de l'autorité suffisantes, chargé du respect des obligations de protection des instruments et des fonds des clients.",
+   "pourquoi_faux": [
+    "Les pertes de marché ne sont pas assurées.",
+    "",
+    "Les titres sont dématérialisés.",
+    "L'AMF ne valide pas les mouvements."
+   ],
+   "rappel_cours": "Un responsable de la protection des avoirs des clients.",
+   "source": "Directive déléguée (UE) 2017/593, art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-307",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "Contrôle des avoirs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qui adresse à l'autorité de contrôle un rapport sur l'adéquation des dispositifs de protection des avoirs des clients d'un PSI ?",
+   "propositions": [
+    "La Banque centrale européenne, tous les cinq ans",
+    "Les clients eux-mêmes, chaque trimestre",
+    "Ses commissaires aux comptes, chaque année",
+    "Le FGDR, chaque année"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les auditeurs externes du PSI font rapport au moins une fois par an à l'autorité compétente sur le caractère adéquat des dispositions prises pour protéger les avoirs des clients.",
+   "pourquoi_faux": [
+    "Ce n'est pas le rôle de la BCE.",
+    "Les clients ne produisent pas ce rapport.",
+    "",
+    "Ce n'est pas le rôle du FGDR."
+   ],
+   "rappel_cours": "Rapport annuel des commissaires aux comptes sur la protection des avoirs.",
+   "source": "Directive déléguée (UE) 2017/593, art. 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-308",
+   "theme": 6,
+   "paragraphe": "6.8",
+   "categorie": "C",
+   "sous_theme": "FGAP : prévoyance",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "En cas de défaillance d'un assureur, quel est le plafond de garantie du FGAP pour les rentes de prévoyance (incapacité, invalidité, décès) ?",
+   "propositions": [
+    "70 000 €",
+    "90 000 €",
+    "100 000 €",
+    "150 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le FGAP garantit 70 000 € par assuré pour l'assurance vie et 90 000 € pour les rentes de prévoyance.",
+   "pourquoi_faux": [
+    "C'est le plafond pour l'assurance vie.",
+    "",
+    "C'est le plafond de la garantie des dépôts.",
+    "Ce montant n'est pas un plafond du FGAP."
+   ],
+   "rappel_cours": "FGAP : 70 000 € (vie) ; 90 000 € (prévoyance).",
+   "source": "C. assur., art. L. 423-1 et R. 423-16",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-309",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Levier des CFD sur indices",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est l'effet de levier maximal d'un CFD sur un indice boursier majeur, vendu à un client non professionnel ?",
+   "propositions": [
+    "20 pour 1",
+    "30 pour 1",
+    "10 pour 1",
+    "5 pour 1"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les plafonds sont de 30:1 pour les devises majeures, 20:1 pour les indices majeurs, l'or et les devises non majeures, 10:1 pour les autres matières premières et indices, 5:1 pour les actions et 2:1 pour les crypto-actifs.",
+   "pourquoi_faux": [
+    "",
+    "Ce plafond vaut pour les devises majeures.",
+    "Ce plafond vaut pour les matières premières hors or et les indices non majeurs.",
+    "Ce plafond vaut pour les actions."
+   ],
+   "rappel_cours": "CFD : 30, 20, 10, 5, 2 pour 1 selon le sous-jacent.",
+   "source": "AMF, décision d'intervention sur les CFD (2019)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-310",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Levier des CFD sur actions",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Pour un particulier, jusqu'à quel niveau de levier un fournisseur peut-il proposer un CFD dont le sous-jacent est une action individuelle ?",
+   "propositions": [
+    "20 pour 1",
+    "5 pour 1",
+    "2 pour 1",
+    "10 pour 1"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le levier des CFD sur actions et autres sous-jacents non listés est limité à 5:1 pour les clients non professionnels.",
+   "pourquoi_faux": [
+    "Ce plafond vaut pour les indices majeurs.",
+    "",
+    "Ce plafond vaut pour les crypto-actifs.",
+    "Ce plafond vaut pour les matières premières hors or."
+   ],
+   "rappel_cours": "CFD sur actions : levier de 5:1.",
+   "source": "AMF, décision d'intervention sur les CFD (2019)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-311",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "CFD : incitations",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un fournisseur de CFD propose un bonus de 200 € à tout nouveau client particulier. Est-ce permis ?",
+   "propositions": [
+    "Oui, si le bonus reste inférieur à 500 €",
+    "Oui, si le client est informé des risques par écrit",
+    "Oui, si le bonus n'est pas retirable",
+    "Non, toute incitation est interdite"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les mesures d'intervention interdisent d'offrir aux clients non professionnels des incitations monétaires ou non monétaires à négocier des CFD, hors outils d'information et de recherche.",
+   "pourquoi_faux": [
+    "Aucun seuil de montant ne rend le bonus licite.",
+    "L'information sur les risques ne suffit pas.",
+    "Le caractère non retirable ne change rien.",
+    ""
+   ],
+   "rappel_cours": "CFD : pas de bonus ni de cadeau pour les particuliers.",
+   "source": "AMF, décision d'intervention sur les CFD (2019)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-312",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "CFD : clients professionnels",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Les limites de levier et les protections sur les CFD s'appliquent-elles aux clients professionnels ?",
+   "propositions": [
+    "Non, sauf s'ils sont professionnels sur option",
+    "Oui, sauf pour les CFD sur devises",
+    "Oui, elles s'appliquent à tous les clients",
+    "Non, elles visent les clients non professionnels"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les mesures d'intervention sur les CFD protègent les clients non professionnels. Un client professionnel, y compris sur option, n'en bénéficie pas.",
+   "pourquoi_faux": [
+    "Le professionnel sur option n'est pas visé non plus.",
+    "Aucune exception de ce type n'est prévue.",
+    "Elles ne visent pas les professionnels.",
+    ""
+   ],
+   "rappel_cours": "CFD : mesures réservées aux clients non professionnels.",
+   "source": "AMF, décision d'intervention sur les CFD (2019)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-313",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "CFD : calcul de l'avertissement",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Le pourcentage de comptes perdants indiqué dans l'avertissement sur les CFD est calculé sur quelle période, et mis à jour à quelle fréquence ?",
+   "propositions": [
+    "Sur 5 ans, mis à jour chaque année",
+    "Sur 12 mois, mis à jour tous les 3 mois",
+    "Sur 1 mois, mis à jour chaque semaine",
+    "Sur 3 mois, mis à jour chaque mois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le pourcentage porte sur les comptes de clients non professionnels sur les 12 derniers mois et est mis à jour tous les 3 mois.",
+   "pourquoi_faux": [
+    "Ce n'est pas la période retenue.",
+    "",
+    "Ce n'est pas la période retenue.",
+    "Ce n'est pas la période retenue."
+   ],
+   "rappel_cours": "Avertissement CFD : 12 mois, mise à jour trimestrielle.",
+   "source": "AMF, décision d'intervention sur les CFD (2019)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-314",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Blocage des sites",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que peut faire l'AMF face à un site internet qui propose des services d'investissement sans autorisation ?",
+   "propositions": [
+    "Rien, faute de compétence sur internet",
+    "Saisir les comptes bancaires de l'opérateur",
+    "Fermer elle-même le site sans juge",
+    "Demander au juge d'en ordonner le blocage"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'AMF peut demander au président du tribunal judiciaire de Paris d'ordonner aux fournisseurs d'accès le blocage des sites proposant sans autorisation des services d'investissement.",
+   "pourquoi_faux": [
+    "L'AMF a des moyens d'action.",
+    "L'AMF ne saisit pas elle-même les comptes.",
+    "L'AMF passe par le juge.",
+    ""
+   ],
+   "rappel_cours": "Sites illicites : blocage ordonné par le juge, à la demande de l'AMF.",
+   "source": "C. mon. fin., art. L. 621-13-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-315",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Intervention de l'ESMA",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Une mesure temporaire d'intervention sur les produits prise par l'ESMA doit être réexaminée à quelle fréquence minimale ?",
+   "propositions": [
+    "Tous les 6 mois",
+    "Tous les 3 mois",
+    "Tous les mois",
+    "Tous les ans"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les mesures temporaires de l'ESMA sont réexaminées à intervalles appropriés, au moins tous les 3 mois ; à défaut de renouvellement, elles expirent.",
+   "pourquoi_faux": [
+    "Ce n'est pas la fréquence prévue.",
+    "",
+    "Ce n'est pas la fréquence prévue.",
+    "Ce n'est pas la fréquence prévue."
+   ],
+   "rappel_cours": "Intervention de l'ESMA : temporaire, réexamen au moins tous les 3 mois.",
+   "source": "Règlement (UE) 600/2014 (MiFIR), art. 40 § 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-316",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Intervention de l'EIOPA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle autorité européenne peut intervenir temporairement sur les produits d'investissement fondés sur l'assurance ?",
+   "propositions": [
+    "Le CERS",
+    "L'ESMA",
+    "L'EIOPA",
+    "L'ABE"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le règlement PRIIPs donne à l'EIOPA un pouvoir d'intervention temporaire sur les produits d'investissement fondés sur l'assurance ; l'ESMA et l'ABE ont des pouvoirs comparables dans leurs domaines.",
+   "pourquoi_faux": [
+    "Le CERS n'a pas ce pouvoir.",
+    "L'ESMA intervient sur les instruments financiers.",
+    "",
+    "L'ABE intervient sur les dépôts structurés."
+   ],
+   "rappel_cours": "EIOPA : intervention sur les produits d'assurance.",
+   "source": "Règlement (UE) 1286/2014 (PRIIPs), art. 16",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-317",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Usurpation d'identité",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un particulier est contacté par une société portant le nom d'une banque connue, mais avec un numéro et un site différents. Que doit-il faire ?",
+   "propositions": [
+    "Vérifier les coordonnées officielles de la banque",
+    "Faire confiance si l'interlocuteur connaît son nom",
+    "Transmettre ses identifiants bancaires pour vérification",
+    "Investir s'il trouve le nom de la banque sur le registre REGAFI"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'usurpation d'identité d'établissements agréés est fréquente. Il faut vérifier les coordonnées officielles (site, adresse, téléphone) et consulter les listes noires de l'AMF.",
+   "pourquoi_faux": [
+    "",
+    "Connaître son nom ne prouve rien.",
+    "Il ne faut jamais transmettre ses identifiants.",
+    "Le nom seul ne suffit pas : l'escroc usurpe l'identité."
+   ],
+   "rappel_cours": "Usurpation : vérifier les coordonnées officielles, pas seulement le nom.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-318",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Registres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quel registre vérifier qu'un conseiller en investissements financiers (CIF) est bien immatriculé ?",
+   "propositions": [
+    "L'ORIAS",
+    "Le REGAFI",
+    "Le registre du commerce uniquement",
+    "Le FICP"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ORIAS tient le registre des intermédiaires (CIF, IOBSP, intermédiaires en assurance). Le REGAFI recense les établissements agréés (banques, entreprises d'investissement…).",
+   "pourquoi_faux": [
+    "",
+    "Le REGAFI recense les banques et entreprises d'investissement agréées.",
+    "L'immatriculation au RCS ne prouve pas le statut de CIF.",
+    "Le FICP recense des incidents de crédit."
+   ],
+   "rappel_cours": "CIF : ORIAS ; établissements agréés : REGAFI.",
+   "source": "C. mon. fin., art. L. 546-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-319",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "AMF Épargne Info Service",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un épargnant souhaite poser une question à l'AMF sur un placement qu'on lui propose. À quel service peut-il s'adresser ?",
+   "propositions": [
+    "La Commission des sanctions",
+    "AMF Épargne Info Service",
+    "TRACFIN",
+    "Le médiateur de l'AMF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "AMF Épargne Info Service répond aux questions des épargnants et recueille les signalements sur des offres suspectes.",
+   "pourquoi_faux": [
+    "Elle sanctionne les manquements.",
+    "",
+    "TRACFIN traite le blanchiment.",
+    "Le médiateur traite les litiges, pas les questions préalables."
+   ],
+   "rappel_cours": "Questions des épargnants : AMF Épargne Info Service.",
+   "source": "AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-320",
+   "theme": 6,
+   "paragraphe": "6.9",
+   "categorie": "C",
+   "sous_theme": "Arnaque à la récupération",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Après avoir perdu de l'argent sur un site frauduleux, un épargnant est contacté par une société qui promet de récupérer ses fonds contre des frais. Que faut-il en penser ?",
+   "propositions": [
+    "C'est un service proposé par l'AMF",
+    "C'est sans risque si les frais sont modérés",
+    "C'est un service normal de recouvrement",
+    "C'est un schéma d'escroquerie fréquent"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les « arnaques à la récupération » visent les victimes d'escroqueries : de faux cabinets, parfois se présentant comme des autorités, promettent de récupérer les fonds contre paiement de frais.",
+   "pourquoi_faux": [
+    "L'AMF ne propose pas ce service.",
+    "Les frais modérés ne réduisent pas le risque.",
+    "Ce n'est pas un service de recouvrement légitime.",
+    ""
+   ],
+   "rappel_cours": "Promesse de récupérer des fonds perdus contre frais = escroquerie.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
   }
  ]
 }
