@@ -8,10 +8,10 @@
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
 | 4. Section Cours (demande du 22/12/2026) | ✅ 12 chapitres, 54/54 paragraphes rédigés, 738 fiches notions couvrant les 1 000 questions |
-| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 405/500 (lots 19-30) ; relecture à l'aveugle des lots 19-27 : 290/290 |
+| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 463/500 (lots 19-31) ; relecture à l'aveugle des lots 19-30 : 405/405 |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** relecture à l'aveugle des lots 28 à 30, puis lot 31 (T2 +12, T5 +12, T10 +14, T11 +20) et lot 32 (T12 +38).
+**Prochaine action :** lot 32 (T12 : 38 questions), puis relecture à l'aveugle des lots 31-32 et contrôle final (Playwright, compteurs README/GUIDE).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -396,3 +396,5 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - Lot 26 : T07-265 (MiCA, communications) + T8 § 8.1, 8.2.1, 8.2.2 (T08-191 à 214). À vérifier : T08-193 (carte professionnelle du RCCI).
 - Lot 27 (T8 § 8.4 à 8.6, T08-215 à 245) : relecture à l'aveugle des lots 26-27 : 56/56. Retouche : T08-237 (distracteur remplacé).
 - Lot 28 (T9, T09-061 à 107, 47 questions ; il manque 1 question § 9.4). À vérifier : T09-072 (couverture du SRD).
+- Lots 29-30 (T1 +66, T9 § 9.4 +1) : relecture à l'aveugle des lots 28-30 : 115/115 ; retouches de formulation (T01-114, 116, 160, 174).
+- Lot 31 (T2 +12, T5 +12, T10 +14, T11 +20) ; 3 quasi-doublons remplacés (T05-069, T10-037, T11-027). À vérifier : T10-035 (J+1 au 11/10/2027).

@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-1"
+  "lot": "theme-11"
  },
  "questions": [
   {
@@ -36197,8 +36197,8 @@
    "propositions": [
     "Le président de la BCE à Francfort",
     "Le président de l'AMF",
-    "Le gouverneur de la Banque",
-    "Le ministre de l'Économie"
+    "Le gouverneur de la Banque de France",
+    "Le ministre de l'Économie et des Finances"
    ],
    "bonne_reponse": 2,
    "explication": "L'ACPR, adossée à la Banque de France, est présidée par le gouverneur de la Banque de France.",
@@ -36249,9 +36249,9 @@
    "difficulte": 2,
    "enonce": "Laquelle de ces missions est assurée par la Banque de France ?",
    "propositions": [
-    "Le secrétariat du surendettement",
-    "La fixation des taux directeurs de l'euro",
-    "L'agrément des sociétés de gestion",
+    "Le secrétariat des commissions de surendettement",
+    "La fixation des taux directeurs de la zone euro",
+    "L'agrément des sociétés de gestion de portefeuille",
     "La sanction des abus de marché en bourse"
    ],
    "bonne_reponse": 0,
@@ -37465,7 +37465,7 @@
    "enonce": "Quel est l'effet d'une forte appréciation de l'euro sur les exportateurs de la zone euro ?",
    "propositions": [
     "Il supprime leurs droits de douane",
-    "Il l'améliore",
+    "Il améliore leur compétitivité-prix",
     "Il réduit leur compétitivité-prix",
     "Aucun effet"
    ],
@@ -37842,7 +37842,7 @@
    "difficulte": 2,
    "enonce": "Les parts de SCPI sont-elles des titres financiers ?",
    "propositions": [
-    "Oui, comme parts de fonds",
+    "Oui, comme parts de FIA",
     "Non, ce sont des biens immobiliers",
     "Non, ce sont des contrats d'assurance",
     "Non, ce sont des dépôts"
@@ -37938,6 +37938,1572 @@
    ],
    "rappel_cours": "Titres financiers : virement de compte à compte.",
    "source": "C. mon. fin., art. L. 211-15",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-061",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Information du client sur les conflits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quand un dispositif de gestion des conflits d'intérêts ne suffit pas à prévenir un risque d'atteinte aux intérêts d'un client, que doit faire le PSI ?",
+   "propositions": [
+    "L'en informer avant d'agir",
+    "Ne rien lui dire",
+    "Prévenir l'AMF seulement",
+    "Facturer un supplément"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'information du client est un dernier recours : elle doit être précise et lui permettre de décider en connaissance de cause ; elle ne dispense pas de gérer le conflit.",
+   "pourquoi_faux": [
+    "",
+    "L'information est due.",
+    "L'information est due au client.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Conflit non maîtrisé : information du client en dernier recours.",
+   "source": "Règlement délégué (UE) 2017/565, art. 34",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-062",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Rémunération et conflits",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un conseiller est rémunéré à la commission sur un seul produit maison. Quel risque cela crée-t-il ?",
+   "propositions": [
+    "Aucun risque",
+    "Un abus de marché",
+    "Un risque de change",
+    "Un conflit d'intérêts"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une rémunération liée à la vente d'un produit précis peut inciter à ne pas agir au mieux des intérêts du client : c'est une source de conflit d'intérêts à encadrer.",
+   "pourquoi_faux": [
+    "Le risque existe.",
+    "Sans rapport.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Rémunération incitative : conflit d'intérêts.",
+   "source": "Directive 2014/65/UE, art. 24 § 10",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-063",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Liste de surveillance",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quoi sert la liste de surveillance (watch list) tenue par la conformité ?",
+   "propositions": [
+    "Suivre les titres sensibles",
+    "Interdire toute opération à tous",
+    "Classer les clients par risque",
+    "Publier les ordres des clients"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La liste de surveillance, confidentielle, recense les émetteurs sur lesquels l'établissement détient des informations sensibles, pour contrôler les opérations ; la liste d'interdiction (restricted list) bloque les opérations.",
+   "pourquoi_faux": [
+    "",
+    "C'est la liste d'interdiction.",
+    "C'est la classification LCB-FT.",
+    "Elle est confidentielle."
+   ],
+   "rappel_cours": "Watch list : confidentielle ; restricted list : interdiction.",
+   "source": "RG AMF, art. 315-15 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-064",
+   "theme": 2,
+   "paragraphe": "2.1",
+   "categorie": "A",
+   "sous_theme": "Muraille de Chine et franchissement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un analyste doit être consulté sur une opération confidentielle. Comment l'appelle-t-on et que doit-on faire ?",
+   "propositions": [
+    "Un franchissement, encadré",
+    "Une recommandation publique",
+    "Une fuite, à taire",
+    "Un abus de marché autorisé"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le passage d'une personne au-dessus de la muraille de Chine est autorisé par la conformité, tracé, et la personne devient initiée, avec les restrictions qui en découlent.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Ce n'est pas une fuite si c'est encadré.",
+    "Aucun abus n'est autorisé."
+   ],
+   "rappel_cours": "Franchissement de muraille : autorisé, tracé, restrictions.",
+   "source": "RG AMF, art. 315-15",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-065",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Rémunération variable",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quels critères la rémunération variable des vendeurs ne doit-elle pas reposer exclusivement ?",
+   "propositions": [
+    "Le respect des règles",
+    "La satisfaction des clients",
+    "La qualité du service",
+    "Les seuls volumes de vente"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La rémunération ne doit pas reposer uniquement sur des critères commerciaux quantitatifs ; elle intègre des critères qualitatifs (conformité, traitement équitable, qualité).",
+   "pourquoi_faux": [
+    "C'est un critère souhaitable.",
+    "C'est un critère souhaitable.",
+    "C'est un critère souhaitable.",
+    ""
+   ],
+   "rappel_cours": "Rémunération : pas que du quantitatif.",
+   "source": "Orientations ESMA sur la rémunération",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-066",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Indépendance de la conformité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qui garantit l'indépendance de la fonction de conformité ?",
+   "propositions": [
+    "Son paiement à la commission",
+    "Sa participation aux ventes",
+    "Son rattachement au directeur commercial",
+    "Une rémunération sans lien avec les ventes"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La conformité dispose d'autorité, de ressources et d'accès à l'information ; ses membres ne participent pas aux services qu'ils contrôlent et leur rémunération ne compromet pas leur objectivité.",
+   "pourquoi_faux": [
+    "Cela créerait un conflit.",
+    "Elle ne doit pas vendre.",
+    "Cela nuirait à son indépendance.",
+    ""
+   ],
+   "rappel_cours": "Conformité : indépendance, pas de lien avec les ventes.",
+   "source": "Règlement délégué (UE) 2017/565, art. 22",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-067",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Rapport de conformité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À qui la fonction de conformité adresse-t-elle ses rapports, au moins une fois par an ?",
+   "propositions": [
+    "Aux actionnaires seuls",
+    "À la presse",
+    "Aux dirigeants",
+    "Aux clients"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La conformité fait rapport aux dirigeants, au moins une fois par an, sur la mise en œuvre et l'efficacité du dispositif.",
+   "pourquoi_faux": [
+    "Ce n'est pas le destinataire.",
+    "Sans rapport.",
+    "",
+    "Ce n'est pas le destinataire."
+   ],
+   "rappel_cours": "Rapport de conformité : dirigeants, au moins annuel.",
+   "source": "Règlement délégué (UE) 2017/565, art. 22 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-068",
+   "theme": 2,
+   "paragraphe": "2.2",
+   "categorie": "A",
+   "sous_theme": "Durée de conservation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Combien de temps un PSI doit-il conserver les enregistrements de ses conversations avec les clients ?",
+   "propositions": [
+    "6 mois",
+    "5 ans",
+    "10 ans",
+    "1 an"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les enregistrements téléphoniques et communications électroniques sont conservés 5 ans, jusqu'à 7 ans si l'autorité le demande.",
+   "pourquoi_faux": [
+    "Trop court.",
+    "",
+    "Ce n'est pas la règle générale.",
+    "Trop court."
+   ],
+   "rappel_cours": "Enregistrements : 5 ans (7 sur demande).",
+   "source": "Directive 2014/65/UE, art. 16 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-069",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Réclamation et demande",
+   "type": "piege",
+   "difficulte": 1,
+   "enonce": "Un client demande simplement le relevé de son compte. Est-ce une réclamation ?",
+   "propositions": [
+    "Oui, s'il est mécontent du délai",
+    "Non, c'est une demande",
+    "Oui, toujours",
+    "Oui, si c'est par écrit"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une réclamation exprime un mécontentement ; une demande d'information, d'avis ou de prestation n'en est pas une.",
+   "pourquoi_faux": [
+    "Ce n'est pas le cas ici.",
+    "",
+    "Ce n'est pas un mécontentement.",
+    "La forme ne suffit pas."
+   ],
+   "rappel_cours": "Réclamation = mécontentement.",
+   "source": "Instruction AMF DOC-2012-07",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-070",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Médiateur sectoriel",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un établissement a désigné son propre médiateur. Le client peut-il quand même saisir le médiateur de l'AMF ?",
+   "propositions": [
+    "Oui, les deux en même temps",
+    "Non, jamais dans ce cas",
+    "Oui, au choix, l'un ou l'autre",
+    "Seulement après un procès"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le client choisit entre le médiateur de l'établissement et celui de l'AMF ; ce choix est définitif pour le litige.",
+   "pourquoi_faux": [
+    "Il doit choisir.",
+    "Il peut le saisir.",
+    "",
+    "Le procès n'est pas un préalable."
+   ],
+   "rappel_cours": "Médiateur maison ou AMF : choix définitif.",
+   "source": "C. mon. fin., art. L. 621-19",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-071",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Délai d'accusé de réception",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai maximal un PSI doit-il accuser réception d'une réclamation, sauf réponse dans ce délai ?",
+   "propositions": [
+    "24 heures ouvrées",
+    "2 mois",
+    "10 jours ouvrables",
+    "30 jours"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Accusé de réception sous 10 jours ouvrables, réponse sous 2 mois au plus, sauf circonstances particulières justifiées.",
+   "pourquoi_faux": [
+    "Trop court.",
+    "C'est le délai maximal de réponse.",
+    "",
+    "Ce n'est pas le délai."
+   ],
+   "rappel_cours": "Réclamation : AR 10 jours ouvrables, réponse 2 mois.",
+   "source": "RG AMF, art. 313-8 ; Instruction AMF DOC-2012-07",
+   "a_verifier": false
+  },
+  {
+   "id": "T02-072",
+   "theme": 2,
+   "paragraphe": "2.3",
+   "categorie": "A",
+   "sous_theme": "Langue de la réponse",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans quelle langue la réponse à une réclamation est-elle donnée ?",
+   "propositions": [
+    "Dans un jargon juridique",
+    "Une langue claire",
+    "Celle choisie par l'AMF",
+    "Uniquement en anglais"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La réponse est formulée dans un langage simple et clair, compréhensible par le client.",
+   "pourquoi_faux": [
+    "C'est à éviter.",
+    "",
+    "Sans rapport.",
+    "Ce n'est pas la règle."
+   ],
+   "rappel_cours": "Réponse claire et compréhensible.",
+   "source": "Instruction AMF DOC-2012-07",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-061",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Marché cible négatif",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que le marché cible négatif d'un produit ?",
+   "propositions": [
+    "Les clients à qui il ne convient pas",
+    "Les clients qui ont perdu de l'argent",
+    "Les produits à rendement négatif",
+    "Les marchés baissiers"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le producteur et le distributeur identifient le marché cible et, le cas échéant, le marché cible négatif : les clients auxquels le produit ne doit pas être distribué.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Marché cible négatif : clients exclus.",
+   "source": "Orientations ESMA gouvernance des produits",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-062",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Distribution hors cible",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un distributeur peut-il vendre un produit à un client situé hors du marché cible ?",
+   "propositions": [
+    "Non, jamais",
+    "Oui, à titre exceptionnel",
+    "Oui, sans formalité",
+    "Oui, avec l'accord de l'AMF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une vente hors marché cible est possible à titre exceptionnel, si elle est justifiée et adéquate pour le client, notamment en diversification ; elle est remontée au producteur.",
+   "pourquoi_faux": [
+    "Ce n'est pas interdit en soi.",
+    "",
+    "Il faut justifier.",
+    "L'AMF n'autorise pas au cas par cas."
+   ],
+   "rappel_cours": "Hors marché cible : exceptionnel, justifié.",
+   "source": "Orientations ESMA gouvernance des produits",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-063",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage et horaires",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un démarcheur se rend au domicile d'un prospect sans rendez-vous à 23 h. Que prévoit la réglementation ?",
+   "propositions": [
+    "Il n'est permis qu'à 23 h",
+    "Le démarchage est encadré",
+    "Il est obligatoire",
+    "Rien n'est prévu"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le démarchage bancaire et financier est soumis à des règles strictes : carte de démarcheur, information sur l'identité, respect de la vie privée, délais de réflexion ou de rétractation.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Sans rapport.",
+    "Il est encadré."
+   ],
+   "rappel_cours": "Démarchage : activité encadrée.",
+   "source": "C. mon. fin., art. L. 341-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-064",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Démarchage par un CIF",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un CIF peut-il démarcher ?",
+   "propositions": [
+    "Seulement par une banque",
+    "Non, jamais",
+    "Oui, avec une carte",
+    "Oui, sans aucune formalité"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les CIF peuvent démarcher ; ils délivrent eux-mêmes une carte de démarcheur à leurs salariés et sont inscrits sur le registre des démarcheurs via l'ORIAS.",
+   "pourquoi_faux": [
+    "Il peut démarcher lui-même.",
+    "Il le peut.",
+    "",
+    "Il y a des formalités."
+   ],
+   "rappel_cours": "CIF : démarchage possible.",
+   "source": "C. mon. fin., art. L. 341-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-065",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Contrats à distance",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel délai de rétractation s'applique en principe à la fourniture à distance d'un service financier ?",
+   "propositions": [
+    "48 heures",
+    "30 jours",
+    "7 jours ouvrés",
+    "14 jours calendaires"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le délai de rétractation est de 14 jours calendaires, sauf exceptions (produits soumis aux fluctuations du marché…).",
+   "pourquoi_faux": [
+    "Ce n'est pas le délai.",
+    "C'est le délai en assurance vie.",
+    "Ce n'est pas le délai.",
+    ""
+   ],
+   "rappel_cours": "Vente à distance : 14 jours.",
+   "source": "C. mon. fin., art. L. 343-1 ; C. consom., art. L. 222-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-066",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Publicité équilibrée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une publicité met en avant un rendement de 8 % sans mentionner le risque de perte. Quelle règle est enfreinte ?",
+   "propositions": [
+    "L'équilibre de l'information",
+    "La règle du nominatif pur",
+    "L'obligation de best execution",
+    "La règle des 15 minutes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les communications publicitaires doivent être claires, exactes et non trompeuses : tout avantage doit être présenté avec les risques correspondants, de façon visible.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Publicité : avantages et risques équilibrés.",
+   "source": "Règlement délégué (UE) 2017/565, art. 44",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-067",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Influenceurs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un influenceur promeut un produit financier contre rémunération. Que doit-il notamment faire ?",
+   "propositions": [
+    "Promettre un gain minimal",
+    "Garder sa rémunération secrète",
+    "Se passer de tout statut",
+    "Afficher le caractère commercial"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La loi de 2023 sur les influenceurs impose d'afficher la mention « publicité » ou « collaboration commerciale » ; la promotion de services financiers est réservée ou encadrée.",
+   "pourquoi_faux": [
+    "C'est interdit.",
+    "C'est l'inverse.",
+    "Le statut peut être requis.",
+    ""
+   ],
+   "rappel_cours": "Influenceur : mention commerciale, statut requis.",
+   "source": "Loi n° 2023-451",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-068",
+   "theme": 5,
+   "paragraphe": "5.1",
+   "categorie": "A",
+   "sous_theme": "Produits complexes et publicité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle restriction l'AMF applique-t-elle à la publicité sur certains produits très spéculatifs (CFD, options binaires) ?",
+   "propositions": [
+    "Elle est obligatoire",
+    "Elle est réservée à la télévision",
+    "Elle est libre",
+    "Interdite par voie électronique"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La loi Sapin 2 interdit la publicité par voie électronique pour certains contrats financiers très risqués à destination des particuliers.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "Elle est restreinte.",
+    ""
+   ],
+   "rappel_cours": "CFD, options binaires : pub électronique interdite.",
+   "source": "C. mon. fin., art. L. 533-12-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-069",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Rubriques du DIC",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sous quelle rubrique du DIC PRIIPs figure la période de détention recommandée ?",
+   "propositions": [
+    "Que va me coûter cet investissement ?",
+    "Combien de temps dois-je le conserver ?",
+    "Quels sont les risques ?",
+    "En quoi consiste ce produit ?"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le DIC suit des rubriques fixes ; la période de détention recommandée et les conditions de sortie anticipée figurent sous « Combien de temps dois-je le conserver, et puis-je retirer de l'argent de façon anticipée ? ».",
+   "pourquoi_faux": [
+    "Rubrique des coûts.",
+    "",
+    "Rubrique des risques et du rendement.",
+    "Rubrique de description."
+   ],
+   "rappel_cours": "DIC : rubriques imposées.",
+   "source": "Règlement (UE) 1286/2014, art. 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-070",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Longueur du DIC",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Quelle longueur maximale le DIC PRIIPs peut-il avoir ?",
+   "propositions": [
+    "10 pages",
+    "Illimitée",
+    "3 pages A4",
+    "1 page A4"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le DIC est un document court : 3 pages A4 au maximum.",
+   "pourquoi_faux": [
+    "Trop long.",
+    "Il est limité.",
+    "",
+    "Ce n'est pas la limite."
+   ],
+   "rappel_cours": "DIC : 3 pages max.",
+   "source": "Règlement (UE) 1286/2014, art. 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-071",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Responsable du DIC",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui rédige le DIC d'un produit PRIIPs ?",
+   "propositions": [
+    "L'initiateur",
+    "Le distributeur seul",
+    "L'AMF",
+    "Le client"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'initiateur rédige et publie le DIC ; le distributeur le remet au client avant la souscription.",
+   "pourquoi_faux": [
+    "",
+    "Il le remet.",
+    "Elle ne le rédige pas.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "DIC : rédigé par l'initiateur, remis par le distributeur.",
+   "source": "Règlement (UE) 1286/2014, art. 5 et 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T05-072",
+   "theme": 5,
+   "paragraphe": "5.2",
+   "categorie": "C",
+   "sous_theme": "Résumé du prospectus",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle longueur maximale a le résumé d'un prospectus selon le règlement Prospectus ?",
+   "propositions": [
+    "1 page",
+    "20 pages",
+    "7 pages A4",
+    "3 pages A4"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le résumé du prospectus est limité à 7 pages A4, en quatre sections.",
+   "pourquoi_faux": [
+    "Ce n'est pas la limite.",
+    "Ce n'est pas la limite.",
+    "",
+    "C'est la limite du DIC."
+   ],
+   "rappel_cours": "Résumé du prospectus : 7 pages.",
+   "source": "Règlement (UE) 2017/1129, art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-031",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Compression de portefeuille",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce que la compression de portefeuille de dérivés ?",
+   "propositions": [
+    "Vendre tous ses dérivés",
+    "Doubler les positions",
+    "Annuler les marges",
+    "Moins de contrats, même risque"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La compression remplace plusieurs contrats par un nombre réduit de contrats, pour un risque de marché net inchangé : elle réduit le risque de contrepartie et les coûts.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "C'est l'inverse.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Compression : moins de contrats, même risque net.",
+   "source": "Règlement (UE) 648/2012 (EMIR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-032",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Marges initiales",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quoi sert la marge initiale demandée par une contrepartie centrale ?",
+   "propositions": [
+    "Rémunérer l'AMF",
+    "Payer les dividendes",
+    "Couvrir une perte future",
+    "Financer l'émetteur"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La marge initiale couvre les pertes potentielles en cas de défaillance pendant le temps de liquidation de la position ; la marge de variation règle les pertes et gains constatés.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Marge initiale : risque futur ; variation : gains et pertes réalisés.",
+   "source": "Règlement (UE) 648/2012, art. 41",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-033",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Euroclear Bank",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le rôle d'Euroclear Bank ?",
+   "propositions": [
+    "Régulateur belge",
+    "Bourse de commerce",
+    "Chambre de compensation",
+    "Dépositaire central"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Euroclear Bank, à Bruxelles, est un dépositaire central international (ICSD), comme Clearstream Banking Luxembourg.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "C'est LCH ou Eurex Clearing.",
+    ""
+   ],
+   "rappel_cours": "ICSD : Euroclear Bank, Clearstream.",
+   "source": "Euroclear",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-034",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Dérivés compensés",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quels dérivés de gré à gré doivent passer par une contrepartie centrale ?",
+   "propositions": [
+    "Aucun",
+    "Seuls ceux des particuliers",
+    "Ceux qu'EMIR y soumet",
+    "Tous sans exception"
+   ],
+   "bonne_reponse": 2,
+   "explication": "EMIR impose la compensation centrale aux catégories de dérivés désignées par l'ESMA (certains swaps de taux et CDS), pour les contreparties au-dessus des seuils.",
+   "pourquoi_faux": [
+    "Certains doivent l'être.",
+    "Sans rapport.",
+    "",
+    "Pas tous."
+   ],
+   "rappel_cours": "EMIR : compensation obligatoire de certains dérivés.",
+   "source": "Règlement (UE) 648/2012, art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-035",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Règlement à J+1",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "À quel cycle de règlement l'Union passera-t-elle en octobre 2027 ?",
+   "propositions": [
+    "J+3",
+    "J+2",
+    "J+0",
+    "J+1"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le cycle de règlement des transactions sur titres dans l'Union doit passer de J+2 à J+1 le 11 octobre 2027.",
+   "pourquoi_faux": [
+    "C'est l'ancien cycle.",
+    "C'est le cycle actuel.",
+    "Non.",
+    ""
+   ],
+   "rappel_cours": "Union : J+1 le 11 octobre 2027.",
+   "source": "Règlement (UE) 2025/2075",
+   "a_verifier": true
+  },
+  {
+   "id": "T10-036",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Livraison contre paiement",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Que garantit la livraison contre paiement ?",
+   "propositions": [
+    "Le paiement après un mois",
+    "La gratuité des titres",
+    "Une garantie de l'État",
+    "Un échange simultané"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La livraison contre paiement assure l'échange simultané et irrévocable des titres et des espèces, supprimant le risque en principal.",
+   "pourquoi_faux": [
+    "Ce n'est pas le principe.",
+    "Sans rapport.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "DVP : échange simultané.",
+   "source": "Notions de post-marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-037",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Date de dénouement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'appelle-t-on la date de dénouement théorique d'une transaction ?",
+   "propositions": [
+    "La date de passation de l'ordre",
+    "La date prévue du règlement",
+    "La date de détachement du dividende",
+    "La date d'échéance du titre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La date de dénouement théorique (intended settlement date) est celle à laquelle le règlement-livraison doit intervenir, J+2 aujourd'hui ; un retard au-delà déclenche les pénalités CSDR.",
+   "pourquoi_faux": [
+    "C'est la date de négociation.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Date de dénouement théorique : règlement prévu.",
+   "source": "Règlement (UE) 909/2014, art. 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-038",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Pénalités CSDR",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui paie les pénalités de retard prévues par CSDR ?",
+   "propositions": [
+    "L'acheteur",
+    "Le défaillant",
+    "L'émetteur",
+    "L'AMF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le participant qui cause le défaut de règlement paie une pénalité quotidienne, reversée au participant lésé.",
+   "pourquoi_faux": [
+    "Il les reçoit.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Pénalités CSDR : payées par le défaillant.",
+   "source": "Règlement (UE) 909/2014, art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-039",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Ségrégation des comptes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pourquoi le teneur de compte sépare-t-il les titres des clients de ses propres titres ?",
+   "propositions": [
+    "Pour cacher les positions",
+    "Pour les protéger",
+    "Pour payer moins d'impôts",
+    "Pour accélérer les ordres"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La ségrégation garantit que les titres des clients ne peuvent pas être saisis par les créanciers du teneur de compte en cas de défaillance.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Ségrégation : protection en cas de faillite.",
+   "source": "C. mon. fin., art. L. 211-10",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-040",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Garantie des titres",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Jusqu'à quel montant le FGDR indemnise-t-il les titres d'un investisseur indisponibles chez un teneur défaillant ?",
+   "propositions": [
+    "100 000 €",
+    "70 000 €",
+    "Sans plafond",
+    "20 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La garantie des titres couvre jusqu'à 70 000 € par investisseur et par établissement, en plus de la garantie des dépôts.",
+   "pourquoi_faux": [
+    "C'est le plafond des dépôts.",
+    "",
+    "Il y a un plafond.",
+    "Ce n'est pas le plafond."
+   ],
+   "rappel_cours": "Garantie des titres : 70 000 €.",
+   "source": "C. mon. fin., art. L. 322-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-041",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Instructions de règlement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce que l'appariement (matching) dans le post-marché ?",
+   "propositions": [
+    "Le rapprochement des instructions",
+    "La fixation du prix d'exécution",
+    "La publicité des ordres",
+    "Le calcul de l'impôt"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Avant le règlement, les instructions des deux parties sont rapprochées ; en cas de divergence, l'opération ne peut pas être réglée.",
+   "pourquoi_faux": [
+    "",
+    "Le prix est déjà connu.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Appariement : rapprochement des instructions.",
+   "source": "Notions de post-marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-042",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Prêt de titres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pourquoi un établissement emprunte-t-il des titres auprès d'un investisseur ?",
+   "propositions": [
+    "Pour voter à sa place sans le prévenir",
+    "Pour payer moins de frais",
+    "Pour éviter un défaut de livraison",
+    "Pour baisser les cours"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le prêt de titres, rémunéré et garanti, permet notamment de livrer des titres à temps ou de couvrir une vente à découvert.",
+   "pourquoi_faux": [
+    "Ce n'est pas un objectif légitime.",
+    "Sans rapport.",
+    "",
+    "Ce n'est pas l'objectif."
+   ],
+   "rappel_cours": "Prêt de titres : livraison, vente à découvert.",
+   "source": "C. mon. fin., art. L. 211-22",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-043",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "TARGET2-Securities",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est l'apport de TARGET2-Securities ?",
+   "propositions": [
+    "Un règlement commun",
+    "Une nouvelle bourse",
+    "Un indice européen",
+    "Une monnaie numérique"
+   ],
+   "bonne_reponse": 0,
+   "explication": "T2S, plateforme de l'Eurosystème, permet aux dépositaires centraux de régler les transactions sur une plateforme unique, en monnaie de banque centrale.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une bourse.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "T2S : plateforme de règlement commune.",
+   "source": "BCE",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-044",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Opérations sur titres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui traite les opérations sur titres (dividendes, divisions) pour le compte des clients ?",
+   "propositions": [
+    "Le teneur de compte",
+    "La bourse",
+    "L'AMF",
+    "Le client lui-même"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le teneur de compte-conservateur informe les clients, recueille leurs instructions et crédite dividendes, coupons ou nouveaux titres.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas son rôle.",
+    "Elle ne le fait pas.",
+    "Il est assisté."
+   ],
+   "rappel_cours": "Opérations sur titres : teneur de compte.",
+   "source": "C. mon. fin., art. L. 542-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-021",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Augmentation par apport en nature",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société augmente son capital en recevant un immeuble en échange d'actions. Quel intervenant évalue l'apport ?",
+   "propositions": [
+    "Le dépositaire central",
+    "L'AMF",
+    "Un commissaire aux apports",
+    "Le notaire de la société"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les apports en nature sont évalués par un commissaire aux apports, sous la responsabilité duquel la valeur est appréciée.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Elle n'évalue pas l'apport.",
+    "",
+    "Ce n'est pas son rôle ici."
+   ],
+   "rappel_cours": "Apport en nature : commissaire aux apports.",
+   "source": "C. com., art. L. 225-147",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-022",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Valeur du DPS",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une action cote 30 €. Une augmentation de capital émet 1 action nouvelle pour 4 anciennes à 20 €. Quelle est la valeur théorique du droit préférentiel ?",
+   "propositions": [
+    "2 €",
+    "5 €",
+    "2,50 €",
+    "10 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Prix théorique après opération = (4 × 30 + 20) / 5 = 28 € ; DPS = 30 − 28 = 2 €.",
+   "pourquoi_faux": [
+    "",
+    "Erreur de calcul.",
+    "Erreur de calcul.",
+    "C'est l'écart brut."
+   ],
+   "rappel_cours": "DPS = cours avant − cours théorique après.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-023",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Suppression du DPS",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui décide de supprimer le droit préférentiel de souscription des actionnaires ?",
+   "propositions": [
+    "L'AGE",
+    "Le dépositaire central",
+    "L'AMF",
+    "Le directeur financier seul"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La suppression du DPS est décidée par l'AGE, sur rapport du conseil et des commissaires aux comptes.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Elle n'intervient pas.",
+    "Il n'a pas ce pouvoir."
+   ],
+   "rappel_cours": "Suppression du DPS : AGE.",
+   "source": "C. com., art. L. 225-135",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-024",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Émission obligataire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel organe décide en principe d'une émission d'obligations simples dans une SA ?",
+   "propositions": [
+    "Le conseil",
+    "L'AGE obligatoirement",
+    "L'AMF",
+    "Les obligataires"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'émission d'obligations simples relève du conseil d'administration, sauf si les statuts la réservent à l'assemblée générale.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas obligatoire pour des obligations simples.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Obligations simples : conseil d'administration.",
+   "source": "C. com., art. L. 228-40",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-025",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Syndicat bancaire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le rôle du chef de file dans une émission de titres ?",
+   "propositions": [
+    "Organiser et diriger le placement",
+    "Contrôler l'émetteur pour l'AMF",
+    "Voter à l'AG",
+    "Garantir le dividende"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le chef de file structure l'opération, constitue le syndicat bancaire, construit le livre d'ordres et dirige le placement.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas son rôle.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Chef de file : organise le placement.",
+   "source": "Notions de marché primaire",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-026",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Construction du livre",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que la construction du livre d'ordres (book building) ?",
+   "propositions": [
+    "Tenir la comptabilité de l'émetteur",
+    "Imprimer le prospectus",
+    "Fixer le dividende annuel",
+    "Recueillir les intentions"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le book building recueille les intentions de souscription des investisseurs institutionnels pour fixer le prix et allouer les titres.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Book building : intentions des investisseurs.",
+   "source": "Notions de marché primaire",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-027",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Réduction de capital",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une SA réduit son capital sans y être contrainte par des pertes. Quel droit ont ses créanciers ?",
+   "propositions": [
+    "Voter à l'assemblée",
+    "Exiger un rachat de leurs titres",
+    "Former opposition",
+    "Aucun droit particulier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pour une réduction de capital non motivée par des pertes, les créanciers antérieurs peuvent former opposition ; le tribunal peut ordonner un remboursement ou des garanties.",
+   "pourquoi_faux": [
+    "Ils ne sont pas actionnaires.",
+    "Ce n'est pas le droit prévu.",
+    "",
+    "Ils ont un droit."
+   ],
+   "rappel_cours": "Réduction non motivée par des pertes : opposition des créanciers.",
+   "source": "C. com., art. L. 225-205",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-028",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Dilution",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un actionnaire détient 10 % d'une société de 1 000 000 d'actions. 250 000 actions nouvelles sont émises sans qu'il souscrive. Quelle est sa nouvelle part ?",
+   "propositions": [
+    "7,5 %",
+    "8 %",
+    "12,5 %",
+    "10 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "100 000 / 1 250 000 = 8 %.",
+   "pourquoi_faux": [
+    "Erreur de calcul.",
+    "",
+    "Erreur de calcul.",
+    "Il est dilué."
+   ],
+   "rappel_cours": "Dilution : détention / nouveau nombre de titres.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-029",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Programme EMTN",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un programme EMTN ?",
+   "propositions": [
+    "Un fonds indiciel coté",
+    "Un indice obligataire",
+    "Une augmentation de capital",
+    "Un programme d'émission de dette"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un programme EMTN (Euro Medium Term Notes) permet d'émettre des titres de dette de façon répétée, sur la base d'un prospectus de base.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "Ce sont des titres de dette.",
+    ""
+   ],
+   "rappel_cours": "EMTN : programme d'émission de dette.",
+   "source": "Notions de marché primaire",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-030",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "NEU CP",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que sont les NEU CP ?",
+   "propositions": [
+    "Des parts de SCPI",
+    "Des contrats d'assurance",
+    "Des titres de créance courts",
+    "Des actions de préférence"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les NEU CP (titres négociables à court terme) sont des titres de créance d'une durée d'un an au plus, émis par les entreprises et banques.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "NEU CP : titres de créance à court terme.",
+   "source": "C. mon. fin., art. D. 213-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-031",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Dispense de prospectus",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "En deçà de quel montant total sur 12 mois une offre au public est-elle en principe dispensée de prospectus ?",
+   "propositions": [
+    "100 M€",
+    "8 M€",
+    "150 000 €",
+    "1 M€"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La France a fixé à 8 M€ le seuil de dispense de prospectus pour les offres au public, sous réserve d'un document d'information synthétique.",
+   "pourquoi_faux": [
+    "Ce n'est pas le seuil.",
+    "",
+    "Sans rapport.",
+    "C'était l'ancien seuil européen."
+   ],
+   "rappel_cours": "Dispense de prospectus : moins de 8 M€.",
+   "source": "RG AMF, art. 211-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-032",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Investisseurs qualifiés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une offre réservée exclusivement à des investisseurs qualifiés nécessite-t-elle un prospectus ?",
+   "propositions": [
+    "Non, elle en est dispensée",
+    "Oui, toujours",
+    "Seulement en Bourse",
+    "Oui, s'ils sont plus de 10"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les offres adressées uniquement à des investisseurs qualifiés sont dispensées de prospectus.",
+   "pourquoi_faux": [
+    "",
+    "Elle en est dispensée.",
+    "Sans rapport.",
+    "Le nombre n'importe pas."
+   ],
+   "rappel_cours": "Investisseurs qualifiés : pas de prospectus.",
+   "source": "Règlement (UE) 2017/1129, art. 1 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-033",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Greenshoe",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que l'option de surallocation (greenshoe) ?",
+   "propositions": [
+    "Une garantie de cours",
+    "Un dividende majoré",
+    "Augmenter l'offre de 15 %",
+    "Une obligation verte"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'option de surallocation permet aux banques d'augmenter l'offre de 15 % au plus en cas de forte demande, souvent liée à la stabilisation.",
+   "pourquoi_faux": [
+    "Il n'y a pas de garantie.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Greenshoe : jusqu'à 15 % de plus.",
+   "source": "Règlement délégué (UE) 2016/1052",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-034",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Période de stabilisation",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Pendant combien de temps au plus après une introduction en bourse la stabilisation peut-elle avoir lieu ?",
+   "propositions": [
+    "7 jours",
+    "90 jours",
+    "1 an",
+    "30 jours"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La stabilisation est limitée à 30 jours calendaires à compter du début de la négociation.",
+   "pourquoi_faux": [
+    "Trop court.",
+    "Trop long.",
+    "Trop long.",
+    ""
+   ],
+   "rappel_cours": "Stabilisation : 30 jours.",
+   "source": "Règlement délégué (UE) 2016/1052, art. 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-035",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Lock-up",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un engagement de conservation (lock-up) lors d'une introduction ?",
+   "propositions": [
+    "Bloquer le cours",
+    "Ne pas vendre un temps",
+    "Acheter chaque jour",
+    "Fermer le marché"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les actionnaires historiques s'engagent à ne pas céder leurs titres pendant une période donnée, pour rassurer le marché.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Lock-up : interdiction temporaire de vendre.",
+   "source": "Notions de marché primaire",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-036",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Placement global",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lors d'une introduction, à qui s'adresse le placement global ?",
+   "propositions": [
+    "Aux seuls salariés",
+    "Aux institutionnels",
+    "Aux particuliers seuls",
+    "À l'État"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'introduction combine en général un placement global auprès des institutionnels et une offre à prix ouvert auprès des particuliers.",
+   "pourquoi_faux": [
+    "Ce n'est pas le cas.",
+    "",
+    "C'est l'offre à prix ouvert.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Placement global : institutionnels.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-037",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Prospectus de base",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quoi sert un prospectus de base ?",
+   "propositions": [
+    "Aux comptes annuels",
+    "À des émissions répétées",
+    "À la publicité",
+    "À une seule action"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le prospectus de base couvre un programme d'émissions ; chaque émission est complétée par des conditions définitives.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Sans rapport.",
+    "Ce n'est pas son usage."
+   ],
+   "rappel_cours": "Prospectus de base + conditions définitives.",
+   "source": "Règlement (UE) 2017/1129, art. 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-038",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Document d'enregistrement universel",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est l'intérêt d'un document d'enregistrement universel (URD) ?",
+   "propositions": [
+    "Supprimer le prospectus",
+    "Fixer le dividende",
+    "Accélérer les émissions",
+    "Remplacer les comptes"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'URD, déposé chaque année, décrit l'émetteur ; il peut servir de base à un prospectus et accélérer l'approbation (5 jours ouvrables pour un émetteur fréquent).",
+   "pourquoi_faux": [
+    "Il ne le supprime pas.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "URD : approbation accélérée.",
+   "source": "Règlement (UE) 2017/1129, art. 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-039",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Admission par cotation directe",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment s'appelle l'admission de titres existants à la cote sans émission ni cession préalable ?",
+   "propositions": [
+    "Une augmentation de capital",
+    "Une OPA",
+    "Un placement privé",
+    "Une cotation directe"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La cotation directe consiste à admettre des titres existants sur le marché sans opération de placement.",
+   "pourquoi_faux": [
+    "Aucune émission.",
+    "Sans rapport.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Cotation directe : sans placement.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-040",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Fourchette de prix",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans une introduction en bourse, qu'est-ce que la fourchette indicative de prix ?",
+   "propositions": [
+    "Le prix plancher fixé par l'AMF",
+    "Le cours de clôture du jour",
+    "Le prix garanti",
+    "L'intervalle de fixation du prix"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le prospectus indique une fourchette indicative ; le prix définitif est fixé à l'issue du book building.",
+   "pourquoi_faux": [
+    "L'AMF ne fixe pas le prix.",
+    "Sans rapport.",
+    "Il n'est pas garanti.",
+    ""
+   ],
+   "rappel_cours": "Fourchette indicative ; prix définitif après book building.",
+   "source": "Euronext",
    "a_verifier": false
   }
  ]
