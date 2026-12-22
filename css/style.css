@@ -200,3 +200,4 @@ a.card.chap:hover { border-color: var(--accent); }
 .toc ol { padding-left: 1.2rem; margin: .3rem 0 .8rem; }
 .toc li { margin: .2rem 0; }
 .notion summary .small { color: var(--muted); }
+.para { scroll-margin-top: 70px; }

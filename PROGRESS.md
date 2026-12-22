@@ -7,10 +7,10 @@
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
-| 4. Section Cours (demande du 22/12/2026) | en cours : chapitres 1 à 6 rédigés (24/54 paragraphes) |
+| 4. Section Cours (demande du 22/12/2026) | ✅ 12 chapitres, 54/54 paragraphes rédigés, 738 fiches notions couvrant les 1 000 questions |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** section Cours : rédiger dans `cours.json` « l'essentiel » et « à retenir » des chapitres 7 à 12 (paragraphes 7.1 à 12.4), puis tester (Playwright) et mettre à jour GUIDE.md.
+**Prochaine action :** aucune. Pistes possibles : vérifier les questions marquées a_verifier (chiffres 2026, dont les prélèvements sociaux cités au § 12.3 du cours) ; mettre à jour T10-028 et le § 10.2 du cours au passage à T+1 (11/10/2027).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -379,4 +379,6 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - « Fiches notions » générées automatiquement à partir de **toutes** les questions du paragraphe, regroupées par sous-thème (rappel de cours, explications, sources, bouton « S'entraîner sur cette notion »). La couverture de toutes les thématiques des questions est donc garantie, y compris pour les questions ajoutées plus tard.
 - Case « Paragraphe lu » (stockée dans localStorage, clé `lus`).
 - Lien « Revoir le cours » dans chaque correction.
-- Avancement de la rédaction de `cours.json` : chapitres 1 à 6 faits.
+- `cours.json` : 54/54 paragraphes rédigés (« L'essentiel » + « À retenir »), intro de chaque chapitre.
+- Contrôle Playwright : 12 chapitres affichés, 738 fiches notions, 1 000 questions rattachées à une fiche, aucune erreur JavaScript.
+- `tools/valider.py` vérifie que chaque paragraphe a sa synthèse. GUIDE.md documente la section.

@@ -23,6 +23,18 @@
   },
   "8": {
    "intro": "La gestion pour compte de tiers : acteurs (société de gestion, dépositaire, valorisateur), principes de construction d'un portefeuille, mesures de performance et de risque, cadre réglementaire (OPCVM, FIA, DIC), typologie des fonds, styles de gestion et finance durable (SFDR, taxonomie, labels, doctrine AMF)."
+  },
+  "9": {
+   "intro": "Où et comment les ordres sont exécutés : plateformes de négociation, phases de cotation d'Euronext, types d'ordres et leur validité, transparence imposée par MIF 2 et MiFIR, acteurs des marchés et identifiants des données de marché."
+  },
+  "10": {
+   "intro": "Ce qui se passe après la négociation : compensation par une contrepartie centrale, règlement-livraison chez le dépositaire central, conservation des titres, et les règlements qui encadrent ces infrastructures (EMIR, CSDR)."
+  },
+  "11": {
+   "intro": "Comment les entreprises lèvent des capitaux : augmentations de capital et droit préférentiel de souscription, émissions obligataires, introductions en bourse, offres au public et placements privés."
+  },
+  "12": {
+   "intro": "Les bases comptables et financières (bilan, compte de résultat, ratios), l'information des sociétés cotées et la fiscalité des placements des particuliers et des sociétés."
   }
  },
  "paragraphes": {
@@ -566,6 +578,163 @@
     "Label ISR 2024 : sélectivité 30 %, exclusions fossiles.",
     "Noms de fonds ESMA : 80 % + exclusions PAB/CTB.",
     "Scopes : 1 direct, 2 énergie, 3 chaîne de valeur."
+   ]
+  },
+  "9.1": {
+   "essentiel": [
+    "MIF 2 distingue trois **plateformes multilatérales** aux règles non discrétionnaires pour les deux premières : le **marché réglementé** (Euronext Paris), le **système multilatéral de négociation** (SMN ou MTF, comme Euronext Growth) et le **système organisé de négociation** (OTF, exécution discrétionnaire, interdit pour les actions). L'**internalisateur systématique** négocie de façon bilatérale, pour compte propre, les ordres de ses clients hors plateforme. Les transactions de **gré à gré** exposent au risque de contrepartie. Les plateformes opaques (dark pools) n'affichent pas les ordres avant exécution, grâce aux dérogations de transparence.",
+    "Sur **Euronext Paris**, les valeurs liquides cotent **en continu** de 9 h à 17 h 30 : pré-ouverture puis fixing d'ouverture, continu, pré-clôture puis fixing de clôture (17 h 35), et phase de négociation au dernier cours (trading at last). Les valeurs moins liquides cotent par **fixings**. Le carnet d'ordres applique la **priorité prix, puis temps**. Si le cours franchit un seuil de variation, la cotation est réservée (interruption temporaire) ; Euronext peut suspendre un titre, notamment à la demande de l'AMF. Les pas de cotation (tick sizes) sont harmonisés par MIF 2. Pour un client de détail, la meilleure exécution s'apprécie en coût total ; l'exécution hors plateforme suppose son consentement exprès."
+   ],
+   "a_retenir": [
+    "MR et SMN : non discrétionnaires ; OTF : discrétionnaire, pas d'actions ; IS : bilatéral.",
+    "Euronext : continu 9 h - 17 h 30, fixing de clôture 17 h 35.",
+    "Carnet : priorité prix, puis temps.",
+    "Réservation : interruption si seuil de variation franchi."
+   ]
+  },
+  "9.2": {
+   "essentiel": [
+    "Les principaux **types d'ordres** : l'ordre **au marché** est prioritaire mais son prix n'est pas maîtrisé ; l'ordre **à cours limité** fixe un prix maximal à l'achat ou minimal à la vente, et peut n'être exécuté que partiellement ; l'ordre **à la meilleure limite** prend la meilleure offre opposée, le solde devenant un ordre limité à ce prix. L'ordre **à seuil de déclenchement** devient un ordre au marché dès que le seuil est atteint (stop loss à la vente, ou achat sur franchissement à la hausse) : en cas de décalage brutal des cours, il peut être exécuté bien en deçà du seuil. L'ordre **à plage de déclenchement** ajoute une limite : le prix est protégé, l'exécution n'est pas garantie.",
+    "Conditions et validité : **jour** (annulé à la clôture), **à date déterminée** (un an au plus), **à révocation**. Conditions d'exécution : exécuter et éliminer (exécution partielle immédiate, solde annulé), tout ou rien, quantité cachée (iceberg). Le **SRD** (service de règlement différé) reporte le règlement et la livraison au jour de liquidation de fin de mois, moyennant une commission ; il procure un effet de levier et la position peut être prorogée moyennant des frais."
+   ],
+   "a_retenir": [
+    "Au marché : priorité, prix non maîtrisé. Limité : prix maîtrisé, exécution non garantie.",
+    "Seuil : devient au marché ; plage : seuil + limite.",
+    "Validité : jour, date déterminée (≤ 1 an), à révocation.",
+    "SRD : règlement en fin de mois, levier, prorogation payante."
+   ]
+  },
+  "9.3": {
+   "essentiel": [
+    "La **transparence pré-négociation** porte sur les prix et quantités proposés (profondeur du carnet), sans l'identité des intervenants ; la **transparence post-négociation** porte sur le prix, le volume et l'heure des transactions exécutées, publiés en temps quasi réel (dans la minute pour les actions). Des **dérogations** pré-négociation existent (ordres de taille élevée, prix de référence, transactions négociées, systèmes de gestion des ordres) ; la négociation sous dérogation de prix de référence est plafonnée (7 %). Une **publication différée** est possible pour les transactions de grande taille.",
+    "Les transactions de gré à gré sont publiées par un **APA** (dispositif de publication agréé). Les transactions sont **déclarées au régulateur** en J+1, éventuellement via un ARM. La révision de MiFIR met en place un système consolidé de publication (consolidated tape) par classe d'actifs."
+   ],
+   "a_retenir": [
+    "Pré : prix et quantités ; post : prix, volume, heure.",
+    "Post-négociation actions : dans la minute.",
+    "APA : publication ; ARM : déclaration au régulateur.",
+    "Dérogations : taille élevée, prix de référence, négociées, gestion des ordres."
+   ]
+  },
+  "9.4": {
+   "essentiel": [
+    "Seuls les **membres** admis par l'opérateur de marché (PSI, banques) passent des ordres ; les investisseurs passent par eux. Les **teneurs de marché** affichent en permanence des prix à l'achat et à la vente et apportent de la liquidité ; un PSI qui mène une stratégie algorithmique de tenue de marché conclut un accord avec la plateforme. Le **contrat de liquidité**, pratique de marché admise, permet à un émetteur de mandater un PSI pour assurer la liquidité et la régularité des cotations de son titre, sans jamais orienter le cours.",
+    "La **négociation algorithmique**, et en particulier à **haute fréquence** (faible latence, nombreux messages), est encadrée : contrôles, tests, capacité d'arrêt, notification à l'autorité. Le **courtier** agit pour le compte de ses clients ; le négociateur pour compte propre engage ses capitaux ; l'**arbitragiste** exploite les écarts de prix et contribue à les réduire."
+   ],
+   "a_retenir": [
+    "Membres de marché : PSI et banques.",
+    "Contrat de liquidité : pratique admise, jamais orienter les cours.",
+    "HFT : algorithmes encadrés par MIF 2.",
+    "Broker : pour compte de tiers ; dealer : compte propre."
+   ]
+  },
+  "9.5": {
+   "essentiel": [
+    "Les instruments et les acteurs sont identifiés par des codes normalisés : l'**ISIN** (12 caractères) identifie un instrument, le **LEI** (20 caractères) une entité juridique (« no LEI, no trade » pour une personne morale), le **MIC** (4 caractères) une plateforme (XPAR pour Euronext Paris), le **CFI** la catégorie de l'instrument ; le mnémonique (ticker) est un code court propre à la plateforme.",
+    "Les **données de marché** en temps réel sont payantes ; elles deviennent gratuites après un différé de 15 minutes. Les **indices** (CAC 40, Euribor…) sont calculés par des administrateurs encadrés par le règlement Benchmark (BMR)."
+   ],
+   "a_retenir": [
+    "ISIN : instrument ; LEI : entité ; MIC : plateforme ; CFI : catégorie.",
+    "Données gratuites après 15 minutes.",
+    "BMR : administrateurs d'indices."
+   ]
+  },
+  "10.1": {
+   "essentiel": [
+    "La **contrepartie centrale** (CCP, chambre de compensation : LCH SA, Euronext Clearing) s'interpose par **novation** entre acheteur et vendeur : elle devient l'acheteur de tout vendeur et le vendeur de tout acheteur. Elle calcule des positions nettes (compensation), ce qui réduit les flux et les risques. Elle se protège par des **marges initiales**, des **marges de variation** quotidiennes et un **fonds de défaillance**, mobilisés selon une cascade. Ses adhérents sont des membres compensateurs individuels ou généraux. **EMIR** impose la compensation centrale des dérivés de gré à gré standardisés et la déclaration de tous les dérivés à un **référentiel central**.",
+    "Le **dépositaire central** (Euroclear France, et à l'international Euroclear Bank et Clearstream) assure la fonction notariale (concordance entre titres émis et titres en circulation), tient les comptes des participants et opère le règlement-livraison ; il est encadré par **CSDR**. Il permet l'identification des actionnaires au porteur (TPI). Le **teneur de compte-conservateur** tient les comptes-titres des clients (service connexe), traite les opérations sur titres (dividendes, coupons) et sépare les avoirs des clients des siens ; en cas de défaillance, la garantie des titres du FGDR (70 000 €) complète la ségrégation. Les titres au nominatif pur sont tenus par l'émetteur. Le **dépositaire d'OPC** conserve les actifs et contrôle la régularité, indépendamment de la société de gestion. Le règlement espèces se fait de préférence en monnaie de banque centrale."
+   ],
+   "a_retenir": [
+    "CCP : novation, compensation, marges, fonds de défaillance.",
+    "EMIR : compensation des dérivés OTC standardisés + déclaration à un référentiel central.",
+    "Dépositaire central : fonction notariale, règlement-livraison (CSDR).",
+    "Teneur de compte : ségrégation ; FGDR titres 70 000 €."
+   ]
+  },
+  "10.2": {
+   "essentiel": [
+    "Une transaction suit la chaîne **négociation → compensation → règlement-livraison → conservation**. En France : négociation sur Euronext, compensation par LCH SA, règlement-livraison chez Euroclear France sur la plateforme européenne **T2S** de l'Eurosystème. Les titres sont dématérialisés depuis 1984.",
+    "Le **règlement-livraison** se fait en **livraison contre paiement** (DVP), qui garantit la simultanéité des transferts et supprime le risque en principal ; le franco de paiement (FOP) transfère des titres sans paiement. Le cycle de règlement est de **T+2** dans l'Union fin 2026 ; le passage à **T+1** est prévu le 11 octobre 2027 (les États-Unis y sont passés en 2024). CSDR prévoit des **pénalités** quotidiennes en cas de défaut de livraison."
+   ],
+   "a_retenir": [
+    "Négociation → compensation → règlement-livraison → conservation.",
+    "DVP : simultanéité, pas de risque en principal.",
+    "T+2 aujourd'hui ; T+1 au 11/10/2027.",
+    "CSDR : pénalités de retard."
+   ]
+  },
+  "11.1": {
+   "essentiel": [
+    "Sur le **marché primaire**, les émetteurs lèvent des fonds ; la liquidité du marché secondaire facilite ces émissions. Une **augmentation de capital** en numéraire crée des actions nouvelles émises à un prix comprenant le nominal et une **prime d'émission** ((prix − nominal) × nombre de titres). Une augmentation par **incorporation de réserves** (actions gratuites) ne modifie pas les capitaux propres.",
+    "Le **droit préférentiel de souscription** (DPS) permet aux actionnaires de souscrire en priorité, au prorata, et les protège contre la dilution ; il est négociable, et la souscription reste ouverte au moins 5 jours de bourse. Valeur théorique : cours ex-droit = (N × cours + n × prix d'émission) / (N + n) et DPS = cours avant − cours ex-droit. En cas de suppression du DPS, un délai de priorité, non négociable, peut être accordé. Les banques peuvent garantir la bonne fin d'une émission par une **prise ferme** ; un placement accéléré (ABB) cède ou émet des titres en quelques heures auprès d'institutionnels."
+   ],
+   "a_retenir": [
+    "Prime d'émission = (prix − nominal) × nombre de titres.",
+    "DPS : négociable, anti-dilution, 5 jours de bourse au moins.",
+    "Cours ex-droit = (N × C + n × P) / (N + n).",
+    "Prise ferme : garantie de bonne fin."
+   ]
+  },
+  "11.2": {
+   "essentiel": [
+    "Une **introduction en bourse** comporte en général une **offre à prix ouvert** (OPO) destinée aux particuliers, dans une fourchette de prix, et un **placement global** auprès des institutionnels, construit par book-building. L'**option de surallocation** (green shoe) permet d'augmenter l'offre de 15 % au plus ; la **stabilisation** du cours est possible pendant 30 jours. Les actionnaires historiques prennent souvent un engagement de conservation (**lock-up**, souvent 180 jours ou plus). Euronext Growth est un SMN destiné aux PME ; MAR s'y applique.",
+    "Une **offre au public** exige en principe un **prospectus** approuvé par l'AMF (10 jours ouvrables, 20 pour un premier émetteur), valable 12 mois et complété par un supplément en cas de fait nouveau significatif, ce qui ouvre un droit de rétractation. Le **placement privé**, réservé aux investisseurs qualifiés ou à moins de 150 personnes non qualifiées par État membre, en est dispensé."
+   ],
+   "a_retenir": [
+    "OPO : particuliers ; placement global : institutionnels.",
+    "Green shoe : 15 % ; stabilisation : 30 jours ; lock-up.",
+    "Prospectus : approbation en 10 jours ouvrables (20 pour une première offre), validité 12 mois.",
+    "Placement privé : dispense de prospectus."
+   ]
+  },
+  "12.1": {
+   "essentiel": [
+    "Le **bilan** est une photographie du patrimoine : l'actif (emplois : immobilisations, stocks, créances, trésorerie) est toujours égal au passif (ressources : capitaux propres, provisions, dettes). Le résultat de l'exercice s'ajoute aux capitaux propres. Le **compte de résultat** retrace l'activité de l'exercice : résultat d'exploitation, puis résultat financier, exceptionnel, participation et impôt jusqu'au **résultat net**. L'**EBE** (proche de l'EBITDA) mesure la performance avant amortissements, résultat financier et impôt. L'**amortissement** (linéaire : valeur / durée) est une charge non décaissée ; une **provision** constate un risque probable ; le **goodwill** (prix payé − juste valeur des actifs nets) n'est pas amorti en IFRS mais testé chaque année.",
+    "Ratios : **BFR** = stocks + créances clients − dettes fournisseurs ; trésorerie = fonds de roulement − BFR ; **CAF** ≈ résultat net + dotations nettes ; **dette nette** = dettes financières − trésorerie ; **gearing** = dette nette / capitaux propres ; **ROE** = résultat net / capitaux propres ; **marge nette** = résultat net / chiffre d'affaires ; **PER** = cours / BPA ; **rendement** = dividende / cours."
+   ],
+   "a_retenir": [
+    "Actif = passif ; le résultat rejoint les capitaux propres.",
+    "BFR = stocks + clients − fournisseurs.",
+    "Gearing = dette nette / capitaux propres ; ROE = RN / CP.",
+    "Amortissement : charge non décaissée."
+   ]
+  },
+  "12.2": {
+   "essentiel": [
+    "Les sociétés cotées sur un marché réglementé publient une **information périodique** : rapport financier annuel dans les 4 mois de la clôture, rapport semestriel dans les 3 mois ; l'information trimestrielle n'est plus obligatoire. Leurs comptes consolidés sont établis en normes IFRS et certifiés par deux commissaires aux comptes. L'**information permanente** impose de publier dès que possible toute information privilégiée, avec un différé possible sous conditions strictes.",
+    "Tout investisseur qui franchit les **seuils** de 5 %, 10 %, 15 %, 20 %, 25 %, 30 %, 1/3, 50 %, 2/3, 90 % et 95 % du capital ou des droits de vote le déclare à la société et à l'AMF dans les 4 jours de négociation ; à 10, 15, 20 et 25 %, il déclare aussi ses **intentions** pour les 6 mois à venir. Le franchissement de **30 %** oblige à déposer une **offre publique**. Les dirigeants déclarent leurs transactions sous 3 jours ouvrés au-delà de 20 000 € par an."
+   ],
+   "a_retenir": [
+    "Rapport annuel : 4 mois ; semestriel : 3 mois ; trimestriel facultatif.",
+    "Seuils dès 5 % ; déclaration sous 4 jours de négociation.",
+    "Déclaration d'intention : 10, 15, 20, 25 %.",
+    "Offre obligatoire : 30 %."
+   ]
+  },
+  "12.3": {
+   "essentiel": [
+    "Les revenus et plus-values mobiliers des particuliers sont soumis au **prélèvement forfaitaire unique** (PFU) : 12,8 % d'impôt sur le revenu plus les prélèvements sociaux (17,2 %, relevés par la loi de financement de la Sécurité sociale pour 2026 sur la plupart des revenus du capital : point à vérifier). Sur option **globale, annuelle et irrévocable**, ils sont imposés au **barème progressif**, avec un abattement de 40 % sur les dividendes et une CSG partiellement déductible (6,8 points). Les moins-values s'imputent sur les plus-values de même nature et sont reportables 10 ans.",
+    "Enveloppes : le **PEA** (un par personne, 150 000 € de versements ; PEA-PME 225 000 € avec plafond global commun) exonère d'impôt sur le revenu les gains après 5 ans, hors prélèvements sociaux ; avant 5 ans, un retrait entraîne en principe la clôture. L'**assurance vie** de plus de 8 ans bénéficie d'un abattement annuel de 4 600 € (9 200 € pour un couple) puis d'un taux de 7,5 % (12,8 % pour la part des primes au-delà de 150 000 €).",
+    "Patrimoine : l'**IFI** frappe le patrimoine immobilier net supérieur à 1,3 M€ (les valeurs mobilières non immobilières en sont exclues). La plus-value sur la résidence principale est exonérée ; les autres plus-values immobilières sont imposées à 19 % plus prélèvements sociaux. Le micro-foncier s'applique jusqu'à 15 000 € de loyers bruts avec un abattement de 30 %. Chaque parent peut donner 100 000 € à chaque enfant tous les 15 ans en franchise de droits. En démembrement, l'usufruit est évalué selon l'âge de l'usufruitier (40 % de 61 à 70 ans)."
+   ],
+   "a_retenir": [
+    "PFU : 12,8 % + prélèvements sociaux ; option barème globale et annuelle (abattement de 40 %).",
+    "PEA : 150 000 € ; exonération d'IR après 5 ans.",
+    "Assurance vie > 8 ans : 4 600 / 9 200 €.",
+    "IFI : immobilier net > 1,3 M€.",
+    "Donation : 100 000 € par parent et par enfant tous les 15 ans."
+   ]
+  },
+  "12.4": {
+   "essentiel": [
+    "L'**impôt sur les sociétés** est au taux normal de 25 %, avec un taux réduit de 15 % jusqu'à 42 500 € de bénéfice pour les PME éligibles. Il est payé par quatre acomptes trimestriels et un solde. Les déficits sont reportables en avant sans limite de durée (imputation annuelle limitée à 1 M€ plus 50 % du bénéfice excédentaire) ou, sur option, en arrière sur l'exercice précédent dans la limite de 1 M€.",
+    "Les dividendes reçus d'une filiale détenue à au moins 5 % depuis 2 ans bénéficient du **régime mère-fille** : exonération, sauf une quote-part de frais et charges de 5 %. Les plus-values sur **titres de participation** détenus depuis au moins 2 ans sont exonérées, sauf une quote-part de 12 % ; celles sur titres de placement sont imposées au taux normal. L'**intégration fiscale** permet de compenser les résultats d'un groupe détenu à au moins 95 %."
+   ],
+   "a_retenir": [
+    "IS : 25 % ; 15 % jusqu'à 42 500 € pour les PME.",
+    "Mère-fille : 5 %, 2 ans, quote-part de 5 %.",
+    "Titres de participation > 2 ans : quote-part de 12 %.",
+    "Intégration fiscale : 95 %."
    ]
   }
  }

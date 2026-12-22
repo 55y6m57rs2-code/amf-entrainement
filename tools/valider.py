@@ -159,6 +159,23 @@ def main():
         n, k, c = par_t[t]
         alerte = "  ← distracteurs à durcir" if n and (k / n > 0.25 or c / n > 0.25) else ""
         print(f"  T{t:>2} longue {k:>3}/{n:<3} ({100 * k / n:.0f} %) · courte {c:>3} ({100 * c / n:.0f} %)" + alerte)
+    # Cours (cours.json) : chaque paragraphe du programme doit avoir sa synthèse
+    cpath = ROOT / "cours.json"
+    if cpath.exists():
+        try:
+            cours = json.loads(cpath.read_text(encoding="utf-8"))
+            cp = cours.get("paragraphes", {})
+            manque = [p["id"] for p in cfg["paragraphes"] if not cp.get(p["id"], {}).get("essentiel")]
+            inconnus = [k for k in cp if k not in para]
+            print(f"\nCours : {len(cp)} paragraphes rédigés sur {len(cfg['paragraphes'])}")
+            if manque:
+                avert.append("cours.json : paragraphes sans « essentiel » : " + ", ".join(manque))
+            for k in inconnus:
+                erreurs.append(f"cours.json : paragraphe inconnu {k}")
+        except json.JSONDecodeError as e:
+            erreurs.append(f"cours.json illisible : {e}")
+    else:
+        avert.append("cours.json absent : la section Cours n'affichera que les fiches notions")
     verif = [q for q in qs if q.get("a_verifier")]
     print(f"\nQuestions « à vérifier » : {len(verif)}")
     for q in verif:

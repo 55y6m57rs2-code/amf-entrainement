@@ -74,3 +74,19 @@ git add questions.json && git commit -m "Ajout de questions" && git push
 
 ## 4. Mettre à jour le programme
 Si l'AMF modifie le programme (nombre de questions par paragraphe, catégories), il faut modifier `config.json`. L'examen blanc tire ses questions selon ces nombres. Relancer ensuite `python3 tools/valider.py`.
+
+## Section Cours
+
+- Accès : menu **Cours**. La page liste un chapitre par thème. Chaque chapitre se lit paragraphe par paragraphe, dans l'ordre du programme AMF.
+- Pour chaque paragraphe, le site affiche :
+  - **L'essentiel** et **À retenir** : la synthèse rédigée, stockée dans `cours.json` ;
+  - **Chiffres clés** : calculés automatiquement à partir des questions de type « chiffre » ;
+  - **Fiches notions** : générées automatiquement à partir de toutes les questions du paragraphe, regroupées par sous-thème. Chaque fiche reprend le rappel de cours, les explications et les sources, avec un bouton pour s'entraîner sur cette notion.
+- Une question ajoutée à `questions.json` apparaît automatiquement dans la fiche de son sous-thème : le cours couvre toujours toute la banque.
+- Pour modifier une synthèse, éditez `cours.json`. La structure est `{"chapitres": {"7": {"intro": "..."}}, "paragraphes": {"7.1": {"essentiel": ["§1", "§2"], "a_retenir": ["...", "..."]}}}`. Pour mettre un passage en gras, entourez-le de `**double astérisque**`.
+- `python3 tools/valider.py` vérifie que chaque paragraphe du programme a sa synthèse.
+- Méthode conseillée :
+  1. lire un paragraphe ;
+  2. cliquer « S'entraîner sur ce paragraphe » ;
+  3. revenir aux fiches marquées « à revoir » ;
+  4. cocher « Paragraphe lu ».
