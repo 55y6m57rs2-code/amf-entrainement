@@ -6,10 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
-| 2 bis. Extension à 1 000 questions | en cours : 897/1000 (lots 10 à 14 faits ; lot 15 T1 : A en relecture) |
+| 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** lot 15 (T1 +55) : sous-lot A (1.1 à 1.3, T01-056 à 087) intégré, relecture à l'aveugle en cours ; sous-lot B (1.5.1 +8, 1.5.2 +8, 1.8 +7, T01-088 à 110) à rédiger. Ensuite T9 (+30), T12 (+25), T10 (+15) et T11 (+10).
+**Prochaine action :** aucune : la banque compte 1 000 questions, toutes relues. Pistes possibles : vérifier les questions marquées a_verifier (chiffres 2026), mettre à jour T10-028 au passage à T+1 (11/10/2027).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -91,7 +91,7 @@
 ## Banque de questions
 | Thème | Questions | Lots |
 |---|---|---|
-| T1 | 87 | exemples (durcis) + lot 4 + lot 15 |
+| T1 | 110 | exemples (durcis) + lot 4 + lot 15 |
 | T2 | 60 | exemples (durcis) + lot 5 + lot 10 |
 | T3 | 40 | exemples (durcis) + lot 5 + lot 10 |
 | T4 | 30 | exemples (durcis) + lot 5 + lot 10 |
@@ -99,11 +99,11 @@
 | T6 | 190 | exemples + lot 1 + lot 12 |
 | T7 | 160 | exemples (durcis) + lot 3 + lot 13 |
 | T8 | 190 | exemples (durcis) + lot 2 + lot 14 |
-| T9 | 30 | exemples (durcis) + lot 7 |
-| T10 | 15 | exemples (durcis) + lot 9 |
-| T11 | 10 | exemples (durcis) + lot 9 |
-| T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **897** (301 A, 596 C) | |
+| T9 | 60 | exemples (durcis) + lot 7 + lots 16-18 |
+| T10 | 30 | exemples (durcis) + lot 9 + lots 16-18 |
+| T11 | 20 | exemples (durcis) + lot 9 + lots 16-18 |
+| T12 | 50 | exemples (durcis) + lot 8 + lots 16-18 |
+| **Total** | **1000** (310 A, 690 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -268,6 +268,32 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - gouvernance : loi Copé-Zimmermann, index d'égalité.
 - Relecture à l'aveugle : 44/44, 26/26, 25/25. Retouches : T08-129 (réécrit, car il doublait T07-067), T08-172.
 - À vérifier : T08-096, T08-120, T08-125, T08-141, T08-154, T08-167, T08-179, T08-180, T08-188.
+
+## Extension, lots 15 à 18 : T1 +55, T9 +30, T12 +25, T10 +15, T11 +10 (banque complète : 1 000 questions)
+- T1 (T01-056 à 110) :
+  - AMF : président, plafond de 100 M€, médiateur, composition administrative, RG homologué, financement, CCSF, pratiques commerciales contrôlées par l'ACPR ;
+  - Europe : sièges de l'ESMA et de l'EIOPA, CERS, initiative de la Commission, niveaux 2 et 3, supervision directe, UEI ;
+  - international : LCR, ratio de levier, BRI, MMoU de l'OICV ;
+  - intermédiaires : CIF (RC pro, fonds des clients, compétence), démarchage, conseil indépendant, agent lié, succursale, IOBSP, courtier, établissement de paiement, agrément des EI, SGP ;
+  - économie : récession, taux réel, Maastricht, inflation sous-jacente, PMI, chômage BIT, BCE, déflation ;
+  - marchés : change, Forex, carry trade, spread OAT-Bund, fuite vers la qualité, primaire et secondaire, MES, couverture ;
+  - juridique : catégories de titres, parts de SARL, RTO, prise ferme, SMN, DEEP, compte propre.
+- T9 (T09-031 à 060) :
+  - Euronext : horaires, priorité prix-temps, trading at last, gré à gré, dark pools, SMN, suspension, tick size ;
+  - ordres : jour, date déterminée, FAK, iceberg, SRD et prorogation, ordre limité partiel, seuil d'achat, gap sur un stop ;
+  - transparence : publication dans la minute, publication différée, APA, consolidated tape, volume cap ;
+  - participants : algorithmes, arbitrage, broker et dealer, accord de tenue de marché ;
+  - données : CFI, MIC, ticker, BMR.
+- T12 (T12-026 à 050) :
+  - comptabilité : BFR, CAF, soldes intermédiaires, gearing, provisions, amortissement, goodwill, marge nette ;
+  - information : trimestriel facultatif, déclaration d'intention, offre obligatoire à 30 %, deux CAC, transactions des dirigeants ;
+  - fiscalité des particuliers : abattement de 40 %, option globale, PEA après 5 ans, résidence principale, donation de 100 000 €, micro-foncier, article 669, CSG déductible ;
+  - IS : déficits, intégration fiscale à 95 %, acomptes, titres de placement.
+- T10 (T10-016 à 030) : LCH et Euronext Clearing, référentiels centraux, membres compensateurs, marges, ICSD, CSDR, TPI, OST, monnaie de banque centrale, cascade de défaillance, chaîne de traitement, dématérialisation de 1984, T+2, FOP, compensation nette.
+- T11 (T11-011 à 020) : incorporation de réserves, prime d'émission, délai de 5 jours de bourse, ABB, délai de priorité, validité du prospectus (12 mois), délai d'approbation (10 jours ouvrables), stabilisation (30 jours), OPO, supplément au prospectus.
+- Relecture à l'aveugle : 32/32, 23/23, 30/30, 25/25 et 25/25 (T10-T11). Retouches : T01-057, T01-070, T01-088, T09-052, T12-034 (réécrit, car il doublait T12-013), T12-046, T10-030, T10-028.
+- À vérifier : T11-013 (délai DPS), T10-016 (Euronext Clearing).
+- Contrôle Playwright : 1 000 questions chargées ; l'examen blanc affiche « Question 1/120 » et 2:00:00 ; aucune erreur JavaScript.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.

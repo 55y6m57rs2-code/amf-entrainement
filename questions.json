@@ -26662,7 +26662,7 @@
    "sous_theme": "Date de règlement",
    "type": "calcul",
    "difficulte": 2,
-   "enonce": "Une action est achetée le lundi sur Euronext Paris, en régime T+2. Quand a lieu, sauf jour férié, le règlement-livraison ?",
+   "enonce": "Une action est achetée le lundi sur Euronext Paris, en régime T+2 (applicable fin 2026). Quand a lieu, sauf jour férié, le règlement-livraison ?",
    "propositions": [
     "Le lundi",
     "Le mercredi",
@@ -26716,7 +26716,7 @@
    "sous_theme": "Rôle de la compensation",
    "type": "piege",
    "difficulte": 2,
-   "enonce": "Un intermédiaire achète 1 000 titres X puis en vend 800 dans la journée. Que livre-t-il après compensation ?",
+   "enonce": "Un intermédiaire achète 1 000 titres X puis en vend 800 dans la journée. Quelle est sa position à régler après compensation ?",
    "propositions": [
     "Il reçoit 200 titres nets",
     "Il livre 200 titres",
@@ -26814,7 +26814,7 @@
    ],
    "rappel_cours": "DPS : souscription ouverte au moins 5 jours de bourse.",
    "source": "C. com., art. R. 225-120",
-   "a_verifier": false
+   "a_verifier": true
   },
   {
    "id": "T11-014",
