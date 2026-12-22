@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-1"
+  "lot": "theme-9"
  },
  "questions": [
   {
@@ -24234,7 +24234,7 @@
    "difficulte": 1,
    "enonce": "Comment définit-on couramment une récession technique ?",
    "propositions": [
-    "Deux trimestres de baisse du PIB",
+    "Deux trimestres consécutifs de recul",
     "Une baisse de la bourse de 20 %",
     "Une inflation supérieure à 2 %",
     "Une hausse du chômage sur un mois"
@@ -24843,6 +24843,816 @@
    ],
    "rappel_cours": "Compte propre : transactions sur ses propres capitaux.",
    "source": "C. mon. fin., art. L. 321-1 et D. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-031",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Horaires",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Sur Euronext Paris, entre quelles heures se déroule la séance de cotation en continu des actions les plus liquides ?",
+   "propositions": [
+    "De 10 h à 16 h",
+    "De 8 h à 20 h",
+    "De 9 h à 12 h",
+    "De 9 h à 17 h 30"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Après un fixing d'ouverture à 9 h, préparé par une phase de pré-ouverture, les titres liquides cotent en continu jusqu'à 17 h 30. Suivent le fixing de clôture, vers 17 h 35, et une phase de négociation au dernier cours jusqu'à 17 h 40.",
+   "pourquoi_faux": [
+    "10 h à 16 h est trop restreint.",
+    "8 h à 20 h ne correspond pas aux horaires d'Euronext Paris.",
+    "La séance ne s'arrête pas à midi.",
+    ""
+   ],
+   "rappel_cours": "Euronext Paris : continu de 9 h à 17 h 30, fixing de clôture à 17 h 35.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-032",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Priorité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans un carnet d'ordres central, quelle règle détermine l'ordre d'exécution des ordres ?",
+   "propositions": [
+    "La priorité au client le plus important",
+    "La priorité aux ordres de vente",
+    "Le prix, puis l'heure d'arrivée",
+    "Un tirage au sort"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les ordres sont classés d'abord par prix (le plus haut à l'achat, le plus bas à la vente), puis, à prix égal, par heure d'arrivée dans le carnet.",
+   "pourquoi_faux": [
+    "La taille du client ne donne pas de priorité.",
+    "Achats et ventes ne sont pas hiérarchisés entre eux.",
+    "",
+    "L'exécution n'est pas aléatoire."
+   ],
+   "rappel_cours": "Carnet : priorité prix, puis temps.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-033",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Négociation au dernier cours",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Sur Euronext, à quoi sert la phase de « trading at last » qui suit le fixing de clôture ?",
+   "propositions": [
+    "À négocier à n'importe quel prix",
+    "À annuler tous les ordres",
+    "À fixer le cours d'ouverture du lendemain",
+    "À négocier au seul cours de clôture"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pendant quelques minutes après le fixing de clôture, les ordres peuvent être exécutés uniquement au cours de clôture, ce qui permet de compléter des transactions à ce prix de référence.",
+   "pourquoi_faux": [
+    "Les échanges se font au seul cours de clôture.",
+    "Les ordres ne sont pas tous annulés.",
+    "Le cours d'ouverture est fixé le lendemain.",
+    ""
+   ],
+   "rappel_cours": "Trading at last : échanges au cours de clôture.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-034",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Gré à gré",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel risque supporte particulièrement un investisseur qui traite de gré à gré, sans contrepartie centrale ?",
+   "propositions": [
+    "Le seul risque d'inflation",
+    "Le risque de suspension de cotation",
+    "Aucun risque",
+    "Le risque de contrepartie"
+   ],
+   "bonne_reponse": 3,
+   "explication": "En l'absence de chambre de compensation, chaque partie dépend de la solvabilité de l'autre. C'est pourquoi EMIR impose la compensation centrale de certains dérivés et des échanges de garanties pour les autres.",
+   "pourquoi_faux": [
+    "L'inflation n'est pas le risque spécifique.",
+    "Une transaction de gré à gré n'est pas cotée.",
+    "Le gré à gré comporte des risques.",
+    ""
+   ],
+   "rappel_cours": "Gré à gré : risque de contrepartie.",
+   "source": "Règlement (UE) n° 648/2012 (EMIR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-035",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Dark pools",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'appelle-t-on une plateforme opaque (dark pool) ?",
+   "propositions": [
+    "Un marché réservé aux crypto-actifs",
+    "Une plateforme illégale",
+    "Une plateforme sans affichage des ordres",
+    "Un marché ouvert la nuit"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une plateforme opaque n'affiche pas les ordres avant leur exécution, grâce aux dérogations à la transparence pré-négociation. Elle permet de traiter des blocs sans influencer le marché ; les transactions restent publiées après coup.",
+   "pourquoi_faux": [
+    "Ils ne sont pas réservés aux crypto-actifs.",
+    "Les dark pools peuvent être autorisés, sous dérogation.",
+    "",
+    "Le terme ne renvoie pas aux horaires."
+   ],
+   "rappel_cours": "Dark pool : pas de transparence pré-négociation.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-036",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Exploitants de SMN",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui peut exploiter un système multilatéral de négociation (SMN) ?",
+   "propositions": [
+    "Un PSI ou un opérateur de marché",
+    "Tout particulier inscrit",
+    "L'AMF directement",
+    "Uniquement la BCE"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un SMN peut être exploité par une entreprise d'investissement, un établissement de crédit agréé pour ce service ou un opérateur de marché. Euronext Growth est un exemple de SMN exploité par Euronext.",
+   "pourquoi_faux": [
+    "",
+    "Un agrément est nécessaire.",
+    "L'AMF régule, elle n'exploite pas de plateforme.",
+    "La BCE n'exploite pas de SMN."
+   ],
+   "rappel_cours": "SMN : exploité par un PSI ou un opérateur de marché.",
+   "source": "Directive 2014/65/UE, art. 5 et 18",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-037",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Suspension",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui peut suspendre la cotation d'une action sur Euronext Paris ?",
+   "propositions": [
+    "Tout actionnaire",
+    "Seul l'émetteur",
+    "Euronext, ou l'AMF par demande",
+    "Seul le ministre de l'Économie"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'opérateur de marché peut suspendre la cotation, notamment dans l'attente de la publication d'une information importante. L'AMF peut aussi lui demander de suspendre la négociation d'un instrument.",
+   "pourquoi_faux": [
+    "Un actionnaire ne peut pas suspendre la cotation.",
+    "L'émetteur peut la demander, mais la décision revient à l'opérateur.",
+    "",
+    "Le ministre n'est pas compétent."
+   ],
+   "rappel_cours": "Suspension : opérateur de marché ou demande de l'AMF.",
+   "source": "C. mon. fin., art. L. 421-15",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-038",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Pas de cotation",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que fixe le régime européen des « pas de cotation » (tick sizes) ?",
+   "propositions": [
+    "L'écart de prix minimal",
+    "La durée de la séance",
+    "Les frais de courtage",
+    "Le prix maximal d'une action"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le pas de cotation est la plus petite variation de prix autorisée pour un instrument. MIF 2 l'harmonise en fonction de la liquidité du titre et de son prix, afin d'éviter une course à la décimale entre plateformes.",
+   "pourquoi_faux": [
+    "",
+    "Il ne fixe pas les horaires.",
+    "Il ne fixe pas les frais.",
+    "Il ne plafonne pas les prix."
+   ],
+   "rappel_cours": "Tick size : écart de prix minimal, harmonisé par MIF 2.",
+   "source": "Règlement délégué (UE) 2017/588",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-039",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre jour",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Combien de temps un ordre « jour » est-il valable ?",
+   "propositions": [
+    "Une semaine de bourse",
+    "Jusqu'à son exécution",
+    "Jusqu'à la clôture",
+    "Un an au maximum"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ordre jour est valable uniquement pendant la séance au cours de laquelle il est transmis. S'il n'est pas exécuté, il est automatiquement annulé à la clôture.",
+   "pourquoi_faux": [
+    "Une semaine ne correspond pas à un ordre jour.",
+    "Un ordre valable jusqu'à exécution est un ordre à révocation.",
+    "",
+    "Un an est la durée maximale d'un ordre à date déterminée."
+   ],
+   "rappel_cours": "Ordre jour : annulé en fin de séance.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-040",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre à date déterminée",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle est la durée maximale de validité d'un ordre à date déterminée sur Euronext ?",
+   "propositions": [
+    "Une semaine",
+    "Un mois",
+    "Un an",
+    "Illimitée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ordre à date déterminée reste valable jusqu'à la date choisie par le client, dans la limite d'un an.",
+   "pourquoi_faux": [
+    "Une semaine est inférieure à la durée maximale.",
+    "Un mois est inférieur à la durée maximale.",
+    "",
+    "La durée est plafonnée."
+   ],
+   "rappel_cours": "Ordre à date déterminée : 1 an au plus.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-041",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Exécution partielle",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que se passe-t-il pour un ordre « exécuté et éliminé » (Fill and Kill) qui ne trouve qu'une partie de la quantité demandée ?",
+   "propositions": [
+    "Il reste au carnet jusqu'à exécution totale",
+    "Il est exécuté au prix d'ouverture du lendemain",
+    "Il est entièrement annulé",
+    "Exécution partielle, solde annulé"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'ordre Fill and Kill est exécuté immédiatement pour la quantité disponible à la limite fixée ; la quantité non exécutée est aussitôt annulée.",
+   "pourquoi_faux": [
+    "Le solde ne reste pas au carnet.",
+    "Il n'est pas reporté au lendemain.",
+    "L'annulation totale correspond à un ordre tout ou rien.",
+    ""
+   ],
+   "rappel_cours": "FAK : exécution immédiate partielle, solde annulé.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-042",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre iceberg",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un ordre à quantité cachée (iceberg) ?",
+   "propositions": [
+    "Un ordre à quantité partiellement affichée",
+    "Un ordre réservé aux matières premières",
+    "Un ordre annulé à la clôture",
+    "Un ordre exécuté en dehors du marché"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ordre iceberg n'affiche qu'une fraction de sa quantité totale ; la partie visible se renouvelle au fur et à mesure de l'exécution. Il permet de traiter un volume important sans dévoiler sa taille.",
+   "pourquoi_faux": [
+    "",
+    "Il ne concerne pas que les matières premières.",
+    "Ce n'est pas un ordre jour.",
+    "Il est exécuté sur le carnet."
+   ],
+   "rappel_cours": "Iceberg : quantité partiellement affichée.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-043",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "SRD",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment fonctionne le service de règlement différé (SRD) ?",
+   "propositions": [
+    "L'achat est garanti en capital",
+    "Le règlement est reporté en fin de mois",
+    "Les titres sont payés à l'avance",
+    "L'ordre est exécuté le mois suivant"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le SRD permet, moyennant une commission, de différer le règlement et la livraison au dernier jour de bourse du mois. Il offre un effet de levier, encadré par une couverture minimale à déposer.",
+   "pourquoi_faux": [
+    "Aucune garantie n'est attachée au SRD.",
+    "",
+    "Le paiement n'est pas anticipé.",
+    "L'ordre est exécuté immédiatement ; seul le règlement est différé."
+   ],
+   "rappel_cours": "SRD : règlement différé en fin de mois, levier, commission.",
+   "source": "Règles de marché d'Euronext ; RG AMF, art. 516-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-044",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "SRD",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Au SRD, un investisseur qui a acheté des titres ne veut pas payer à la liquidation. Que peut-il faire ?",
+   "propositions": [
+    "Rien, la position est automatiquement annulée",
+    "Payer seulement les plus-values",
+    "Demander à l'AMF une prolongation",
+    "Proroger sa position, avec frais"
+   ],
+   "bonne_reponse": 3,
+   "explication": "À la liquidation, l'investisseur peut payer et lever ses titres, revendre pour dénouer sa position, ou la proroger au mois suivant en payant des frais de prorogation (report).",
+   "pourquoi_faux": [
+    "La position n'est pas annulée automatiquement.",
+    "Il doit dénouer ou reporter sa position.",
+    "L'AMF n'intervient pas.",
+    ""
+   ],
+   "rappel_cours": "SRD : prorogation possible, moyennant frais.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-045",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre limité",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Le carnet affiche à la vente 100 titres à 20,10 € et 200 titres à 20,20 €. Un client passe un ordre d'achat de 250 titres limité à 20,10 €. Que se passe-t-il ?",
+   "propositions": [
+    "250 titres sont achetés à 20,20 €",
+    "250 titres sont achetés à 20,10 €",
+    "100 titres achetés, le reste en attente",
+    "L'ordre est rejeté"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ordre limité n'est exécuté qu'à la limite ou mieux. Seuls 100 titres sont disponibles à 20,10 € ; les 150 restants attendent au carnet à 20,10 €.",
+   "pourquoi_faux": [
+    "La limite interdit d'acheter à 20,20 €.",
+    "Seuls 100 titres sont offerts à 20,10 €.",
+    "",
+    "L'ordre n'est pas rejeté."
+   ],
+   "rappel_cours": "Ordre limité : jamais au-delà de la limite, exécution partielle possible.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-046",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre à seuil",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Une action cote 52 €. Un client passe un ordre d'achat à seuil de déclenchement à 55 €. Quand l'ordre est-il déclenché ?",
+   "propositions": [
+    "Dès que le cours baisse sous 55 €",
+    "Immédiatement, à 52 €",
+    "Dès que le cours atteint ou dépasse 55 €",
+    "Jamais, un ordre à seuil ne sert qu'à vendre"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un ordre d'achat à seuil se déclenche lorsque le cours atteint ou dépasse le seuil ; il devient alors un ordre au marché. Il sert, par exemple, à acheter sur un signal de franchissement de résistance.",
+   "pourquoi_faux": [
+    "Un seuil d'achat se déclenche à la hausse.",
+    "L'ordre attend le seuil.",
+    "",
+    "Il existe aussi des ordres à seuil d'achat."
+   ],
+   "rappel_cours": "Seuil d'achat : déclenché à la hausse, puis ordre au marché.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-047",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre stop",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un client a placé un ordre de vente à seuil de déclenchement à 40 €. Le titre ouvre directement à 35 € après une mauvaise nouvelle. À quel prix sera-t-il vendu ?",
+   "propositions": [
+    "Au marché, vers 35 €",
+    "Exactement au seuil de 40 €",
+    "L'ordre est annulé sans exécution",
+    "Au cours de la veille"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une fois le seuil franchi, l'ordre devient un ordre au marché et s'exécute au prix disponible. En cas de décalage brutal des cours, l'exécution peut être très inférieure au seuil. L'ordre à plage de déclenchement limite ce risque.",
+   "pourquoi_faux": [
+    "",
+    "Le seuil n'est pas un prix garanti.",
+    "L'ordre est déclenché, pas annulé.",
+    "Le cours de la veille n'est pas retenu."
+   ],
+   "rappel_cours": "Seuil : pas de garantie de prix en cas de gap.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-048",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Publication post-négociation",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans quel délai maximal une transaction sur actions doit-elle, en principe, être publiée après son exécution ?",
+   "propositions": [
+    "Dans la semaine suivante",
+    "Dans la minute",
+    "À la fin du mois",
+    "Dans la journée de bourse"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les informations post-négociation sur les actions sont publiées en temps aussi proche que possible du temps réel, et au plus tard dans la minute qui suit la transaction, sauf publication différée autorisée.",
+   "pourquoi_faux": [
+    "Une semaine est trop tardive.",
+    "",
+    "Un mois est trop tardif.",
+    "La fin de journée est trop tardive en principe."
+   ],
+   "rappel_cours": "Post-négociation actions : dans la minute.",
+   "source": "Règlement délégué (UE) 2017/587, art. 14",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-049",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Publication différée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pourquoi une publication différée des transactions peut-elle être autorisée ?",
+   "propositions": [
+    "Pour toutes les transactions de gré à gré",
+    "Pour les transactions des particuliers",
+    "Pour les transactions perdantes",
+    "Pour les transactions de grande taille"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Pour les transactions de grande taille par rapport à la taille normale du marché, une publication différée permet au fournisseur de liquidité de déboucler sa position sans subir un mouvement de marché défavorable.",
+   "pourquoi_faux": [
+    "Elle n'est pas générale.",
+    "Les petites transactions de particuliers n'en bénéficient pas.",
+    "La perte n'est pas un critère.",
+    ""
+   ],
+   "rappel_cours": "Publication différée : transactions de grande taille.",
+   "source": "Règlement (UE) n° 600/2014 (MiFIR), art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-050",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "APA",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un dispositif de publication agréé (APA) ?",
+   "propositions": [
+    "Une plateforme de financement participatif",
+    "Un label de fonds",
+    "Un registre des sanctions",
+    "Un publicateur de transactions de gré à gré"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les APA sont des prestataires de services de communication de données qui publient les rapports post-négociation des transactions réalisées en dehors des plateformes. Ils sont agréés et, pour la plupart, supervisés par l'ESMA.",
+   "pourquoi_faux": [
+    "Ce n'est pas une plateforme de financement participatif.",
+    "Ce n'est pas un label.",
+    "Ce n'est pas un registre de sanctions.",
+    ""
+   ],
+   "rappel_cours": "APA : publication des transactions de gré à gré.",
+   "source": "Directive 2014/65/UE, art. 4(1)(52) ; MiFIR, art. 27 bis",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-051",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Système consolidé",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est l'objectif du système consolidé de publication (consolidated tape) prévu par la révision de MiFIR ?",
+   "propositions": [
+    "Supprimer la transparence post-négociation",
+    "Agréger les données de toutes les plateformes",
+    "Fusionner toutes les bourses européennes",
+    "Remplacer les dépositaires centraux"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le consolidated tape agrège, pour chaque classe d'actifs (obligations, actions, dérivés), les données de transaction publiées par les plateformes et les APA, pour offrir une vue d'ensemble du marché européen. Un fournisseur est sélectionné par l'ESMA pour chaque classe.",
+   "pourquoi_faux": [
+    "Il renforce au contraire la transparence.",
+    "",
+    "Il ne fusionne pas les bourses.",
+    "Il ne remplace pas les dépositaires."
+   ],
+   "rappel_cours": "Consolidated tape : flux unique de données de marché.",
+   "source": "Règlement (UE) 2024/791",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-052",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Plafonnement des volumes",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Depuis la révision de MiFIR, que limite le mécanisme de plafonnement des volumes ?",
+   "propositions": [
+    "Le nombre de plateformes",
+    "Les échanges sous dérogation de prix",
+    "Le nombre d'actions qu'un particulier peut acheter",
+    "Les volumes des ETF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour préserver la formation des prix sur les marchés transparents, la part des négociations réalisées dans l'Union sous la dérogation fondée sur un prix de référence est plafonnée, désormais à 7 % (plafond unique).",
+   "pourquoi_faux": [
+    "Il ne limite pas le nombre de plateformes.",
+    "",
+    "Il ne vise pas les particuliers.",
+    "Il ne vise pas spécifiquement les ETF."
+   ],
+   "rappel_cours": "Volume cap : 7 % sous dérogation de prix de référence.",
+   "source": "Règlement (UE) n° 600/2014, art. 5, modifié par le règlement (UE) 2024/791",
+   "a_verifier": true
+  },
+  {
+   "id": "T09-053",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Trading algorithmique",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle obligation pèse sur un PSI qui pratique le trading algorithmique ?",
+   "propositions": [
+    "Aucune obligation spécifique",
+    "Tester et notifier ses algorithmes",
+    "Obtenir l'accord de chaque émetteur",
+    "Négocier seulement le soir"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PSI doit disposer de systèmes et contrôles des risques efficaces, tester ses algorithmes, pouvoir les arrêter et notifier son activité à son autorité compétente, qui peut lui demander une description de ses stratégies.",
+   "pourquoi_faux": [
+    "Des obligations spécifiques existent.",
+    "",
+    "L'accord des émetteurs n'est pas requis.",
+    "Aucune restriction horaire de ce type n'existe."
+   ],
+   "rappel_cours": "Trading algorithmique : contrôles, tests, notification.",
+   "source": "Directive 2014/65/UE, art. 17",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-054",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Arbitragistes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel rôle les arbitragistes jouent-ils sur les marchés ?",
+   "propositions": [
+    "Ils réduisent les écarts de prix",
+    "Ils règlent les litiges entre investisseurs",
+    "Ils fixent les cours officiels",
+    "Ils contrôlent les émetteurs"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'arbitragiste achète un actif là où il est moins cher et le vend simultanément là où il est plus cher. Ce faisant, il réduit les écarts de prix entre marchés ou instruments liés.",
+   "pourquoi_faux": [
+    "",
+    "Les litiges relèvent du médiateur ou du juge.",
+    "Les cours résultent du carnet.",
+    "Le contrôle des émetteurs relève de l'AMF."
+   ],
+   "rappel_cours": "Arbitrage : exploitation et réduction des écarts de prix.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-055",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Courtier",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre un courtier agissant pour compte de tiers et un négociateur pour compte propre ?",
+   "propositions": [
+    "Le négociateur n'a pas besoin d'agrément",
+    "Aucune différence",
+    "Le courtier engage toujours ses capitaux",
+    "L'un agit pour ses clients, l'autre pour lui"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le courtier (broker) agit pour le compte de ses clients en exécutant ou en transmettant leurs ordres. Le négociateur pour compte propre (dealer) se porte contrepartie avec ses propres capitaux et supporte le risque de marché.",
+   "pourquoi_faux": [
+    "Le négociateur pour compte propre est agréé.",
+    "Les rôles diffèrent.",
+    "Le courtier agit pour le compte de ses clients.",
+    ""
+   ],
+   "rappel_cours": "Broker : pour compte de tiers ; dealer : compte propre.",
+   "source": "C. mon. fin., art. D. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-056",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Tenue de marché",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un PSI applique une stratégie algorithmique de tenue de marché sur une plateforme. Quelle obligation doit-il respecter ?",
+   "propositions": [
+    "Conclure un accord avec la plateforme",
+    "Obtenir l'accord de l'AMF pour chaque ordre",
+    "Garantir un prix aux investisseurs",
+    "Ne négocier qu'à l'ouverture"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI qui pratique une stratégie de tenue de marché par algorithme conclut un accord avec la plateforme, qui l'oblige à afficher des prix fermes de façon continue pendant une partie de la séance, sauf circonstances exceptionnelles.",
+   "pourquoi_faux": [
+    "",
+    "Un accord par ordre n'est pas exigé.",
+    "Il ne garantit pas de prix.",
+    "Aucune restriction horaire de ce type n'existe."
+   ],
+   "rappel_cours": "Tenue de marché algorithmique : accord obligatoire avec la plateforme.",
+   "source": "Directive 2014/65/UE, art. 17 § 3 et 48",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-057",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Code CFI",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que décrit le code CFI (Classification of Financial Instruments) ?",
+   "propositions": [
+    "La nature de l'instrument",
+    "Le prix de référence de l'instrument",
+    "L'identité de l'émetteur",
+    "Le lieu de cotation principal"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le code CFI (norme ISO 10962), de 6 lettres, classe l'instrument : action, obligation, option, avec ses principales caractéristiques. Il complète l'ISIN, qui identifie l'instrument lui-même.",
+   "pourquoi_faux": [
+    "",
+    "Le code CFI n'indique pas le prix.",
+    "L'émetteur est identifié par le LEI.",
+    "Le lieu de cotation est identifié par le code MIC."
+   ],
+   "rappel_cours": "CFI : type d'instrument ; ISIN : instrument ; LEI : entité ; MIC : marché.",
+   "source": "ISO 10962",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-058",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Code MIC",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'identifie le code MIC (Market Identifier Code) ?",
+   "propositions": [
+    "Une devise de règlement",
+    "Une plateforme de négociation",
+    "Un instrument financier",
+    "Un investisseur institutionnel"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le code MIC (norme ISO 10383), de 4 caractères, identifie un marché ou une plateforme de négociation, par exemple XPAR pour Euronext Paris. Il est utilisé notamment dans les déclarations de transactions.",
+   "pourquoi_faux": [
+    "Les devises ont des codes ISO 4217.",
+    "",
+    "L'instrument est identifié par l'ISIN.",
+    "L'entité est identifiée par le LEI."
+   ],
+   "rappel_cours": "MIC : identifiant de plateforme (XPAR).",
+   "source": "ISO 10383",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-059",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Mnémonique",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Qu'est-ce que le mnémonique (ticker) d'une action ?",
+   "propositions": [
+    "Son code ISIN complet",
+    "Un code court qui la désigne",
+    "Son cours d'ouverture",
+    "Le nom de son dirigeant"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le mnémonique est un code abrégé, propre à la plateforme, utilisé pour désigner rapidement un titre. Il ne remplace pas l'ISIN, identifiant international unique.",
+   "pourquoi_faux": [
+    "L'ISIN compte 12 caractères.",
+    "",
+    "Ce n'est pas un prix.",
+    "Ce n'est pas le nom d'un dirigeant."
+   ],
+   "rappel_cours": "Ticker : code court ; ISIN : identifiant international.",
+   "source": "Pratique des marchés",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-060",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Indices",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle règle européenne encadre les administrateurs d'indices de référence, comme ceux qui calculent le CAC 40 ou l'Euribor ?",
+   "propositions": [
+    "Le règlement MiCA de 2023",
+    "La directive OPCVM V",
+    "Le règlement BMR",
+    "Le règlement PRIIPs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le règlement BMR soumet les administrateurs d'indices utilisés dans des instruments ou des contrats financiers à un agrément ou à un enregistrement, et à des exigences de gouvernance, de méthode et de transparence.",
+   "pourquoi_faux": [
+    "MiCA encadre les crypto-actifs.",
+    "La directive OPCVM encadre les fonds.",
+    "",
+    "PRIIPs encadre le DIC."
+   ],
+   "rappel_cours": "BMR : encadrement des administrateurs d'indices.",
+   "source": "Règlement (UE) 2016/1011",
    "a_verifier": false
   }
  ]
