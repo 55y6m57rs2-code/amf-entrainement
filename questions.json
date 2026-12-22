@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-7"
+  "lot": "theme-8"
  },
  "questions": [
   {
@@ -30928,7 +30928,7 @@
    "sous_theme": "Droit au dividende",
    "type": "definition",
    "difficulte": 2,
-   "enonce": "Jusqu'à quand un investisseur doit-il acheter une action pour percevoir le prochain dividende ?",
+   "enonce": "Au plus tard quel jour faut-il acheter (négocier) une action pour percevoir le prochain dividende ?",
    "propositions": [
     "Au plus tard la veille du détachement",
     "Le jour de la mise en paiement",
@@ -31873,7 +31873,7 @@
    "sous_theme": "Barrière à l'échéance",
    "type": "calcul",
    "difficulte": 3,
-   "enonce": "Un produit structuré protège le capital à l'échéance si l'indice ne baisse pas de plus de 40 % (barrière à 60 %). L'indice termine en baisse de 45 %. Que récupère l'investisseur ?",
+   "enonce": "Un produit structuré protège le capital à l'échéance si l'indice ne baisse pas de plus de 40 % (barrière à 60 %) ; sinon, l'investisseur subit intégralement la baisse de l'indice. L'indice termine en baisse de 45 %. Que récupère-t-il ?",
    "propositions": [
     "60 % du capital",
     "100 % du capital",
@@ -32791,7 +32791,7 @@
    "sous_theme": "Fréquence de valorisation",
    "type": "chiffre",
    "difficulte": 3,
-   "enonce": "Selon la directive OPCVM, à quelle fréquence minimale un OPCVM doit-il en principe permettre les souscriptions et rachats ?",
+   "enonce": "Selon la directive OPCVM, à quelle fréquence minimale un OPCVM doit-il en principe, sauf dérogation, permettre les souscriptions et rachats ?",
    "propositions": [
     "Deux fois par mois",
     "Chaque jour",
@@ -32820,7 +32820,7 @@
    "difficulte": 3,
    "enonce": "Une société propose au public des parts d'un groupement forestier d'investissement (GFI). De quel régime relève cette offre ?",
    "propositions": [
-    "Des biens divers",
+    "Des titres de créances négociables",
     "Des crypto-actifs",
     "Des livrets réglementés",
     "Des FIA"
@@ -32828,7 +32828,7 @@
    "bonne_reponse": 3,
    "explication": "Le groupement forestier qui fait une offre au public est un GFI, catégorie de FIA soumise à l'AMF, et non une offre de biens divers.",
    "pourquoi_faux": [
-    "Le GFI relève d'un autre régime.",
+    "Les parts de GFI ne sont pas des titres de créance.",
     "Sans rapport.",
     "Sans rapport.",
     ""
@@ -33321,6 +33321,681 @@
    ],
    "rappel_cours": "Bitcoin : autre crypto-actif.",
    "source": "Règlement (UE) 2023/1114, art. 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-265",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Communications commerciales MiCA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société promeut un crypto-actif auprès du public. Que prévoit MiCA pour ses communications commerciales ?",
+   "propositions": [
+    "Elles sont libres, sans exigence particulière",
+    "Elles sont identifiables et cohérentes avec le livre blanc",
+    "Elles doivent être approuvées par l'AMF",
+    "Elles sont interdites en France"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les communications commerciales sont clairement identifiables comme telles, correctes, claires et non trompeuses, cohérentes avec le livre blanc, et indiquent qu'un livre blanc a été publié.",
+   "pourquoi_faux": [
+    "MiCA les encadre.",
+    "",
+    "Le livre blanc n'est pas approuvé : la publicité non plus.",
+    "Elles ne sont pas interdites."
+   ],
+   "rappel_cours": "MiCA : publicité identifiable, cohérente avec le livre blanc.",
+   "source": "Règlement (UE) 2023/1114, art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-191",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Choix du dépositaire",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces acteurs ne peut pas être le dépositaire d'un OPCVM de droit français ?",
+   "propositions": [
+    "Une entreprise d'investissement habilitée",
+    "La Banque de France",
+    "Un établissement de crédit",
+    "La société de gestion de cet OPCVM"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le dépositaire doit être distinct et indépendant de la société de gestion. Il peut notamment s'agir d'un établissement de crédit, de la Banque de France ou d'une entreprise d'investissement habilitée à la conservation.",
+   "pourquoi_faux": [
+    "Elle peut l'être, sous conditions.",
+    "Elle peut l'être.",
+    "Il peut l'être.",
+    ""
+   ],
+   "rappel_cours": "Dépositaire : indépendant de la SGP.",
+   "source": "C. mon. fin., art. L. 214-10-1 et R. 214-11",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-192",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Prime broker",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel service un prime broker rend-il en général à un fonds alternatif ?",
+   "propositions": [
+    "Du financement et du prêt de titres",
+    "La commercialisation des parts",
+    "La certification des comptes",
+    "Le calcul de la valeur liquidative"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le prime broker (courtier principal) fournit aux fonds alternatifs du financement, du prêt de titres pour les ventes à découvert, l'exécution et la compensation des opérations.",
+   "pourquoi_faux": [
+    "",
+    "C'est le rôle des distributeurs.",
+    "C'est le rôle du commissaire aux comptes.",
+    "C'est le rôle du valorisateur."
+   ],
+   "rappel_cours": "Prime broker : financement, prêt de titres, exécution.",
+   "source": "Directive 2011/61/UE (AIFM)",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-193",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Carte professionnelle du RCCI",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que doit obtenir le responsable de la conformité et du contrôle interne (RCCI) d'une société de gestion ?",
+   "propositions": [
+    "Un diplôme d'expert-comptable",
+    "Un agrément individuel de la BCE",
+    "Une inscription à l'ORIAS",
+    "Une carte professionnelle de l'AMF"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le RCCI d'une société de gestion est titulaire d'une carte professionnelle délivrée par l'AMF, après un examen.",
+   "pourquoi_faux": [
+    "Aucun diplôme n'est imposé.",
+    "La BCE n'intervient pas.",
+    "L'ORIAS concerne les intermédiaires.",
+    ""
+   ],
+   "rappel_cours": "RCCI de SGP : carte professionnelle de l'AMF.",
+   "source": "RG AMF, livre III (carte professionnelle du RCCI)",
+   "a_verifier": true
+  },
+  {
+   "id": "T08-194",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Fonds propres supplémentaires",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Au-delà de quel montant d'encours gérés une société de gestion doit-elle détenir des fonds propres supplémentaires égaux à 0,02 % de l'excédent ?",
+   "propositions": [
+    "250 M€",
+    "500 M€",
+    "1 Md€",
+    "100 M€"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Au-delà de 250 M€ d'actifs gérés, la société de gestion détient des fonds propres supplémentaires de 0,02 % de l'excédent, dans la limite de 10 M€.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas le seuil.",
+    "Ce n'est pas le seuil.",
+    "Ce n'est pas le seuil."
+   ],
+   "rappel_cours": "SGP : + 0,02 % au-delà de 250 M€ d'encours.",
+   "source": "Directive 2009/65/CE, art. 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-195",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Programme d'activité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quelle base l'AMF agrée-t-elle une société de gestion de portefeuille ?",
+   "propositions": [
+    "Un programme d'activité",
+    "Une cotation en bourse",
+    "Une garantie de performance",
+    "Un bilan de cinq ans d'activité"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La société de gestion dépose un programme d'activité décrivant ses services, son organisation, ses moyens humains et techniques, ses fonds propres et ses dirigeants.",
+   "pourquoi_faux": [
+    "",
+    "Aucune cotation n'est requise.",
+    "Aucune garantie de performance n'est exigée.",
+    "Une société nouvelle peut être agréée."
+   ],
+   "rappel_cours": "Agrément de SGP : programme d'activité.",
+   "source": "RG AMF, art. 311-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-196",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Passeport de gestion",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une société de gestion agréée au Luxembourg peut-elle gérer un OPCVM de droit français ?",
+   "propositions": [
+    "Oui, après un nouvel agrément complet de l'AMF",
+    "Non, un OPCVM français est géré par une SGP française",
+    "Oui, grâce au passeport de la directive OPCVM",
+    "Non, sauf si l'OPCVM est coté"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La directive OPCVM prévoit un passeport pour les sociétés de gestion : une société agréée dans un État peut gérer un OPCVM établi dans un autre État membre.",
+   "pourquoi_faux": [
+    "Un nouvel agrément complet n'est pas exigé.",
+    "Le passeport le permet.",
+    "",
+    "La cotation est sans rapport."
+   ],
+   "rappel_cours": "Passeport de gestion : SGP d'un État, OPCVM d'un autre.",
+   "source": "Directive 2009/65/CE, art. 16",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-197",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Limites de la délégation",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société de gestion peut-elle déléguer toutes ses fonctions, au point de ne plus exercer aucune activité réelle ?",
+   "propositions": [
+    "Oui, pour les fonds professionnels",
+    "Oui, si l'AMF en est informée au préalable",
+    "Oui, si le délégataire est agréé",
+    "Non, elle doit garder une substance réelle"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La société de gestion qui délègue conserve sa responsabilité, des moyens de contrôle et une substance suffisante : elle ne doit pas devenir une coquille vide.",
+   "pourquoi_faux": [
+    "La règle vaut aussi pour ces fonds.",
+    "L'information de l'AMF ne suffit pas.",
+    "L'agrément du délégataire ne suffit pas.",
+    ""
+   ],
+   "rappel_cours": "Délégation : pas de « boîte aux lettres ».",
+   "source": "Directive 2011/61/UE, art. 20",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-198",
+   "theme": 8,
+   "paragraphe": "8.1",
+   "categorie": "C",
+   "sous_theme": "Dépositaire du même groupe",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le dépositaire d'un OPCVM appartient au même groupe que sa société de gestion. Est-ce possible ?",
+   "propositions": [
+    "Oui, seulement pour les fonds monétaires",
+    "Oui, sans condition particulière",
+    "Non, c'est interdit dans tous les cas",
+    "Oui, avec des garanties d'indépendance"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un lien de groupe est admis, à condition de prévenir les conflits d'intérêts : dirigeants distincts, indépendance des fonctions, procédures adaptées.",
+   "pourquoi_faux": [
+    "Aucune limite de ce type.",
+    "Des conditions s'appliquent.",
+    "Ce n'est pas interdit.",
+    ""
+   ],
+   "rappel_cours": "Dépositaire du groupe : possible avec garanties d'indépendance.",
+   "source": "Règlement délégué (UE) 2016/438, art. 21 à 24",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-199",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Bêta d'un portefeuille",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un portefeuille est investi à 60 % dans des actions de bêta 1,2 et à 40 % dans des actions de bêta 0,7. Quel est son bêta ?",
+   "propositions": [
+    "1,9",
+    "1,0",
+    "0,95",
+    "0,84"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Bêta = 0,6 × 1,2 + 0,4 × 0,7 = 0,72 + 0,28 = 1,0.",
+   "pourquoi_faux": [
+    "Les bêtas ne s'additionnent pas.",
+    "",
+    "C'est la moyenne simple.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Bêta d'un portefeuille = moyenne pondérée.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-200",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "MEDAF",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Selon le MEDAF, quel rendement espérer d'une action de bêta 1,2, avec un taux sans risque de 2 % et un rendement de marché de 7 % ?",
+   "propositions": [
+    "8,4 %",
+    "8 %",
+    "7 %",
+    "6 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "E(R) = Rf + β × (Rm − Rf) = 2 % + 1,2 × 5 % = 8 %.",
+   "pourquoi_faux": [
+    "Le bêta s'applique à la prime de risque, pas au rendement total.",
+    "",
+    "C'est le rendement du marché.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "MEDAF : E(R) = Rf + β (Rm − Rf).",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-201",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Actif sans risque",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un portefeuille risqué a une volatilité de 20 %. Un investisseur place 50 % dans ce portefeuille et 50 % dans un actif sans risque. Quelle est la volatilité de l'ensemble ?",
+   "propositions": [
+    "10 %",
+    "5 %",
+    "14,1 %",
+    "20 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'actif sans risque a une volatilité nulle et n'est pas corrélé : volatilité = 50 % × 20 % = 10 %.",
+   "pourquoi_faux": [
+    "",
+    "Erreur de calcul.",
+    "Erreur de calcul.",
+    "La part sans risque réduit le risque."
+   ],
+   "rappel_cours": "Avec un actif sans risque : volatilité proportionnelle à la part risquée.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-202",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Nombre de lignes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À partir d'environ combien de titres bien diversifiés l'essentiel du risque spécifique d'un portefeuille d'actions est-il éliminé ?",
+   "propositions": [
+    "1 000 titres",
+    "500 titres",
+    "3 titres environ",
+    "20 à 30 titres"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les études montrent qu'au-delà de 20 à 30 lignes bien diversifiées, le gain de réduction du risque spécifique devient marginal.",
+   "pourquoi_faux": [
+    "Bien au-delà du nécessaire.",
+    "Bien au-delà du nécessaire.",
+    "Trop peu.",
+    ""
+   ],
+   "rappel_cours": "20 à 30 titres : l'essentiel du risque spécifique est éliminé.",
+   "source": "Théorie du portefeuille",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-203",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Assurance de portefeuille",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une gestion à coussin (CPPI) vaut 100, avec un plancher de 90 et un multiplicateur de 4. Quelle exposition aux actifs risqués ?",
+   "propositions": [
+    "40",
+    "10",
+    "90",
+    "400"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Exposition = multiplicateur × coussin = 4 × (100 − 90) = 40.",
+   "pourquoi_faux": [
+    "",
+    "C'est le coussin.",
+    "C'est le plancher.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "CPPI : exposition = multiplicateur × (valeur − plancher).",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-204",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Corrélations en crise",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment évoluent en général les corrélations entre actifs risqués lors d'une crise financière ?",
+   "propositions": [
+    "Elles deviennent négatives",
+    "Elles baissent",
+    "Elles augmentent",
+    "Elles restent stables"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En période de crise, les corrélations entre actifs risqués augmentent : la diversification protège moins quand on en a le plus besoin.",
+   "pourquoi_faux": [
+    "Ce n'est pas le cas en général.",
+    "C'est l'inverse.",
+    "",
+    "Elles ne sont pas stables."
+   ],
+   "rappel_cours": "Crise : corrélations en hausse.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-205",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Profil prudent",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quelle allocation correspond en général à un profil « prudent » ?",
+   "propositions": [
+    "Uniquement des crypto-actifs",
+    "Surtout des actifs de taux et monétaires",
+    "Surtout des produits à effet de levier",
+    "Surtout des actions émergentes"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un profil prudent privilégie les produits de taux et monétaires, avec une faible part d'actions.",
+   "pourquoi_faux": [
+    "Allocation très risquée.",
+    "",
+    "Allocation très risquée.",
+    "Allocation dynamique."
+   ],
+   "rappel_cours": "Prudent : taux et monétaire majoritaires.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-206",
+   "theme": 8,
+   "paragraphe": "8.2.1",
+   "categorie": "C",
+   "sous_theme": "Indice composite",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un fonds diversifié a pour indicateur de référence « 60 % MSCI World + 40 % Bloomberg Euro Aggregate ». Comment qualifie-t-on cet indicateur ?",
+   "propositions": [
+    "D'indice monétaire",
+    "D'indice de volatilité",
+    "D'indice sectoriel",
+    "D'indice composite"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un indice composite combine plusieurs indices selon des pondérations fixes, pour refléter l'allocation d'un fonds diversifié.",
+   "pourquoi_faux": [
+    "Il n'est pas monétaire.",
+    "Il ne mesure pas la volatilité.",
+    "Il n'est pas limité à un secteur.",
+    ""
+   ],
+   "rappel_cours": "Indice composite : plusieurs indices pondérés.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-207",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Comparaison de Sharpe",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Fonds A : rendement 9 %, volatilité 15 %. Fonds B : rendement 7 %, volatilité 8 %. Taux sans risque : 1 %. Lequel a le meilleur ratio de Sharpe ?",
+   "propositions": [
+    "Ils sont égaux",
+    "Le fonds B",
+    "On ne peut pas comparer",
+    "Le fonds A"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Sharpe A = (9 − 1) / 15 ≈ 0,53 ; Sharpe B = (7 − 1) / 8 = 0,75. B rémunère mieux le risque pris.",
+   "pourquoi_faux": [
+    "B : 0,75 ; A : 0,53.",
+    "",
+    "Le ratio permet la comparaison.",
+    "A : (9 − 1) / 15 ≈ 0,53."
+   ],
+   "rappel_cours": "Sharpe : rendement excédentaire par unité de volatilité.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-208",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "VaR paramétrique",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un portefeuille de 100 000 € a une volatilité annuelle de 20 %. En hypothèse de loi normale et de rendement moyen nul, quelle est sa VaR à 1 an au seuil de 95 % (facteur 1,65) ?",
+   "propositions": [
+    "Environ 20 000 €",
+    "Environ 46 600 €",
+    "Environ 33 000 €",
+    "Environ 1 650 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "VaR = 1,65 × 20 % × 100 000 € = 33 000 €.",
+   "pourquoi_faux": [
+    "C'est une seule volatilité.",
+    "Facteur du seuil de 99 %.",
+    "",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "VaR paramétrique = facteur × σ × montant.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-209",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Coefficient de détermination",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que mesure le coefficient de détermination (R²) d'un fonds par rapport à son indice ?",
+   "propositions": [
+    "La part des variations due à l'indice",
+    "Sa surperformance annuelle",
+    "Ses frais courants annuels",
+    "Sa perte maximale historique"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le R², entre 0 et 1, mesure la part de la variance du fonds expliquée par l'indice. Un R² faible rend le bêta peu significatif.",
+   "pourquoi_faux": [
+    "",
+    "C'est l'alpha.",
+    "Sans rapport.",
+    "C'est le max drawdown."
+   ],
+   "rappel_cours": "R² : part des variations expliquée par l'indice.",
+   "source": "Statistique",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-210",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Performance d'un OPC",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pourquoi la performance d'un OPC est-elle calculée de façon à neutraliser les souscriptions et les rachats ?",
+   "propositions": [
+    "Pour réduire les frais de gestion",
+    "Pour calculer l'impôt des porteurs",
+    "Pour isoler la qualité de la gestion",
+    "Pour respecter le cours inconnu"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La performance d'un OPC est mesurée par l'évolution de la valeur liquidative, indépendamment des flux de souscription et de rachat que le gérant ne maîtrise pas (rendement pondéré par le temps).",
+   "pourquoi_faux": [
+    "Aucun lien avec les frais.",
+    "Aucun lien avec l'impôt.",
+    "",
+    "Le cours inconnu est un autre sujet."
+   ],
+   "rappel_cours": "Performance d'OPC : hors effet des flux (time-weighted).",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-211",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Calcul de la perte maximale",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "La valeur liquidative d'un fonds est passée d'un plus haut de 150 € à un plus bas de 105 €, avant de remonter à 140 €. Quelle est sa perte maximale ?",
+   "propositions": [
+    "−6,7 %",
+    "−45 %",
+    "−30 %",
+    "−25 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Perte maximale = (105 − 150) / 150 = −30 %.",
+   "pourquoi_faux": [
+    "C'est l'écart avec la valeur finale.",
+    "C'est un montant en euros, pas un pourcentage.",
+    "",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Max drawdown = (creux − sommet) / sommet.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-212",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Bêta négatif",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que signifie un bêta négatif ?",
+   "propositions": [
+    "L'actif est plus volatil que le marché",
+    "L'actif est sans risque",
+    "L'actif évolue en sens inverse du marché",
+    "L'actif ne verse pas de dividende"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un bêta négatif traduit une tendance à évoluer en sens inverse du marché, comme certaines stratégies de couverture.",
+   "pourquoi_faux": [
+    "Ce serait un bêta supérieur à 1.",
+    "Le bêta négatif ne signifie pas l'absence de risque.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Bêta négatif : sens opposé au marché.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-213",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Intervalle d'une volatilité",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un fonds a un rendement annuel moyen de 6 % et une volatilité de 10 %. En loi normale, dans quel intervalle se situe son rendement environ deux années sur trois ?",
+   "propositions": [
+    "Entre −14 % et 26 %",
+    "Entre 5 % et 7 %",
+    "Entre −4 % et 16 %",
+    "Entre 0 % et 12 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Environ 68 % des observations se situent à plus ou moins un écart-type de la moyenne : 6 % ± 10 %, soit entre −4 % et 16 %.",
+   "pourquoi_faux": [
+    "C'est l'intervalle à deux écarts-types (95 %).",
+    "Intervalle trop étroit.",
+    "",
+    "Ce n'est pas l'intervalle à un écart-type."
+   ],
+   "rappel_cours": "± 1 σ ≈ 68 % ; ± 2 σ ≈ 95 %.",
+   "source": "Statistique",
+   "a_verifier": false
+  },
+  {
+   "id": "T08-214",
+   "theme": 8,
+   "paragraphe": "8.2.2",
+   "categorie": "C",
+   "sous_theme": "Sharpe négatif",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que signifie un ratio de Sharpe négatif ?",
+   "propositions": [
+    "Le fonds a battu son indice",
+    "Il a fait moins que le taux sans risque",
+    "Le fonds n'a aucune volatilité",
+    "Le fonds utilise un effet de levier"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un Sharpe négatif signifie que le rendement du fonds est inférieur au taux sans risque : le risque pris n'a pas été rémunéré.",
+   "pourquoi_faux": [
+    "Le Sharpe ne compare pas à l'indice.",
+    "",
+    "Une volatilité nulle rendrait le ratio incalculable.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Sharpe < 0 : rendement inférieur au taux sans risque.",
+   "source": "Notions de gestion",
    "a_verifier": false
   }
  ]

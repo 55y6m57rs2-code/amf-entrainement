@@ -8,10 +8,10 @@
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
 | 4. Section Cours (demande du 22/12/2026) | ✅ 12 chapitres, 54/54 paragraphes rédigés, 738 fiches notions couvrant les 1 000 questions |
-| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 234/500 (lots 19-25) ; relecture à l'aveugle des lots 19-22 : 130/130 |
+| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 259/500 (lots 19-26) ; relecture à l'aveugle des lots 19-25 : 234/234 |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** relecture à l'aveugle des lots 23 à 25, puis lot 26 (T8, 55 questions ; ajouter aussi 1 question 7.10 manquante).
+**Prochaine action :** lot 27 (T8, § 8.4, 8.5, 8.6 : 31 questions).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -392,3 +392,5 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - Même méthode qu'aux étapes 2 et 2 bis : rédaction par lot, `fusion.py` (bonne réponse répartie), correction du biais de longueur, relecture à l'aveugle, validateur, commit + push.
 - Lots 19 à 22 (T6 +130, T06-191 à 320) : relecture à l'aveugle 130/130. Précisions d'énoncé : T06-226 (« sans effet de levier »), T06-242 (« au titre de la vérification des connaissances minimales »). À vérifier : T06-267 (plafond des frais du PEA), T06-290 (délai de 3 mois de la commission de surendettement).
 - Lot 23 (T7 +39, T07-161 à 199) : T07-192 réécrit (aplatissement de la courbe), car il doublait T01-041.
+- Lots 24-25 (T7 +65) : relecture à l'aveugle des lots 23-25 : 104/104. Retouches : T07-246 (distracteur « biens divers » remplacé), T07-211 (mécanisme de la barrière explicité), T07-245 (« sauf dérogation »), T07-176 (« acheter (négocier) »). À vérifier : T07-217 (LEP 10 000 €), T07-218 (livret jeune 1 600 €), T07-250 (comptes certifiés en biens divers).
+- Lot 26 : T07-265 (MiCA, communications) + T8 § 8.1, 8.2.1, 8.2.2 (T08-191 à 214). À vérifier : T08-193 (carte professionnelle du RCCI).
