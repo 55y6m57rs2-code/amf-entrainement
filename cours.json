@@ -17,6 +17,12 @@
   },
   "6": {
    "intro": "Le cœur de la relation client, et le chapitre le plus lourd de l'examen : catégorisation et connaissance du client, adéquation et caractère approprié, information et nature du conseil, meilleure exécution, coûts et frais, capacité juridique, insolvabilité et dispositifs de garantie."
+  },
+  "7": {
+   "intro": "Les instruments financiers et leurs risques : couple rendement/risque, actions, obligations, titres de créances négociables, produits structurés, épargne bancaire et assurance vie, dérivés, OPC, biens divers et crypto-actifs. Beaucoup de calculs : entraînez-vous à les refaire."
+  },
+  "8": {
+   "intro": "La gestion pour compte de tiers : acteurs (société de gestion, dépositaire, valorisateur), principes de construction d'un portefeuille, mesures de performance et de risque, cadre réglementaire (OPCVM, FIA, DIC), typologie des fonds, styles de gestion et finance durable (SFDR, taxonomie, labels, doctrine AMF)."
   }
  },
  "paragraphes": {
@@ -343,6 +349,223 @@
     "Intervention : ESMA temporaire, AMF permanente.",
     "CFD : levier de 30:1 à 2:1, clôture à 50 %, pas de solde négatif, avertissement.",
     "Options binaires interdites aux particuliers."
+   ]
+  },
+  "7.1": {
+   "essentiel": [
+    "Tout placement se caractérise par son **rendement**, son **risque** et sa **liquidité** : il n'existe pas de rendement élevé sans risque. Les principaux risques sont le risque de marché (actions, taux, change), de crédit ou de contrepartie, de liquidité, d'inflation, de réinvestissement et de concentration.",
+    "Le risque se mesure par la **volatilité** (écart-type des rendements), la perte maximale historique (max drawdown) ou la VaR (perte qui ne sera pas dépassée avec un niveau de confiance donné sur un horizon donné ; elle peut l'être dans le reste des cas). Le **bêta** mesure la sensibilité d'un titre au marché : un bêta de 1,5 amplifie de 50 % les variations de l'indice. La **diversification** réduit le risque spécifique, d'autant mieux que les actifs sont faiblement corrélés ; elle n'élimine pas le risque de marché.",
+    "Calculs à maîtriser : intérêts composés C × (1 + t)ⁿ ; rendements successifs qui se multiplient (−50 % puis +50 % = −25 %) ; rendement d'un portefeuille = moyenne pondérée des rendements ; ratio de Sharpe = (rendement − taux sans risque) / volatilité."
+   ],
+   "a_retenir": [
+    "Pas de rendement sans risque ; liquidité = 3e dimension.",
+    "Volatilité = écart-type ; VaR = perte non dépassée avec une probabilité donnée.",
+    "Bêta > 1 : amplification ; diversification : réduit le risque spécifique.",
+    "Sharpe = (R − Rf) / σ.",
+    "−50 % puis +50 % = −25 %."
+   ]
+  },
+  "7.2": {
+   "essentiel": [
+    "L'**action** est un titre de capital : elle confère un droit sur les bénéfices (dividende, non garanti), un droit de vote, un droit à l'information et un droit préférentiel de souscription. La responsabilité de l'actionnaire est limitée à ses apports. Les titres sont détenus au **nominatif** pur (chez l'émetteur, souvent sans droits de garde), au nominatif administré ou au porteur. La loi Florange accorde un droit de vote double aux actions inscrites au nominatif depuis 2 ans dans les sociétés cotées, sauf clause contraire ; un dividende majoré (10 % au plus) peut aussi être prévu par les statuts. Les actions de préférence peuvent comporter des droits particuliers.",
+    "L'**assemblée générale ordinaire** statue à la majorité des voix exprimées (quorum d'un cinquième sur première convocation, aucun sur la seconde) ; l'**assemblée extraordinaire** modifie les statuts à la majorité des deux tiers (quorum d'un quart puis d'un cinquième). Le jour du **détachement** du dividende, le cours baisse d'environ son montant. Une **division du nominal** ne change pas la valeur du portefeuille. Une société ne peut détenir plus de 10 % de son propre capital ; les actions autodétenues sont privées de vote et de dividende.",
+    "Les ratios usuels : **capitalisation** = cours × nombre d'actions ; **PER** = cours / bénéfice par action ; **rendement** = dividende / cours ; **PBR** = capitalisation / capitaux propres ; rendement total = (dividende + plus-value) / prix d'achat. Le **flottant** est la part du capital échangeable en bourse, base de pondération des indices comme le CAC 40."
+   ],
+   "a_retenir": [
+    "Droits : dividende, vote, information, DPS ; responsabilité limitée aux apports.",
+    "AGO : majorité simple ; AGE : deux tiers.",
+    "PER = cours / BPA ; rendement = dividende / cours ; PBR = capitalisation / capitaux propres.",
+    "Droit de vote double : nominatif depuis 2 ans (Florange).",
+    "Autodétention ≤ 10 %."
+   ]
+  },
+  "7.3": {
+   "essentiel": [
+    "L'**obligation** est un titre de créance : l'émetteur verse des coupons et rembourse le capital, in fine ou par amortissements. Son prix est exprimé en pourcentage du nominal, hors coupon couru (coupon couru ≈ coupon annuel × durée écoulée / 12 mois, payé en plus par l'acheteur).",
+    "**Prix et taux varient en sens inverse.** La **sensibilité** mesure la variation approximative du prix pour une variation des taux d'un point : Δ prix ≈ − sensibilité × Δ taux. Elle est d'autant plus forte que la maturité est longue et le coupon faible (un zéro-coupon long est très sensible ; une obligation à taux variable l'est très peu). La **convexité** corrige cette approximation. Le porteur supporte aussi un risque de réinvestissement des coupons quand les taux baissent ; une obligation remboursable au gré de l'émetteur (callable) est rachetée quand les taux baissent.",
+    "Le **risque de crédit** se lit dans la **notation** (catégorie investissement de AAA à BBB−, spéculative à partir de BB+) et dans le **spread** (écart de rendement avec un emprunt d'État de même maturité). Les obligations sécurisées (covered bonds, obligations foncières) offrent un double recours sur l'émetteur et sur un portefeuille d'actifs. L'État émet des OAT et des BTF via l'Agence France Trésor. Les porteurs d'une même émission forment une **masse** représentée par un représentant. Les obligations convertibles donnent droit à des actions ; les obligations subordonnées sont remboursées après les autres créanciers."
+   ],
+   "a_retenir": [
+    "Taux ↑ → prix ↓. Δ prix ≈ − S × Δ taux.",
+    "Sensibilité forte : maturité longue, coupon faible.",
+    "Investment grade : jusqu'à BBB− ; high yield : BB+ et en dessous.",
+    "Spread = prime de risque de crédit.",
+    "Coupon couru payé en plus du prix pied de coupon."
+   ]
+  },
+  "7.4": {
+   "essentiel": [
+    "Les **titres négociables à court terme** (NEU CP, jusqu'à 1 an) et à moyen terme (NEU MTN) sont émis sous forme dématérialisée par les entreprises et les banques, et négociés de gré à gré, surtout entre institutionnels et fonds monétaires. Leur détenteur supporte le risque de crédit de l'émetteur, mais peu de risque de taux. Ils reçoivent des notations court terme (A-1+ chez S&P, P-1 chez Moody's, F1+ chez Fitch). Le label STEP atteste du respect de standards de transparence, pas de la qualité de crédit. L'État émet des BTF.",
+    "Le marché monétaire en euros utilise la base **exact/360** : intérêts = capital × taux × jours / 360. Un titre précompté acheté sous le pair rapporte (nominal − prix) / prix. Les taux de référence sont l'**€STR** (taux au jour le jour publié par la BCE) et l'**Euribor** (taux interbancaire à terme, administré par l'EMMI). La **pension livrée** (repo) est une cession de titres avec engagement de rachat, économiquement un prêt d'espèces garanti par des titres."
+   ],
+   "a_retenir": [
+    "NEU CP : court terme ; NEU MTN : plus d'un an.",
+    "Monétaire : base 360.",
+    "€STR : jour le jour (BCE) ; Euribor : à terme (EMMI).",
+    "Repo : prêt garanti par cession temporaire de titres."
+   ]
+  },
+  "7.5": {
+   "essentiel": [
+    "Un **produit structuré** combine généralement une obligation (zéro-coupon) et des options, pour offrir un profil de gain prédéfini sur un sous-jacent (indice, action, panier). Il expose au risque de marché et au **risque de crédit de l'émetteur** ; la garantie ou la protection du capital ne vaut qu'à l'échéance et dépend de la solvabilité de l'émetteur. La revente avant l'échéance se fait au prix du marché secondaire.",
+    "Mécanismes fréquents : **taux de participation** (gain = participation × hausse), coupons conditionnels avec **effet mémoire**, remboursement anticipé automatique (autocall), **barrières** de protection (observées à l'échéance, ou en continu, plus risquées). Un indice « dividendes non réinvestis » prive l'investisseur des dividendes, qui financent la structure ; un **indice à décrément** retranche un montant forfaitaire annuel et peut sous-performer l'indice classique, ce que l'AMF souligne. Les **reverse convertibles** paient un coupon élevé contre le risque d'être remboursé en actions dépréciées. Les warrants (options cotées à fort levier) et les certificats trackers (réplication 1 pour 1) complètent cette famille. Ces produits sont souvent complexes : information renforcée et test d'adéquation ou d'appropriation."
+   ],
+   "a_retenir": [
+    "Structuré = obligation + options ; risque émetteur.",
+    "Gain = participation × performance.",
+    "Barrière continue plus risquée qu'à l'échéance.",
+    "Indice à décrément : risque de sous-performance.",
+    "Reverse convertible : coupon élevé, remboursement possible en actions."
+   ]
+  },
+  "7.6": {
+   "essentiel": [
+    "Les **livrets réglementés** sont garantis et exonérés : livret A (plafond de 22 950 €), LDDS (12 000 €), LEP (sous condition de ressources, taux supérieur). Le **compte à terme** bloque les fonds à un taux fixé ; un retrait anticipé entraîne des pénalités sur les intérêts.",
+    "L'**assurance vie** est un contrat d'assurance : fonds en euros (capital garanti par l'assureur, effet cliquet) et unités de compte (risque de marché supporté par l'assuré). Après 8 ans, les gains rachetés bénéficient d'un abattement annuel (4 600 €, 9 200 € pour un couple). Au décès, les capitaux sont transmis aux bénéficiaires désignés hors succession : pour les primes versées avant 70 ans, abattement de 152 500 € par bénéficiaire (art. 990 I) ; après 70 ans, abattement global de 30 500 € sur les primes, les gains étant exonérés (art. 757 B). Le conjoint et le partenaire de PACS sont exonérés. Le délai de renonciation est de 30 jours. Le **contrat de capitalisation** ne se dénoue pas au décès et se transmet dans la succession.",
+    "Le **plan d'épargne retraite** (PER) permet de déduire les versements volontaires du revenu imposable, dans des plafonds ; la sortie est alors imposée. L'épargne est bloquée jusqu'à la retraite, sauf cas de déblocage anticipé, dont l'achat de la résidence principale."
+   ],
+   "a_retenir": [
+    "Livret A 22 950 € ; LDDS 12 000 € ; LEP sous conditions.",
+    "Assurance vie : 990 I (avant 70 ans, 152 500 € par bénéficiaire) ; 757 B (après 70 ans, 30 500 € global).",
+    "Assurance vie après 8 ans : abattement de 4 600 € / 9 200 €.",
+    "PER : déduction à l'entrée, imposition à la sortie, déblocage pour la résidence principale."
+   ]
+  },
+  "7.7": {
+   "essentiel": [
+    "Un **produit dérivé** tire sa valeur d'un sous-jacent. Les **contrats à terme** engagent fermement les deux parties : le future est standardisé, négocié sur un marché organisé et compensé (appels de marge quotidiens) ; le forward est de gré à gré et expose au risque de contrepartie. Les **options** donnent le droit, et non l'obligation, d'acheter (call) ou de vendre (put) à un prix d'exercice, moyennant une prime. L'acheteur d'option ne perd que sa prime ; le vendeur encaisse la prime mais peut subir une perte importante, illimitée pour un call vendu à découvert. L'option européenne s'exerce à l'échéance, l'américaine à tout moment jusqu'à l'échéance.",
+    "La prime = **valeur intrinsèque** (call : cours − prix d'exercice ; put : prix d'exercice − cours ; si positive) + **valeur temps**. Les dérivés servent à **couvrir** (un gérant d'actions qui craint une baisse vend des futures sur indice ou achète des puts), à spéculer avec effet de levier ou à arbitrer. Les swaps échangent des flux (taux fixe contre variable, par exemple)."
+   ],
+   "a_retenir": [
+    "Future : organisé, compensé ; forward : gré à gré.",
+    "Acheteur d'option : perte limitée à la prime.",
+    "VI call = S − K ; VI put = K − S.",
+    "Couverture contre la baisse : vente de futures ou achat de puts."
+   ]
+  },
+  "7.8": {
+   "essentiel": [
+    "Un **OPC** mutualise l'épargne de nombreux porteurs, investie par une société de gestion. Sa **valeur liquidative** = actif net / nombre de parts. Les souscriptions et rachats s'effectuent en principe à **cours inconnu** : les ordres reçus avant l'heure limite de centralisation sont exécutés sur la prochaine valeur liquidative, ce qui empêche d'exploiter une valeur déjà connue (market timing). Des frais d'entrée et de sortie peuvent s'appliquer.",
+    "La **SICAV** est une société dotée de la personnalité morale, dont les investisseurs sont actionnaires ; le **FCP** est une copropriété sans personnalité morale, représentée par la société de gestion. Les **ETF** sont des OPC indiciels négociés en bourse en continu ; l'écart de suivi (tracking error) mesure la fidélité de la réplication. Pour gérer la liquidité, les fonds disposent d'outils comme le **plafonnement des rachats** (gates, étalement temporaire au-delà d'un seuil) et le **swing pricing** (les coûts de transaction sont imputés aux porteurs entrants ou sortants)."
+   ],
+   "a_retenir": [
+    "VL = actif net / nombre de parts.",
+    "Cours inconnu : protection contre le market timing.",
+    "SICAV : société, actionnaires ; FCP : copropriété, porteurs de parts.",
+    "Gates : étalement des rachats ; swing pricing : coûts imputés aux flux."
+   ]
+  },
+  "7.9": {
+   "essentiel": [
+    "Le régime des **biens divers** vise les offres proposant d'acquérir des droits sur des biens (vin, forêts, terres rares, panneaux solaires…) avec la promesse d'un rendement financier ou un effet économique similaire, lorsque l'acquéreur ne gère pas lui-même les biens. L'intermédiaire doit faire **enregistrer par l'AMF un document d'information** avant toute communication promotionnelle ou démarchage ; l'enregistrement ne vaut pas approbation de l'opportunité. Un simple achat d'or physique sans gestion ni promesse de rendement n'en relève pas.",
+    "L'AMF publie des **listes noires** et des mises en garde, et peut demander le blocage des sites frauduleux. Une promesse de rendement élevé sans risque est le signal d'alerte classique d'une escroquerie."
+   ],
+   "a_retenir": [
+    "Biens divers : rendement promis + gestion par l'intermédiaire.",
+    "Document d'information enregistré par l'AMF, sans jugement d'opportunité.",
+    "Rendement élevé sans risque = signal d'alerte."
+   ]
+  },
+  "7.10": {
+   "essentiel": [
+    "Le règlement **MiCA** encadre les crypto-actifs qui ne sont pas déjà des instruments financiers. Il distingue les **jetons de monnaie électronique** (EMT, adossés à une seule monnaie officielle, émis par un établissement de crédit ou de monnaie électronique), les **jetons se référant à des actifs** (ART, adossés à un panier) et les **autres crypto-actifs**, dont les jetons utilitaires (accès à un bien ou service de l'émetteur). Les NFT uniques et non fongibles en sont exclus, sauf fongibilité de fait. Pour les autres crypto-actifs, l'offreur rédige un **livre blanc** qu'il notifie à l'autorité et publie, sans approbation préalable ; il en est responsable. Les EMT et ART importants sont supervisés par l'ABE.",
+    "Les **prestataires de services sur crypto-actifs** (PSCA) sont agréés et bénéficient d'un passeport européen. Ils séparent les crypto-actifs des clients de leurs propres actifs et ne peuvent pas les utiliser pour leur compte. MiCA comporte un régime d'abus de marché sur le modèle de MAR. Les transferts sont soumis à la travel rule (LCB-FT).",
+    "Fiscalement, les plus-values de cession d'actifs numériques par un particulier sont exonérées si le total annuel des cessions ne dépasse pas 305 € ; au-delà, elles relèvent du PFU ou, sur option, du barème. Les échanges entre crypto-actifs sont neutres fiscalement. Les crypto-actifs restent très volatils, sans garantie, et exposés aux risques de piratage et de fraude."
+   ],
+   "a_retenir": [
+    "MiCA : EMT (une monnaie), ART (panier), autres (dont jetons utilitaires).",
+    "Livre blanc : notifié, pas approuvé ; responsabilité de l'offreur.",
+    "PSCA : agrément + passeport, ségrégation des avoirs.",
+    "Fiscalité : exonération jusqu'à 305 € de cessions par an ; crypto contre crypto neutre."
+   ]
+  },
+  "8.1": {
+   "essentiel": [
+    "La **société de gestion de portefeuille** (SGP), agréée par l'AMF, gère les OPC et les mandats ; elle dispose d'un capital initial d'au moins 125 000 €, d'un dispositif de conformité (RCCI) et peut déléguer la gestion financière tout en restant responsable. Le **dépositaire** conserve les actifs, contrôle la régularité des décisions de gestion et le calcul de la valeur liquidative, et doit restituer sans retard les instruments perdus, même s'il a délégué la conservation. Le **valorisateur** calcule la valeur liquidative sous la responsabilité de la SGP ; le **centralisateur** (souvent le dépositaire) collecte les ordres de souscription et de rachat ; le **commissaire aux comptes** certifie les comptes de l'OPC.",
+    "Les **distributeurs** (banques, CIF, courtiers, assureurs) commercialisent les parts et sont souvent rémunérés par des **rétrocessions** sur les frais de gestion, qui doivent améliorer la qualité du service et être communiquées. L'AFG représente les professionnels de la gestion."
+   ],
+   "a_retenir": [
+    "SGP : agrément AMF, capital ≥ 125 000 €.",
+    "Dépositaire : conservation + contrôle ; restitution sans retard.",
+    "Valorisateur : calcule la VL ; CAC : certifie les comptes.",
+    "Rétrocession : part des frais de gestion reversée au distributeur."
+   ]
+  },
+  "8.2.1": {
+   "essentiel": [
+    "La **théorie moderne du portefeuille** (Markowitz) montre que la diversification réduit le risque, d'autant plus que les actifs sont peu corrélés (une corrélation de −1 permet en théorie d'annuler le risque). La **frontière efficiente** regroupe les portefeuilles offrant le meilleur rendement pour chaque niveau de risque ; un portefeuille qui fait moins bien à risque égal est dominé. La diversification élimine le risque spécifique, pas le risque systématique.",
+    "L'**allocation stratégique** fixe la répartition de long terme entre classes d'actifs selon le profil et l'horizon ; l'**allocation tactique** s'en écarte temporairement selon les anticipations. Le **rééquilibrage** ramène périodiquement le portefeuille vers sa cible. L'approche **cœur-satellite** combine un cœur passif et des poches actives. Plus l'horizon est long, plus la part d'actifs risqués peut être élevée ; la gestion pilotée d'un PER désensibilise progressivement le portefeuille à l'approche de la retraite. La durée de placement recommandée figure dans le DIC ; le benchmark sert à mesurer la performance relative d'un fonds actif."
+   ],
+   "a_retenir": [
+    "Diversification : corrélation faible = meilleure réduction du risque.",
+    "Frontière efficiente ; portefeuille dominé.",
+    "Allocation stratégique (long terme) vs tactique (court terme).",
+    "Gestion pilotée : désensibilisation à l'approche de l'échéance."
+   ]
+  },
+  "8.2.2": {
+   "essentiel": [
+    "La performance d'un fonds s'apprécie toujours au regard du risque pris. Mesures de risque : **volatilité** (annualisée en multipliant par √12 une volatilité mensuelle), **tracking error** (volatilité de l'écart de performance avec l'indice), **bêta**, **perte maximale** et délai de recouvrement. L'**indicateur synthétique de risque** (SRI) du DIC va de 1 à 7.",
+    "Ratios de performance ajustée du risque : **Sharpe** = (R − Rf) / volatilité ; **ratio d'information** = surperformance / tracking error ; **Treynor** = (R − Rf) / bêta ; **Sortino**, qui ne retient que la volatilité à la baisse ; **alpha de Jensen**, surperformance par rapport à celle attendue compte tenu du bêta. La performance annualisée se calcule par composition : (1 + R)^(1/n) − 1 ; deux performances successives se multiplient (+20 % puis −20 % = −4 %)."
+   ],
+   "a_retenir": [
+    "Sharpe = (R − Rf)/σ ; information = (R − Rindice)/TE ; Treynor = (R − Rf)/β.",
+    "Volatilité annuelle = mensuelle × √12.",
+    "Performance annualisée = (1 + R)^(1/n) − 1.",
+    "SRI : 1 à 7."
+   ]
+  },
+  "8.4": {
+   "essentiel": [
+    "Les **OPCVM** (directive UCITS) sont des fonds ouverts, liquides et diversifiés, agréés dans leur pays d'origine et commercialisables dans toute l'Union grâce au passeport. Les **FIA** (directive AIFM) regroupent tous les autres fonds (immobilier, capital investissement, fonds professionnels…) ; leurs gestionnaires sont soumis à la directive au-delà de seuils d'actifs (100 M€, ou 500 M€ sans levier et avec blocage de 5 ans). Certains fonds professionnels ne font l'objet que d'une déclaration à l'AMF ; ils sont réservés aux investisseurs professionnels ou souscrivant au moins 100 000 €. Le FIVG est un FIA ouvert proche d'un OPCVM. L'**ELTIF** est un FIA européen de long terme accessible aux particuliers.",
+    "Documentation : le **prospectus** décrit en détail la stratégie, les règles et les frais ; le **DIC** (3 pages au plus, réexaminé au moins tous les 12 mois, 4 scénarios de performance) est remis avant la souscription. L'OPCVM publie un rapport annuel (4 mois) et semestriel (2 mois). Les politiques de rémunération des preneurs de risques imposent un différé et un paiement partiel en instruments. La société de gestion qui délègue reste responsable. Face à des rachats massifs, les fonds peuvent activer des outils de gestion de la liquidité (gates), dont la directive 2024/927 généralise l'usage."
+   ],
+   "a_retenir": [
+    "OPCVM : passeport, liquidité, diversification. FIA : tous les autres fonds.",
+    "Fonds professionnels : 100 000 € minimum en principe.",
+    "DIC : 3 pages, réexamen annuel, 4 scénarios.",
+    "Rapport annuel sous 4 mois, semestriel sous 2 mois."
+   ]
+  },
+  "8.5": {
+   "essentiel": [
+    "Un OPCVM respecte des règles de **division des risques** : en principe 5 % au plus par émetteur, jusqu'à 10 % si le total des lignes au-delà de 5 % ne dépasse pas 40 %, des dérogations existant pour les titres d'État ; 10 % au plus dans d'autres OPC sauf fonds de fonds ; emprunts temporaires limités à 10 % de l'actif. Un nourricier investit au moins 85 % dans son maître. Les parts peuvent être de **capitalisation** (revenus réinvestis) ou de **distribution** (revenus versés). Un fonds peut comporter des **compartiments** aux politiques distinctes.",
+    "Typologie : fonds actions, obligataires, diversifiés, monétaires (VNAV, CNAV, LVNAV selon le règlement européen), **fonds à formule** (résultat contractuel), fonds datés (portage d'obligations jusqu'à une échéance, sans garantie), **ETF** (réplication physique ou synthétique par swap, avec risque de contrepartie limité à 10 %). Fonds de capital investissement : **FCPR** (50 % de titres non cotés), **FCPI** (70 % de PME innovantes), **FIP** (70 % de PME régionales), avec un avantage fiscal pour les deux derniers. Immobilier : **SCPI** (immobilier physique, faible liquidité, revenus réguliers) et **OPCI** (60 % d'immobilier au moins, 5 % de liquidités). Épargne salariale : **FCPE**, dotés d'un conseil de surveillance."
+   ],
+   "a_retenir": [
+    "OPCVM : 5/10/40 ; emprunt ≤ 10 % ; nourricier ≥ 85 % dans le maître.",
+    "FCPR 50 % ; FCPI 70 % ; FIP 70 %.",
+    "OPCI : 60 % immobilier, 5 % liquidités ; SCPI : faible liquidité.",
+    "ETF synthétique : swap, contrepartie ≤ 10 %."
+   ]
+  },
+  "8.6": {
+   "essentiel": [
+    "La **gestion passive** (indicielle) réplique un indice à moindre coût ; la **gestion active** cherche à battre son indice de référence. Les styles de gestion active : **value** (titres sous-évalués), **growth** (forte croissance attendue des bénéfices), rendement, petites capitalisations. Les approches de sélection : **top-down** (de l'analyse macroéconomique vers les zones, secteurs puis titres) ou **bottom-up** (de l'analyse de chaque société). La **gestion quantitative** repose sur des modèles systématiques ; le **smart beta** construit des indices pondérés selon d'autres critères que la capitalisation.",
+    "La **gestion flexible** fait varier largement l'exposition aux actions ; la gestion de **performance absolue** vise un rendement positif quelles que soient les conditions de marché, par exemple avec une stratégie long/short (achat de titres sous-évalués, vente à découvert de titres surévalués). Dans la **gestion sous mandat**, le gérant décide pour le client ; dans le conseil, le client décide."
+   ],
+   "a_retenir": [
+    "Passive : répliquer ; active : battre l'indice.",
+    "Value vs growth ; top-down vs bottom-up.",
+    "Performance absolue : résultat positif visé quel que soit le marché.",
+    "Mandat : le gérant décide ; conseil : le client décide."
+   ]
+  },
+  "8.7": {
+   "essentiel": [
+    "**Cadres et enjeux.** L'accord de Paris vise un réchauffement nettement inférieur à 2 °C, idéalement 1,5 °C ; l'Union vise la neutralité climatique en 2050 (−55 % en 2030). Les critères **ESG** couvrent l'environnement (émissions, biodiversité, eau), le social (salariés, droits humains, parties prenantes) et la gouvernance (conseil, rémunération, éthique, minoritaires). Les risques climatiques sont physiques, de transition (dont les actifs échoués) et de responsabilité. Les émissions se répartissent en scopes 1 (directes), 2 (énergie achetée) et 3 (chaîne de valeur, dont les émissions financées). Les entreprises publient leurs informations de durabilité selon la **CSRD** (double matérialité, normes ESRS) ; d'autres cadres existent (ISSB, TCFD, TNFD). La CSDDD et la loi française de 2017 imposent un devoir de vigilance.",
+    "**SFDR** impose une transparence aux acteurs (article 3 : risques de durabilité ; article 4 : principales incidences négatives, obligatoires au-delà de 500 salariés ; article 5 : rémunération) et aux produits : **article 6** (tous les produits), **article 8** (promotion de caractéristiques environnementales ou sociales, avec bonne gouvernance), **article 9** (objectif d'investissement durable). Un investissement durable contribue à un objectif E ou S, ne cause pas de préjudice important (DNSH) et respecte une bonne gouvernance. Ne pas confondre le **risque de durabilité** (l'ESG affecte la valeur du placement) et les **PAI** (impact du placement sur l'extérieur ; 18 indicateurs obligatoires). Une révision de SFDR, qui créerait des catégories de produits, est en cours.",
+    "La **taxonomie** européenne définit les activités durables sur le plan environnemental : contribution substantielle à l'un des six objectifs (atténuation, adaptation, eau, économie circulaire, pollution, biodiversité), absence de préjudice important aux autres (DNSH), garanties minimales sociales et respect des critères techniques. Elle reconnaît des activités habilitantes et transitoires (gaz et nucléaire sous conditions). Les entreprises publient leur chiffre d'affaires, CapEx et OpEx alignés. MIF 2 impose de recueillir les **préférences de durabilité** des clients (part alignée sur la taxonomie, part d'investissements durables, prise en compte des PAI).",
+    "**Approches et produits.** Exclusions sectorielles ou normatives, best-in-class, best-in-universe, best effort, thématique, intégration ESG, **engagement** (dialogue, vote, résolutions, politique d'engagement publiée au titre de SRD II), investissement à impact (intentionnalité, additionnalité, mesure). La **doctrine AMF** (DOC-2020-03) gradue la communication extra-financière (centrale, réduite, limitée au prospectus) selon le niveau d'engagement ; les orientations de l'ESMA sur les noms de fonds imposent 80 % d'investissements alignés et des exclusions (PAB pour « durable », CTB pour « transition »). Labels : **ISR** (public, référentiel 2024 : sélectivité de 30 %, exclusions fossiles), **Greenfin** (exclut fossile et nucléaire), **Finansol** (solidaire). Les fonds solidaires 90/10 investissent 5 à 10 % en entreprises solidaires (ESUS). La loi PACTE impose dans les contrats multisupports au moins une UC ISR, une verte et une solidaire. Obligations vertes et sociales (fonds fléchés), sustainability-linked bonds (coupon lié à des objectifs), standard européen EuGB (85 % aligné taxonomie). Indices climat : CTB (−30 %) et PAB (−50 %), puis −7 % par an."
+   ],
+   "a_retenir": [
+    "SFDR : art. 6 tous produits ; art. 8 promotion E/S ; art. 9 objectif durable.",
+    "Risque de durabilité (outside-in) ≠ PAI (inside-out).",
+    "Taxonomie : 6 objectifs ; contribution + DNSH + garanties minimales + critères techniques.",
+    "Préférences de durabilité MIF 2 : taxonomie, investissements durables, PAI.",
+    "Label ISR 2024 : sélectivité 30 %, exclusions fossiles.",
+    "Noms de fonds ESMA : 80 % + exclusions PAB/CTB.",
+    "Scopes : 1 direct, 2 énergie, 3 chaîne de valeur."
    ]
   }
  }
