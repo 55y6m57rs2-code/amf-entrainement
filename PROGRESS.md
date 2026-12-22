@@ -8,10 +8,10 @@
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
 | 4. Section Cours (demande du 22/12/2026) | ✅ 12 chapitres, 54/54 paragraphes rédigés, 738 fiches notions couvrant les 1 000 questions |
-| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 169/500 (lots 19-23) ; relecture à l'aveugle des lots 19-22 : 130/130 |
+| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 203/500 (lots 19-24) ; relecture à l'aveugle des lots 19-22 : 130/130 |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** lot 24 (T7, § 7.4 à 7.10, 66 questions), puis relecture à l'aveugle des lots 23-24.
+**Prochaine action :** lot 25 (T7, § 7.8 à 7.10, 32 questions), puis relecture à l'aveugle des lots 23 à 25.
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 

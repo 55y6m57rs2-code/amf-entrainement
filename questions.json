@@ -31567,6 +31567,924 @@
    "rappel_cours": "Step-up : coupon croissant prévu au contrat.",
    "source": "Notions de marché",
    "a_verifier": false
+  },
+  {
+   "id": "T07-200",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Calcul monétaire",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un trésorier place 2 000 000 € pendant 30 jours au taux monétaire de 3,6 %. Quels intérêts perçoit-il ?",
+   "propositions": [
+    "5 918 €",
+    "6 000 €",
+    "7 200 €",
+    "72 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Intérêts = 2 000 000 × 3,6 % × 30 / 360 = 6 000 €.",
+   "pourquoi_faux": [
+    "C'est un calcul en base 365, inapplicable au marché monétaire en euros.",
+    "",
+    "Erreur de calcul.",
+    "C'est l'intérêt annuel."
+   ],
+   "rappel_cours": "Monétaire : base exact/360.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-201",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Conversion de base",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un taux monétaire de 3,6 % est exprimé en base exact/360. Quel est son équivalent en base exact/365 ?",
+   "propositions": [
+    "Environ 3,65 %",
+    "3,6 %",
+    "Environ 3,55 %",
+    "Environ 3,96 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Taux 365 = taux 360 × 365 / 360 = 3,6 % × 1,0139 ≈ 3,65 %.",
+   "pourquoi_faux": [
+    "",
+    "Les deux bases ne donnent pas le même taux.",
+    "Conversion inversée.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Taux base 365 = taux base 360 × 365/360.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-202",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Réforme des TCN",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Depuis 2016, quels titres ont remplacé les certificats de dépôt et les billets de trésorerie ?",
+   "propositions": [
+    "Les OAT",
+    "Les BTF émis par l'État",
+    "Les EMTN",
+    "Les NEU CP"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La réforme de 2016 a regroupé certificats de dépôt et billets de trésorerie sous l'appellation NEU CP (Negotiable European Commercial Paper) ; les BMTN sont devenus des NEU MTN.",
+   "pourquoi_faux": [
+    "Les OAT sont des obligations d'État.",
+    "Les BTF sont émis par l'État.",
+    "Les EMTN sont des programmes d'émission à moyen terme.",
+    ""
+   ],
+   "rappel_cours": "2016 : NEU CP (ex-CD et BT) et NEU MTN (ex-BMTN).",
+   "source": "C. mon. fin., art. L. 213-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-203",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Pension : vocabulaire",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans une pension livrée, comment désigne-t-on la partie qui prête des espèces et reçoit les titres ?",
+   "propositions": [
+    "Elle met les titres en pension",
+    "Elle est le cédant des titres",
+    "Elle prend les titres en pension",
+    "Elle emprunte les titres à découvert"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le cédant met les titres en pension et reçoit des espèces ; le cessionnaire prend les titres en pension et prête les espèces.",
+   "pourquoi_faux": [
+    "C'est la partie qui emprunte les espèces.",
+    "Le cédant est celui qui met en pension.",
+    "",
+    "Ce n'est pas le vocabulaire de la pension."
+   ],
+   "rappel_cours": "Prêteur d'espèces = preneur en pension.",
+   "source": "C. mon. fin., art. L. 211-27",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-204",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Décote sur les garanties",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans une pension livrée, pourquoi applique-t-on une décote (haircut) à la valeur des titres remis en garantie ?",
+   "propositions": [
+    "Pour protéger le prêteur d'une baisse des titres",
+    "Pour respecter le plafond du livret A",
+    "Pour réduire les impôts de l'opération",
+    "Pour rémunérer l'emprunteur des espèces"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La décote fait que la valeur des titres dépasse le montant prêté : le prêteur d'espèces est protégé si les titres perdent de la valeur.",
+   "pourquoi_faux": [
+    "",
+    "Aucun rapport.",
+    "La décote n'a pas d'objet fiscal.",
+    "La décote ne rémunère pas l'emprunteur."
+   ],
+   "rappel_cours": "Haircut : marge de sécurité pour le prêteur d'espèces.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-205",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Taux directeur et €STR",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans un contexte de liquidité abondante, quel taux directeur de la BCE encadre le plus directement le niveau de l'€STR ?",
+   "propositions": [
+    "Le taux de la facilité de prêt marginal",
+    "Le taux de la facilité de dépôt",
+    "Le taux de l'OAT à 10 ans",
+    "Le taux du livret A"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Quand la liquidité est abondante, les banques placent leurs excédents à la facilité de dépôt : l'€STR évolue alors juste en dessous de ce taux.",
+   "pourquoi_faux": [
+    "Ce taux constitue le plafond du corridor.",
+    "",
+    "Taux de marché à long terme.",
+    "Taux réglementé sans lien direct."
+   ],
+   "rappel_cours": "€STR : proche du taux de la facilité de dépôt.",
+   "source": "BCE",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-206",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Échéances de l'Euribor",
+   "type": "piege",
+   "difficulte": 1,
+   "enonce": "Laquelle de ces échéances n'existe pas pour l'Euribor ?",
+   "propositions": [
+    "12 mois",
+    "10 ans",
+    "1 semaine",
+    "3 mois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'Euribor est publié pour des échéances courtes : 1 semaine, 1, 3, 6 et 12 mois. Il n'y a pas d'Euribor à 10 ans.",
+   "pourquoi_faux": [
+    "Cette échéance existe.",
+    "",
+    "Cette échéance existe.",
+    "Cette échéance existe."
+   ],
+   "rappel_cours": "Euribor : de 1 semaine à 12 mois.",
+   "source": "EMMI",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-207",
+   "theme": 7,
+   "paragraphe": "7.4",
+   "categorie": "C",
+   "sous_theme": "Performance monétaire négative",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un fonds monétaire peut-il afficher une performance négative ?",
+   "propositions": [
+    "Oui, avec des taux courts négatifs ou des frais",
+    "Non, ces fonds sont garantis",
+    "Non, la réglementation européenne l'interdit",
+    "Oui, mais seulement s'il investit en actions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un fonds monétaire n'est pas garanti. Entre 2014 et 2022, les taux courts négatifs ont fait baisser la valeur de nombreux fonds monétaires.",
+   "pourquoi_faux": [
+    "",
+    "Ils ne sont pas garantis.",
+    "Aucune interdiction de ce type.",
+    "Un fonds monétaire n'investit pas en actions."
+   ],
+   "rappel_cours": "Fonds monétaire : non garanti, performance négative possible.",
+   "source": "Règlement (UE) 2017/1131",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-208",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Taux de participation",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un produit structuré offre 120 % de la hausse d'un indice. L'indice monte de 25 %. Quel gain l'investisseur obtient-il ?",
+   "propositions": [
+    "145 %",
+    "25 %",
+    "20,8 %",
+    "30 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Gain = 120 % × 25 % = 30 %.",
+   "pourquoi_faux": [
+    "Ce n'est pas le résultat.",
+    "La participation s'applique à la hausse.",
+    "Erreur de calcul.",
+    ""
+   ],
+   "rappel_cours": "Gain = participation × hausse.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-209",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Plafonnement",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un produit structuré verse 100 % de la hausse d'un indice, plafonnée à 30 %. L'indice monte de 45 %. Quel gain obtient l'investisseur ?",
+   "propositions": [
+    "30 %",
+    "75 %",
+    "45 %",
+    "15 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La hausse de 45 % dépasse le plafond : le gain est limité à 30 %. En contrepartie du plafond, le produit peut offrir une protection ou une participation plus élevée.",
+   "pourquoi_faux": [
+    "",
+    "Les deux pourcentages ne s'additionnent pas.",
+    "Le plafond limite le gain.",
+    "Ce n'est pas le mécanisme."
+   ],
+   "rappel_cours": "Plafond (cap) : gain limité.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-210",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Autocall",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un autocall verse un coupon de 6 % par année écoulée en cas de remboursement anticipé. Il est remboursé à la fin de la 3e année. Que reçoit l'investisseur ?",
+   "propositions": [
+    "119,1 % du capital",
+    "118 % du capital",
+    "100 % du capital",
+    "106 % du capital"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Avec effet mémoire, il reçoit 100 % + 3 × 6 % = 118 % du capital.",
+   "pourquoi_faux": [
+    "Les coupons ne se capitalisent pas ici.",
+    "",
+    "Les coupons sont dus.",
+    "C'est le coupon d'une seule année."
+   ],
+   "rappel_cours": "Autocall : capital + coupon × nombre d'années.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-211",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Barrière à l'échéance",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un produit structuré protège le capital à l'échéance si l'indice ne baisse pas de plus de 40 % (barrière à 60 %). L'indice termine en baisse de 45 %. Que récupère l'investisseur ?",
+   "propositions": [
+    "60 % du capital",
+    "100 % du capital",
+    "0 %",
+    "55 % du capital"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La barrière étant franchie, l'investisseur subit la baisse de l'indice : il récupère 100 % − 45 % = 55 % du capital.",
+   "pourquoi_faux": [
+    "La barrière n'est pas un plancher.",
+    "La barrière est franchie.",
+    "Il subit la baisse de l'indice, pas une perte totale.",
+    ""
+   ],
+   "rappel_cours": "Barrière franchie : perte égale à la baisse de l'indice.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-212",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Phoenix",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qui distingue un produit « phoenix » d'un autocall classique ?",
+   "propositions": [
+    "Son capital est garanti par l'État",
+    "Il ne peut jamais être remboursé par anticipation",
+    "Ses coupons conditionnels sont versés périodiquement",
+    "Il n'a pas de sous-jacent"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le phoenix verse des coupons conditionnels à chaque date d'observation si le sous-jacent dépasse un seuil, même sans remboursement anticipé. L'autocall classique ne paie ses coupons qu'au remboursement.",
+   "pourquoi_faux": [
+    "Aucune garantie de l'État.",
+    "Il peut aussi être remboursé par anticipation.",
+    "",
+    "Il a un sous-jacent."
+   ],
+   "rappel_cours": "Phoenix : coupons conditionnels périodiques.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-213",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Niveau des taux",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pourquoi des taux d'intérêt bas rendent-ils plus difficile la structuration de produits à capital protégé ?",
+   "propositions": [
+    "Le zéro-coupon finance moins d'options",
+    "Les émetteurs ne peuvent plus emprunter",
+    "Les indices cessent de verser des dividendes",
+    "Les options deviennent gratuites"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La part protégée est assurée par un zéro-coupon. Quand les taux sont bas, il coûte plus cher : il reste moins de budget pour acheter des options, d'où une participation plus faible.",
+   "pourquoi_faux": [
+    "",
+    "Les émetteurs empruntent.",
+    "Aucun rapport.",
+    "Les options ne sont pas gratuites."
+   ],
+   "rappel_cours": "Taux bas : zéro-coupon cher, moins d'options.",
+   "source": "Notions de structuration",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-214",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Worst-of",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un produit structuré est indexé sur un panier « worst-of » de trois actions. Quelle performance détermine le remboursement ?",
+   "propositions": [
+    "Celle de l'indice CAC 40",
+    "Celle de l'action la moins performante",
+    "La moyenne des trois actions",
+    "Celle de l'action la plus performante"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un worst-of retient la plus mauvaise performance du panier. Ce mécanisme augmente le risque, ce qui permet d'offrir des coupons plus élevés.",
+   "pourquoi_faux": [
+    "L'indice n'est pas le sous-jacent.",
+    "",
+    "C'est un panier moyen.",
+    "C'est un « best-of »."
+   ],
+   "rappel_cours": "Worst-of : la plus mauvaise performance du panier.",
+   "source": "Notions de structuration",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-215",
+   "theme": 7,
+   "paragraphe": "7.5",
+   "categorie": "C",
+   "sous_theme": "Volatilité et warrant",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Toutes choses égales par ailleurs, quel est l'effet d'une hausse de la volatilité du sous-jacent sur le prix d'un warrant call ?",
+   "propositions": [
+    "Il baisse",
+    "Il augmente",
+    "Il ne change pas",
+    "Il devient nul"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une volatilité plus forte augmente les chances d'exercice favorable : la valeur temps des options, calls comme puts, augmente.",
+   "pourquoi_faux": [
+    "La volatilité accroît la valeur de l'option.",
+    "",
+    "La volatilité influe sur le prix.",
+    "Aucun rapport."
+   ],
+   "rappel_cours": "Volatilité ↑ : prix des options ↑ (calls et puts).",
+   "source": "Modèles d'évaluation d'options",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-216",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Compte épargne logement",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est le plafond des dépôts sur un compte épargne logement (CEL) ?",
+   "propositions": [
+    "15 300 €",
+    "22 950 €",
+    "12 000 €",
+    "61 200 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le plafond du CEL est de 15 300 € ; celui du PEL est de 61 200 €.",
+   "pourquoi_faux": [
+    "",
+    "C'est le plafond du livret A.",
+    "C'est le plafond du LDDS.",
+    "C'est le plafond du PEL."
+   ],
+   "rappel_cours": "CEL : 15 300 € ; PEL : 61 200 €.",
+   "source": "C. constr. et hab., art. R. 315-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-217",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "LEP",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est le plafond des versements sur un livret d'épargne populaire (LEP) ?",
+   "propositions": [
+    "22 950 €",
+    "12 000 €",
+    "7 700 €",
+    "10 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le plafond du LEP est de 10 000 € depuis 2023. Le LEP est réservé aux personnes dont le revenu fiscal ne dépasse pas un plafond.",
+   "pourquoi_faux": [
+    "C'est le plafond du livret A.",
+    "C'est le plafond du LDDS.",
+    "C'était l'ancien plafond du LEP.",
+    ""
+   ],
+   "rappel_cours": "LEP : 10 000 €, sous condition de ressources.",
+   "source": "C. mon. fin., art. D. 221-36",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-218",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Livret jeune",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est le plafond d'un livret jeune, réservé aux 12-25 ans ?",
+   "propositions": [
+    "22 950 €",
+    "3 000 €",
+    "1 600 €",
+    "7 700 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le livret jeune est ouvert aux personnes de 12 à 25 ans résidant en France, avec un plafond de 1 600 €.",
+   "pourquoi_faux": [
+    "C'est le plafond du livret A.",
+    "Ce n'est pas le plafond.",
+    "",
+    "Ce n'est pas le plafond."
+   ],
+   "rappel_cours": "Livret jeune : 12-25 ans, 1 600 €.",
+   "source": "C. mon. fin., livret jeune",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-219",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Rachat partiel",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un contrat d'assurance vie vaut 100 000 €, pour 80 000 € de primes versées. L'assuré rachète 20 000 €. Quelle part de ce rachat correspond à des gains imposables ?",
+   "propositions": [
+    "4 000 €",
+    "20 000 €",
+    "16 000 €",
+    "0 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Part des gains = rachat × (valeur − primes) / valeur = 20 000 × 20 000 / 100 000 = 4 000 €.",
+   "pourquoi_faux": [
+    "",
+    "Le rachat comprend aussi du capital.",
+    "C'est la part de capital.",
+    "Le rachat contient des gains."
+   ],
+   "rappel_cours": "Rachat partiel : gains = rachat × gains totaux / valeur du contrat.",
+   "source": "CGI, art. 125-0 A",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-220",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Renonciation prorogée",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Si l'assureur n'a pas remis les documents d'information obligatoires, jusqu'à quand le délai de renonciation à un contrat d'assurance vie de bonne foi peut-il être prorogé ?",
+   "propositions": [
+    "30 jours, sans prorogation possible",
+    "Sans limite",
+    "8 ans au plus",
+    "2 ans après la souscription"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le délai de 30 jours est prorogé jusqu'au 30e jour suivant la remise effective des documents, dans la limite de 8 ans à compter de la date où le souscripteur est informé de la conclusion du contrat.",
+   "pourquoi_faux": [
+    "C'est le délai normal.",
+    "Une limite existe.",
+    "",
+    "Ce n'est pas la limite."
+   ],
+   "rappel_cours": "Renonciation : 30 jours, prorogée au plus 8 ans si documents manquants.",
+   "source": "C. assur., art. L. 132-5-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-221",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Acceptation du bénéficiaire",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le bénéficiaire d'un contrat d'assurance vie a accepté sa désignation, avec l'accord du souscripteur. Quelle conséquence pour un rachat ?",
+   "propositions": [
+    "Aucune, l'acceptation est sans effet",
+    "Le bénéficiaire peut racheter seul le contrat",
+    "Il faut l'accord du bénéficiaire acceptant",
+    "Le rachat devient impossible dans tous les cas"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Après acceptation, le souscripteur ne peut plus modifier la clause bénéficiaire ni procéder à un rachat ou à une avance sans l'accord du bénéficiaire acceptant.",
+   "pourquoi_faux": [
+    "L'acceptation a des effets.",
+    "Le bénéficiaire ne peut pas racheter seul.",
+    "",
+    "Le rachat reste possible avec son accord."
+   ],
+   "rappel_cours": "Bénéficiaire acceptant : son accord est nécessaire pour un rachat.",
+   "source": "C. assur., art. L. 132-9",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-222",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Participation aux bénéfices",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle part minimale des résultats financiers du fonds en euros l'assureur doit-il attribuer aux assurés au titre de la participation aux bénéfices ?",
+   "propositions": [
+    "100 %",
+    "85 %",
+    "50 %",
+    "70 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'assureur redistribue au moins 85 % des bénéfices financiers et 90 % des bénéfices techniques ; il peut en différer une partie (provision pour participation aux bénéfices).",
+   "pourquoi_faux": [
+    "Ce n'est pas le minimum légal.",
+    "",
+    "Ce n'est pas le minimum légal.",
+    "Ce n'est pas le minimum légal."
+   ],
+   "rappel_cours": "Participation aux bénéfices : 85 % financiers, 90 % techniques au minimum.",
+   "source": "C. assur., art. A. 132-11",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-223",
+   "theme": 7,
+   "paragraphe": "7.6",
+   "categorie": "C",
+   "sous_theme": "Sortie du PER",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À la retraite, comment peut-on récupérer l'épargne issue des versements volontaires d'un PER ?",
+   "propositions": [
+    "Uniquement en capital",
+    "Uniquement en rente",
+    "En capital ou en rente",
+    "En parts de SCPI uniquement"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'épargne issue des versements volontaires et de l'épargne salariale peut être récupérée en capital ou en rente. Celle issue des versements obligatoires est servie en rente.",
+   "pourquoi_faux": [
+    "La rente est aussi possible.",
+    "La sortie en rente seule concerne le compartiment des versements obligatoires.",
+    "",
+    "Aucune obligation de ce type."
+   ],
+   "rappel_cours": "PER : volontaire → capital ou rente ; obligatoire → rente.",
+   "source": "C. mon. fin., art. L. 224-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-224",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Gain sur un put",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un investisseur achète un put de prix d'exercice 50 € pour une prime de 3 €. À l'échéance, l'action cote 42 €. Quel est son gain net par action ?",
+   "propositions": [
+    "−3 €",
+    "8 €",
+    "5 €",
+    "3 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Valeur intrinsèque = 50 − 42 = 8 € ; gain net = 8 − 3 = 5 €.",
+   "pourquoi_faux": [
+    "L'option est exercée avec profit.",
+    "C'est la valeur intrinsèque, sans la prime.",
+    "",
+    "C'est la prime."
+   ],
+   "rappel_cours": "Put : gain net = (K − S) − prime.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-225",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Point mort d'un call",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un investisseur achète un call de prix d'exercice 100 € pour une prime de 5 €. À partir de quel cours de l'action à l'échéance réalise-t-il un gain ?",
+   "propositions": [
+    "Au-dessus de 100 €",
+    "Au-dessus de 95 €",
+    "Au-dessus de 110 €",
+    "Au-dessus de 105 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Point mort = prix d'exercice + prime = 105 €.",
+   "pourquoi_faux": [
+    "Il faut aussi récupérer la prime.",
+    "C'est le point mort d'un put.",
+    "Erreur de calcul.",
+    ""
+   ],
+   "rappel_cours": "Call : point mort = K + prime ; put : K − prime.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-226",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Nominal d'un future",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un contrat future sur le CAC 40 cote 8 000 points, avec un multiplicateur de 10 € par point. Quel est le nominal d'un contrat ?",
+   "propositions": [
+    "8 000 €",
+    "80 000 €",
+    "800 000 €",
+    "800 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Nominal = niveau × multiplicateur = 8 000 × 10 = 80 000 €.",
+   "pourquoi_faux": [
+    "Il faut appliquer le multiplicateur.",
+    "",
+    "Erreur de calcul.",
+    "Erreur de calcul."
+   ],
+   "rappel_cours": "Nominal d'un future = cours × multiplicateur.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-227",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Effet de levier des futures",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "D'où vient l'effet de levier d'un contrat future ?",
+   "propositions": [
+    "D'un prêt accordé par la chambre de compensation",
+    "D'une garantie de l'État",
+    "De l'absence de risque de marché",
+    "D'un dépôt de garantie faible par rapport au nominal"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'investisseur ne verse qu'un dépôt de garantie, petite fraction du nominal, mais supporte la totalité des variations du sous-jacent.",
+   "pourquoi_faux": [
+    "La chambre ne prête pas.",
+    "Aucune garantie de ce type.",
+    "Le risque de marché existe.",
+    ""
+   ],
+   "rappel_cours": "Future : dépôt de garantie faible → levier.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-228",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "À la monnaie",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quand une option est-elle dite « à la monnaie » ?",
+   "propositions": [
+    "Quand son exercice procure un gain",
+    "Quand la prime payée par l'acheteur est nulle",
+    "Quand le cours égale le prix d'exercice",
+    "Quand elle n'a plus de valeur temps"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une option est à la monnaie quand le cours égale le prix d'exercice, dans la monnaie quand elle a une valeur intrinsèque positive, hors de la monnaie sinon.",
+   "pourquoi_faux": [
+    "C'est une option dans la monnaie.",
+    "Ce n'est pas la définition.",
+    "",
+    "Ce n'est pas la définition."
+   ],
+   "rappel_cours": "À la monnaie : cours = prix d'exercice.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-229",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Vendeur de put",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Le vendeur d'un put de prix d'exercice 40 € a encaissé une prime de 2 €. Quelle est sa perte maximale par action ?",
+   "propositions": [
+    "38 €",
+    "2 €",
+    "40 €",
+    "Illimitée"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Si l'action tombe à zéro, il doit l'acheter 40 € : perte = 40 − 2 = 38 €.",
+   "pourquoi_faux": [
+    "",
+    "C'est le gain maximal.",
+    "Il faut déduire la prime.",
+    "Le cours ne peut pas descendre sous zéro."
+   ],
+   "rappel_cours": "Vendeur de put : perte max = K − prime.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-230",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Delta d'un call",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Entre quelles valeurs est compris le delta d'un call ?",
+   "propositions": [
+    "Entre 0 et 100",
+    "Entre −1 et 0",
+    "Entre −1 et 1",
+    "Entre 0 et 1"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le delta mesure la variation du prix de l'option pour une variation de 1 du sous-jacent : entre 0 et 1 pour un call, entre −1 et 0 pour un put.",
+   "pourquoi_faux": [
+    "Ce n'est pas l'échelle.",
+    "C'est le delta d'un put.",
+    "Le delta d'un call n'est pas négatif.",
+    ""
+   ],
+   "rappel_cours": "Delta : call de 0 à 1 ; put de −1 à 0.",
+   "source": "Modèles d'évaluation d'options",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-231",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Put de protection",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un investisseur détient des actions et achète des puts sur ces mêmes actions. Quel est l'objectif de cette stratégie ?",
+   "propositions": [
+    "Se protéger contre une baisse",
+    "Parier sur la stabilité du cours",
+    "Doubler son gain en cas de hausse",
+    "Encaisser une prime"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'achat de puts sur des actions détenues fixe un prix de vente minimal, comme une assurance, contre le paiement d'une prime.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas l'objet.",
+    "Le put ne double pas les gains.",
+    "Il paie une prime."
+   ],
+   "rappel_cours": "Actions + achat de put = assurance contre la baisse.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-232",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "CDS",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quoi sert un credit default swap (CDS) ?",
+   "propositions": [
+    "À échanger un taux fixe contre un taux variable",
+    "À acheter des actions à terme",
+    "À changer des devises",
+    "À se protéger contre le défaut d'un émetteur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'acheteur de protection verse une prime périodique ; en cas d'événement de crédit sur l'entité de référence, le vendeur l'indemnise.",
+   "pourquoi_faux": [
+    "C'est un swap de taux.",
+    "C'est un contrat à terme.",
+    "C'est un swap de change.",
+    ""
+   ],
+   "rappel_cours": "CDS : protection contre le risque de crédit.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-233",
+   "theme": 7,
+   "paragraphe": "7.7",
+   "categorie": "C",
+   "sous_theme": "Valeur temps",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment évolue la valeur temps d'une option à l'approche de son échéance ?",
+   "propositions": [
+    "Elle reste constante",
+    "Elle devient égale à la valeur intrinsèque",
+    "Elle augmente",
+    "Elle diminue jusqu'à devenir nulle"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La valeur temps s'érode avec le temps et devient nulle à l'échéance : la prime se réduit alors à la valeur intrinsèque.",
+   "pourquoi_faux": [
+    "Elle ne reste pas constante.",
+    "Ce n'est pas le mécanisme.",
+    "Elle s'érode.",
+    ""
+   ],
+   "rappel_cours": "Valeur temps : nulle à l'échéance.",
+   "source": "Modèles d'évaluation d'options",
+   "a_verifier": false
   }
  ]
 }
