@@ -27787,6 +27787,924 @@
    "rappel_cours": "Le client peut lever le secret par une autorisation expresse.",
    "source": "C. mon. fin., art. L. 511-33",
    "a_verifier": false
+  },
+  {
+   "id": "T06-220",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Conseil générique",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un conseiller suggère à un client « d'investir davantage en actions européennes », sans désigner aucun instrument précis. S'agit-il d'un conseil en investissement au sens de MIF 2 ?",
+   "propositions": [
+    "Oui, dès lors que le client suit effectivement la suggestion",
+    "Non, c'est un conseil générique qui ne porte pas sur un instrument déterminé",
+    "Oui, toute suggestion faite à un client identifié est un conseil en investissement",
+    "Non, sauf si le conseiller perçoit une rémunération spécifique"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le conseil en investissement est une recommandation personnalisée portant sur une ou plusieurs transactions sur des instruments financiers déterminés. Une recommandation générale sur une classe d'actifs est un conseil générique.",
+   "pourquoi_faux": [
+    "Le comportement du client ne change pas la qualification.",
+    "",
+    "Le conseil en investissement suppose une recommandation sur un instrument déterminé.",
+    "La rémunération n'est pas le critère."
+   ],
+   "rappel_cours": "Conseil en investissement = personnalisé + instrument déterminé.",
+   "source": "Directive 2014/65/UE, art. 4 § 1, 4) ; règlement délégué (UE) 2017/565, art. 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-221",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Rapport d'adéquation : clients concernés",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un PSI fournit un conseil en investissement à un client professionnel. Doit-il lui remettre un rapport d'adéquation avant la transaction ?",
+   "propositions": [
+    "Oui, le rapport est dû à tout client conseillé",
+    "Non, cette obligation vise les clients non professionnels",
+    "Oui, mais seulement s'il s'agit d'un professionnel sur option",
+    "Non, sauf si la transaction dépasse 100 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La directive impose au PSI qui fournit un conseil de remettre une déclaration d'adéquation au client de détail, avant la transaction.",
+   "pourquoi_faux": [
+    "MIF 2 vise le client de détail.",
+    "",
+    "La catégorie sur option ne change rien à ce point.",
+    "Aucun seuil de montant n'est prévu."
+   ],
+   "rappel_cours": "Rapport d'adéquation : obligatoire pour le client non professionnel.",
+   "source": "Directive 2014/65/UE, art. 25 § 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-222",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Contenu de l'avis d'exécution",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces éléments ne figure pas dans l'avis d'exécution adressé à un client non professionnel ?",
+   "propositions": [
+    "Le total des commissions et frais facturés",
+    "Le lieu d'exécution de l'ordre",
+    "Le prix unitaire et la contrepartie totale",
+    "La performance attendue de l'instrument acheté"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'avis d'exécution comprend notamment la date et l'heure, le type d'ordre, le lieu d'exécution, l'instrument, le sens, la quantité, le prix unitaire, la contrepartie totale et les frais. Il ne comporte aucune prévision de performance.",
+   "pourquoi_faux": [
+    "Cet élément figure dans l'avis.",
+    "Cet élément figure dans l'avis.",
+    "Ces éléments figurent dans l'avis.",
+    ""
+   ],
+   "rappel_cours": "Avis d'exécution : lieu, prix, quantité, frais ; pas de prévision.",
+   "source": "Règlement délégué (UE) 2017/565, art. 59 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-223",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Exécution par tranches",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un ordre d'un client est exécuté en plusieurs tranches à des prix différents. Quel prix le PSI peut-il indiquer dans l'avis d'exécution ?",
+   "propositions": [
+    "Le prix de chaque tranche ou le prix moyen",
+    "Uniquement le prix de la dernière tranche exécutée",
+    "Le cours de clôture du jour de l'exécution",
+    "Uniquement le prix le plus élevé obtenu, par prudence"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI peut indiquer le prix de chaque tranche ou le prix moyen. S'il retient le prix moyen, il communique le prix de chaque tranche sur demande du client.",
+   "pourquoi_faux": [
+    "",
+    "La dernière tranche ne suffit pas.",
+    "Le cours de clôture n'est pas le prix d'exécution.",
+    "Rien n'impose de retenir le prix le plus élevé."
+   ],
+   "rappel_cours": "Exécution par tranches : prix moyen possible, détail sur demande.",
+   "source": "Règlement délégué (UE) 2017/565, art. 59 § 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-224",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Relevé d'avoirs en ligne",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un client dispose d'un accès en ligne, sur support durable, à la valorisation à jour de ses titres. Le PSI est-il encore tenu de lui adresser le relevé trimestriel de ses avoirs ?",
+   "propositions": [
+    "Non, l'accès en ligne dispense de toute information pendant l'année",
+    "Oui, l'envoi trimestriel par courrier est toujours obligatoire",
+    "Non, s'il prouve que le client l'a consultée dans le trimestre",
+    "Oui, sauf si le client renonce par écrit à tout relevé de ses avoirs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le relevé trimestriel n'est pas exigé lorsque le client a accès à un système en ligne qui constitue un support durable et donne une valorisation à jour, et que le PSI peut prouver que le client y a accédé au moins une fois dans le trimestre.",
+   "pourquoi_faux": [
+    "La dispense est limitée et conditionnée.",
+    "L'accès en ligne peut en dispenser, sous condition.",
+    "",
+    "La renonciation écrite n'est pas le mécanisme prévu."
+   ],
+   "rappel_cours": "Relevé d'avoirs : dispense si accès en ligne effectivement consulté chaque trimestre.",
+   "source": "Règlement délégué (UE) 2017/565, art. 63 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-225",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Gestion avec effet de levier",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un mandat de gestion de portefeuille autorise l'effet de levier. À quelle fréquence minimale le relevé périodique de gestion doit-il être adressé au client ?",
+   "propositions": [
+    "Une fois par mois",
+    "Une fois par an",
+    "Une fois par trimestre",
+    "Une fois par semestre"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le relevé de gestion est en principe trimestriel ; il devient mensuel lorsque le mandat autorise un portefeuille à effet de levier.",
+   "pourquoi_faux": [
+    "",
+    "L'année est trop espacée.",
+    "Le trimestre est la règle sans levier.",
+    "Le semestre est trop espacé."
+   ],
+   "rappel_cours": "Gestion avec levier : relevé mensuel.",
+   "source": "Règlement délégué (UE) 2017/565, art. 60 § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-226",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Gestion : information opération par opération",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Le client d'un mandat de gestion choisit d'être informé de chaque transaction exécutée. Le relevé périodique reste dû : à quelle fréquence minimale ?",
+   "propositions": [
+    "Tous les 6 mois",
+    "Tous les 24 mois",
+    "Tous les 3 mois",
+    "Tous les 12 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Lorsque le client choisit de recevoir une information à chaque transaction, le relevé périodique est fourni au moins tous les 12 mois, sauf pour les transactions sur certains instruments (dérivés notamment).",
+   "pourquoi_faux": [
+    "Ce n'est pas la fréquence retenue dans ce cas.",
+    "24 mois est trop espacé.",
+    "C'est la fréquence de droit commun.",
+    ""
+   ],
+   "rappel_cours": "Information opération par opération : relevé au moins annuel.",
+   "source": "Règlement délégué (UE) 2017/565, art. 60 § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-227",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Relevé de gestion : référence",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Le mandat de gestion prévoit un indicateur de référence. Que doit comporter, à ce titre, le relevé périodique de gestion ?",
+   "propositions": [
+    "Rien, la référence n'est mentionnée que dans le mandat signé",
+    "Une comparaison de la performance avec cet indicateur",
+    "La performance de l'indicateur sur les dix dernières années",
+    "La composition détaillée de l'indicateur de référence"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le relevé de gestion comporte, le cas échéant, une comparaison de la performance réalisée pendant la période avec l'indicateur de référence convenu.",
+   "pourquoi_faux": [
+    "La comparaison figure dans le relevé.",
+    "",
+    "La période est celle du relevé, pas dix ans.",
+    "La composition de l'indice n'est pas exigée."
+   ],
+   "rappel_cours": "Relevé de gestion : comparaison avec l'indicateur de référence convenu.",
+   "source": "Règlement délégué (UE) 2017/565, art. 60 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-228",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Relevé d'avoirs : financement sur titres",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que doit indiquer le relevé des avoirs d'un client dont certains titres ont été prêtés dans le cadre d'opérations de financement sur titres ?",
+   "propositions": [
+    "Le nom de chacun des emprunteurs successifs des titres",
+    "Uniquement la rémunération perçue par le PSI sur ces opérations",
+    "La part de ses avoirs ayant fait l'objet de ces opérations",
+    "Rien, les titres prêtés sortent du relevé pendant toute la durée du prêt"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le relevé indique la mesure dans laquelle les instruments ou les fonds du client ont fait l'objet d'opérations de financement sur titres, et les avantages qui en découlent pour le client.",
+   "pourquoi_faux": [
+    "Le nom de chaque emprunteur n'est pas exigé.",
+    "Le relevé ne se limite pas à la rémunération du PSI.",
+    "",
+    "Les titres prêtés doivent être signalés."
+   ],
+   "rappel_cours": "Relevé d'avoirs : opérations de financement sur titres signalées.",
+   "source": "Règlement délégué (UE) 2017/565, art. 63 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-229",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Relevé d'avoirs : absence de prix",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un titre détenu par le client n'a pas de prix de marché. Comment est-il présenté dans le relevé de ses avoirs ?",
+   "propositions": [
+    "À une valeur nulle tant qu'aucun prix de marché n'est publié par une plateforme",
+    "À une valeur estimée, signalée comme telle",
+    "À son prix d'achat, sans mention particulière",
+    "Il n'apparaît pas dans le relevé"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le relevé indique la valeur de marché ou, à défaut, une valeur estimée, en signalant clairement l'absence de prix de marché.",
+   "pourquoi_faux": [
+    "Une valeur nulle serait trompeuse.",
+    "",
+    "Le prix d'achat sans mention ne permet pas au client de comprendre.",
+    "Le titre doit figurer dans le relevé."
+   ],
+   "rappel_cours": "Pas de prix de marché : valeur estimée, signalée comme telle.",
+   "source": "Règlement délégué (UE) 2017/565, art. 63 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-230",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Instrument garanti par un tiers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un instrument financier comporte une garantie donnée par un tiers. Quelle information le PSI doit-il fournir à ce sujet ?",
+   "propositions": [
+    "Le bilan complet du garant sur les trois derniers exercices",
+    "Des précisions suffisantes sur le garant et sur la garantie",
+    "Uniquement la notation du garant, s'il en a une",
+    "Aucune, la garantie supprimant tout risque pour le client"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour un instrument comportant une garantie d'un tiers, le PSI donne suffisamment de précisions sur le garant et sur la garantie pour que le client puisse évaluer celle-ci.",
+   "pourquoi_faux": [
+    "Le bilan complet n'est pas exigé.",
+    "",
+    "La seule notation ne suffit pas.",
+    "Une garantie ne supprime pas tout risque."
+   ],
+   "rappel_cours": "Garantie d'un tiers : informer sur le garant et la garantie.",
+   "source": "Règlement délégué (UE) 2017/565, art. 48 § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-231",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Instruments soumis au renflouement interne",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans l'information sur les risques d'une obligation bancaire, que doit notamment mentionner le PSI ?",
+   "propositions": [
+    "La garantie de l'État sur toute obligation bancaire",
+    "La garantie automatique de l'obligation par le FGDR",
+    "Le cas échéant, son exposition au renflouement interne",
+    "Rien de particulier, les obligations bancaires étant réputées sans risque"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'information sur les instruments financiers comprend, le cas échéant, les informations sur les instruments soumis au régime de résolution bancaire, dont le renflouement interne.",
+   "pourquoi_faux": [
+    "Il n'y a pas de garantie générale de l'État.",
+    "Le FGDR ne garantit pas les obligations bancaires.",
+    "",
+    "Les obligations bancaires comportent des risques."
+   ],
+   "rappel_cours": "Information sur les risques : exposition au bail-in le cas échéant.",
+   "source": "Règlement délégué (UE) 2017/565, art. 48 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-232",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Prospectus disponible",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un PSI propose au public un instrument qui a fait l'objet d'un prospectus. Que doit-il indiquer au client non professionnel ?",
+   "propositions": [
+    "Que l'approbation du prospectus garantit la qualité du produit",
+    "Où ce prospectus est mis à la disposition du public",
+    "Le nom de l'agent de l'AMF qui a approuvé le prospectus",
+    "Rien, le prospectus étant réservé aux investisseurs qualifiés"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Lorsqu'un instrument fait l'objet d'une offre au public avec prospectus, le PSI informe le client de l'endroit où ce prospectus est disponible.",
+   "pourquoi_faux": [
+    "L'approbation ne garantit pas la qualité du produit.",
+    "",
+    "Ce détail n'est pas exigé.",
+    "Le prospectus est destiné au public."
+   ],
+   "rappel_cours": "Offre au public : indiquer où trouver le prospectus.",
+   "source": "Règlement délégué (UE) 2017/565, art. 48 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-233",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Conseil indépendant : avantages mineurs",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un conseiller qui fournit un conseil indépendant peut-il accepter des avantages non monétaires d'un producteur ?",
+   "propositions": [
+    "Non, il ne peut accepter aucun avantage de quelque nature que ce soit",
+    "Oui, quelle que soit leur valeur, dès lors qu'ils ne sont pas en espèces",
+    "Oui, s'ils sont mineurs et clairement communiqués au client",
+    "Oui, s'ils sont reversés à une association désignée par le client"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En conseil indépendant, le conseiller ne peut conserver aucun avantage monétaire. Seuls les avantages non monétaires mineurs, susceptibles d'améliorer le service et clairement communiqués, sont admis.",
+   "pourquoi_faux": [
+    "Les avantages non monétaires mineurs restent possibles.",
+    "Les avantages non monétaires importants sont interdits.",
+    "",
+    "Ce mécanisme n'est pas prévu."
+   ],
+   "rappel_cours": "Conseil indépendant : seulement des avantages non monétaires mineurs, communiqués.",
+   "source": "Directive 2014/65/UE, art. 24 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-234",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Conflits d'intérêts : information",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI informe ses clients d'un conflit d'intérêts qu'il n'a pas réussi à maîtriser. Comment cette information est-elle considérée par la réglementation ?",
+   "propositions": [
+    "Comme une alternative libre aux mesures organisationnelles",
+    "Comme une mesure interdite, le conflit devant toujours être supprimé",
+    "Comme une mesure suffisante dans tous les cas, quelle que soit sa précision",
+    "Comme une mesure de dernier ressort, qui doit décrire précisément le conflit"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'information du client sur un conflit n'intervient qu'en dernier ressort, lorsque les mesures organisationnelles ne suffisent pas. Elle décrit la nature et les sources du conflit, les risques et les mesures prises.",
+   "pourquoi_faux": [
+    "Elle ne remplace pas les mesures organisationnelles.",
+    "L'information est autorisée en dernier ressort.",
+    "L'information doit être précise et n'intervient qu'en dernier ressort.",
+    ""
+   ],
+   "rappel_cours": "Information sur un conflit : dernier ressort, description précise.",
+   "source": "Règlement délégué (UE) 2017/565, art. 34 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-235",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Publicité : performances futures",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une communication publicitaire présente des performances futures. Sur quoi doivent-elles reposer ?",
+   "propositions": [
+    "Sur les performances passées simulées du produit",
+    "Sur la seule meilleure année historique du produit",
+    "Sur l'objectif de rendement annuel fixé par le gérant du fonds",
+    "Sur des hypothèses raisonnables et plusieurs scénarios"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les performances futures ne reposent pas sur des performances passées simulées ; elles s'appuient sur des hypothèses raisonnables fondées sur des données objectives et présentent des scénarios dans différentes conditions de marché, avec un avertissement.",
+   "pourquoi_faux": [
+    "Les performances futures ne reposent pas sur un passé simulé.",
+    "Retenir la meilleure année serait trompeur.",
+    "Un objectif de gestion n'est pas une hypothèse raisonnable étayée.",
+    ""
+   ],
+   "rappel_cours": "Performances futures : hypothèses raisonnables, plusieurs scénarios, avertissement.",
+   "source": "Règlement délégué (UE) 2017/565, art. 44 § 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-236",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Publicité : performances simulées",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quelle condition une communication peut-elle présenter des performances passées simulées ?",
+   "propositions": [
+    "Elles reposent sur des performances réelles comparables",
+    "Elles sont présentées sans aucun avertissement",
+    "Elles sont validées au préalable par l'AMF ou par le dépositaire",
+    "Elles portent sur une durée d'au moins dix années complètes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les performances passées simulées portent sur un instrument ou un indice et reposent sur les performances réelles d'instruments identiques ou sous-jacents ; elles sont accompagnées d'un avertissement.",
+   "pourquoi_faux": [
+    "",
+    "Un avertissement est obligatoire.",
+    "L'AMF ne valide pas ces simulations.",
+    "Aucune durée de dix ans n'est imposée."
+   ],
+   "rappel_cours": "Passé simulé : fondé sur des performances réelles, avec avertissement.",
+   "source": "Règlement délégué (UE) 2017/565, art. 44 § 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-237",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Publicité : fiscalité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une brochure met en avant le traitement fiscal avantageux d'un produit. Quelle mention doit-elle comporter ?",
+   "propositions": [
+    "Aucune mention, l'avantage fiscal étant prévu par la loi",
+    "Que l'administration fiscale a validé le traitement fiscal du produit",
+    "Que l'avantage fiscal est définitivement acquis pour la durée du placement",
+    "Que ce traitement dépend de la situation de chaque client et peut évoluer"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Lorsqu'une information fait référence à un traitement fiscal, elle indique de façon bien visible qu'il dépend de la situation individuelle de chaque client et est susceptible d'être modifié.",
+   "pourquoi_faux": [
+    "Une mention est obligatoire.",
+    "L'administration fiscale ne valide pas les brochures.",
+    "L'avantage fiscal n'est pas garanti pour l'avenir.",
+    ""
+   ],
+   "rappel_cours": "Fiscalité dans une publicité : situation individuelle + évolution possible.",
+   "source": "Règlement délégué (UE) 2017/565, art. 44 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-238",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Publicité : nom de l'AMF",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Une communication publicitaire peut-elle utiliser le nom de l'AMF ?",
+   "propositions": [
+    "Oui, librement, dès lors que le produit est agréé",
+    "Oui, à condition de reproduire fidèlement le logo officiel de l'AMF",
+    "Pas d'une façon qui suggère une approbation de l'AMF",
+    "Non, toute mention de l'AMF est interdite, même l'agrément"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'information ne doit pas utiliser le nom d'une autorité compétente d'une manière qui indiquerait ou suggérerait que celle-ci approuve les produits ou services du PSI.",
+   "pourquoi_faux": [
+    "Mentionner l'agrément n'autorise pas à suggérer une approbation du produit.",
+    "Le logo n'est pas une condition d'utilisation.",
+    "",
+    "Indiquer l'agrément du PSI reste possible."
+   ],
+   "rappel_cours": "Ne pas suggérer une approbation de l'AMF.",
+   "source": "Règlement délégué (UE) 2017/565, art. 44 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-239",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Performances en devises",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Les performances passées d'un fonds sont exprimées en dollars, alors que le client est en zone euro. Que doit préciser la communication ?",
+   "propositions": [
+    "La conversion des performances au taux du jour de la communication",
+    "Rien, la devise de référence du fonds suffit",
+    "La devise utilisée et l'effet possible des variations de change",
+    "Que le change n'a pas d'effet sur le rendement à long terme"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Lorsque les performances sont exprimées dans une devise autre que celle de l'État du client, la communication indique la devise et avertit que le rendement peut varier en fonction des fluctuations de change.",
+   "pourquoi_faux": [
+    "La conversion au taux du jour ne répond pas à l'exigence.",
+    "Une précision est nécessaire.",
+    "",
+    "Le change peut affecter le rendement."
+   ],
+   "rappel_cours": "Performances en devise étrangère : devise + avertissement de change.",
+   "source": "Règlement délégué (UE) 2017/565, art. 44 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-240",
+   "theme": 6,
+   "paragraphe": "6.2",
+   "categorie": "A",
+   "sous_theme": "Modification des informations",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Le PSI modifie de façon importante une information fournie au client lors de l'entrée en relation, par exemple ses tarifs. Que doit-il faire ?",
+   "propositions": [
+    "L'informer lors du prochain relevé annuel des coûts",
+    "Obtenir l'autorisation de l'AMF avant d'appliquer la modification envisagée",
+    "Rien, la mise à jour sur son site internet suffit toujours",
+    "L'en informer en temps utile"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI notifie en temps utile au client tout changement important des informations fournies, sur un support durable si l'information initiale l'était.",
+   "pourquoi_faux": [
+    "Le relevé annuel serait trop tardif.",
+    "Aucune autorisation de l'AMF n'est requise.",
+    "Une simple mise à jour en ligne ne suffit pas.",
+    ""
+   ],
+   "rappel_cours": "Modification importante : informer le client en temps utile.",
+   "source": "Règlement délégué (UE) 2017/565, art. 46 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-241",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Certification : clause d'antériorité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un collaborateur exerçait déjà ses fonctions de vendeur au 1er juillet 2010. Que prévoit le règlement général de l'AMF pour la vérification de ses connaissances minimales ?",
+   "propositions": [
+    "Il est réputé disposer des connaissances minimales, sans passer l'examen",
+    "Il doit suivre une formation de 100 heures validée par l'AMF",
+    "Il doit obtenir un diplôme universitaire de finance",
+    "Il doit passer l'examen certifié dans les six mois suivant la demande"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les personnes qui exerçaient au 1er juillet 2010 l'une des fonctions concernées sont réputées disposer des connaissances minimales (clause d'antériorité, dite « grand-père »).",
+   "pourquoi_faux": [
+    "",
+    "Aucune formation de 100 heures n'est prévue.",
+    "Aucun diplôme n'est exigé.",
+    "L'examen n'est pas exigé dans ce cas."
+   ],
+   "rappel_cours": "Clause d'antériorité : en fonction au 1er juillet 2010.",
+   "source": "RG AMF, art. 312-5 et 313-7-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-242",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Certification : durée de validité",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un collaborateur a réussi l'examen certifié AMF il y a douze ans. Doit-il le repasser ?",
+   "propositions": [
+    "Oui, s'il change d'établissement employeur",
+    "Oui, à chaque révision du programme de l'examen",
+    "Oui, la certification doit être renouvelée tous les cinq ans",
+    "Non, la réussite de l'examen n'a pas de durée de validité limitée"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La réussite de l'examen certifié est acquise sans limitation de durée. L'établissement veille toutefois au maintien des compétences par la formation continue.",
+   "pourquoi_faux": [
+    "Le changement d'employeur ne remet pas en cause la réussite.",
+    "Une révision du programme n'oblige pas à le repasser.",
+    "Aucun renouvellement périodique n'est prévu.",
+    ""
+   ],
+   "rappel_cours": "Examen certifié : réussite sans limitation de durée ; formation continue.",
+   "source": "AMF, DOC-2010-09",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-243",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Certification : fonctions concernées",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Laquelle de ces personnes n'est pas soumise à la vérification des connaissances minimales imposée par l'AMF ?",
+   "propositions": [
+    "Un gérant de portefeuille",
+    "Un chargé d'accueil qui ne présente aucun produit financier",
+    "Un vendeur qui informe les clients sur les instruments financiers",
+    "Un responsable de la conformité (RCSI ou RCCI)"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La vérification vise notamment les vendeurs, les gérants, les responsables de la conformité, les responsables du post-marché, les négociateurs et les analystes financiers. Un chargé d'accueil sans rôle commercial sur les instruments n'est pas visé.",
+   "pourquoi_faux": [
+    "Le gérant est concerné.",
+    "",
+    "Le vendeur est concerné.",
+    "Le responsable de la conformité est concerné."
+   ],
+   "rappel_cours": "Fonctions visées : vendeur, gérant, RCSI/RCCI, compensation, post-marché, négociateur, analyste.",
+   "source": "RG AMF, art. 313-7-1 et 321-31",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-244",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Certification : organisation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui organise l'examen certifié permettant de vérifier les connaissances minimales des collaborateurs ?",
+   "propositions": [
+    "Des organismes dont l'examen est certifié par l'AMF",
+    "La Banque de France, pour le compte et sous le contrôle de l'AMF",
+    "L'AMF elle-même, dans ses locaux, deux fois par an",
+    "Chaque PSI, librement, pour ses propres collaborateurs"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'examen est organisé par des organismes de formation dont l'examen a été certifié par l'AMF, sur la base du programme fixé par l'AMF.",
+   "pourquoi_faux": [
+    "",
+    "La Banque de France n'intervient pas.",
+    "L'AMF certifie les examens mais ne les organise pas.",
+    "Un PSI ne crée pas librement son examen certifié."
+   ],
+   "rappel_cours": "Examen : organismes certifiés par l'AMF.",
+   "source": "AMF, DOC-2010-09",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-245",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Certification acquise ailleurs",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un vendeur a réussi l'examen certifié chez un précédent employeur. Son nouvel employeur peut-il s'appuyer sur cette réussite ?",
+   "propositions": [
+    "Non, l'examen doit être repassé chez chaque employeur",
+    "Oui, mais seulement si la réussite date de moins d'un an",
+    "Oui, il conserve la preuve de la réussite à l'examen",
+    "Non, sauf si l'ancien employeur était le même groupe"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La réussite à l'examen est attachée à la personne. Le nouvel employeur vérifie et conserve le justificatif.",
+   "pourquoi_faux": [
+    "L'examen n'est pas lié à l'employeur.",
+    "Aucune limite d'un an n'est prévue.",
+    "",
+    "L'appartenance à un groupe est indifférente."
+   ],
+   "rappel_cours": "Réussite attachée à la personne : justificatif conservé par l'employeur.",
+   "source": "AMF, DOC-2010-09",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-246",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Rétrocessions : amélioration du service",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Laquelle de ces situations permet de considérer qu'une rétrocession améliore la qualité du service, en conseil non indépendant ?",
+   "propositions": [
+    "L'accès à une large gamme d'instruments, comprenant des produits de tiers",
+    "Le financement des locaux administratifs du siège social du PSI",
+    "La seule distribution de fonds gérés par une entité du même groupe",
+    "Le reversement de la rétrocession au salarié qui a réalisé la vente"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une rétrocession est justifiée notamment par la fourniture d'un conseil non indépendant donnant accès à une large gamme d'instruments, dont un nombre approprié de produits de tiers.",
+   "pourquoi_faux": [
+    "",
+    "Le financement du siège ne bénéficie pas au client.",
+    "Une gamme limitée au groupe ne remplit pas ce critère.",
+    "Le reversement au vendeur crée un conflit d'intérêts."
+   ],
+   "rappel_cours": "Rétrocession justifiée : accès à une large gamme, dont des produits de tiers.",
+   "source": "Directive déléguée (UE) 2017/593, art. 11 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-247",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Rétrocessions continues",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un PSI perçoit chaque année une rétrocession sur les fonds de ses clients. Quelle condition s'applique à cette rémunération récurrente ?",
+   "propositions": [
+    "Elle est autorisée seulement pendant la première année de détention",
+    "Elle doit être validée chaque année par l'AMF",
+    "Elle doit être justifiée par un service continu rendu au client",
+    "Elle est libre dès lors qu'elle a été mentionnée une fois à l'entrée en relation"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un avantage perçu de façon continue doit être justifié par un avantage continu pour le client, par exemple un conseil périodique sur l'adéquation.",
+   "pourquoi_faux": [
+    "Aucune limite à la première année n'est prévue.",
+    "L'AMF ne valide pas ces rémunérations.",
+    "",
+    "Une mention initiale ne justifie pas un avantage continu."
+   ],
+   "rappel_cours": "Avantage continu ↔ service continu au client.",
+   "source": "Directive déléguée (UE) 2017/593, art. 11 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-248",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Responsabilité : perte de chance",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un client prouve que son conseiller ne l'a pas correctement informé des risques d'un placement. Quel préjudice est en principe réparé par les juges ?",
+   "propositions": [
+    "Le rendement qu'aurait procuré le meilleur placement du marché",
+    "Une perte de chance d'avoir pu éviter le risque réalisé",
+    "Aucun, le client ayant signé le bulletin de souscription",
+    "La totalité de la perte subie, automatiquement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Selon une jurisprudence constante, le manquement au devoir d'information ou de conseil cause une perte de chance de ne pas contracter ou de contracter à de meilleures conditions, réparée à proportion de la chance perdue.",
+   "pourquoi_faux": [
+    "Le rendement du meilleur placement n'est pas le critère.",
+    "",
+    "La signature n'exonère pas le conseiller de son manquement.",
+    "La perte n'est pas réparée en totalité de façon automatique."
+   ],
+   "rappel_cours": "Manquement au devoir d'information : réparation d'une perte de chance.",
+   "source": "Jurisprudence de la Cour de cassation (chambre commerciale)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-249",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Responsabilité : prescription",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "De combien de temps un client dispose-t-il en principe pour agir en responsabilité contre son conseiller ?",
+   "propositions": [
+    "10 ans à compter de la souscription du placement",
+    "30 ans à compter de la découverte du dommage",
+    "5 ans à compter de la connaissance du dommage",
+    "2 ans à compter de la date de souscription du placement"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'action en responsabilité contractuelle se prescrit par 5 ans à compter du jour où le titulaire a connu ou aurait dû connaître les faits lui permettant de l'exercer.",
+   "pourquoi_faux": [
+    "Ce délai et ce point de départ ne sont pas ceux du droit commun.",
+    "Ce délai a été supprimé en 2008.",
+    "",
+    "Ce n'est pas le délai de droit commun."
+   ],
+   "rappel_cours": "Prescription de droit commun : 5 ans, à compter de la connaissance du dommage.",
+   "source": "C. civ., art. 2224",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-250",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Vente de dette bancaire aux particuliers",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Une banque veut vendre à un client de détail, dont le portefeuille est inférieur à 500 000 €, ses propres titres de dette subordonnée. Quelle limite s'applique ?",
+   "propositions": [
+    "La vente est interdite à tout client de détail",
+    "10 % du portefeuille au plus, minimum initial de 10 000 €",
+    "Investissement limité à 50 % du portefeuille, sans minimum initial",
+    "Aucune limite, si le client signe une décharge de responsabilité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour les engagements éligibles au renflouement interne vendus à un client de détail dont le portefeuille ne dépasse pas 500 000 €, outre le test d'adéquation, l'investissement total est limité à 10 % du portefeuille et le montant initial est d'au moins 10 000 €.",
+   "pourquoi_faux": [
+    "La vente n'est pas interdite, elle est encadrée.",
+    "",
+    "Ce n'est pas la limite prévue.",
+    "Une décharge ne suffit pas."
+   ],
+   "rappel_cours": "Dette subordonnée bancaire et client de détail : 10 % du portefeuille, minimum 10 000 €.",
+   "source": "Directive 2014/59/UE (BRRD), art. 44 bis",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-251",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Pression commerciale",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Pour convaincre un client hésitant, un conseiller lui affirme que l'offre « n'est valable que jusqu'à ce soir », ce qui est faux. Comment qualifier cette pratique ?",
+   "propositions": [
+    "Elle est admise, la décision finale appartenant au client",
+    "Elle est admise si le client est classé professionnel",
+    "Elle est admise si le produit est adapté au client",
+    "Un manquement au devoir d'agir au mieux de ses intérêts"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une pression commerciale fondée sur une information fausse est contraire à l'obligation d'agir de manière honnête, loyale et professionnelle, au mieux des intérêts du client.",
+   "pourquoi_faux": [
+    "Le choix final du client ne rend pas la pratique loyale.",
+    "La catégorie du client ne change rien.",
+    "L'adéquation du produit ne justifie pas une pression trompeuse.",
+    ""
+   ],
+   "rappel_cours": "Pression trompeuse = manquement au devoir de loyauté.",
+   "source": "Directive 2014/65/UE, art. 24 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-252",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Investir à crédit",
+   "type": "mise_en_situation",
+   "difficulte": 3,
+   "enonce": "Un conseiller envisage de recommander à un client d'emprunter pour investir en actions. Que doit-il faire ?",
+   "propositions": [
+    "Intégrer le crédit et ses risques dans l'évaluation de l'adéquation",
+    "Refuser, l'investissement à crédit étant interdit aux particuliers",
+    "Faire signer au client une décharge, qui le dispense d'évaluation",
+    "Rien de particulier, le crédit relevant d'une autre réglementation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'endettement modifie la situation financière du client et sa capacité à subir des pertes ; il amplifie les pertes. Le conseiller en tient compte dans l'évaluation de l'adéquation.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas interdit.",
+    "Une décharge ne remplace pas l'évaluation.",
+    "Le crédit affecte la situation financière du client."
+   ],
+   "rappel_cours": "Investir à crédit : effet de levier pris en compte dans l'adéquation.",
+   "source": "Règlement délégué (UE) 2017/565, art. 54",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-253",
+   "theme": 6,
+   "paragraphe": "6.3",
+   "categorie": "A",
+   "sous_theme": "Recherche en investissement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Dans quel cas la recherche fournie par un tiers à une société de gestion n'est-elle pas considérée comme un avantage au sens de MIF 2 ?",
+   "propositions": [
+    "Lorsque la société de gestion la paie sur ses ressources propres",
+    "Lorsqu'elle est fournie gratuitement par le courtier qui exécute ses ordres",
+    "Lorsque son coût est inclus sans détail dans les frais de transaction",
+    "Lorsqu'elle est payée par un émetteur dont les titres sont en portefeuille"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La recherche n'est pas un avantage lorsqu'elle est payée directement par le PSI sur ses ressources propres, ou au moyen d'un compte de recherche dédié, financé et contrôlé selon des règles strictes.",
+   "pourquoi_faux": [
+    "",
+    "La gratuité accordée par le courtier crée un avantage.",
+    "L'inclusion sans transparence dans les frais n'est pas admise.",
+    "Le paiement par un émetteur en portefeuille crée un conflit."
+   ],
+   "rappel_cours": "Recherche : payée sur ressources propres ou compte de recherche dédié.",
+   "source": "Directive déléguée (UE) 2017/593, art. 13",
+   "a_verifier": false
   }
  ]
 }
