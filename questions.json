@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-9"
+  "lot": "theme-11"
  },
  "questions": [
   {
@@ -25423,7 +25423,7 @@
    "enonce": "Depuis la révision de MiFIR, que limite le mécanisme de plafonnement des volumes ?",
    "propositions": [
     "Le nombre de plateformes",
-    "Les échanges sous dérogation de prix",
+    "Les échanges sous dérogation de prix de référence",
     "Le nombre d'actions qu'un particulier peut acheter",
     "Les volumes des ETF"
    ],
@@ -25653,6 +25653,1356 @@
    ],
    "rappel_cours": "BMR : encadrement des administrateurs d'indices.",
    "source": "Règlement (UE) 2016/1011",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-026",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "BFR",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que représente le besoin en fonds de roulement (BFR) d'une entreprise ?",
+   "propositions": [
+    "Le financement du cycle d'exploitation",
+    "Le montant de ses immobilisations",
+    "Son résultat net",
+    "Sa trésorerie disponible"
+   ],
+   "bonne_reponse": 0,
+   "explication": "BFR ≈ stocks + créances clients − dettes fournisseurs (et autres dettes d'exploitation). Il mesure les ressources mobilisées par le cycle d'exploitation. Trésorerie nette = fonds de roulement − BFR.",
+   "pourquoi_faux": [
+    "",
+    "Les immobilisations relèvent du haut de bilan.",
+    "Le résultat net figure au compte de résultat.",
+    "La trésorerie résulte du fonds de roulement moins le BFR."
+   ],
+   "rappel_cours": "BFR = stocks + clients − fournisseurs ; trésorerie = FR − BFR.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-027",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "CAF",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que mesure la capacité d'autofinancement (CAF) ?",
+   "propositions": [
+    "Les dividendes versés",
+    "Le chiffre d'affaires",
+    "Les ressources internes de l'activité",
+    "Le montant des emprunts souscrits"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La CAF correspond au résultat net augmenté des charges non décaissables (dotations aux amortissements et provisions) et diminué des produits non encaissables. Elle finance les investissements, les remboursements et les dividendes.",
+   "pourquoi_faux": [
+    "Les dividendes sont prélevés sur la CAF, ils ne la mesurent pas.",
+    "Le chiffre d'affaires n'est pas une ressource nette.",
+    "",
+    "Les emprunts sont des ressources externes."
+   ],
+   "rappel_cours": "CAF ≈ résultat net + dotations nettes.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-028",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Résultat d'exploitation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle est la différence entre le résultat d'exploitation et le résultat net ?",
+   "propositions": [
+    "Le résultat net exclut les ventes",
+    "Le net intègre financier, exceptionnel et impôt",
+    "Le résultat d'exploitation intègre l'impôt",
+    "Ils sont toujours égaux"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le résultat d'exploitation mesure la performance de l'activité courante. Le résultat net s'obtient en y ajoutant le résultat financier et le résultat exceptionnel, puis en retranchant la participation des salariés et l'impôt sur les bénéfices.",
+   "pourquoi_faux": [
+    "Les ventes entrent dans tous les soldes.",
+    "",
+    "L'impôt est déduit après le résultat d'exploitation.",
+    "Ils diffèrent dès qu'il existe des charges financières ou un impôt."
+   ],
+   "rappel_cours": "Résultat net = exploitation + financier + exceptionnel − participation − IS.",
+   "source": "Plan comptable général",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-029",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Gearing",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société a une dette nette de 60 M€ et des capitaux propres de 150 M€. Quel est son gearing ?",
+   "propositions": [
+    "40 %",
+    "60 %",
+    "90 %",
+    "250 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Gearing = dette nette / capitaux propres = 60 / 150 = 40 %. Il mesure le levier financier et la structure de financement de la société.",
+   "pourquoi_faux": [
+    "",
+    "60 % reprend le montant de la dette.",
+    "90 % est la différence en millions d'euros.",
+    "250 % inverse le rapport."
+   ],
+   "rappel_cours": "Gearing = dette nette / capitaux propres.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-030",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Provisions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société est poursuivie en justice et risque une condamnation probable. Comment le traduit-elle dans ses comptes ?",
+   "propositions": [
+    "Elle l'inscrit en immobilisation",
+    "Elle augmente ses capitaux propres",
+    "Elle n'enregistre rien avant le jugement",
+    "Elle constitue une provision au passif"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le principe de prudence impose de comptabiliser une provision pour risques lorsqu'une obligation probable entraînera une sortie de ressources estimable. La dotation réduit le résultat de l'exercice.",
+   "pourquoi_faux": [
+    "Un risque n'est pas une immobilisation.",
+    "Une provision réduit le résultat et les capitaux propres.",
+    "La prudence impose de constater le risque probable.",
+    ""
+   ],
+   "rappel_cours": "Risque probable : provision au passif.",
+   "source": "Plan comptable général ; IAS 37",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-031",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Amortissement",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Une machine achetée 100 000 € est amortie linéairement sur 5 ans. Quelle est la dotation annuelle ?",
+   "propositions": [
+    "25 000 €",
+    "100 000 €",
+    "20 000 €",
+    "5 000 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Amortissement linéaire = valeur amortissable / durée = 100 000 / 5 = 20 000 € par an. Cette charge non décaissée réduit le résultat sans affecter la trésorerie.",
+   "pourquoi_faux": [
+    "25 000 € correspond à 4 ans.",
+    "100 000 € est le prix total.",
+    "",
+    "5 000 € ne correspond à aucun calcul pertinent."
+   ],
+   "rappel_cours": "Linéaire : valeur / durée.",
+   "source": "Plan comptable général",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-032",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Écart d'acquisition",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une société en rachète une autre 500 M€ ; la juste valeur de ses actifs nets est de 350 M€. Que représentent les 150 M€ d'écart ?",
+   "propositions": [
+    "Une provision pour risques",
+    "Un goodwill",
+    "Une dette envers le vendeur",
+    "Une perte immédiate en résultat"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le goodwill représente la différence entre le prix payé et la juste valeur des actifs nets identifiables acquis. En IFRS, il n'est pas amorti mais soumis à un test de dépréciation au moins annuel.",
+   "pourquoi_faux": [
+    "Ce n'est pas une provision.",
+    "",
+    "Ce n'est pas une dette.",
+    "Ce n'est pas une perte immédiate."
+   ],
+   "rappel_cours": "Goodwill : prix − juste valeur des actifs nets ; test de dépréciation annuel (IFRS).",
+   "source": "IFRS 3 ; IAS 36",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-033",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Marge nette",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société réalise un chiffre d'affaires de 200 M€ et un résultat net de 16 M€. Quelle est sa marge nette ?",
+   "propositions": [
+    "12,5 %",
+    "16 %",
+    "1 250 %",
+    "8 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Marge nette = résultat net / chiffre d'affaires = 16 / 200 = 8 %.",
+   "pourquoi_faux": [
+    "12,5 % inverse le rapport, divisé par 100.",
+    "16 % reprend le résultat en millions.",
+    "1 250 % inverse le rapport.",
+    ""
+   ],
+   "rappel_cours": "Marge nette = résultat net / CA.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-034",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Information trimestrielle",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société cotée sur un marché réglementé est-elle tenue de publier une information financière trimestrielle ?",
+   "propositions": [
+    "Oui, sous 45 jours après chaque trimestre",
+    "Non, ce n'est plus obligatoire",
+    "Oui, avec des comptes audités",
+    "Oui, uniquement au premier trimestre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Depuis la transposition de la directive Transparence révisée (2015), l'information financière trimestrielle n'est plus obligatoire. Beaucoup de sociétés la publient volontairement ; elles doivent alors respecter le principe d'une information exacte, précise et sincère.",
+   "pourquoi_faux": [
+    "Ce délai renvoie à l'ancienne obligation, supprimée.",
+    "",
+    "Aucune obligation trimestrielle d'audit n'existe.",
+    "Aucune obligation ne vise un trimestre particulier."
+   ],
+   "rappel_cours": "Obligatoires : rapports annuel (4 mois) et semestriel (3 mois) ; trimestriel facultatif.",
+   "source": "Directive 2013/50/UE ; RG AMF, art. 223-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-035",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Déclaration d'intention",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un investisseur franchit le seuil de 10 % du capital d'une société cotée. Que doit-il déclarer, en plus du franchissement ?",
+   "propositions": [
+    "Rien d'autre",
+    "Ses revenus annuels",
+    "Son patrimoine personnel",
+    "Ses intentions à 6 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Au franchissement des seuils de 10 %, 15 %, 20 % et 25 % du capital ou des droits de vote, le déclarant précise ses objectifs pour les 6 mois à venir : poursuite des achats, prise de contrôle, demande de sièges au conseil.",
+   "pourquoi_faux": [
+    "Une déclaration d'intention est exigée.",
+    "Les revenus ne sont pas visés.",
+    "Le patrimoine personnel n'est pas visé.",
+    ""
+   ],
+   "rappel_cours": "Déclaration d'intention : seuils de 10, 15, 20 et 25 %, horizon de 6 mois.",
+   "source": "C. com., art. L. 233-7 VII ; RG AMF, art. 223-17",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-036",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Offre obligatoire",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "À partir de quel seuil de détention du capital ou des droits de vote une offre publique devient-elle, en principe, obligatoire ?",
+   "propositions": [
+    "10 %",
+    "50 %",
+    "30 %",
+    "66,67 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La personne qui vient à détenir plus de 30 % du capital ou des droits de vote d'une société cotée sur un marché réglementé doit déposer une offre publique visant la totalité du capital.",
+   "pourquoi_faux": [
+    "10 % déclenche une déclaration d'intention, pas une offre.",
+    "50 % n'est pas le seuil français.",
+    "",
+    "66,67 % n'est pas le seuil."
+   ],
+   "rappel_cours": "Offre obligatoire : franchissement de 30 %.",
+   "source": "RG AMF, art. 234-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-037",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Commissaires aux comptes",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Combien de commissaires aux comptes une société établissant des comptes consolidés doit-elle désigner, en principe ?",
+   "propositions": [
+    "Deux",
+    "Aucun",
+    "Trois",
+    "Un seul"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les sociétés astreintes à publier des comptes consolidés désignent au moins deux commissaires aux comptes (co-commissariat), qui certifient conjointement les comptes.",
+   "pourquoi_faux": [
+    "",
+    "Le contrôle légal est obligatoire.",
+    "Trois ne sont pas exigés.",
+    "Le double commissariat est imposé."
+   ],
+   "rappel_cours": "Comptes consolidés : deux commissaires aux comptes.",
+   "source": "C. com., art. L. 823-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-038",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Transactions des dirigeants",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans quel délai un dirigeant d'une société cotée doit-il déclarer ses transactions sur les titres de sa société ?",
+   "propositions": [
+    "1 mois calendaire",
+    "1 an glissant",
+    "3 jours ouvrés",
+    "Aucun délai imposé"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les dirigeants et les personnes qui leur sont étroitement liées notifient à l'émetteur et à l'AMF leurs transactions dans les 3 jours ouvrés, au-delà d'un seuil cumulé annuel de 20 000 €. Ces déclarations sont publiées.",
+   "pourquoi_faux": [
+    "1 mois est trop long.",
+    "1 an est trop long.",
+    "",
+    "Un délai est imposé."
+   ],
+   "rappel_cours": "Dirigeants : déclaration sous 3 jours ouvrés, seuil de 20 000 € par an.",
+   "source": "Règlement (UE) n° 596/2014 (MAR), art. 19 ; RG AMF, art. 223-23",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-039",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Option pour le barème",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un contribuable opte pour l'imposition de ses dividendes au barème progressif. Quel avantage en tire-t-il ?",
+   "propositions": [
+    "La suppression des prélèvements sociaux",
+    "Un taux fixe de 12,8 %",
+    "Une exonération totale",
+    "Un abattement de 40 % sur les dividendes"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sur option, les dividendes sont soumis au barème après un abattement de 40 %. Une partie de la CSG devient alors déductible. Les prélèvements sociaux restent dus sur le montant brut.",
+   "pourquoi_faux": [
+    "Les prélèvements sociaux restent dus.",
+    "12,8 % est le taux d'impôt du PFU.",
+    "Les dividendes restent imposables.",
+    ""
+   ],
+   "rappel_cours": "Option barème : abattement de 40 % sur les dividendes.",
+   "source": "CGI, art. 158, 3-2°",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-040",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Option globale",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "L'option pour le barème progressif peut-elle ne concerner que les dividendes, à l'exclusion des intérêts ?",
+   "propositions": [
+    "Oui, si le contribuable a un PEA",
+    "Non, elle est globale et annuelle",
+    "Oui, pour les seuls revenus étrangers",
+    "Oui, ligne par ligne"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'option pour le barème est expresse, irrévocable pour l'année et globale : elle s'applique à l'ensemble des revenus et plus-values du capital entrant dans le champ du PFU.",
+   "pourquoi_faux": [
+    "La détention d'un PEA ne change pas la règle.",
+    "",
+    "L'origine des revenus ne change pas la règle.",
+    "L'option n'est pas sélective."
+   ],
+   "rappel_cours": "Option barème : globale, annuelle, irrévocable.",
+   "source": "CGI, art. 200 A, 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-041",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "PEA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment sont imposés les gains d'un PEA lors d'un retrait après 5 ans ?",
+   "propositions": [
+    "Imposés au barème après abattement de 40 %",
+    "Totalement exonérés",
+    "Exonérés d'IR, prélèvements sociaux dus",
+    "Imposés au PFU"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Après 5 ans, les gains sont exonérés d'impôt sur le revenu, et les retraits n'entraînent plus la clôture du plan. Les prélèvements sociaux restent dus sur les gains.",
+   "pourquoi_faux": [
+    "L'abattement de 40 % ne s'applique pas.",
+    "Les prélèvements sociaux restent dus.",
+    "",
+    "Le PFU ne s'applique pas après 5 ans."
+   ],
+   "rappel_cours": "PEA après 5 ans : exonération d'IR, prélèvements sociaux dus.",
+   "source": "CGI, art. 150-0 A et 157, 5° bis",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-042",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Résidence principale",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Comment est imposée la plus-value réalisée lors de la vente de sa résidence principale ?",
+   "propositions": [
+    "Au PFU",
+    "Elle est exonérée",
+    "Au barème progressif",
+    "À 19 % plus les prélèvements sociaux"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La plus-value de cession de la résidence principale est totalement exonérée. Les autres plus-values immobilières des particuliers sont imposées à 19 %, plus les prélèvements sociaux, avec des abattements pour durée de détention.",
+   "pourquoi_faux": [
+    "Le PFU concerne les revenus du capital mobilier.",
+    "",
+    "Elle n'est pas imposée au barème.",
+    "19 % concerne les autres plus-values immobilières."
+   ],
+   "rappel_cours": "Résidence principale : plus-value exonérée.",
+   "source": "CGI, art. 150 U, II-1°",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-043",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Donation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel abattement s'applique, en principe, à une donation d'un parent à son enfant ?",
+   "propositions": [
+    "Aucun abattement",
+    "1 000 000 € une fois dans la vie",
+    "10 000 € par an",
+    "100 000 € par enfant tous les 15 ans"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Chaque parent peut donner à chacun de ses enfants 100 000 € en franchise de droits, tous les 15 ans. Les donations de moins de 15 ans sont rappelées lors de la succession.",
+   "pourquoi_faux": [
+    "Un abattement existe.",
+    "1 000 000 € n'est pas l'abattement.",
+    "10 000 € par an n'est pas la règle.",
+    ""
+   ],
+   "rappel_cours": "Donation parent-enfant : 100 000 €, tous les 15 ans.",
+   "source": "CGI, art. 779 et 784",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-044",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Micro-foncier",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Jusqu'à quel montant de revenus fonciers bruts annuels le régime micro-foncier s'applique-t-il, et avec quel abattement ?",
+   "propositions": [
+    "50 000 €, abattement de 50 %",
+    "Sans plafond, sans abattement",
+    "15 000 €, abattement de 30 %",
+    "5 000 €, abattement de 10 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le micro-foncier s'applique lorsque les revenus fonciers bruts n'excèdent pas 15 000 € par an. Un abattement forfaitaire de 30 % représente les charges. Au-delà, ou sur option, le régime réel s'applique.",
+   "pourquoi_faux": [
+    "Ce ne sont pas les seuils du micro-foncier.",
+    "Le régime est plafonné et comporte un abattement.",
+    "",
+    "Ce ne sont pas les seuils du micro-foncier."
+   ],
+   "rappel_cours": "Micro-foncier : 15 000 €, abattement de 30 %.",
+   "source": "CGI, art. 32",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-045",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Démembrement",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un donateur de 65 ans donne la nue-propriété d'un bien de 300 000 € à son enfant. Quelle valeur fiscale retient-on pour la nue-propriété ?",
+   "propositions": [
+    "150 000 €",
+    "180 000 €",
+    "300 000 €",
+    "120 000 €"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Selon le barème fiscal, l'usufruit d'une personne de 61 à 70 ans vaut 40 % de la pleine propriété, la nue-propriété 60 %. Nue-propriété = 60 % × 300 000 = 180 000 €.",
+   "pourquoi_faux": [
+    "150 000 € suppose un partage par moitié, ce qui n'est pas le barème.",
+    "",
+    "300 000 € est la pleine propriété.",
+    "120 000 € est la valeur de l'usufruit."
+   ],
+   "rappel_cours": "Usufruit de 61 à 70 ans : 40 % ; nue-propriété : 60 %.",
+   "source": "CGI, art. 669",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-046",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "CSG déductible",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Lorsque les revenus du capital sont imposés au barème sur option, quelle part de la CSG est déductible du revenu imposable ?",
+   "propositions": [
+    "6,8 points",
+    "3 points",
+    "Aucune",
+    "12,8 points"
+   ],
+   "bonne_reponse": 0,
+   "explication": "En cas d'option pour le barème, la CSG est déductible à hauteur de 6,8 points l'année de son paiement. Aucune déduction n'est possible lorsque les revenus sont soumis au PFU.",
+   "pourquoi_faux": [
+    "",
+    "3 points ne correspond pas à la part déductible.",
+    "Une part est déductible en cas d'option.",
+    "12,8 % est le taux d'impôt sur le revenu du PFU, pas une part de CSG."
+   ],
+   "rappel_cours": "Option barème : CSG déductible à 6,8 points.",
+   "source": "CGI, art. 154 quinquies",
+   "a_verifier": true
+  },
+  {
+   "id": "T12-047",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Report des déficits",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment une société soumise à l'IS peut-elle utiliser un déficit fiscal ?",
+   "propositions": [
+    "Le reporter en avant, sans limite de durée",
+    "Le perdre définitivement",
+    "Le déduire de l'impôt des actionnaires",
+    "Le reporter sur 2 ans seulement"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le déficit est reportable en avant sans limite de durée, imputable chaque année à hauteur de 1 M€ plus 50 % du bénéfice excédant ce montant. Il peut aussi, sur option, être reporté en arrière sur le bénéfice de l'exercice précédent, dans la limite de 1 M€.",
+   "pourquoi_faux": [
+    "",
+    "Le déficit n'est pas perdu.",
+    "Il ne se transfère pas aux actionnaires.",
+    "Le report en avant n'est pas limité à 2 ans."
+   ],
+   "rappel_cours": "Déficit IS : report en avant illimité (1 M€ + 50 %) ; carry-back d'1 an, 1 M€.",
+   "source": "CGI, art. 209 I et 220 quinquies",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-048",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Intégration fiscale",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel niveau minimal de détention permet à une société mère de former un groupe fiscalement intégré avec sa filiale ?",
+   "propositions": [
+    "5 %",
+    "95 %",
+    "10 %",
+    "50 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'intégration fiscale permet de compenser les résultats des sociétés du groupe et de payer un IS unique. La mère doit détenir au moins 95 % du capital de ses filiales, directement ou indirectement.",
+   "pourquoi_faux": [
+    "5 % est le seuil du régime mère-fille.",
+    "",
+    "10 % est insuffisant.",
+    "50 % confère le contrôle, mais ne suffit pas."
+   ],
+   "rappel_cours": "Intégration fiscale : 95 %.",
+   "source": "CGI, art. 223 A",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-049",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Acomptes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment une société soumise à l'IS paie-t-elle en principe son impôt ?",
+   "propositions": [
+    "En une seule fois, 5 ans après",
+    "Par prélèvement mensuel sur le compte des associés",
+    "Elle ne paie qu'en cas de dividende",
+    "Par quatre acomptes trimestriels et un solde"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'IS est versé par quatre acomptes trimestriels, calculés sur le résultat de l'exercice précédent, puis un solde lors de la liquidation, après la clôture.",
+   "pourquoi_faux": [
+    "L'IS se paie chaque année.",
+    "L'IS est dû par la société.",
+    "L'IS est dû indépendamment des distributions.",
+    ""
+   ],
+   "rappel_cours": "IS : 4 acomptes + solde.",
+   "source": "CGI, art. 1668",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-050",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Plus-values à court terme",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société soumise à l'IS cède des actions de placement détenues depuis 6 mois. Comment la plus-value est-elle imposée ?",
+   "propositions": [
+    "À 12,8 %",
+    "Au barème de l'impôt sur le revenu",
+    "À l'IS au taux normal",
+    "Elle est exonérée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les plus-values sur titres de placement, ou sur titres de participation détenus depuis moins de 2 ans, sont imposées à l'IS au taux de droit commun. Le régime de faveur (quote-part de 12 %) ne concerne que les titres de participation détenus depuis au moins 2 ans.",
+   "pourquoi_faux": [
+    "12,8 % est le taux du PFU des particuliers.",
+    "Le barème de l'IR concerne les particuliers.",
+    "",
+    "L'exonération partielle ne vise que les titres de participation détenus depuis 2 ans."
+   ],
+   "rappel_cours": "Titres de placement : plus-value à l'IS de droit commun.",
+   "source": "CGI, art. 219 I a quinquies",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-016",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "LCH SA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle contrepartie centrale assure, notamment, la compensation des transactions sur actions d'Euronext Paris ?",
+   "propositions": [
+    "Euroclear France",
+    "L'AMF",
+    "LCH SA",
+    "La Banque de France"
+   ],
+   "bonne_reponse": 2,
+   "explication": "LCH SA, filiale du groupe LSEG, est la chambre de compensation française. Euronext a par ailleurs développé sa propre contrepartie centrale, Euronext Clearing, qui prend progressivement le relais pour ses marchés.",
+   "pourquoi_faux": [
+    "Euroclear France est le dépositaire central.",
+    "L'AMF régule, elle ne compense pas.",
+    "",
+    "La Banque de France n'est pas une contrepartie centrale."
+   ],
+   "rappel_cours": "Compensation : LCH SA, Euronext Clearing ; dépositaire central : Euroclear France.",
+   "source": "Euronext ; LCH SA",
+   "a_verifier": true
+  },
+  {
+   "id": "T10-017",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Déclaration EMIR",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À qui les contreparties à un contrat dérivé doivent-elles déclarer leurs transactions au titre d'EMIR ?",
+   "propositions": [
+    "À l'administration fiscale",
+    "Au dépositaire de leurs titres",
+    "Au médiateur de l'AMF",
+    "À un référentiel central"
+   ],
+   "bonne_reponse": 3,
+   "explication": "EMIR impose de déclarer tous les contrats dérivés, cotés ou de gré à gré, à un référentiel central (trade repository), qui met ces données à la disposition des régulateurs pour surveiller le risque systémique.",
+   "pourquoi_faux": [
+    "L'administration fiscale n'est pas destinataire.",
+    "Le dépositaire n'est pas destinataire.",
+    "Le médiateur traite des litiges.",
+    ""
+   ],
+   "rappel_cours": "EMIR : déclaration des dérivés à un référentiel central.",
+   "source": "Règlement (UE) n° 648/2012, art. 9",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-018",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Membres compensateurs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un membre compensateur général ?",
+   "propositions": [
+    "Un membre qui ne compense que ses propres opérations",
+    "Un investisseur particulier",
+    "Un membre qui compense aussi pour des tiers",
+    "Un représentant de l'AMF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le membre compensateur individuel ne compense que ses propres opérations et celles de ses clients ; le membre compensateur général compense aussi celles d'intermédiaires négociateurs non compensateurs. Tous deux sont garants envers la chambre.",
+   "pourquoi_faux": [
+    "Celui-ci est un membre compensateur individuel.",
+    "Un particulier n'est pas membre de la chambre.",
+    "",
+    "L'AMF n'est pas membre."
+   ],
+   "rappel_cours": "Membre compensateur général : compense pour lui et pour des tiers.",
+   "source": "Règles de fonctionnement des contreparties centrales",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-019",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Appels de marge",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que couvrent les appels de marge de variation demandés par une contrepartie centrale ?",
+   "propositions": [
+    "Les frais de la chambre",
+    "Les pertes et gains latents quotidiens",
+    "La rémunération du dépositaire",
+    "Les impôts des membres"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Chaque jour, les positions sont réévaluées aux prix du marché : la marge de variation fait payer les pertes latentes et créditer les gains. La marge initiale, déposée à l'ouverture de la position, couvre la perte potentielle en cas de défaillance.",
+   "pourquoi_faux": [
+    "Les frais sont facturés à part.",
+    "",
+    "Le dépositaire n'est pas en cause.",
+    "Les impôts ne sont pas concernés."
+   ],
+   "rappel_cours": "Marge de variation : pertes et gains quotidiens ; marge initiale : garantie de départ.",
+   "source": "Règlement (UE) n° 648/2012, art. 41",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-020",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Dépositaires internationaux",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel est le rôle d'un dépositaire central international (ICSD) comme Euroclear Bank ou Clearstream Banking Luxembourg ?",
+   "propositions": [
+    "Le règlement des titres internationaux",
+    "La compensation des actions françaises",
+    "La supervision des banques",
+    "L'émission de la monnaie"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les ICSD assurent la conservation, le règlement-livraison et les services associés pour les titres internationaux, en particulier les euro-obligations, au-delà d'un seul marché national.",
+   "pourquoi_faux": [
+    "",
+    "La compensation relève des contreparties centrales.",
+    "La supervision relève des autorités.",
+    "La monnaie est émise par les banques centrales."
+   ],
+   "rappel_cours": "ICSD : Euroclear Bank, Clearstream ; euro-obligations.",
+   "source": "Règlement (UE) n° 909/2014 (CSDR)",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-021",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Agrément des dépositaires centraux",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel règlement européen encadre l'agrément et l'activité des dépositaires centraux de titres ?",
+   "propositions": [
+    "La directive OPCVM",
+    "Le règlement CSDR",
+    "Le règlement PRIIPs",
+    "Le règlement EMIR"
+   ],
+   "bonne_reponse": 1,
+   "explication": "CSDR harmonise l'agrément, l'organisation et le fonctionnement des dépositaires centraux, ainsi que la discipline en matière de règlement (pénalités en cas de défaut de livraison).",
+   "pourquoi_faux": [
+    "La directive OPCVM encadre les fonds.",
+    "",
+    "PRIIPs encadre le DIC.",
+    "EMIR encadre les dérivés et les contreparties centrales."
+   ],
+   "rappel_cours": "CSDR : dépositaires centraux et discipline de règlement.",
+   "source": "Règlement (UE) n° 909/2014",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-022",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "TPI",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quoi sert la procédure de titres au porteur identifiables (TPI) ?",
+   "propositions": [
+    "À identifier les actionnaires au porteur",
+    "À rendre les titres anonymes",
+    "À suspendre la cotation",
+    "À calculer l'impôt sur les dividendes"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'émetteur peut demander au dépositaire central, puis aux intermédiaires, l'identité de ses actionnaires au porteur et le nombre de titres qu'ils détiennent. SRD II a renforcé ce droit à l'identification.",
+   "pourquoi_faux": [
+    "",
+    "Elle sert au contraire à identifier les porteurs.",
+    "Elle ne suspend pas la cotation.",
+    "Elle n'a pas de finalité fiscale."
+   ],
+   "rappel_cours": "TPI : identification des actionnaires au porteur.",
+   "source": "C. com., art. L. 228-2 ; directive (UE) 2017/828",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-023",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Opérations sur titres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lorsqu'une société verse un dividende, qui crédite le compte de l'actionnaire au porteur ?",
+   "propositions": [
+    "L'AMF, par virement",
+    "Le commissaire aux comptes de la société",
+    "Son teneur de compte",
+    "La chambre de compensation"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les opérations sur titres (dividendes, coupons, augmentations de capital) sont traitées le long de la chaîne de conservation. Le teneur de compte-conservateur crédite le dividende sur le compte de son client et lui remet l'information fiscale.",
+   "pourquoi_faux": [
+    "L'AMF ne verse pas de dividendes.",
+    "Le commissaire aux comptes n'intervient pas.",
+    "",
+    "La chambre de compensation n'intervient pas."
+   ],
+   "rappel_cours": "OST : traitées par le teneur de compte-conservateur.",
+   "source": "RG AMF, art. 322-1 et s.",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-024",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Règlement en monnaie centrale",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pourquoi le règlement des espèces des transactions sur titres s'effectue-t-il de préférence en monnaie de banque centrale ?",
+   "propositions": [
+    "Parce qu'elle n'est pas soumise au droit",
+    "Parce qu'elle est anonyme",
+    "Elle supprime le risque sur l'agent de règlement",
+    "Parce qu'elle est moins chère que l'euro"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le règlement en monnaie de banque centrale, sur des comptes ouverts auprès de l'Eurosystème (via T2S et T2), élimine le risque de crédit sur l'agent de règlement.",
+   "pourquoi_faux": [
+    "Elle est encadrée par le droit.",
+    "Le règlement n'est pas anonyme.",
+    "",
+    "Ce n'est pas une autre devise que l'euro."
+   ],
+   "rappel_cours": "Monnaie de banque centrale : pas de risque sur l'agent de règlement.",
+   "source": "Principes CPMI-OICV ; CSDR, art. 40",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-025",
+   "theme": 10,
+   "paragraphe": "10.1",
+   "categorie": "C",
+   "sous_theme": "Fonds de défaillance",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle ressource une contrepartie centrale mobilise-t-elle après les marges du membre défaillant ?",
+   "propositions": [
+    "Le fonds de défaillance des membres",
+    "Le budget de l'État",
+    "Les dépôts garantis par le FGDR",
+    "Les comptes des clients non défaillants"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Selon la « cascade » des ressources, la contrepartie centrale utilise d'abord les marges et la contribution au fonds de défaillance du membre défaillant, puis une partie de ses propres fonds, puis les contributions des autres membres.",
+   "pourquoi_faux": [
+    "",
+    "L'État n'intervient pas dans cet ordre.",
+    "Le FGDR ne finance pas les contreparties centrales.",
+    "Les avoirs des clients non défaillants sont protégés."
+   ],
+   "rappel_cours": "Cascade : marges, fonds de défaillance, fonds propres de la CCP.",
+   "source": "Règlement (UE) n° 648/2012, art. 45",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-026",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Chaîne de traitement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans quel ordre se succèdent les étapes de traitement d'une transaction sur titres ?",
+   "propositions": [
+    "Règlement-livraison, négociation, compensation",
+    "Compensation, négociation, conservation",
+    "Conservation, compensation, négociation",
+    "Négociation, compensation, règlement-livraison"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La transaction est d'abord négociée (front office), puis compensée (calcul des positions nettes, éventuellement par une contrepartie centrale), et enfin dénouée par le règlement-livraison. Les titres sont ensuite conservés.",
+   "pourquoi_faux": [
+    "Le règlement intervient après la négociation.",
+    "La compensation suit la négociation.",
+    "La négociation précède toujours la compensation.",
+    ""
+   ],
+   "rappel_cours": "Négociation → compensation → règlement-livraison → conservation.",
+   "source": "Organisation du post-marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-027",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Dématérialisation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Depuis quand les valeurs mobilières émises en France sont-elles dématérialisées ?",
+   "propositions": [
+    "2008",
+    "2020",
+    "1945",
+    "1984"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Depuis le 3 novembre 1984, les valeurs mobilières sont dématérialisées : elles n'existent plus que par une inscription en compte, au nom du propriétaire, chez l'émetteur ou chez un intermédiaire habilité.",
+   "pourquoi_faux": [
+    "2008 est postérieur.",
+    "2020 est postérieur.",
+    "1945 est bien antérieur.",
+    ""
+   ],
+   "rappel_cours": "Dématérialisation : 1984.",
+   "source": "Loi de finances pour 1982, art. 94 ; C. mon. fin., art. L. 211-3",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-028",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Date de règlement",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une action est achetée le lundi sur Euronext Paris, en régime T+2. Quand a lieu, sauf jour férié, le règlement-livraison ?",
+   "propositions": [
+    "Le lundi",
+    "Le mercredi",
+    "Le mardi",
+    "Le lundi suivant"
+   ],
+   "bonne_reponse": 1,
+   "explication": "T+2 : le règlement-livraison intervient deux jours ouvrés après la négociation, soit le mercredi. Le passage à T+1 est prévu dans l'Union européenne le 11 octobre 2027.",
+   "pourquoi_faux": [
+    "Le règlement n'est pas immédiat.",
+    "",
+    "Mardi correspondrait à T+1.",
+    "Une semaine dépasse le délai."
+   ],
+   "rappel_cours": "T+2 aujourd'hui, T+1 au 11/10/2027.",
+   "source": "Règlement (UE) n° 909/2014, art. 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-029",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Franco de paiement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un règlement-livraison « franco de paiement » (FOP) ?",
+   "propositions": [
+    "Un paiement sans livraison de titres",
+    "Une livraison contre paiement",
+    "Un règlement en espèces étrangères",
+    "Une livraison sans paiement associé"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le FOP transfère des titres sans contrepartie espèces dans le système de règlement, par exemple lors d'un transfert de compte entre deux établissements. La DVP lie au contraire livraison et paiement.",
+   "pourquoi_faux": [
+    "Le FOP porte sur une livraison de titres.",
+    "La livraison contre paiement est la DVP.",
+    "La devise n'est pas en cause.",
+    ""
+   ],
+   "rappel_cours": "FOP : titres sans paiement ; DVP : titres contre paiement.",
+   "source": "Organisation du post-marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T10-030",
+   "theme": 10,
+   "paragraphe": "10.2",
+   "categorie": "C",
+   "sous_theme": "Rôle de la compensation",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un intermédiaire achète 1 000 titres X puis en vend 800 dans la journée. Que livre-t-il après compensation ?",
+   "propositions": [
+    "Il reçoit 200 titres nets",
+    "Il livre 200 titres",
+    "Il reçoit 1 000 titres et en livre 800",
+    "Rien, les opérations sont annulées"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La compensation calcule la position nette : 1 000 − 800 = 200 titres à recevoir. Le règlement-livraison porte sur ce solde, ce qui réduit les flux et les risques.",
+   "pourquoi_faux": [
+    "",
+    "Il est acheteur net, il ne livre pas.",
+    "La compensation évite de traiter chaque opération brute.",
+    "Les opérations ne sont pas annulées."
+   ],
+   "rappel_cours": "Compensation : position nette à régler.",
+   "source": "Organisation du post-marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-011",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Incorporation de réserves",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société augmente son capital par incorporation de réserves et distribue des actions gratuites. Quel est l'effet sur ses capitaux propres ?",
+   "propositions": [
+    "Ils augmentent du montant des actions émises",
+    "Aucun, c'est un transfert interne",
+    "Ils doublent",
+    "Ils diminuent"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'incorporation de réserves transfère un montant de réserves vers le compte capital : les capitaux propres restent identiques. L'opération se traduit par l'attribution d'actions gratuites ou l'élévation du nominal.",
+   "pourquoi_faux": [
+    "Aucun apport nouveau n'est réalisé.",
+    "",
+    "Ils ne doublent pas.",
+    "Les capitaux propres ne diminuent pas."
+   ],
+   "rappel_cours": "Incorporation de réserves : capitaux propres inchangés.",
+   "source": "C. com., art. L. 225-130",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-012",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Prime d'émission",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société émet 1 million d'actions de nominal 1 € au prix de 15 €. Quel est le montant de la prime d'émission ?",
+   "propositions": [
+    "1 M€",
+    "15 M€",
+    "16 M€",
+    "14 M€"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Prime d'émission = (prix d'émission − nominal) × nombre d'actions = (15 − 1) × 1 000 000 = 14 M€. Le capital social augmente de 1 M€.",
+   "pourquoi_faux": [
+    "1 M€ est l'augmentation du capital social.",
+    "15 M€ est le montant total levé.",
+    "16 M€ additionne à tort le nominal.",
+    ""
+   ],
+   "rappel_cours": "Prime = (prix − nominal) × nombre de titres.",
+   "source": "Plan comptable général",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-013",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Délai de souscription",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Lors d'une augmentation de capital avec DPS, quelle est la durée minimale de la période de souscription ?",
+   "propositions": [
+    "3 mois",
+    "5 jours de bourse",
+    "1 jour",
+    "30 jours calendaires"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le délai accordé aux actionnaires pour exercer leur droit préférentiel de souscription ne peut être inférieur à 5 jours de bourse à compter de l'ouverture de la souscription.",
+   "pourquoi_faux": [
+    "3 mois ne sont pas exigés.",
+    "",
+    "1 jour est trop court.",
+    "30 jours ne sont pas exigés."
+   ],
+   "rappel_cours": "DPS : souscription ouverte au moins 5 jours de bourse.",
+   "source": "C. com., art. R. 225-120",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-014",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Placement accéléré",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qu'un placement accéléré (accelerated bookbuilding) ?",
+   "propositions": [
+    "Un placement en quelques heures auprès d'institutionnels",
+    "Une introduction en bourse étalée sur un an",
+    "Une offre réservée aux salariés",
+    "Un rachat d'actions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le placement accéléré permet de céder un bloc ou d'émettre des actions nouvelles en quelques heures, souvent après la clôture du marché, auprès d'investisseurs qualifiés, généralement avec une décote limitée.",
+   "pourquoi_faux": [
+    "",
+    "Ce placement est au contraire très court.",
+    "Il ne vise pas les salariés.",
+    "Ce n'est pas un rachat."
+   ],
+   "rappel_cours": "ABB : placement en quelques heures auprès d'institutionnels.",
+   "source": "Pratique des marchés de capitaux",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-015",
+   "theme": 11,
+   "paragraphe": "11.1",
+   "categorie": "C",
+   "sous_theme": "Délai de priorité",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Lors d'une augmentation de capital sans DPS, que peut offrir la société à ses actionnaires existants ?",
+   "propositions": [
+    "Un dividende garanti",
+    "Le remboursement de leurs actions",
+    "Un délai de priorité non négociable",
+    "Un DPS négociable en bourse"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En cas de suppression du DPS par offre au public, la société peut accorder un délai de priorité aux actionnaires existants. À la différence du DPS, ce droit n'est pas négociable.",
+   "pourquoi_faux": [
+    "Aucun dividende n'est garanti.",
+    "Il ne s'agit pas d'un remboursement.",
+    "",
+    "Sans DPS, aucun droit négociable n'est détaché."
+   ],
+   "rappel_cours": "Délai de priorité : non négociable, contrairement au DPS.",
+   "source": "C. com., art. L. 22-10-51",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-016",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Validité du prospectus",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Combien de temps un prospectus approuvé reste-t-il valable pour une offre au public ?",
+   "propositions": [
+    "1 mois",
+    "Sans limite",
+    "5 ans",
+    "12 mois"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un prospectus est valable 12 mois après son approbation, à condition d'être complété par un supplément en cas de fait nouveau significatif.",
+   "pourquoi_faux": [
+    "1 mois est trop court.",
+    "Sa durée est limitée.",
+    "5 ans est trop long.",
+    ""
+   ],
+   "rappel_cours": "Prospectus : valable 12 mois, avec suppléments.",
+   "source": "Règlement (UE) 2017/1129, art. 12",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-017",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Délai d'approbation",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans quel délai l'AMF doit-elle, en principe, statuer sur un projet de prospectus d'un émetteur déjà coté ?",
+   "propositions": [
+    "24 heures ouvrées",
+    "1 an calendaire",
+    "6 mois calendaires",
+    "10 jours ouvrables"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'autorité notifie sa décision dans les 10 jours ouvrables suivant le dépôt du projet. Ce délai est porté à 20 jours ouvrables pour un émetteur qui n'a jamais offert de titres au public.",
+   "pourquoi_faux": [
+    "24 heures est trop court.",
+    "1 an est trop long.",
+    "6 mois est trop long.",
+    ""
+   ],
+   "rappel_cours": "Approbation : 10 jours ouvrables, 20 pour une première offre.",
+   "source": "Règlement (UE) 2017/1129, art. 20",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-018",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Stabilisation",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Pendant combien de temps, au maximum, une activité de stabilisation peut-elle être menée après une introduction en bourse ?",
+   "propositions": [
+    "30 jours",
+    "180 jours",
+    "2 jours ouvrés",
+    "12 mois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les opérations de stabilisation, destinées à soutenir le cours après une introduction, sont limitées à 30 jours calendaires à compter du début de la négociation. Elles sont réalisées par l'établissement stabilisateur et rendues publiques.",
+   "pourquoi_faux": [
+    "",
+    "6 mois est trop long.",
+    "2 jours est trop court.",
+    "1 an est trop long."
+   ],
+   "rappel_cours": "Stabilisation : 30 jours au plus.",
+   "source": "Règlement délégué (UE) 2016/1052, art. 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-019",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Offre à prix ouvert",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lors d'une introduction en bourse, quelle procédure s'adresse généralement aux particuliers ?",
+   "propositions": [
+    "Le placement accéléré",
+    "La cotation directe",
+    "L'offre à prix ouvert (OPO)",
+    "Le placement global"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'OPO offre aux particuliers des titres à un prix compris dans une fourchette indicative, le prix définitif étant fixé à la clôture. Les investisseurs institutionnels souscrivent, en parallèle, dans le cadre d'un placement global.",
+   "pourquoi_faux": [
+    "Le placement accéléré vise les institutionnels.",
+    "La cotation directe ne comporte pas d'offre.",
+    "",
+    "Le placement global vise les institutionnels."
+   ],
+   "rappel_cours": "OPO : particuliers ; placement global : institutionnels.",
+   "source": "Règles de marché d'Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T11-020",
+   "theme": 11,
+   "paragraphe": "11.2",
+   "categorie": "C",
+   "sous_theme": "Supplément au prospectus",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pendant une offre au public, un fait nouveau significatif survient. Que doit faire l'émetteur ?",
+   "propositions": [
+    "Prévenir oralement les investisseurs",
+    "Rien, le prospectus suffit",
+    "Publier un supplément approuvé",
+    "Annuler l'offre"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Tout fait nouveau significatif, erreur ou inexactitude substantielle susceptible d'influencer l'évaluation des titres fait l'objet d'un supplément approuvé et publié. Les investisseurs ayant déjà souscrit disposent alors d'un droit de rétractation.",
+   "pourquoi_faux": [
+    "Une information orale ne suffit pas.",
+    "Une mise à jour est obligatoire.",
+    "",
+    "L'annulation n'est pas exigée."
+   ],
+   "rappel_cours": "Fait nouveau : supplément au prospectus, droit de rétractation.",
+   "source": "Règlement (UE) 2017/1129, art. 23",
    "a_verifier": false
   }
  ]
