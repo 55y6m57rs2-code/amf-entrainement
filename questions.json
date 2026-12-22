@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-9"
+  "lot": "theme-1"
  },
  "questions": [
   {
@@ -36102,6 +36102,1086 @@
    ],
    "rappel_cours": "FIRDS : données de référence des instruments.",
    "source": "Règlement (UE) 600/2014, art. 27",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-111",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Commission des sanctions",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Combien de membres compte la Commission des sanctions de l'AMF ?",
+   "propositions": [
+    "7",
+    "25",
+    "12",
+    "16"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La Commission des sanctions compte 12 membres, répartis en sections ; le Collège en compte 16.",
+   "pourquoi_faux": [
+    "Ce n'est pas le nombre.",
+    "Ce n'est pas le nombre.",
+    "",
+    "C'est le nombre de membres du Collège."
+   ],
+   "rappel_cours": "Commission des sanctions : 12 membres ; Collège : 16.",
+   "source": "C. mon. fin., art. L. 621-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-112",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Contrôles et enquêtes",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle différence fait-on entre un contrôle et une enquête de l'AMF ?",
+   "propositions": [
+    "Le contrôle est annuel, l'enquête mensuelle",
+    "Aucune, ce sont deux noms de la même procédure",
+    "Contrôle : professionnels ; enquête : abus",
+    "Le contrôle est pénal, l'enquête administrative"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le contrôle vérifie le respect de leurs obligations par les professionnels soumis à l'AMF ; l'enquête porte sur des faits susceptibles de constituer des abus de marché ou d'autres manquements, quel que soit leur auteur.",
+   "pourquoi_faux": [
+    "Il n'y a pas de périodicité fixe.",
+    "Ce sont deux procédures distinctes.",
+    "",
+    "Les deux sont administratifs."
+   ],
+   "rappel_cours": "Contrôle : professionnels ; enquête : abus de marché et autres manquements.",
+   "source": "C. mon. fin., art. L. 621-9 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-113",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Référé de l'AMF",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Face à une pratique contraire aux règles qui menace les épargnants, que peut demander le président de l'AMF au président du tribunal judiciaire de Paris ?",
+   "propositions": [
+    "D'ordonner la mise en conformité",
+    "D'emprisonner son auteur",
+    "De suspendre le collège de l'AMF",
+    "De fermer définitivement le marché"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le président de l'AMF peut demander en justice qu'il soit ordonné à la personne responsable de se conformer à la réglementation, de mettre fin à l'irrégularité ou d'en supprimer les effets.",
+   "pourquoi_faux": [
+    "",
+    "Le juge des référés ne prononce pas de peine de prison.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Référé AMF : mise en conformité ordonnée par le juge.",
+   "source": "C. mon. fin., art. L. 621-14 II",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-114",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Présidence de l'ACPR",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui préside l'Autorité de contrôle prudentiel et de résolution ?",
+   "propositions": [
+    "Le président de la BCE à Francfort",
+    "Le président de l'AMF",
+    "Le gouverneur de la Banque",
+    "Le ministre de l'Économie"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ACPR, adossée à la Banque de France, est présidée par le gouverneur de la Banque de France.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Il préside l'AMF.",
+    "",
+    "Il n'en fait pas partie."
+   ],
+   "rappel_cours": "ACPR : présidée par le gouverneur de la Banque de France.",
+   "source": "C. mon. fin., art. L. 612-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-115",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Normes du HCSF",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel taux d'effort maximal la norme du Haut Conseil de stabilité financière fixe-t-elle pour les crédits immobiliers, en principe ?",
+   "propositions": [
+    "50 %",
+    "25 %",
+    "33 %",
+    "35 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le HCSF limite le taux d'effort à 35 % des revenus, assurance comprise, et la durée à 25 ans, avec une marge de flexibilité pour les banques.",
+   "pourquoi_faux": [
+    "Ce n'est pas le plafond.",
+    "Ce n'est pas le plafond.",
+    "C'était l'ancienne règle d'usage.",
+    ""
+   ],
+   "rappel_cours": "HCSF : taux d'effort 35 %, durée 25 ans.",
+   "source": "HCSF, décision D-HCSF-2021-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-116",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Banque de France",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Laquelle de ces missions est assurée par la Banque de France ?",
+   "propositions": [
+    "Le secrétariat du surendettement",
+    "La fixation des taux directeurs de l'euro",
+    "L'agrément des sociétés de gestion",
+    "La sanction des abus de marché en bourse"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Banque de France contribue à la politique monétaire de l'Eurosystème, veille à la stabilité financière, abrite l'ACPR et assure le secrétariat des commissions de surendettement.",
+   "pourquoi_faux": [
+    "",
+    "C'est la BCE.",
+    "C'est l'AMF.",
+    "C'est l'AMF."
+   ],
+   "rappel_cours": "Banque de France : Eurosystème, stabilité financière, surendettement.",
+   "source": "C. mon. fin., art. L. 141-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-117",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Médiation et prescription",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel effet la saisine du médiateur de l'AMF a-t-elle sur la prescription des actions civiles et pénales ?",
+   "propositions": [
+    "Elle la fait courir deux fois plus vite",
+    "Elle la suspend",
+    "Aucun",
+    "Elle la supprime"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La saisine du médiateur suspend la prescription jusqu'à la fin de la médiation.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Elle a un effet.",
+    "Elle ne la supprime pas."
+   ],
+   "rappel_cours": "Médiateur de l'AMF : saisine suspensive de prescription.",
+   "source": "C. mon. fin., art. L. 621-19",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-118",
+   "theme": 1,
+   "paragraphe": "1.1",
+   "categorie": "C",
+   "sous_theme": "Doctrine de l'AMF",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle différence y a-t-il entre une position et une recommandation de l'AMF ?",
+   "propositions": [
+    "Ce sont des lois votées par le Parlement",
+    "La position ne concerne que les particuliers et les CIF",
+    "Position : interprète ; recommandation : incite",
+    "La recommandation est obligatoire, la position non"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une position donne l'interprétation par l'AMF des règles ; une recommandation invite à adopter un comportement, sans caractère impératif.",
+   "pourquoi_faux": [
+    "Ce ne sont pas des lois.",
+    "Sans rapport.",
+    "",
+    "C'est l'inverse."
+   ],
+   "rappel_cours": "Position : interprétation ; recommandation : incitation.",
+   "source": "AMF, doctrine",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-119",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Siège de l'ABE",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Où se trouve le siège de l'Autorité bancaire européenne ?",
+   "propositions": [
+    "À Francfort",
+    "À Paris",
+    "À Bruxelles",
+    "À Londres"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'ABE est installée à Paris depuis 2019, après son départ de Londres. L'ESMA est aussi à Paris, l'EIOPA à Francfort.",
+   "pourquoi_faux": [
+    "C'est le siège de l'EIOPA et de la BCE.",
+    "",
+    "Sans rapport.",
+    "Il y était avant le Brexit."
+   ],
+   "rappel_cours": "ABE et ESMA : Paris ; EIOPA : Francfort.",
+   "source": "Règlement (UE) 2018/1717",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-120",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Mécanisme de surveillance unique",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Au-delà de quel total de bilan une banque de la zone euro est-elle en principe supervisée directement par la BCE ?",
+   "propositions": [
+    "100 Md€",
+    "1 Md€",
+    "500 Md€",
+    "30 Md€"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sont notamment importantes, donc supervisées directement par la BCE, les banques dont le total de bilan dépasse 30 Md€.",
+   "pourquoi_faux": [
+    "Ce n'est pas le seuil.",
+    "Ce n'est pas le seuil.",
+    "Ce n'est pas le seuil.",
+    ""
+   ],
+   "rappel_cours": "MSU : supervision directe au-delà de 30 Md€.",
+   "source": "Règlement (UE) 1024/2013, art. 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-121",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Résolution unique",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle autorité est au cœur du mécanisme de résolution unique de la zone euro ?",
+   "propositions": [
+    "Le CRU",
+    "L'OICV",
+    "Le FMI",
+    "L'AMF"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le Conseil de résolution unique, à Bruxelles, prépare et décide la résolution des grandes banques, avec le fonds de résolution unique.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Autorité nationale de marchés."
+   ],
+   "rappel_cours": "MRU : Conseil de résolution unique.",
+   "source": "Règlement (UE) 806/2014",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-122",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Union bancaire",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel pilier de l'union bancaire n'a toujours pas été adopté ?",
+   "propositions": [
+    "La garantie européenne des dépôts",
+    "La résolution unique des banques",
+    "Le corpus de règles uniformes",
+    "La supervision unique par la BCE"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'union bancaire repose sur la supervision unique, la résolution unique et une garantie européenne des dépôts (EDIS) ; cette dernière n'est pas adoptée.",
+   "pourquoi_faux": [
+    "",
+    "En place depuis 2016.",
+    "Il existe (CRR, CRD).",
+    "En place depuis 2014."
+   ],
+   "rappel_cours": "Union bancaire : EDIS pas encore adopté.",
+   "source": "Commission européenne",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-123",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Médiation contraignante",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que peut faire l'ESMA en cas de désaccord entre deux autorités nationales sur une situation transfrontalière ?",
+   "propositions": [
+    "Dissoudre l'une d'elles",
+    "Rien",
+    "Les départager par une décision",
+    "Saisir la Cour pénale internationale"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'ESMA peut régler les différends entre autorités nationales et, si nécessaire, prendre une décision qui s'impose à elles.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Elle a ce pouvoir.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "ESMA : règlement contraignant des différends.",
+   "source": "Règlement (UE) 1095/2010, art. 19",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-124",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Niveau 4",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans le processus Lamfalussy, sur quoi porte le niveau 4 ?",
+   "propositions": [
+    "La rédaction des normes techniques",
+    "Le contrôle de l'application",
+    "Le vote des directives par le Parlement",
+    "Les orientations de l'ESMA"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le niveau 4 correspond au contrôle, par la Commission, de la bonne application du droit de l'Union par les États membres.",
+   "pourquoi_faux": [
+    "C'est le niveau 2.",
+    "",
+    "C'est le niveau 1.",
+    "C'est le niveau 3."
+   ],
+   "rappel_cours": "Lamfalussy : 1 textes, 2 mesures, 3 convergence, 4 contrôle.",
+   "source": "Processus Lamfalussy",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-125",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "AMLA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle nouvelle autorité européenne est chargée de la lutte contre le blanchiment ?",
+   "propositions": [
+    "Le CERS, à Francfort",
+    "L'AMLA, à Francfort",
+    "Le GAFI, à Paris",
+    "L'ESMA, à Paris"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'Autorité de lutte contre le blanchiment de capitaux (AMLA), créée en 2024 à Francfort, coordonne et supervise directement certaines entités.",
+   "pourquoi_faux": [
+    "Il traite du risque systémique.",
+    "",
+    "Organisme international, non européen.",
+    "Elle n'a pas cette mission principale."
+   ],
+   "rappel_cours": "AMLA : Francfort, 2024.",
+   "source": "Règlement (UE) 2024/1620",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-126",
+   "theme": 1,
+   "paragraphe": "1.2.1",
+   "categorie": "C",
+   "sous_theme": "Normes techniques",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qui adopte les normes techniques de réglementation (RTS) rédigées par l'ESMA ?",
+   "propositions": [
+    "La Commission européenne",
+    "L'AMF",
+    "Le Parlement européen seul",
+    "La BCE"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ESMA élabore les projets de normes techniques ; la Commission les adopte par règlement délégué ou d'exécution.",
+   "pourquoi_faux": [
+    "",
+    "L'AMF les applique.",
+    "Le Parlement n'adopte pas seul les RTS.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "RTS : projet ESMA, adoption par la Commission.",
+   "source": "Règlement (UE) 1095/2010, art. 10",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-127",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "FSB",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quand et par qui le Conseil de stabilité financière (FSB) a-t-il été créé ?",
+   "propositions": [
+    "En 2009, par le G20",
+    "En 2011, par l'Union",
+    "En 1944, à Bretton Woods",
+    "En 1988, par le Comité de Bâle"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le FSB a été créé en 2009 par le G20 pour coordonner les réformes de la régulation financière ; il est hébergé à Bâle.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Ce sont le FMI et la Banque mondiale.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "FSB : G20, 2009.",
+   "source": "FSB",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-128",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "Ratio CET1",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel est le ratio minimal de fonds propres de base de catégorie 1 (CET1) exigé par Bâle III, hors coussins ?",
+   "propositions": [
+    "8 %",
+    "4,5 %",
+    "3 %",
+    "10,5 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Bâle III exige 4,5 % de CET1, 6 % de Tier 1 et 8 % de fonds propres totaux, plus des coussins.",
+   "pourquoi_faux": [
+    "C'est le total des fonds propres.",
+    "",
+    "C'est le ratio de levier.",
+    "Ce total inclut le coussin de conservation."
+   ],
+   "rappel_cours": "CET1 4,5 % ; Tier 1 6 % ; total 8 %.",
+   "source": "CRR, art. 92",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-129",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "Coussin de conservation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel coussin de conservation des fonds propres s'ajoute aux exigences minimales de Bâle III ?",
+   "propositions": [
+    "0,5 %",
+    "2,5 %",
+    "5 %",
+    "1 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le coussin de conservation, en CET1, est de 2,5 % des actifs pondérés.",
+   "pourquoi_faux": [
+    "Ce n'est pas son niveau.",
+    "",
+    "Ce n'est pas son niveau.",
+    "Ce n'est pas son niveau."
+   ],
+   "rappel_cours": "Coussin de conservation : 2,5 %.",
+   "source": "CRD, art. 129",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-130",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "NSFR",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quel niveau minimal doit atteindre le ratio de financement stable net (NSFR) ?",
+   "propositions": [
+    "100 %",
+    "50 %",
+    "8 %",
+    "3 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le NSFR rapporte le financement stable disponible au financement stable requis sur un an : il doit être d'au moins 100 %.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas le minimum.",
+    "C'est le ratio de solvabilité total.",
+    "C'est le ratio de levier."
+   ],
+   "rappel_cours": "NSFR ≥ 100 %.",
+   "source": "CRR, art. 428 ter",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-131",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "Banques systémiques",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle exigence supplémentaire s'applique aux banques d'importance systémique mondiale ?",
+   "propositions": [
+    "Une garantie de l'État",
+    "Une exonération de contrôle prudentiel",
+    "Une interdiction des dépôts",
+    "Un coussin supplémentaire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les banques systémiques mondiales (G-SIB) supportent un coussin supplémentaire de fonds propres et des exigences de capacité d'absorption des pertes (TLAC).",
+   "pourquoi_faux": [
+    "Aucune garantie.",
+    "C'est l'inverse.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "G-SIB : coussin supplémentaire, TLAC.",
+   "source": "FSB ; CRD, art. 131",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-132",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "FMI",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quelle est la mission principale du Fonds monétaire international ?",
+   "propositions": [
+    "Superviser les banques européennes",
+    "Agréer les sociétés de gestion de l'Union",
+    "Fixer les taux de la BCE",
+    "La stabilité monétaire internationale"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le FMI veille à la stabilité du système monétaire international, surveille les politiques économiques et accorde des financements aux pays en difficulté.",
+   "pourquoi_faux": [
+    "C'est la BCE.",
+    "C'est l'AMF.",
+    "C'est la BCE.",
+    ""
+   ],
+   "rappel_cours": "FMI : stabilité monétaire internationale.",
+   "source": "Statuts du FMI",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-133",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "Siège de l'OICV",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Où se trouve le siège de l'OICV (IOSCO), qui regroupe les régulateurs de marchés ?",
+   "propositions": [
+    "À Madrid",
+    "À Washington",
+    "À Bâle",
+    "À Paris"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'OICV, dont l'AMF est membre, a son siège à Madrid.",
+   "pourquoi_faux": [
+    "",
+    "C'est le siège du FMI.",
+    "C'est le siège du FSB et du Comité de Bâle.",
+    "C'est le siège de l'ESMA et du GAFI."
+   ],
+   "rappel_cours": "OICV : Madrid.",
+   "source": "OICV",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-134",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "IASB",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui élabore les normes comptables IFRS ?",
+   "propositions": [
+    "Le Comité de Bâle",
+    "L'ESMA",
+    "L'IASB",
+    "Le FMI"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'IASB élabore les normes IFRS ; l'Union les adopte par règlement pour les comptes consolidés des sociétés cotées.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Elle veille à leur application.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "IFRS : IASB, puis adoption par l'UE.",
+   "source": "Règlement (CE) 1606/2002",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-135",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "GAFI",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel organisme international fixe les standards de lutte contre le blanchiment et le financement du terrorisme ?",
+   "propositions": [
+    "L'OICV",
+    "L'IASB",
+    "Le FSB",
+    "Le GAFI"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le GAFI, dont le secrétariat est hébergé par l'OCDE à Paris, publie 40 recommandations et évalue les pays.",
+   "pourquoi_faux": [
+    "Régulateurs de marchés.",
+    "Normes comptables.",
+    "Stabilité financière.",
+    ""
+   ],
+   "rappel_cours": "GAFI : 40 recommandations LCB-FT.",
+   "source": "GAFI",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-136",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "Plancher de Bâle III",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Le plancher de fonds propres (output floor) de la finalisation de Bâle III limite l'avantage des modèles internes. À quel niveau, à terme ?",
+   "propositions": [
+    "8 %",
+    "50 %",
+    "72,5 %",
+    "100 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les actifs pondérés calculés par modèles internes ne peuvent être inférieurs à 72,5 % de ceux de l'approche standard, avec une montée en charge progressive.",
+   "pourquoi_faux": [
+    "C'est le ratio de solvabilité.",
+    "Ce n'est pas le niveau final.",
+    "",
+    "Il ne supprime pas l'avantage."
+   ],
+   "rappel_cours": "Output floor : 72,5 %.",
+   "source": "CRR3 (règlement (UE) 2024/1623)",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-137",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "AICA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel organisme international regroupe les superviseurs des assurances ?",
+   "propositions": [
+    "L'OICV",
+    "L'AICA (IAIS)",
+    "Le Comité de Bâle",
+    "L'ESMA"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'Association internationale des contrôleurs d'assurance (IAIS) élabore les principes de supervision des assureurs.",
+   "pourquoi_faux": [
+    "Marchés.",
+    "",
+    "Banques.",
+    "Autorité européenne des marchés."
+   ],
+   "rappel_cours": "Assurance : AICA (IAIS).",
+   "source": "IAIS",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-138",
+   "theme": 1,
+   "paragraphe": "1.2.2",
+   "categorie": "C",
+   "sous_theme": "Infrastructures de marché",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qui a publié les principes internationaux applicables aux infrastructures de marché (PFMI) ?",
+   "propositions": [
+    "Le CPMI et l'OICV",
+    "Le GAFI et l'OCDE",
+    "Le FMI seul",
+    "L'ESMA, seule"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les principes pour les infrastructures des marchés financiers (2012) ont été publiés conjointement par le Comité sur les paiements et infrastructures de marché (CPMI) et l'OICV.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Ce n'est pas l'auteur.",
+    "Elle n'est pas internationale."
+   ],
+   "rappel_cours": "PFMI : CPMI + OICV.",
+   "source": "CPMI-IOSCO, 2012",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-139",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Monnaie électronique",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le métier d'un établissement de monnaie électronique ?",
+   "propositions": [
+    "Gérer des OPC pour des tiers",
+    "Émettre de la monnaie électronique",
+    "Conseiller en investissement",
+    "Recevoir des dépôts à vue"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Un établissement de monnaie électronique émet et gère de la monnaie électronique (cartes prépayées, porte-monnaie) ; il peut aussi fournir des services de paiement.",
+   "pourquoi_faux": [
+    "Métier de société de gestion.",
+    "",
+    "Métier de PSI ou de CIF.",
+    "Réservé aux établissements de crédit."
+   ],
+   "rappel_cours": "EME : émission de monnaie électronique.",
+   "source": "C. mon. fin., art. L. 526-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-140",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Société de financement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qui distingue une société de financement d'un établissement de crédit ?",
+   "propositions": [
+    "Elle ne fait pas de crédit",
+    "Elle gère des OPC",
+    "Elle n'est pas agréée",
+    "Elle ne reçoit pas de dépôts"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La société de financement octroie des crédits, mais ne peut pas recevoir de fonds remboursables du public.",
+   "pourquoi_faux": [
+    "Le crédit est son métier.",
+    "Sans rapport.",
+    "Elle est agréée par l'ACPR.",
+    ""
+   ],
+   "rappel_cours": "Société de financement : crédit sans dépôts.",
+   "source": "C. mon. fin., art. L. 511-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-141",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Gestion de patrimoine",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "« Conseiller en gestion de patrimoine » est-il un statut réglementé unique ?",
+   "propositions": [
+    "Non, c'est une appellation",
+    "Oui, délivré par la CCI de son ressort",
+    "Oui, délivré par l'AMF",
+    "Oui, délivré par l'ACPR"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le CGP exerce sous un ou plusieurs statuts : CIF, courtier en assurance, IOBSP, carte de transaction immobilière, démarcheur.",
+   "pourquoi_faux": [
+    "",
+    "La CCI délivre la carte T, pas un statut de CGP.",
+    "Ce n'est pas un statut AMF.",
+    "Ce n'est pas un statut ACPR."
+   ],
+   "rappel_cours": "CGP : appellation, pas un statut ; cumul de statuts.",
+   "source": "Pratique",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-142",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Carte T",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui délivre la carte professionnelle permettant de faire des transactions immobilières ?",
+   "propositions": [
+    "La Banque de France",
+    "L'AMF",
+    "La CCI",
+    "L'ORIAS"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La carte « transaction sur immeubles et fonds de commerce » (carte T) est délivrée par la chambre de commerce et d'industrie.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Registre des intermédiaires financiers et d'assurance."
+   ],
+   "rappel_cours": "Carte T : CCI.",
+   "source": "Loi Hoguet du 2 janvier 1970",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-143",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Établissements de crédit",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces organismes est un établissement de crédit ?",
+   "propositions": [
+    "Un courtier en assurance",
+    "Un CIF",
+    "Une société de gestion d'OPC",
+    "Le crédit municipal"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les établissements de crédit comprennent les banques, les banques mutualistes ou coopératives, les caisses de crédit municipal et les établissements de crédit spécialisés.",
+   "pourquoi_faux": [
+    "Ce n'est pas un établissement de crédit.",
+    "Ce n'est pas un établissement de crédit.",
+    "Ce n'est pas un établissement de crédit.",
+    ""
+   ],
+   "rappel_cours": "Crédit municipal : établissement de crédit.",
+   "source": "C. mon. fin., art. L. 511-9",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-144",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Initiation de paiement",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel service de paiement, créé par la DSP2, permet de payer depuis son compte via un tiers ?",
+   "propositions": [
+    "La prise ferme",
+    "La tenue de compte-conservation",
+    "L'initiation de paiement",
+    "La gestion sous mandat"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La DSP2 a créé les services d'initiation de paiement et d'information sur les comptes (agrégation), avec accès sécurisé aux comptes bancaires.",
+   "pourquoi_faux": [
+    "Service d'investissement.",
+    "Service connexe.",
+    "",
+    "Service d'investissement."
+   ],
+   "rappel_cours": "DSP2 : initiation de paiement, information sur les comptes.",
+   "source": "Directive (UE) 2015/2366",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-145",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "RTO par un CIF",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un CIF peut-il transmettre les ordres de ses clients ?",
+   "propositions": [
+    "Oui, sur tout instrument, sans condition",
+    "Non, jamais",
+    "Oui, s'il détient les fonds des clients",
+    "Oui, sur des parts d'OPC conseillées"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le CIF peut fournir le service de réception-transmission d'ordres sur des parts d'OPC, pour les clients à qui il a fourni un conseil.",
+   "pourquoi_faux": [
+    "Ce n'est pas illimité.",
+    "C'est possible dans un cadre limité.",
+    "Un CIF ne détient pas les fonds.",
+    ""
+   ],
+   "rappel_cours": "CIF : RTO sur parts d'OPC conseillés.",
+   "source": "C. mon. fin., art. L. 541-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-146",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Libre prestation de services",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un PSI italien sert des clients français sans s'établir en France. Sous quel régime ?",
+   "propositions": [
+    "Le démarchage illicite",
+    "La succursale en France",
+    "L'agrément français",
+    "La libre prestation"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le passeport permet d'exercer en France soit en libre prestation de services, sans établissement, soit par une succursale.",
+   "pourquoi_faux": [
+    "Le passeport l'autorise.",
+    "Il n'a pas d'établissement en France.",
+    "Pas nécessaire.",
+    ""
+   ],
+   "rappel_cours": "Passeport : LPS ou succursale.",
+   "source": "Directive 2014/65/UE, art. 34 et 35",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-147",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Services d'une SGP",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Outre la gestion d'OPC, quels services une société de gestion peut-elle fournir ?",
+   "propositions": [
+    "Réception de dépôts",
+    "Émission de monnaie",
+    "Gestion sous mandat, conseil, RTO",
+    "Octroi de crédits à la consommation"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Une société de gestion peut fournir, si elle y est agréée, la gestion de portefeuille pour compte de tiers, le conseil en investissement et la RTO.",
+   "pourquoi_faux": [
+    "Réservé aux établissements de crédit.",
+    "Réservé à certains établissements.",
+    "",
+    "Non."
+   ],
+   "rappel_cours": "SGP : OPC + mandat, conseil, RTO.",
+   "source": "C. mon. fin., art. L. 532-9",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-148",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "PSI de pays tiers",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un PSI d'un pays hors Union veut servir des clients particuliers en France. Que doit-il faire ?",
+   "propositions": [
+    "S'inscrire à l'ORIAS seulement",
+    "Obtenir un agrément de la BCE à Francfort",
+    "Rien, l'accès est libre",
+    "Ouvrir une succursale agréée"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La France impose aux entreprises de pays tiers qui fournissent des services à des clients non professionnels d'établir une succursale agréée.",
+   "pourquoi_faux": [
+    "Insuffisant.",
+    "La BCE n'agrée pas les PSI.",
+    "L'accès n'est pas libre.",
+    ""
+   ],
+   "rappel_cours": "Pays tiers et clients de détail : succursale agréée.",
+   "source": "C. mon. fin., art. L. 532-48",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-149",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Compétence du CIF",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Parmi les voies d'accès au statut de CIF, quelle durée de formation professionnelle est exigée à défaut de diplôme ou d'expérience ?",
+   "propositions": [
+    "20 heures",
+    "150 heures",
+    "500 heures",
+    "35 heures"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le CIF justifie d'un diplôme adapté, d'une formation professionnelle d'au moins 150 heures ou d'une expérience professionnelle suffisante.",
+   "pourquoi_faux": [
+    "Trop court.",
+    "",
+    "Ce n'est pas la durée.",
+    "Trop court."
+   ],
+   "rappel_cours": "CIF : diplôme, 150 h de formation ou expérience.",
+   "source": "RG AMF, art. 325-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-150",
+   "theme": 1,
+   "paragraphe": "1.3",
+   "categorie": "C",
+   "sous_theme": "Tenue de compte-conservation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui peut exercer la tenue de compte-conservation d'instruments financiers pour des tiers ?",
+   "propositions": [
+    "Les agents liés du PSI",
+    "Des teneurs habilités",
+    "Toute société commerciale",
+    "Tout CIF"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La tenue de compte-conservation est réservée aux établissements de crédit, entreprises d'investissement et autres personnes habilitées, comme les émetteurs pour le nominatif pur.",
+   "pourquoi_faux": [
+    "Non.",
+    "",
+    "Non.",
+    "Un CIF ne peut pas."
+   ],
+   "rappel_cours": "Tenue de compte : établissements habilités.",
+   "source": "C. mon. fin., art. L. 542-1",
    "a_verifier": false
   }
  ]
