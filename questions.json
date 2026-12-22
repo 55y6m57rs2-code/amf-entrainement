@@ -37183,6 +37183,762 @@
    "rappel_cours": "Tenue de compte : établissements habilités.",
    "source": "C. mon. fin., art. L. 542-1",
    "a_verifier": false
+  },
+  {
+   "id": "T09-108",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Investisseur activiste",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un investisseur activiste ?",
+   "propositions": [
+    "Un fonds indiciel passif",
+    "Un actionnaire qui pèse sur la stratégie",
+    "Un investisseur sans droit de vote",
+    "Un régulateur"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'activiste prend une participation pour pousser des changements de stratégie, de gouvernance ou de distribution, par le dialogue, les médias ou le vote.",
+   "pourquoi_faux": [
+    "Il est passif.",
+    "",
+    "C'est l'inverse.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Activiste : influence sur la stratégie.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-151",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Cible d'inflation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Depuis la revue stratégique de 2021, quelle est la cible d'inflation de la BCE ?",
+   "propositions": [
+    "Strictement moins de 2 %",
+    "0 %, stabilité totale des prix",
+    "2 % à moyen terme, symétrique",
+    "Entre 3 et 5 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La BCE vise une inflation de 2 % à moyen terme : un écart à la hausse comme à la baisse est jugé également indésirable.",
+   "pourquoi_faux": [
+    "C'était l'ancienne formulation (« inférieure à, mais proche de 2 % »).",
+    "Ce n'est pas la cible.",
+    "",
+    "Ce n'est pas la cible."
+   ],
+   "rappel_cours": "BCE : cible de 2 %, symétrique.",
+   "source": "BCE, stratégie de politique monétaire (2021)",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-152",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Stagflation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'appelle-t-on la stagflation ?",
+   "propositions": [
+    "Croissance faible et forte inflation",
+    "Une baisse générale des prix",
+    "Une hausse isolée des taux longs de l'État",
+    "Une croissance forte sans inflation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La stagflation combine stagnation de l'activité, souvent avec un chômage élevé, et inflation forte, comme dans les années 1970.",
+   "pourquoi_faux": [
+    "",
+    "C'est la déflation.",
+    "Sans rapport.",
+    "C'est l'inverse."
+   ],
+   "rappel_cours": "Stagflation : stagnation + inflation.",
+   "source": "Notions d'économie",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-153",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "PIB réel",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Le PIB nominal progresse de 5 % et les prix de 3 %. Quelle est approximativement la croissance réelle ?",
+   "propositions": [
+    "5 %",
+    "8 %",
+    "1,67 %",
+    "2 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Croissance réelle ≈ croissance nominale − inflation = 5 % − 3 % = 2 % (exactement 1,05 / 1,03 − 1 ≈ 1,94 %).",
+   "pourquoi_faux": [
+    "C'est la croissance nominale.",
+    "Les taux ne s'additionnent pas.",
+    "Ce n'est pas le résultat.",
+    ""
+   ],
+   "rappel_cours": "Réel ≈ nominal − inflation.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-154",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Balance courante",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que retrace la balance courante d'un pays ?",
+   "propositions": [
+    "Ses échanges courants avec l'extérieur",
+    "Son seul budget de l'État",
+    "Sa dette publique",
+    "Ses réserves d'or et de devises"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La balance courante enregistre les échanges de biens et services, les revenus primaires et secondaires avec le reste du monde.",
+   "pourquoi_faux": [
+    "",
+    "Ce sont les finances publiques.",
+    "C'est un stock de dette.",
+    "Les réserves sont un stock."
+   ],
+   "rappel_cours": "Balance courante : biens, services, revenus.",
+   "source": "Notions d'économie",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-155",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Effet d'éviction",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'appelle-t-on l'effet d'éviction ?",
+   "propositions": [
+    "La dette publique freine l'investissement",
+    "Une hausse du chômage due aux robots",
+    "La radiation d'une société cotée",
+    "La sortie d'une banque du marché interbancaire"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un endettement public élevé peut faire monter les taux d'intérêt et réduire l'investissement privé : c'est l'effet d'éviction.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Effet d'éviction : la dette publique évince l'investissement privé.",
+   "source": "Notions d'économie",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-156",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Resserrement monétaire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel effet une hausse surprise des taux directeurs a-t-elle en général ?",
+   "propositions": [
+    "Hausse du prix des obligations existantes",
+    "Hausse automatique des actions",
+    "Euro plus faible et taux en baisse",
+    "Obligations en baisse, euro plus fort"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une hausse des taux fait baisser le prix des obligations existantes, tend à apprécier la devise et pèse souvent sur les actions.",
+   "pourquoi_faux": [
+    "C'est l'inverse.",
+    "Ce n'est pas l'effet habituel.",
+    "C'est l'inverse.",
+    ""
+   ],
+   "rappel_cours": "Hausse des taux : obligations ↓, devise ↑.",
+   "source": "Notions d'économie",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-157",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "Resserrement quantitatif",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce que le resserrement quantitatif (quantitative tightening) ?",
+   "propositions": [
+    "Le blocage des comptes bancaires",
+    "La hausse des impôts",
+    "La réduction du bilan de la BCE",
+    "La baisse des taux directeurs"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le resserrement quantitatif consiste pour la banque centrale à réduire la taille de son bilan, en ne réinvestissant plus les titres arrivant à échéance ou en les vendant.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Politique budgétaire.",
+    "",
+    "C'est un assouplissement."
+   ],
+   "rappel_cours": "QT : réduction du bilan de la banque centrale.",
+   "source": "BCE",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-158",
+   "theme": 1,
+   "paragraphe": "1.5.1",
+   "categorie": "C",
+   "sous_theme": "IPCH",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quel indice la BCE mesure-t-elle l'inflation de la zone euro ?",
+   "propositions": [
+    "Le CAC 40",
+    "L'indice du coût de la construction",
+    "Le PIB",
+    "L'indice des prix harmonisé (IPCH)"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La BCE suit l'indice des prix à la consommation harmonisé, calculé par Eurostat selon une méthode commune.",
+   "pourquoi_faux": [
+    "Indice boursier.",
+    "Indice spécifique au logement.",
+    "Mesure de la production.",
+    ""
+   ],
+   "rappel_cours": "Inflation de la zone euro : IPCH.",
+   "source": "BCE ; Eurostat",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-159",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Conversion de devises",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "L'EUR/USD vaut 1,10 (1 € = 1,10 $). Combien d'euros obtient-on pour 1 000 $ ?",
+   "propositions": [
+    "909,09 €",
+    "990,00 €",
+    "1 000 €",
+    "1 100 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "1 000 / 1,10 = 909,09 €.",
+   "pourquoi_faux": [
+    "",
+    "Erreur de calcul.",
+    "Le cours n'est pas de 1.",
+    "Conversion inversée."
+   ],
+   "rappel_cours": "Montant en € = montant en $ / EUR/USD.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-160",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Euro fort",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est l'effet d'une forte appréciation de l'euro sur les exportateurs de la zone euro ?",
+   "propositions": [
+    "Il supprime leurs droits de douane",
+    "Il l'améliore",
+    "Il réduit leur compétitivité-prix",
+    "Aucun effet"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un euro plus fort renchérit les produits européens à l'étranger, ce qui pèse sur la compétitivité-prix des exportateurs.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "C'est l'inverse.",
+    "",
+    "Le change a un effet."
+   ],
+   "rappel_cours": "Euro fort : exportateurs pénalisés.",
+   "source": "Notions d'économie",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-161",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Cours à terme",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "L'EUR/USD au comptant vaut 1,10. Le taux à un an est de 5 % en dollar et de 3 % en euro. Quel est le cours à terme théorique à un an ?",
+   "propositions": [
+    "Environ 1,1550",
+    "Environ 1,1214",
+    "1,10",
+    "Environ 1,0790"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Cours à terme = comptant × (1 + taux $) / (1 + taux €) = 1,10 × 1,05 / 1,03 ≈ 1,1214.",
+   "pourquoi_faux": [
+    "Erreur de calcul.",
+    "",
+    "Le différentiel de taux modifie le cours.",
+    "Calcul inversé."
+   ],
+   "rappel_cours": "Parité des taux : terme = comptant × (1 + r étranger) / (1 + r domestique).",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-162",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Marchés émergents",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces risques est particulièrement marqué sur les marchés émergents ?",
+   "propositions": [
+    "L'absence totale de volatilité",
+    "L'absence de marché",
+    "Le risque de déflation garanti",
+    "Le risque politique et de change"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les marchés émergents présentent des risques politiques, de change, de liquidité et de gouvernance plus élevés, en contrepartie d'un potentiel de croissance.",
+   "pourquoi_faux": [
+    "C'est l'inverse.",
+    "Ces marchés existent.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Émergents : risques politique, change, liquidité.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-163",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Contagion",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'appelle-t-on la contagion financière ?",
+   "propositions": [
+    "Une hausse des dividendes",
+    "La réduction des frais",
+    "La propagation d'une crise",
+    "La fusion de deux banques systémiques"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La contagion désigne la transmission d'un choc d'un pays ou d'un marché à d'autres, par les liens financiers ou la défiance des investisseurs.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Contagion : propagation d'une crise.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-164",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Matières premières et dollar",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Le pétrole est coté en dollars. Toutes choses égales par ailleurs, quel effet a une hausse du dollar contre l'euro pour un acheteur européen ?",
+   "propositions": [
+    "Le pétrole lui coûte moins cher",
+    "Le pétrole lui coûte plus cher",
+    "Aucun effet",
+    "Le pétrole devient gratuit"
+   ],
+   "bonne_reponse": 1,
+   "explication": "À prix en dollars inchangé, une hausse du dollar renchérit le coût en euros des importations libellées en dollars.",
+   "pourquoi_faux": [
+    "C'est l'inverse.",
+    "",
+    "Le change a un effet.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Dollar fort : matières premières plus chères en euros.",
+   "source": "Notions d'économie",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-165",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Eurodollar",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment appelle-t-on un dépôt libellé en dollars et placé auprès d'une banque située hors des États-Unis ?",
+   "propositions": [
+    "Un euro numérique",
+    "Un eurodollar",
+    "Un bon du Trésor américain",
+    "Un pétrodollar garanti"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les eurodevises sont des dépôts dans une devise placés hors de son pays d'émission ; l'eurodollar est un dollar déposé hors des États-Unis.",
+   "pourquoi_faux": [
+    "C'est un projet de monnaie de banque centrale.",
+    "",
+    "C'est un titre de dette de l'État américain.",
+    "Ce n'est pas la définition."
+   ],
+   "rappel_cours": "Eurodevise : devise déposée hors de son pays.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-166",
+   "theme": 1,
+   "paragraphe": "1.5.2",
+   "categorie": "C",
+   "sous_theme": "Finance de l'ombre",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que désigne la « finance de l'ombre » (shadow banking) ?",
+   "propositions": [
+    "Les banques centrales",
+    "La bourse en séance",
+    "Les dépôts garantis par le FGDR",
+    "Le crédit hors banques régulées"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La finance de l'ombre regroupe les activités d'intermédiation de crédit hors du système bancaire traditionnel (fonds, véhicules de titrisation…), moins encadrées.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "C'est le système régulé.",
+    ""
+   ],
+   "rappel_cours": "Shadow banking : crédit hors banques régulées.",
+   "source": "FSB",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-167",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Services d'investissement",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Parmi ces activités d'un PSI, laquelle relève des services connexes et non des services d'investissement ?",
+   "propositions": [
+    "Le placement garanti",
+    "La prise ferme d'une émission",
+    "Le conseil en haut de bilan",
+    "L'exploitation d'un OTF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le conseil aux entreprises en matière de structure du capital et de stratégie est un service connexe, comme la tenue de compte-conservation.",
+   "pourquoi_faux": [
+    "C'en est un.",
+    "C'en est un.",
+    "",
+    "C'en est un."
+   ],
+   "rappel_cours": "Conseil en haut de bilan : service connexe.",
+   "source": "C. mon. fin., art. L. 321-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-168",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Placement garanti",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce qui distingue le placement garanti du placement non garanti ?",
+   "propositions": [
+    "Il est garanti par l'État français",
+    "Le PSI garantit un montant",
+    "Il est réservé aux particuliers",
+    "Il porte sur des OPC seulement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Dans le placement garanti, le PSI garantit à l'émetteur un montant minimal de souscriptions ; dans le placement non garanti, il ne s'engage pas sur le résultat.",
+   "pourquoi_faux": [
+    "Aucune garantie de l'État.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Placement garanti : engagement du PSI.",
+   "source": "C. mon. fin., art. D. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-169",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Exploitation d'un OTF",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Exploiter un système organisé de négociation (OTF) est-il un service d'investissement ?",
+   "propositions": [
+    "Non, c'est un service de paiement",
+    "Oui",
+    "Non, c'est un service connexe",
+    "Non, c'est une activité libre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Depuis MIF 2, l'exploitation d'un SMN et celle d'un OTF sont des services d'investissement.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "C'est un service d'investissement.",
+    "C'est réglementé."
+   ],
+   "rappel_cours": "Exploitation de SMN ou d'OTF : services d'investissement.",
+   "source": "C. mon. fin., art. L. 321-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-170",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Crédit pour investir",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment qualifie-t-on un crédit accordé par un PSI pour permettre à son client de réaliser une transaction sur instruments financiers ?",
+   "propositions": [
+    "Un service d'investissement",
+    "Une opération interdite",
+    "Un service de paiement",
+    "Un service connexe"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'octroi de crédits ou de prêts à un investisseur pour lui permettre d'effectuer une transaction sur instruments financiers est un service connexe.",
+   "pourquoi_faux": [
+    "Ce n'en est pas un.",
+    "Ce n'est pas interdit.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Crédit lié à une transaction : service connexe.",
+   "source": "C. mon. fin., art. L. 321-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-171",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Bons de caisse",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Les bons de caisse sont-ils des titres financiers ?",
+   "propositions": [
+    "Non, faute d'être négociables",
+    "Oui, s'ils sont cotés",
+    "Oui, s'ils sont au porteur",
+    "Oui, toujours, par nature"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les bons de caisse sont des titres nominatifs et non négociables : ils ne sont pas des titres financiers.",
+   "pourquoi_faux": [
+    "",
+    "Ils ne sont pas cotés.",
+    "Ils sont nominatifs.",
+    "Ce n'est pas le cas."
+   ],
+   "rappel_cours": "Bons de caisse : non négociables, pas des titres financiers.",
+   "source": "C. mon. fin., art. L. 223-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-172",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Effets de commerce",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Les effets de commerce (lettres de change, billets à ordre) sont-ils des instruments financiers ?",
+   "propositions": [
+    "Oui, s'ils dépassent 100 000 €",
+    "Oui, ce sont des contrats financiers",
+    "Non, ils en sont exclus",
+    "Oui, ce sont des titres financiers"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le Code monétaire et financier exclut expressément les effets de commerce et les bons de caisse des instruments financiers.",
+   "pourquoi_faux": [
+    "Aucun seuil.",
+    "Ils sont exclus.",
+    "",
+    "Ils sont exclus."
+   ],
+   "rappel_cours": "Effets de commerce : pas des instruments financiers.",
+   "source": "C. mon. fin., art. L. 211-1 III",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-173",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Quotas d'émission",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Les quotas d'émission de gaz à effet de serre sont-ils des instruments financiers au sens de MIF 2 ?",
+   "propositions": [
+    "Oui",
+    "Seulement s'ils sont détenus par l'État",
+    "Non",
+    "Seulement en dehors de l'Union"
+   ],
+   "bonne_reponse": 0,
+   "explication": "MIF 2 a inclus les quotas d'émission parmi les instruments financiers.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Ils le sont depuis MIF 2.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Quotas d'émission : instruments financiers depuis MIF 2.",
+   "source": "Directive 2014/65/UE, annexe I, section C (11)",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-174",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Parts de SCPI",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Les parts de SCPI sont-elles des titres financiers ?",
+   "propositions": [
+    "Oui, comme parts de fonds",
+    "Non, ce sont des biens immobiliers",
+    "Non, ce sont des contrats d'assurance",
+    "Non, ce sont des dépôts"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les SCPI sont des FIA : leurs parts sont des parts d'organismes de placement collectif, donc des titres financiers.",
+   "pourquoi_faux": [
+    "",
+    "L'investisseur détient des parts, pas les immeubles.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Parts de SCPI : titres financiers.",
+   "source": "C. mon. fin., art. L. 211-1 et L. 214-24",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-175",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Transfert de propriété",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quand a lieu le transfert de propriété de titres financiers négociés sur une plateforme ?",
+   "propositions": [
+    "Au paiement du dividende suivant",
+    "À l'inscription chez l'acheteur",
+    "À la passation de l'ordre",
+    "À la signature d'un acte notarié"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le transfert de propriété résulte de l'inscription des titres au compte-titres de l'acheteur, à la date de règlement-livraison.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "L'ordre ne transfère pas la propriété.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Propriété : inscription en compte de l'acheteur.",
+   "source": "C. mon. fin., art. L. 211-17",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-176",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Assurance vie",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un contrat d'assurance vie est-il un instrument financier ?",
+   "propositions": [
+    "Oui, c'est un titre financier",
+    "Non, c'est un contrat d'assurance",
+    "Oui, c'est un contrat financier",
+    "Oui, s'il comporte des UC"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'assurance vie relève du Code des assurances. Les unités de compte peuvent être des instruments financiers, mais le contrat lui-même n'en est pas un.",
+   "pourquoi_faux": [
+    "Ce n'est pas un titre financier.",
+    "",
+    "Ce n'est pas un contrat financier.",
+    "Les UC sont dans le contrat, mais le contrat reste une assurance."
+   ],
+   "rappel_cours": "Assurance vie : contrat d'assurance, pas un instrument financier.",
+   "source": "C. assur., art. L. 131-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T01-177",
+   "theme": 1,
+   "paragraphe": "1.8",
+   "categorie": "C",
+   "sous_theme": "Négociabilité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment se transmettent les titres financiers ?",
+   "propositions": [
+    "Par acte notarié",
+    "Par remise physique de papiers",
+    "Par virement de compte à compte",
+    "Par lettre recommandée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les titres financiers sont dématérialisés et se transmettent par virement de compte à compte.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Ils sont dématérialisés.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Titres financiers : virement de compte à compte.",
+   "source": "C. mon. fin., art. L. 211-15",
+   "a_verifier": false
   }
  ]
 }
