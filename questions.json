@@ -31688,8 +31688,8 @@
    "propositions": [
     "Pour protéger le prêteur d'une baisse des titres",
     "Pour respecter le plafond du livret A",
-    "Pour réduire les impôts de l'opération",
-    "Pour rémunérer l'emprunteur des espèces"
+    "Pour réduire les impôts dus sur l'opération",
+    "Pour rémunérer l'emprunteur des espèces prêtées"
    ],
    "bonne_reponse": 0,
    "explication": "La décote fait que la valeur des titres dépasse le montant prêté : le prêteur d'espèces est protégé si les titres perdent de la valeur.",
@@ -32484,6 +32484,843 @@
    ],
    "rappel_cours": "Valeur temps : nulle à l'échéance.",
    "source": "Modèles d'évaluation d'options",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-234",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Calcul de la valeur liquidative",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un fonds détient 30 M€ d'actifs et 0,5 M€ de dettes. Il compte 1 180 000 parts. Quelle est sa valeur liquidative ?",
+   "propositions": [
+    "25,42 €",
+    "35,40 €",
+    "25 €",
+    "24,58 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "VL = (actifs − dettes) / nombre de parts = 29,5 M€ / 1,18 million = 25 €.",
+   "pourquoi_faux": [
+    "Il faut déduire les dettes.",
+    "Erreur de calcul.",
+    "",
+    "Les dettes se retranchent de l'actif, elles ne se répartissent pas autrement."
+   ],
+   "rappel_cours": "VL = actif net / nombre de parts.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-235",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Nombre de parts souscrites",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un client verse 10 200 €, frais d'entrée de 2 % du montant net investi compris. La valeur liquidative est de 125 €. Combien de parts reçoit-il ?",
+   "propositions": [
+    "78,4 parts",
+    "79,97 parts",
+    "80 parts",
+    "81,6 parts"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Montant net = 10 200 / 1,02 = 10 000 € ; nombre de parts = 10 000 / 125 = 80.",
+   "pourquoi_faux": [
+    "Erreur de calcul.",
+    "Erreur dans la base de calcul des frais.",
+    "",
+    "Les frais ne sont pas investis."
+   ],
+   "rappel_cours": "Frais sur le net : net = brut / (1 + taux).",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-236",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Suspension des rachats",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un OPCVM peut-il suspendre temporairement les rachats de ses parts ?",
+   "propositions": [
+    "Oui, à titre exceptionnel, dans l'intérêt des porteurs",
+    "Oui, mais seulement pour les clients professionnels",
+    "Oui, librement, sur simple décision du gérant",
+    "Non, jamais"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le rachat peut être suspendu à titre provisoire quand des circonstances exceptionnelles l'exigent et si l'intérêt des porteurs le commande.",
+   "pourquoi_faux": [
+    "",
+    "Elle s'applique à tous les porteurs.",
+    "Elle n'est pas libre.",
+    "La suspension est prévue par la loi."
+   ],
+   "rappel_cours": "Suspension des rachats : exceptionnelle, dans l'intérêt des porteurs.",
+   "source": "C. mon. fin., art. L. 214-7-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-237",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Marché primaire des ETF",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qui crée et rachète des parts d'ETF directement auprès du fonds, sur le marché primaire ?",
+   "propositions": [
+    "Les particuliers, à chaque ordre de bourse",
+    "Des participants autorisés",
+    "L'AMF",
+    "Le dépositaire central"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Des participants autorisés (souvent des banques) créent et rachètent les parts avec le fonds. Les investisseurs achètent et vendent en bourse, sur le marché secondaire, où des teneurs de marché assurent la liquidité.",
+   "pourquoi_faux": [
+    "Les particuliers passent par le marché secondaire.",
+    "",
+    "L'AMF n'a pas ce rôle.",
+    "Le dépositaire central n'a pas ce rôle."
+   ],
+   "rappel_cours": "ETF : primaire (participants autorisés) / secondaire (bourse).",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-238",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "VL indicative",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pendant la séance, quelle valeur publie-t-on pour aider à apprécier le prix d'un ETF ?",
+   "propositions": [
+    "Le prix d'émission initial",
+    "Une valeur liquidative indicative",
+    "Le cours de l'indice de l'an dernier",
+    "La valeur liquidative de la veille uniquement"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une valeur liquidative indicative (iNAV) est calculée en cours de séance à partir de la valeur des actifs ; elle permet de vérifier que le cours de l'ETF en reste proche.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Sans rapport.",
+    "Elle est publiée en continu."
+   ],
+   "rappel_cours": "iNAV : valeur liquidative indicative en séance.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-239",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Fonds de fonds",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel inconvénient présente souvent un fonds de fonds ?",
+   "propositions": [
+    "L'impossibilité de racheter ses parts",
+    "L'absence de valeur liquidative",
+    "Un empilement des frais",
+    "L'absence de diversification"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le porteur d'un fonds de fonds supporte les frais du fonds et ceux des fonds sous-jacents.",
+   "pourquoi_faux": [
+    "Le rachat est possible.",
+    "Il a une valeur liquidative.",
+    "",
+    "Il est au contraire très diversifié."
+   ],
+   "rappel_cours": "Fonds de fonds : double niveau de frais.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-240",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Catégories de parts",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un même OPC propose plusieurs catégories de parts. En quoi peuvent-elles différer ?",
+   "propositions": [
+    "Par les frais, la devise ou le minimum",
+    "Par le gérant de chaque part",
+    "Par le dépositaire désigné pour chaque part",
+    "Par le portefeuille d'actifs détenu"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les catégories de parts d'un même OPC partagent le portefeuille, mais peuvent différer par les frais, la devise, l'affectation des revenus, la couverture de change ou le montant minimum de souscription.",
+   "pourquoi_faux": [
+    "",
+    "Le gérant est le même.",
+    "Le dépositaire est le même.",
+    "Le portefeuille est commun."
+   ],
+   "rappel_cours": "Catégories de parts : même portefeuille, conditions différentes.",
+   "source": "C. mon. fin., art. L. 214-8-5",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-241",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Distribution et VL",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Le jour où un fonds de distribution verse un revenu de 2 € par part, comment évolue mécaniquement sa valeur liquidative ?",
+   "propositions": [
+    "Elle ne change pas",
+    "Elle augmente de 2 €",
+    "Elle baisse de 2 € environ",
+    "Elle double aussitôt"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La distribution sort de l'actif du fonds : la valeur liquidative baisse du montant distribué.",
+   "pourquoi_faux": [
+    "L'actif diminue.",
+    "Le versement sort de l'actif.",
+    "",
+    "Aucun rapport."
+   ],
+   "rappel_cours": "Distribution : la VL baisse du montant versé.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-242",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Performance avec distribution",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une part vaut 100 € en début d'année. Le fonds distribue 4 € dans l'année et la part vaut 98 € en fin d'année. Quelle est la performance totale (revenu non réinvesti) ?",
+   "propositions": [
+    "2 %",
+    "4 %",
+    "6 %",
+    "−2 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Performance = (98 + 4 − 100) / 100 = 2 %.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est que le revenu.",
+    "Erreur de calcul.",
+    "Le revenu distribué doit être pris en compte."
+   ],
+   "rappel_cours": "Performance totale = (VL fin + distributions − VL début) / VL début.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-243",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Side pocket",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quoi sert un mécanisme de « side pocket » dans un fonds ?",
+   "propositions": [
+    "À couvrir le risque de change",
+    "À verser une prime aux porteurs",
+    "À isoler des actifs devenus illiquides",
+    "À investir dans des fonds solidaires"
+   ],
+   "bonne_reponse": 2,
+   "explication": "En situation exceptionnelle, le fonds peut transférer des actifs devenus illiquides dans un compartiment séparé, liquidé progressivement, pour traiter équitablement les porteurs.",
+   "pourquoi_faux": [
+    "C'est le rôle d'une part couverte.",
+    "Ce n'est pas son objet.",
+    "",
+    "Ce n'est pas son objet."
+   ],
+   "rappel_cours": "Side pocket : cantonnement d'actifs illiquides.",
+   "source": "C. mon. fin., art. L. 214-7-4",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-244",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Part couverte",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une part d'un fonds d'actions américaines est dite « couverte contre le risque de change euro/dollar ». Qu'est-ce que cela signifie ?",
+   "propositions": [
+    "Les frais sont réduits",
+    "L'effet des variations du dollar est neutralisé",
+    "Le fonds n'achète que des actions européennes",
+    "Le capital est garanti"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La couverture neutralise, en grande partie, l'effet des variations de change sur la valeur de la part, moyennant un coût. Le risque actions demeure.",
+   "pourquoi_faux": [
+    "Ce n'est pas l'objet.",
+    "",
+    "Il investit toujours en actions américaines.",
+    "La couverture de change ne garantit pas le capital."
+   ],
+   "rappel_cours": "Part couverte : risque de change neutralisé, pas le risque de marché.",
+   "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-245",
+   "theme": 7,
+   "paragraphe": "7.8",
+   "categorie": "C",
+   "sous_theme": "Fréquence de valorisation",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Selon la directive OPCVM, à quelle fréquence minimale un OPCVM doit-il en principe permettre les souscriptions et rachats ?",
+   "propositions": [
+    "Deux fois par mois",
+    "Chaque jour",
+    "Une fois par an",
+    "Une fois par trimestre"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un OPCVM calcule son prix d'émission et de rachat au moins deux fois par mois ; une fréquence mensuelle peut être autorisée si elle ne nuit pas aux porteurs. En pratique, la plupart sont valorisés chaque jour.",
+   "pourquoi_faux": [
+    "",
+    "La pratique est souvent quotidienne, mais ce n'est pas le minimum.",
+    "Ce n'est pas le minimum.",
+    "Ce n'est pas le minimum."
+   ],
+   "rappel_cours": "OPCVM : au moins 2 fois par mois.",
+   "source": "Directive 2009/65/CE, art. 76",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-246",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Groupement forestier",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une société propose au public des parts d'un groupement forestier d'investissement (GFI). De quel régime relève cette offre ?",
+   "propositions": [
+    "Des biens divers",
+    "Des crypto-actifs",
+    "Des livrets réglementés",
+    "Des FIA"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le groupement forestier qui fait une offre au public est un GFI, catégorie de FIA soumise à l'AMF, et non une offre de biens divers.",
+   "pourquoi_faux": [
+    "Le GFI relève d'un autre régime.",
+    "Sans rapport.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "GFI = FIA.",
+   "source": "C. mon. fin., art. L. 214-24 ; C. forest., art. L. 331-4-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-247",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Signal d'alerte",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Lequel de ces éléments est un signal d'alerte typique d'escroquerie ?",
+   "propositions": [
+    "Un virement demandé vers un compte d'un autre nom",
+    "Un document d'information enregistré par l'AMF",
+    "Une société inscrite sur le REGAFI",
+    "Une présentation des risques de perte"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Un virement vers un compte d'un nom différent de la société, souvent à l'étranger, est un signal d'alerte classique, comme les promesses de rendement élevé sans risque ou la pression pour décider vite.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas un signal d'alerte.",
+    "Ce n'est pas en soi un signal d'alerte, sous réserve d'usurpation.",
+    "Ce n'est pas un signal d'alerte."
+   ],
+   "rappel_cours": "Alerte : compte de destination d'un autre nom, rendement garanti, urgence.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-248",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Rachat garanti",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société de biens divers « garantit » le rachat des biens à un prix fixé. Que vaut cette garantie ?",
+   "propositions": [
+    "Elle est assurée par le FGDR",
+    "Elle est assurée par l'AMF",
+    "Elle est assurée par l'État",
+    "Elle dépend de la société"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Une promesse de rachat ne vaut que ce que vaut la solvabilité de celui qui la donne. En cas de faillite, l'épargnant peut tout perdre.",
+   "pourquoi_faux": [
+    "Le FGDR ne couvre pas ces biens.",
+    "L'AMF ne garantit rien.",
+    "Aucune garantie de l'État.",
+    ""
+   ],
+   "rappel_cours": "Garantie de rachat = risque sur la société qui la donne.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-249",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Diamants",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quels risques présente un placement en diamants d'investissement ?",
+   "propositions": [
+    "Risque de taux et de remboursement anticipé",
+    "Aucun risque, le diamant étant une valeur sûre",
+    "Risque de change garanti par la BCE",
+    "Liquidité réduite et prix peu transparents"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le diamant n'a pas de marché organisé : les prix sont peu transparents, la revente difficile et l'expertise coûteuse.",
+   "pourquoi_faux": [
+    "Ce sont des risques obligataires.",
+    "Le diamant n'est pas sans risque.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Diamants : marché opaque, revente difficile.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-250",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Comptes de l'intermédiaire",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle exigence s'ajoute au document d'information pour un intermédiaire en biens divers ?",
+   "propositions": [
+    "Une cotation en bourse de la société",
+    "Un agrément de la BCE",
+    "Des comptes certifiés",
+    "Une garantie du FGDR sur les biens"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'intermédiaire en biens divers doit notamment disposer de comptes certifiés par un commissaire aux comptes, joints au document d'information.",
+   "pourquoi_faux": [
+    "Aucune cotation n'est exigée.",
+    "La BCE n'intervient pas.",
+    "",
+    "Le FGDR ne garantit pas ces biens."
+   ],
+   "rappel_cours": "Biens divers : document d'information enregistré + comptes certifiés.",
+   "source": "C. mon. fin., art. L. 551-3",
+   "a_verifier": true
+  },
+  {
+   "id": "T07-251",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Sanctions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un intermédiaire commercialise une offre de biens divers sans document d'information enregistré par l'AMF. À quoi s'expose-t-il ?",
+   "propositions": [
+    "À des sanctions administratives et pénales",
+    "À aucune sanction, l'enregistrement étant facultatif",
+    "À une sanction uniquement fiscale",
+    "À une simple lettre de rappel"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le défaut d'enregistrement expose à des sanctions de la commission des sanctions de l'AMF et à des sanctions pénales.",
+   "pourquoi_faux": [
+    "",
+    "L'enregistrement est obligatoire.",
+    "Ce n'est pas une sanction fiscale.",
+    "Les sanctions sont plus lourdes."
+   ],
+   "rappel_cours": "Pas de document enregistré : sanctions AMF et pénales.",
+   "source": "C. mon. fin., art. L. 573-8 et L. 621-15",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-252",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Conteneurs maritimes",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Une société vend des conteneurs maritimes à des particuliers, les loue et les gère elle-même, en promettant un rendement de 8 % par an. Quelle qualification ?",
+   "propositions": [
+    "Un contrat d'assurance vie",
+    "Une offre de biens divers",
+    "Un dépôt bancaire",
+    "Un OPCVM"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'acquéreur ne gère pas lui-même les biens et se voit promettre un rendement financier : l'offre relève des biens divers, avec document d'information enregistré.",
+   "pourquoi_faux": [
+    "Ce n'est pas un contrat d'assurance.",
+    "",
+    "Il n'y a pas de dépôt.",
+    "Ce n'est pas un fonds."
+   ],
+   "rappel_cours": "Bien + gestion par un tiers + rendement promis = biens divers.",
+   "source": "C. mon. fin., art. L. 551-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-253",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Placement en vin",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quels risques particuliers présente un placement dans des vins de garde ?",
+   "propositions": [
+    "Aucun, la valeur du vin augmentant toujours",
+    "Risque de taux uniquement",
+    "Liquidité, conservation et authenticité",
+    "Risque de remboursement anticipé"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les vins de garde exposent à des risques de liquidité, de mauvaise conservation, de contrefaçon et de valorisation incertaine.",
+   "pourquoi_faux": [
+    "Le prix peut baisser.",
+    "Le risque de taux n'est pas le principal.",
+    "",
+    "Ce n'est pas un titre de créance."
+   ],
+   "rappel_cours": "Vin : liquidité, conservation, authenticité.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-254",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Système de Ponzi",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un système de Ponzi ?",
+   "propositions": [
+    "Une technique de couverture du risque de change",
+    "Un fonds indiciel à frais réduits",
+    "Des gains payés par l'argent des nouveaux",
+    "Un placement dont le capital est garanti par l'État"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Un système de Ponzi verse aux premiers investisseurs des « rendements » financés par les fonds des nouveaux. Il s'effondre quand les entrées ralentissent.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Ponzi : anciens payés par les nouveaux.",
+   "source": "AMF, mises en garde",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-255",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Vérifications préalables",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Avant d'investir dans un placement atypique, quelle vérification est recommandée par l'AMF ?",
+   "propositions": [
+    "Demander une attestation à un ami qui a investi",
+    "Consulter les listes noires et registres",
+    "Se fier aux avis publiés sur le site de l'offreur",
+    "Vérifier que le site a un design professionnel"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'AMF recommande de consulter ses listes noires, les registres (REGAFI, ORIAS, liste des documents enregistrés) et de se méfier des promesses de rendement élevé sans risque.",
+   "pourquoi_faux": [
+    "Ce n'est pas une vérification fiable.",
+    "",
+    "Ces avis peuvent être faux.",
+    "Un site soigné ne prouve rien."
+   ],
+   "rappel_cours": "Vérifier : listes noires AMF, REGAFI, ORIAS.",
+   "source": "AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-256",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Fiscalité de l'or",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un particulier vend des lingots d'or sans justifier de leur prix d'achat. Quelle taxe s'applique ?",
+   "propositions": [
+    "Une taxe de 6,5 % du prix de vente",
+    "Une taxe forfaitaire de 11,5 %",
+    "Le prélèvement forfaitaire unique sur le prix",
+    "Aucune taxe"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La cession de métaux précieux est soumise à une taxe forfaitaire de 11 %, plus 0,5 % de CRDS, soit 11,5 % du prix de vente. Sur option, avec justificatifs, le régime des plus-values est possible.",
+   "pourquoi_faux": [
+    "C'est le taux pour les objets d'art et bijoux.",
+    "",
+    "Le PFU ne s'applique pas à l'or physique.",
+    "La vente est taxée."
+   ],
+   "rappel_cours": "Or : taxe forfaitaire de 11,5 % ou régime des plus-values sur option.",
+   "source": "CGI, art. 150 VI et 150 VK",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-257",
+   "theme": 7,
+   "paragraphe": "7.9",
+   "categorie": "C",
+   "sous_theme": "Fiscalité des objets d'art",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle taxe forfaitaire s'applique en principe à la vente d'un objet d'art de plus de 5 000 € par un particulier ?",
+   "propositions": [
+    "11,5 % du prix de vente",
+    "19 % de la plus-value",
+    "30 % de la plus-value",
+    "6,5 % du prix de vente"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La vente d'objets d'art, de collection ou d'antiquité de plus de 5 000 € supporte une taxe forfaitaire de 6 % plus 0,5 % de CRDS, soit 6,5 %, sauf option pour le régime des plus-values.",
+   "pourquoi_faux": [
+    "C'est le taux pour les métaux précieux.",
+    "C'est le taux de l'impôt sur les plus-values immobilières.",
+    "C'est le PFU.",
+    ""
+   ],
+   "rappel_cours": "Objets d'art : taxe forfaitaire de 6,5 %.",
+   "source": "CGI, art. 150 VI et 150 VK",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-258",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Calendrier de MiCA",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Depuis quelle date les dispositions de MiCA sur les prestataires de services sur crypto-actifs s'appliquent-elles ?",
+   "propositions": [
+    "1er janvier 2023",
+    "30 décembre 2024",
+    "30 juin 2024",
+    "1er juillet 2026"
+   ],
+   "bonne_reponse": 1,
+   "explication": "MiCA s'applique aux EMT et ART depuis le 30 juin 2024, et au reste du règlement, dont les PSCA, depuis le 30 décembre 2024.",
+   "pourquoi_faux": [
+    "Trop tôt.",
+    "",
+    "C'est la date d'application aux EMT et ART.",
+    "C'est la fin de la période transitoire en France."
+   ],
+   "rappel_cours": "MiCA : 30/06/2024 (EMT, ART) ; 30/12/2024 (le reste).",
+   "source": "Règlement (UE) 2023/1114, art. 149",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-259",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Fin du régime transitoire",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Fin 2026, un ancien PSAN enregistré en France peut-il encore fournir des services sur crypto-actifs sans agrément MiCA ?",
+   "propositions": [
+    "Oui, jusqu'en 2030",
+    "Oui, s'il ne sert que des clients français",
+    "Oui, l'enregistrement PSAN reste valable sans limite",
+    "Non, la transition a pris fin en juillet 2026"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La France a retenu une période transitoire de 18 mois : depuis le 1er juillet 2026, les prestataires doivent être agréés comme PSCA au titre de MiCA.",
+   "pourquoi_faux": [
+    "Ce n'est pas la date.",
+    "La nationalité des clients ne change rien.",
+    "L'enregistrement n'est plus suffisant.",
+    ""
+   ],
+   "rappel_cours": "Depuis le 1er juillet 2026 : agrément PSCA obligatoire.",
+   "source": "Règlement (UE) 2023/1114, art. 143 ; AMF",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-260",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Clés privées",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un particulier conserve lui-même ses crypto-actifs et perd sa clé privée, sans sauvegarde. Quelle est la conséquence ?",
+   "propositions": [
+    "Le FGDR l'indemnise",
+    "L'AMF peut lui restituer ses actifs",
+    "Sa banque peut réinitialiser la clé",
+    "Il perd l'accès à ses actifs"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sans clé privée ni phrase de récupération, il est impossible de disposer des crypto-actifs : ils sont en pratique perdus.",
+   "pourquoi_faux": [
+    "Le FGDR ne couvre pas ce risque.",
+    "L'AMF ne peut pas les restituer.",
+    "La banque n'a pas la clé.",
+    ""
+   ],
+   "rappel_cours": "Clé privée perdue = actifs inaccessibles.",
+   "source": "Notions sur les crypto-actifs",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-261",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Règle du voyage",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que prévoit la « règle du voyage » (travel rule) pour les transferts de crypto-actifs entre prestataires ?",
+   "propositions": [
+    "Ils sont anonymes par principe",
+    "Ils sont interdits au-delà de 1 000 €",
+    "Ils doivent être autorisés au préalable par la BCE",
+    "Ils identifient donneur d'ordre et bénéficiaire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Depuis le 30 décembre 2024, les transferts de crypto-actifs entre prestataires doivent être accompagnés d'informations sur le donneur d'ordre et le bénéficiaire, sans seuil minimal.",
+   "pourquoi_faux": [
+    "C'est l'inverse.",
+    "Aucune interdiction de ce type.",
+    "La BCE n'autorise pas ces transferts.",
+    ""
+   ],
+   "rappel_cours": "Travel rule : identification du donneur d'ordre et du bénéficiaire.",
+   "source": "Règlement (UE) 2023/1113",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-262",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Droit de rétractation MiCA",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Un particulier achète un crypto-actif directement auprès de son offreur, au titre d'une offre au public. De quel délai de rétractation dispose-t-il en principe ?",
+   "propositions": [
+    "14 jours",
+    "48 heures",
+    "30 jours",
+    "Aucun"
+   ],
+   "bonne_reponse": 0,
+   "explication": "MiCA accorde au client de détail un droit de rétractation de 14 jours lorsqu'il achète d'autres crypto-actifs directement auprès de l'offreur, sauf si ces crypto-actifs sont déjà admis à la négociation.",
+   "pourquoi_faux": [
+    "",
+    "C'est le délai de réflexion en démarchage pour la RTO.",
+    "Délai trop long.",
+    "MiCA prévoit un droit de rétractation."
+   ],
+   "rappel_cours": "MiCA : rétractation de 14 jours sur offre au public.",
+   "source": "Règlement (UE) 2023/1114, art. 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-263",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Calcul de plus-value",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Un particulier cède pour 10 000 € de crypto-actifs. Son portefeuille vaut 20 000 € juste avant la cession, pour un prix total d'acquisition de 6 000 €. Quelle est la plus-value imposable ?",
+   "propositions": [
+    "10 000 €",
+    "14 000 €",
+    "4 000 €",
+    "7 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Plus-value = prix de cession − prix total d'acquisition × prix de cession / valeur du portefeuille = 10 000 − 6 000 × 10 000 / 20 000 = 7 000 €.",
+   "pourquoi_faux": [
+    "Il faut déduire une fraction du prix d'acquisition.",
+    "C'est la plus-value latente du portefeuille.",
+    "Le prix d'acquisition ne se déduit pas en totalité.",
+    ""
+   ],
+   "rappel_cours": "Crypto : plus-value au prorata de la valeur globale du portefeuille.",
+   "source": "CGI, art. 150 VH bis",
+   "a_verifier": false
+  },
+  {
+   "id": "T07-264",
+   "theme": 7,
+   "paragraphe": "7.10",
+   "categorie": "C",
+   "sous_theme": "Bitcoin et MiCA",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment le bitcoin est-il classé au sens de MiCA ?",
+   "propositions": [
+    "Comme un instrument financier",
+    "Comme un « autre crypto-actif »",
+    "Comme un jeton de monnaie électronique",
+    "Comme un jeton se référant à des actifs"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le bitcoin n'a pas d'émetteur identifiable et ne vise pas à stabiliser sa valeur : il relève de la catégorie des autres crypto-actifs. Les services fournis sur ce crypto-actif sont soumis à MiCA.",
+   "pourquoi_faux": [
+    "Il n'est pas un instrument financier.",
+    "",
+    "Il n'est adossé à aucune monnaie officielle.",
+    "Il n'est adossé à aucun panier d'actifs."
+   ],
+   "rappel_cours": "Bitcoin : autre crypto-actif.",
+   "source": "Règlement (UE) 2023/1114, art. 3",
    "a_verifier": false
   }
  ]
