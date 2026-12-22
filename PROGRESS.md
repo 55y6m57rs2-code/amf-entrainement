@@ -6,10 +6,10 @@
 | 0. Recherche | ✅ Terminée et validée |
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
-| 2 bis. Extension à 1 000 questions | en cours : 770/1000 (lots 10 à 13 faits) |
+| 2 bis. Extension à 1 000 questions | en cours : 897/1000 (lots 10 à 14 faits ; lot 15 T1 : A en relecture) |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** lot 14 : **T8** (+95) en 3 sous-lots (A : 8.1 à 8.6 ; B et C : 8.7, finance durable, +51). Ensuite T1 (+55), T9 (+30), T12 (+25), T10 (+15) et T11 (+10).
+**Prochaine action :** lot 15 (T1 +55) : sous-lot A (1.1 à 1.3, T01-056 à 087) intégré, relecture à l'aveugle en cours ; sous-lot B (1.5.1 +8, 1.5.2 +8, 1.8 +7, T01-088 à 110) à rédiger. Ensuite T9 (+30), T12 (+25), T10 (+15) et T11 (+10).
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -91,19 +91,19 @@
 ## Banque de questions
 | Thème | Questions | Lots |
 |---|---|---|
-| T1 | 55 | exemples (durcis) + lot 4 |
+| T1 | 87 | exemples (durcis) + lot 4 + lot 15 |
 | T2 | 60 | exemples (durcis) + lot 5 + lot 10 |
 | T3 | 40 | exemples (durcis) + lot 5 + lot 10 |
 | T4 | 30 | exemples (durcis) + lot 5 + lot 10 |
 | T5 | 60 | exemples (durcis) + lot 6 + lot 11 |
 | T6 | 190 | exemples + lot 1 + lot 12 |
 | T7 | 160 | exemples (durcis) + lot 3 + lot 13 |
-| T8 | 95 | exemples (durcis) + lot 2 |
+| T8 | 190 | exemples (durcis) + lot 2 + lot 14 |
 | T9 | 30 | exemples (durcis) + lot 7 |
 | T10 | 15 | exemples (durcis) + lot 9 |
 | T11 | 10 | exemples (durcis) + lot 9 |
 | T12 | 25 | exemples (durcis) + lot 8 |
-| **Total** | **770** (301 A, 469 C) | |
+| **Total** | **897** (301 A, 596 C) | |
 
 ## Objectifs par thème (banque de 500)
 T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 55 finance durable) · T9 30 · T10 15 · T11 10 · T12 25.
@@ -250,6 +250,24 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - crypto-actifs : jeton utilitaire, NFT, livre blanc notifié, passeport PSCA, conservation, abus de marché, seuil fiscal de 305 €, ART importants.
 - Relecture à l'aveugle : 33/33, 24/24 et 23/23. Retouches : T07-106, T07-119, T07-142, T07-147 (réécrit, car il doublait T08-085), T07-152.
 - À vérifier : T07-130, T07-159.
+
+## Extension, lot 14 : T8 +95 (T08-096 à 190), thème 8 complet (190 questions)
+- A (8.1 à 8.6, +44) :
+  - acteurs : capital de 125 000 €, valorisateur, restitution par le dépositaire, RCCI, rétrocessions, AFG ;
+  - fondamentaux : risque systématique, rééquilibrage, cœur-satellite, portefeuille dominé, gestion pilotée, profil ;
+  - mesures : ratios d'information, de Treynor et de Sortino, alpha, volatilité √12, performance annualisée, SRI, délai de recouvrement ;
+  - cadre : rapports en 4 mois et 2 mois, rémunération différée, 4 scénarios et réexamen annuel du DIC, fonds professionnels (100 000 €), ELTIF, délégation, agrément ;
+  - OPC : emprunt de 10 %, OPCI (60 %), FCPR (50 %), FIP (70 %), nourricier (85 %), parts de capitalisation et de distribution, FCPE, compartiments, fonds daté, ETF synthétique ;
+  - styles : mandat ou conseil, growth, bottom-up, gestion quantitative, flexible, smart beta.
+- B et C (8.7, +51) :
+  - cadres : accord de Paris, CSRD et double matérialité, CSDDD, devoir de vigilance, ISSB, TCFD, TNFD, COP15 ;
+  - risques et climat : risque de responsabilité, actifs échoués, scopes, émissions financées, intensité, température, indices CTB et PAB, SEQE, MACF ;
+  - approches : greenwashing, engagement (SRD II, collaboratif, conseillers en vote, say on climate), exclusion sectorielle, thématique, intégration ESG, désinvestissement ;
+  - instruments : Green Bond Principles, social bonds, obligations de transition, OAT verte, ESUS, fonds de partage ;
+  - réglementation : SFDR entité, risque de durabilité, révision de SFDR, notations ESG, taxonomie sociale ;
+  - gouvernance : loi Copé-Zimmermann, index d'égalité.
+- Relecture à l'aveugle : 44/44, 26/26, 25/25. Retouches : T08-129 (réécrit, car il doublait T07-067), T08-172.
+- À vérifier : T08-096, T08-120, T08-125, T08-141, T08-154, T08-167, T08-179, T08-180, T08-188.
 
 ## Lot 2 : thème 8 « Gestion collective » (86 questions, T08-010 à T08-095)
 - Total par paragraphe après le lot : 8.1 = 6 · 8.2.1 = 6 · 8.2.2 = 8 · 8.4 = 8 · 8.5 = 10 · 8.6 = 6 · **8.7 Finance durable = 51**.
