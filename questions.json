@@ -28705,6 +28705,897 @@
    "rappel_cours": "Recherche : payée sur ressources propres ou compte de recherche dédié.",
    "source": "Directive déléguée (UE) 2017/593, art. 13",
    "a_verifier": false
+  },
+  {
+   "id": "T06-254",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Commissions du PSI et lieux d'exécution",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Plusieurs lieux permettent d'exécuter l'ordre d'un client. Pour les comparer, le PSI doit-il tenir compte de ses propres commissions pour chaque lieu ?",
+   "propositions": [
+    "Oui, elles entrent dans l'évaluation des résultats obtenus sur chaque lieu",
+    "Non, seul le prix affiché par chaque lieu d'exécution est pris en compte",
+    "Oui, mais seulement pour les ordres de plus de 10 000 €",
+    "Non, les commissions du PSI ne concernent que les clients professionnels"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Lorsque plusieurs lieux sont en concurrence, les commissions propres du PSI et les coûts d'exécution sur chacun d'eux sont pris en compte pour évaluer et comparer les résultats.",
+   "pourquoi_faux": [
+    "",
+    "Le prix affiché seul ne suffit pas.",
+    "Aucun seuil de montant n'est prévu.",
+    "La règle vaut pour tous les clients."
+   ],
+   "rappel_cours": "Comparaison des lieux : inclure les commissions du PSI.",
+   "source": "Directive 2014/65/UE, art. 27 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-255",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Structure des commissions",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI peut-il facturer des commissions plus élevées pour l'exécution sur un lieu concurrent, afin d'orienter les ordres vers sa propre plateforme ?",
+   "propositions": [
+    "Non, ses commissions ne doivent pas discriminer injustement les lieux",
+    "Oui, s'il en informe le client dans sa grille tarifaire annuelle",
+    "Oui, mais pour les seuls clients non professionnels de sa clientèle",
+    "Oui, la tarification des services relève de sa liberté commerciale"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI ne peut pas structurer ou facturer ses commissions de manière à introduire une discrimination injuste entre les lieux d'exécution.",
+   "pourquoi_faux": [
+    "",
+    "L'information ne lève pas l'interdiction.",
+    "La règle protège tous les clients.",
+    "La liberté tarifaire est encadrée sur ce point."
+   ],
+   "rappel_cours": "Pas de commissions discriminant injustement les lieux d'exécution.",
+   "source": "Directive 2014/65/UE, art. 27 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-256",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Groupage avec le compte propre",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI groupe l'ordre d'un client avec un ordre pour son compte propre. L'ordre groupé n'est exécuté que partiellement. Comment répartir les titres ?",
+   "propositions": [
+    "En priorité au client",
+    "Au choix du négociateur, selon le marché",
+    "À parts égales entre le client et le PSI",
+    "En priorité au compte propre du PSI"
+   ],
+   "bonne_reponse": 0,
+   "explication": "En cas d'exécution partielle d'un ordre groupé avec une transaction pour compte propre, le PSI attribue en priorité les instruments au client, sauf s'il démontre que, sans le groupage, l'ordre du client n'aurait pas pu être exécuté à des conditions aussi avantageuses.",
+   "pourquoi_faux": [
+    "",
+    "La répartition ne peut pas être discrétionnaire.",
+    "Le partage égal ne protège pas le client.",
+    "Le compte propre ne passe pas avant le client."
+   ],
+   "rappel_cours": "Groupage avec compte propre : priorité au client.",
+   "source": "Règlement délégué (UE) 2017/565, art. 69",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-257",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Difficulté d'exécution",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un PSI rencontre une difficulté importante pour exécuter correctement l'ordre d'un client de détail. Que doit-il faire ?",
+   "propositions": [
+    "Exécuter l'ordre sur un autre lieu sans prévenir le client",
+    "Annuler l'ordre sans en informer le client",
+    "L'informer dans le prochain relevé trimestriel",
+    "L'informer rapidement dès qu'il en a connaissance"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI informe le client de détail de toute difficulté sérieuse susceptible d'influer sur la bonne exécution de son ordre, dès qu'il en a connaissance.",
+   "pourquoi_faux": [
+    "Le client doit être informé de la difficulté.",
+    "L'annulation sans information n'est pas admise.",
+    "L'information doit être rapide.",
+    ""
+   ],
+   "rappel_cours": "Difficulté sérieuse d'exécution : informer rapidement le client de détail.",
+   "source": "Règlement délégué (UE) 2017/565, art. 67 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-258",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Règlement des ordres exécutés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Après l'exécution d'un ordre, quelle obligation pèse sur le PSI concernant les titres ou les fonds revenant au client ?",
+   "propositions": [
+    "Les affecter rapidement et correctement au compte du client",
+    "Les affecter au compte du client sous trente jours",
+    "Les verser à une contrepartie centrale jusqu'à la demande du client",
+    "Les conserver sur son propre compte jusqu'à la fin du mois"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI veille à ce que les instruments ou les fonds reçus en règlement d'un ordre exécuté soient rapidement et correctement affectés au compte du client.",
+   "pourquoi_faux": [
+    "",
+    "Le délai de trente jours n'est pas prévu.",
+    "Ce n'est pas le rôle de la contrepartie centrale.",
+    "Les avoirs du client ne restent pas sur le compte du PSI."
+   ],
+   "rappel_cours": "Règlement : affectation rapide et correcte au compte du client.",
+   "source": "Règlement délégué (UE) 2017/565, art. 67 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-259",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Importance relative des facteurs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Sur quels critères le PSI se fonde-t-il pour déterminer l'importance relative des facteurs de meilleure exécution ?",
+   "propositions": [
+    "Uniquement le montant de l'ordre et la taille du lieu d'exécution",
+    "Les préférences exprimées par ses négociateurs et son contrôle interne",
+    "Uniquement les tarifs pratiqués par ses concurrents",
+    "Les caractéristiques du client, de l'ordre, de l'instrument et des lieux"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI tient compte des caractéristiques du client (dont sa catégorie), de l'ordre, des instruments concernés et des lieux d'exécution vers lesquels l'ordre peut être dirigé.",
+   "pourquoi_faux": [
+    "Le montant n'est qu'un élément parmi d'autres.",
+    "Les préférences des négociateurs ne sont pas un critère.",
+    "Les tarifs des concurrents ne sont pas un critère.",
+    ""
+   ],
+   "rappel_cours": "Pondération des facteurs : client, ordre, instruments, lieux.",
+   "source": "Règlement délégué (UE) 2017/565, art. 64 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-260",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Inciter à une instruction spécifique",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un PSI peut-il inciter un client à lui donner une instruction spécifique d'exécution ?",
+   "propositions": [
+    "Oui, dès lors que le client accepte par écrit",
+    "Oui, l'instruction spécifique dispense alors le PSI de toute obligation",
+    "Non, s'il sait que l'instruction l'empêcherait d'obtenir le meilleur résultat",
+    "Oui, pour les ordres portant sur des actions cotées uniquement"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le PSI ne doit pas inciter un client, explicitement ou implicitement, à donner une instruction lorsqu'il sait ou devrait savoir que celle-ci risque de l'empêcher d'obtenir le meilleur résultat possible.",
+   "pourquoi_faux": [
+    "L'accord écrit ne rend pas l'incitation acceptable.",
+    "L'instruction ne dispense le PSI que pour ce qu'elle couvre, et l'incitation est proscrite.",
+    "",
+    "Aucune exception de ce type n'est prévue."
+   ],
+   "rappel_cours": "Ne pas inciter le client à donner une instruction spécifique.",
+   "source": "Règlement délégué (UE) 2017/565, considérant 101",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-261",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Instruction partielle",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le client donne une instruction spécifique ne portant que sur le lieu d'exécution de son ordre. Pour les autres aspects de l'ordre, que fait le PSI ?",
+   "propositions": [
+    "Il applique sa politique d'exécution",
+    "Il demande au client de préciser tous les autres aspects",
+    "Il transmet l'ordre à l'AMF pour avis",
+    "Il n'a plus aucune obligation de meilleure exécution"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Une instruction spécifique ne libère le PSI que pour la partie de l'ordre qu'elle couvre. Pour le reste, il applique sa politique d'exécution.",
+   "pourquoi_faux": [
+    "",
+    "Le PSI n'a pas à obtenir d'instructions sur tout.",
+    "L'AMF n'intervient pas.",
+    "L'instruction ne couvre qu'une partie de l'ordre."
+   ],
+   "rappel_cours": "Instruction partielle : la politique s'applique au reste de l'ordre.",
+   "source": "Règlement délégué (UE) 2017/565, art. 64 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-262",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Information du client de détail",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle information sur la politique d'exécution le PSI remet-il à un client de détail ?",
+   "propositions": [
+    "Un résumé de la politique, centré sur le coût total supporté",
+    "La liste des transactions exécutées l'année précédente",
+    "Le texte intégral de tous ses contrats avec les lieux d'exécution",
+    "Aucune information, la politique étant un document interne"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le PSI fournit au client de détail un résumé de sa politique, axé sur le coût total qu'il supporte, avec un lien vers les données sur la qualité de l'exécution.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas l'information prévue.",
+    "Les contrats avec les lieux ne sont pas communiqués.",
+    "La politique doit être portée à la connaissance du client."
+   ],
+   "rappel_cours": "Client de détail : résumé de la politique, axé sur le coût total.",
+   "source": "Règlement délégué (UE) 2017/565, art. 66 § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-263",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Cotation sur demande",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un client professionnel demande un prix au PSI, qui négocie pour compte propre sur un marché de gré à gré. Dans quel cas l'obligation de meilleure exécution s'applique-t-elle ?",
+   "propositions": [
+    "Jamais, une transaction pour compte propre l'exclut toujours",
+    "Uniquement si le montant de la transaction dépasse 1 M€",
+    "Si le client se fie légitimement au PSI pour protéger ses intérêts",
+    "Toujours, quelles que soient les circonstances de la transaction"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Lorsque le PSI répond à une demande de prix, l'obligation s'applique si le client se fie légitimement à lui pour protéger ses intérêts. On apprécie notamment qui prend l'initiative, les pratiques du marché, la transparence des prix et les informations fournies.",
+   "pourquoi_faux": [
+    "Le compte propre ne l'exclut pas toujours.",
+    "Aucun seuil de montant n'est prévu.",
+    "",
+    "Elle ne s'applique pas automatiquement."
+   ],
+   "rappel_cours": "Demande de prix : meilleure exécution si le client se fie légitimement au PSI.",
+   "source": "Commission européenne, avis de 2007 ; règlement délégué (UE) 2017/565, considérant 103",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-264",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Rapidité et coût total",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Pour un client de détail, le PSI peut-il faire primer la rapidité d'exécution sur le prix et les coûts ?",
+   "propositions": [
+    "Oui, toujours, la rapidité étant le premier facteur",
+    "Seulement si cela permet d'obtenir le meilleur résultat en coût total",
+    "Oui, si le client a coché la case « exécution rapide » à l'ouverture",
+    "Non, la rapidité n'est jamais un facteur de meilleure exécution"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour le client de détail, le meilleur résultat s'apprécie en coût total. D'autres facteurs, comme la rapidité, ne peuvent primer que s'ils contribuent à obtenir le meilleur résultat en coût total.",
+   "pourquoi_faux": [
+    "La rapidité n'est pas le premier facteur pour un client de détail.",
+    "",
+    "Une case cochée à l'ouverture ne suffit pas.",
+    "La rapidité est un facteur, mais secondaire."
+   ],
+   "rappel_cours": "Client de détail : la rapidité ne prime que si elle améliore le coût total.",
+   "source": "Directive 2014/65/UE, art. 27 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-265",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Enregistrement des ordres",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que doit faire un PSI dès qu'il reçoit un ordre d'un client ?",
+   "propositions": [
+    "L'enregistrer en fin de journée de façon globale",
+    "L'enregistrer seulement à la demande du client",
+    "L'enregistrer seulement s'il est exécuté",
+    "L'enregistrer immédiatement, avec ses données"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI enregistre immédiatement chaque ordre reçu et chaque décision de négocier, avec les données prévues (client, instrument, sens, quantité, prix, date et heure…).",
+   "pourquoi_faux": [
+    "L'enregistrement est immédiat et ordre par ordre.",
+    "L'enregistrement est systématique.",
+    "Tout ordre reçu est enregistré.",
+    ""
+   ],
+   "rappel_cours": "Ordre reçu : enregistrement immédiat et détaillé.",
+   "source": "Règlement délégué (UE) 2017/565, art. 74 et annexe IV",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-266",
+   "theme": 6,
+   "paragraphe": "6.4",
+   "categorie": "A",
+   "sous_theme": "Conservation des registres",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Pendant combien de temps au minimum un PSI conserve-t-il les enregistrements relatifs aux ordres et transactions ?",
+   "propositions": [
+    "3 ans",
+    "5 ans",
+    "10 ans",
+    "1 an"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les enregistrements sont conservés au moins 5 ans, et jusqu'à 7 ans à la demande de l'autorité compétente.",
+   "pourquoi_faux": [
+    "Durée insuffisante.",
+    "",
+    "Ce n'est pas la durée minimale prévue par MIF 2.",
+    "Durée insuffisante."
+   ],
+   "rappel_cours": "Registres : au moins 5 ans.",
+   "source": "Règlement délégué (UE) 2017/565, art. 72",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-267",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais de garde du PEA",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Les frais annuels de tenue de compte-conservation d'un PEA sont plafonnés. Quel est le plafond applicable aux titres cotés détenus en direct ?",
+   "propositions": [
+    "Aucun plafond, ces frais sont libres",
+    "0,1 % de la valeur des titres",
+    "0,4 % de la valeur des titres",
+    "1 % de la valeur des titres"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Depuis 2020, les frais du PEA sont plafonnés : frais de tenue de compte-conservation de 0,4 % par an de la valeur des titres cotés, frais de transfert de 15 € par ligne cotée (150 € au plus).",
+   "pourquoi_faux": [
+    "Les frais du PEA sont plafonnés depuis 2020.",
+    "Ce n'est pas le plafond réglementaire.",
+    "",
+    "Ce n'est pas le plafond réglementaire."
+   ],
+   "rappel_cours": "PEA : garde plafonnée à 0,4 % par an des titres cotés.",
+   "source": "C. mon. fin., art. D. 221-111-1",
+   "a_verifier": true
+  },
+  {
+   "id": "T06-268",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Coût des frais courants",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Un client détient 10 000 € de parts d'un fonds dont les frais courants sont de 1,8 % par an. En supposant une valeur stable, combien paie-t-il en frais courants sur 3 ans ?",
+   "propositions": [
+    "54 €",
+    "180 €",
+    "1 800 €",
+    "540 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "10 000 × 1,8 % = 180 € par an, soit 540 € sur 3 ans.",
+   "pourquoi_faux": [
+    "Erreur de virgule.",
+    "Ce montant correspond à une seule année.",
+    "Erreur de virgule.",
+    ""
+   ],
+   "rappel_cours": "Frais courants annuels = encours × taux.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-269",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Commission de surperformance",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Selon les orientations de l'ESMA, sur quelle durée minimale porte la période de référence permettant de rattraper les sous-performances passées avant de percevoir une commission de surperformance ?",
+   "propositions": [
+    "3 ans",
+    "1 an",
+    "5 ans",
+    "10 ans"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La période de référence de la performance doit être d'au moins 5 ans : une sous-performance passée doit être rattrapée avant qu'une commission de surperformance ne soit prélevée.",
+   "pourquoi_faux": [
+    "Durée trop courte.",
+    "Durée trop courte.",
+    "",
+    "Ce n'est pas la durée retenue."
+   ],
+   "rappel_cours": "Surperformance : période de référence d'au moins 5 ans.",
+   "source": "ESMA, orientations sur les commissions de surperformance (ESMA34-39-992)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-270",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais de change",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un client achète des actions cotées à New York. Les frais de conversion des euros en dollars font-ils partie des coûts à lui communiquer ?",
+   "propositions": [
+    "Non, ils relèvent des coûts liés au produit acheté",
+    "Non, ils dépendent du marché et sont exclus",
+    "Oui, mais seulement pour les clients professionnels",
+    "Oui, ils font partie des coûts du service"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les coûts liés au service comprennent notamment les frais de change, lorsque le service implique une conversion de devises.",
+   "pourquoi_faux": [
+    "Ce ne sont pas des coûts liés au produit.",
+    "Ils ne sont pas exclus de l'information sur les coûts.",
+    "L'information vaut pour tous les clients.",
+    ""
+   ],
+   "rappel_cours": "Frais de change : inclus dans les coûts du service.",
+   "source": "Règlement délégué (UE) 2017/565, art. 50 et annexe II",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-271",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Coûts ex ante estimés",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le PSI ne connaît pas encore le montant exact qui sera investi par le client. Comment présente-t-il les coûts ex ante ?",
+   "propositions": [
+    "Il présente les coûts maximaux que le client pourrait jamais supporter",
+    "Il attend l'investissement réel avant de donner toute information sur les coûts",
+    "Il ne donne que les taux de frais, sans aucune illustration chiffrée",
+    "Sur la base d'hypothèses raisonnables, puis les coûts réels sont fournis ex post"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les coûts ex ante peuvent reposer sur un montant d'investissement supposé et des estimations raisonnables. L'information ex post repose sur les coûts réellement supportés.",
+   "pourquoi_faux": [
+    "Les maxima ne sont pas le mode de présentation prévu.",
+    "L'information ex ante est due avant le service.",
+    "Une illustration chiffrée est requise.",
+    ""
+   ],
+   "rappel_cours": "Ex ante : estimation raisonnable ; ex post : coûts réels.",
+   "source": "Règlement délégué (UE) 2017/565, art. 50 § 8",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-272",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Calcul des droits de garde",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Un établissement facture des droits de garde de 0,25 % par an, avec un minimum de 30 €. Un client détient un portefeuille de 80 000 €. Combien paie-t-il par an ?",
+   "propositions": [
+    "230 €",
+    "30 €",
+    "2 000 €",
+    "200 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "80 000 × 0,25 % = 200 €, montant supérieur au minimum de 30 €, qui ne s'applique donc pas.",
+   "pourquoi_faux": [
+    "Le minimum ne s'ajoute pas.",
+    "Le minimum ne s'applique que s'il est supérieur au montant calculé.",
+    "Erreur de virgule.",
+    ""
+   ],
+   "rappel_cours": "Minimum de perception : appliqué seulement s'il dépasse le montant calculé.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-273",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Paiements de tiers",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans l'information ex post sur les coûts, comment sont présentés les paiements reçus de tiers par le PSI (rétrocessions) ?",
+   "propositions": [
+    "Ils sont fondus dans les frais de gestion du produit",
+    "Ils sont mentionnés seulement sur demande écrite",
+    "Ils sont détaillés séparément",
+    "Ils sont omis, n'étant pas payés par le client"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les paiements reçus de tiers en lien avec le service fourni au client sont détaillés séparément, et les coûts agrégés sont présentés en montant et en pourcentage.",
+   "pourquoi_faux": [
+    "Ils doivent apparaître de façon distincte.",
+    "L'information est spontanée.",
+    "",
+    "Ils doivent être communiqués même s'ils ne sont pas payés directement."
+   ],
+   "rappel_cours": "Rétrocessions : détaillées séparément dans l'information sur les coûts.",
+   "source": "Règlement délégué (UE) 2017/565, art. 50 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-274",
+   "theme": 6,
+   "paragraphe": "6.5",
+   "categorie": "C",
+   "sous_theme": "Frais d'arbitrage",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un assuré transfère une partie de son épargne d'un fonds en euros vers une unité de compte, au sein du même contrat d'assurance vie. Quels frais peuvent s'appliquer ?",
+   "propositions": [
+    "Des frais de sortie",
+    "Des frais d'arbitrage",
+    "Des frais de transfert de contrat",
+    "Des droits de succession"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'arbitrage consiste à déplacer l'épargne entre supports d'un même contrat. Le contrat peut prévoir des frais d'arbitrage, en pourcentage ou forfaitaires.",
+   "pourquoi_faux": [
+    "Il n'y a pas de sortie du contrat.",
+    "",
+    "Le contrat lui-même n'est pas transféré.",
+    "Il n'y a pas de succession."
+   ],
+   "rappel_cours": "Arbitrage : changement de support dans le même contrat.",
+   "source": "C. assur., art. L. 132-22-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-275",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Habilitation familiale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce que l'habilitation familiale ?",
+   "propositions": [
+    "Une procuration bancaire donnée librement à un membre de la famille proche",
+    "Une mesure où le juge habilite un proche à représenter la personne",
+    "Un mandat signé devant notaire par la personne elle-même, avant toute altération de ses facultés",
+    "Une mesure provisoire de trois mois prise en urgence par le médecin traitant"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'habilitation familiale permet au juge des contentieux de la protection d'habiliter un proche (descendant, ascendant, frère ou sœur, conjoint, partenaire, concubin) à représenter ou assister une personne hors d'état de manifester sa volonté.",
+   "pourquoi_faux": [
+    "Une procuration bancaire n'est pas une mesure judiciaire.",
+    "",
+    "C'est le mandat de protection future.",
+    "Le médecin ne prend pas de mesure de protection."
+   ],
+   "rappel_cours": "Habilitation familiale : un proche, habilité par le juge.",
+   "source": "C. civ., art. 494-1 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-276",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Mineur émancipé",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un mineur de 17 ans émancipé souhaite ouvrir et gérer seul un compte-titres. Est-ce possible ?",
+   "propositions": [
+    "Non, il doit obtenir l'autorisation du juge des tutelles",
+    "Oui, mais seulement pour des fonds monétaires et des livrets",
+    "Non, il doit être représenté par ses parents jusqu'à 18 ans",
+    "Oui, il est capable comme un majeur"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le mineur émancipé est capable, comme un majeur, de tous les actes de la vie civile.",
+   "pourquoi_faux": [
+    "Aucune autorisation n'est exigée.",
+    "Aucune limitation de ce type.",
+    "L'émancipation met fin à l'administration légale.",
+    ""
+   ],
+   "rappel_cours": "Mineur émancipé = capable comme un majeur.",
+   "source": "C. civ., art. 413-6",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-277",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Mineur : actes soumis au juge",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Parmi ces actes accomplis par les parents administrateurs légaux, lequel nécessite l'autorisation du juge ?",
+   "propositions": [
+    "Ouvrir un livret A à son nom",
+    "Contracter un emprunt au nom du mineur",
+    "Encaisser les dividendes de ses titres",
+    "Percevoir les intérêts de son livret"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Certains actes graves de l'administration légale nécessitent l'autorisation préalable du juge, notamment contracter un emprunt au nom du mineur, vendre de gré à gré un immeuble ou renoncer à un droit.",
+   "pourquoi_faux": [
+    "C'est un acte courant.",
+    "",
+    "C'est un acte d'administration courante.",
+    "C'est un acte courant."
+   ],
+   "rappel_cours": "Administration légale : emprunt au nom du mineur = autorisation du juge.",
+   "source": "C. civ., art. 387-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-278",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Jouissance légale",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Jusqu'à quel âge de l'enfant les parents bénéficient-ils de la jouissance légale de ses biens, c'est-à-dire du droit d'en percevoir les revenus ?",
+   "propositions": [
+    "16 ans",
+    "14 ans",
+    "21 ans",
+    "18 ans"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La jouissance légale prend fin lorsque l'enfant atteint 16 ans, ou plus tôt s'il se marie.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas l'âge retenu.",
+    "Cet âge n'a pas de portée ici.",
+    "Ce n'est pas l'âge retenu."
+   ],
+   "rappel_cours": "Jouissance légale : jusqu'aux 16 ans de l'enfant.",
+   "source": "C. civ., art. 386-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-279",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Curatelle renforcée",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "En curatelle renforcée, quel est le rôle particulier du curateur ?",
+   "propositions": [
+    "Il signe seul tous les actes, la personne n'intervenant plus",
+    "Il perçoit seul les revenus de la personne et règle ses dépenses",
+    "Il se contente de conseiller la personne, sans aucun pouvoir",
+    "Il gère uniquement les biens immobiliers de la personne"
+   ],
+   "bonne_reponse": 1,
+   "explication": "En curatelle renforcée, le curateur perçoit seul les revenus de la personne, règle ses dépenses et verse l'excédent sur un compte ouvert à son nom.",
+   "pourquoi_faux": [
+    "C'est la tutelle, pas la curatelle renforcée.",
+    "",
+    "Il a des pouvoirs plus importants qu'un simple conseil.",
+    "Son rôle ne se limite pas aux biens immobiliers."
+   ],
+   "rappel_cours": "Curatelle renforcée : le curateur perçoit les revenus et paie les dépenses.",
+   "source": "C. civ., art. 472",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-280",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Révocation d'une procuration",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Un client souhaite mettre fin à la procuration qu'il a donnée sur son compte-titres. Que doit-il faire ?",
+   "propositions": [
+    "Saisir le juge pour faire annuler la procuration",
+    "La révoquer, à tout moment, et en avertir la banque",
+    "Obtenir l'accord écrit du mandataire",
+    "Attendre l'échéance annuelle de la procuration"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le mandant peut révoquer son mandat quand il le veut. Il en informe l'établissement, qui n'en tient compte qu'à partir du moment où il en a connaissance.",
+   "pourquoi_faux": [
+    "Aucune intervention du juge n'est nécessaire.",
+    "",
+    "L'accord du mandataire n'est pas nécessaire.",
+    "Une procuration n'a pas d'échéance annuelle."
+   ],
+   "rappel_cours": "Procuration : révocable à tout moment.",
+   "source": "C. civ., art. 2004",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-281",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Compte joint débiteur",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un compte joint présente un solde débiteur de 3 000 €. La banque peut-elle réclamer la totalité de la somme à un seul des cotitulaires ?",
+   "propositions": [
+    "Non, un compte joint ne peut jamais être débiteur",
+    "Non, seul le titulaire à l'origine du débit est tenu",
+    "Oui, en général, les cotitulaires sont solidaires",
+    "Non, elle doit réclamer 1 500 € à chacun des deux cotitulaires"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le compte joint repose sur la solidarité active (chacun peut faire fonctionner le compte) et, en général, passive (chacun peut être tenu de la totalité du solde débiteur).",
+   "pourquoi_faux": [
+    "Un compte joint peut devenir débiteur.",
+    "La solidarité ne dépend pas de l'auteur de l'opération.",
+    "",
+    "La solidarité permet de réclamer le tout à un seul."
+   ],
+   "rappel_cours": "Compte joint : solidarité active et passive.",
+   "source": "C. civ., art. 1311 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-282",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Dénonciation du compte joint",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'un des cotitulaires d'un compte joint en dénonce le fonctionnement. Quelle est la conséquence ?",
+   "propositions": [
+    "Le compte exige alors la signature de tous",
+    "Le compte est clôturé immédiatement et les fonds bloqués",
+    "Le cotitulaire qui dénonce perd tout droit sur les fonds",
+    "Le compte devient un compte individuel au nom de l'autre"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La dénonciation d'un compte joint met fin à la solidarité active : le compte ne fonctionne plus que sous la signature conjointe de tous les cotitulaires.",
+   "pourquoi_faux": [
+    "",
+    "La dénonciation ne clôture pas immédiatement le compte.",
+    "Elle ne fait pas perdre de droit sur les fonds.",
+    "Il ne devient pas un compte individuel."
+   ],
+   "rappel_cours": "Dénonciation : fin de la solidarité active, signatures conjointes.",
+   "source": "Pratique bancaire, convention de compte joint",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-283",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Usufruit d'un portefeuille",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "L'usufruitier d'un portefeuille de valeurs mobilières peut-il vendre des titres pour en acheter d'autres ?",
+   "propositions": [
+    "Oui, s'il réinvestit pour conserver la substance",
+    "Oui, et il peut conserver le produit de la vente",
+    "Non, il ne peut que percevoir les dividendes et les coupons",
+    "Non, toute vente nécessite l'accord du nu-propriétaire"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La Cour de cassation considère le portefeuille comme une universalité : l'usufruitier peut le gérer et céder des titres, à condition de les remplacer pour en conserver la substance.",
+   "pourquoi_faux": [
+    "",
+    "Le produit doit être réinvesti, la substance étant conservée.",
+    "Il peut gérer le portefeuille.",
+    "La jurisprudence admet la gestion par l'usufruitier."
+   ],
+   "rappel_cours": "Usufruit d'un portefeuille : gestion possible, substance conservée.",
+   "source": "Cass. 1re civ., 12 novembre 1998",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-284",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Client personne morale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société ouvre un compte-titres. Que vérifie le PSI concernant la personne qui agit en son nom ?",
+   "propositions": [
+    "Rien, toute personne présentant un chèque de la société est habilitée",
+    "Son patrimoine personnel",
+    "Ses pouvoirs, au vu des statuts, de l'extrait Kbis et des délégations",
+    "Uniquement sa pièce d'identité personnelle"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Pour une personne morale, le PSI vérifie l'existence de la société et les pouvoirs de son représentant : statuts, extrait Kbis, délégations de pouvoirs.",
+   "pourquoi_faux": [
+    "La possession d'un chèque ne vaut pas pouvoir.",
+    "Le patrimoine personnel n'est pas en cause.",
+    "",
+    "L'identité ne suffit pas : il faut vérifier les pouvoirs."
+   ],
+   "rappel_cours": "Personne morale : vérifier les pouvoirs du représentant.",
+   "source": "C. mon. fin., art. R. 561-5-1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-285",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Comptes de la personne protégée",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Le tuteur d'un majeur protégé souhaite clôturer le compte bancaire de celui-ci pour en ouvrir un dans une autre banque. Que prévoit le Code civil ?",
+   "propositions": [
+    "Il suffit de l'accord des héritiers présomptifs",
+    "Le tuteur peut le faire seul, c'est un acte courant",
+    "Il faut l'autorisation du juge ou du conseil de famille",
+    "Il suffit de l'accord écrit de la personne protégée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La personne chargée de la protection ne peut pas modifier les comptes ou livrets ouverts au nom de la personne protégée, ni en ouvrir un autre dans un autre établissement, sans l'autorisation du juge ou du conseil de famille.",
+   "pourquoi_faux": [
+    "Les héritiers n'ont pas ce rôle.",
+    "Ce n'est pas un acte que le tuteur peut faire seul.",
+    "",
+    "L'accord de la personne protégée ne suffit pas."
+   ],
+   "rappel_cours": "Comptes du majeur protégé : modification sur autorisation du juge.",
+   "source": "C. civ., art. 427",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-286",
+   "theme": 6,
+   "paragraphe": "6.6",
+   "categorie": "C",
+   "sous_theme": "Acte usuel d'un parent",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'un des deux parents demande seul un acte usuel sur le livret de son enfant mineur. La banque peut-elle l'accepter ?",
+   "propositions": [
+    "Oui, mais seulement si le parent est le père",
+    "Oui, l'accord de l'autre parent est présumé",
+    "Non, les deux parents doivent toujours signer ensemble, même pour un acte courant",
+    "Non, l'autorisation du juge est nécessaire"
+   ],
+   "bonne_reponse": 1,
+   "explication": "À l'égard des tiers de bonne foi, chacun des parents est réputé agir avec l'accord de l'autre lorsqu'il fait seul un acte usuel de l'autorité parentale.",
+   "pourquoi_faux": [
+    "Les deux parents ont les mêmes droits.",
+    "",
+    "Pour les actes usuels, l'accord de l'autre parent est présumé.",
+    "Le juge n'intervient pas pour les actes usuels."
+   ],
+   "rappel_cours": "Actes usuels : chaque parent est réputé agir avec l'accord de l'autre.",
+   "source": "C. civ., art. 372-2",
+   "a_verifier": false
   }
  ]
 }
