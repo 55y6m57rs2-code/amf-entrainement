@@ -189,3 +189,14 @@ details.qdetail > .body { padding: 0 .9rem .9rem; }
   .grid { gap: .6rem; }
   .kpi .v { font-size: 1.35rem; }
 }
+
+/* Cours */
+a.card.chap { display: block; text-decoration: none; color: inherit; }
+a.card.chap:hover { border-color: var(--accent); }
+.para h2 { margin: 0; }
+.para h3 { margin: 1rem 0 .4rem; }
+.rappel.retenir { background: #f3f6fb; border-radius: 6px; padding: .6rem .8rem; margin: .6rem 0; }
+.rappel.retenir ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+.toc ol { padding-left: 1.2rem; margin: .3rem 0 .8rem; }
+.toc li { margin: .2rem 0; }
+.notion summary .small { color: var(--muted); }

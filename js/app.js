@@ -13,6 +13,7 @@
   let BY_ID = {};        // id -> question
   let PARA = {};         // id paragraphe -> paragraphe
   let THEME = {};        // id thème -> thème
+  let COURS = { chapitres: {}, paragraphes: {} };  // cours.json (synthèses rédigées)
   let timerHandle = null;
 
   /* ---------- Utilitaires ---------- */
@@ -29,7 +30,7 @@
   const diffLabel = (d) => ({ 1: 'Facile', 2: 'Moyen', 3: 'Difficile' }[d] || d || '');
 
   /* ---------- Stockage ---------- */
-  function emptyStore() { return { version: 1, stats: {}, errors: {}, history: [], current: null, last: null }; }
+  function emptyStore() { return { version: 1, stats: {}, errors: {}, history: [], current: null, last: null, lus: {} }; }
   function load() {
     try { const s = JSON.parse(localStorage.getItem(STORE_KEY)); return s && s.version === 1 ? Object.assign(emptyStore(), s) : emptyStore(); }
     catch (e) { return emptyStore(); }
@@ -60,6 +61,7 @@
         fetch('questions.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error('questions.json'); return r.json(); })
       ]);
       CFG = c;
+      try { const r = await fetch('cours.json', { cache: 'no-cache' }); if (r.ok) COURS = Object.assign(COURS, await r.json()); } catch (e) { /* cours facultatif */ }
       Q = Array.isArray(q) ? q : q.questions;
       CFG.themes.forEach((t) => (THEME[t.id] = t));
       CFG.paragraphes.forEach((p) => (PARA[p.id] = p));
@@ -86,7 +88,7 @@
     clearInterval(timerHandle); timerHandle = null;
     const r = (location.hash.replace(/^#\/?/, '').split('/')[0]) || '';
     document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('active', a.dataset.route === r));
-    const views = { '': viewDashboard, examen: viewExamSetup, entrainement: viewTrainSetup, erreurs: viewErrors, session: viewSession, resultats: viewResults, donnees: viewData };
+    const views = { cours: viewCours, '': viewDashboard, examen: viewExamSetup, entrainement: viewTrainSetup, erreurs: viewErrors, session: viewSession, resultats: viewResults, donnees: viewData };
     (views[r] || viewDashboard)();
     window.scrollTo(0, 0);
   }
@@ -140,6 +142,7 @@
         <td class="num">${cs[c].t ? p + ' %' : '–'}</td></tr>`; }).join('')}
       </tbody></table></div>
     <div class="row"><a class="btn" href="#/examen">Lancer un examen blanc</a>
+      <a class="btn secondary" href="#/cours">Réviser le cours</a>
       <a class="btn secondary" href="#/entrainement">S'entraîner par thème</a>
       ${nbErr ? `<a class="btn secondary" href="#/erreurs">Revoir mes erreurs (${nbErr})</a>` : ''}</div>
     <h2>Progression par thème</h2>
@@ -312,7 +315,7 @@
         ${order.filter((o) => o !== q.bonne_reponse).map((o) => `<li>${o === chosen ? '<b>(votre réponse)</b> ' : ''}<i>${esc(q.propositions[o])}</i> : ${esc(pf[o] || '')}</li>`).join('')}
       </ul>
       ${q.rappel_cours ? `<h4>Rappel de cours</h4><div class="rappel">${esc(q.rappel_cours)}</div>` : ''}
-      <p class="src"><b>Source :</b> ${esc(q.source || '')} · Difficulté : ${esc(diffLabel(q.difficulte))}
+      <p class="src"><a href="#/cours/${q.theme}/${encodeURIComponent(q.paragraphe)}">Revoir le cours (§ ${esc(q.paragraphe)})</a> · <b>Source :</b> ${esc(q.source || '')} · Difficulté : ${esc(diffLabel(q.difficulte))}
       ${q.a_verifier ? ' · <span class="badge warn">À vérifier</span>' : ''}</p></div>`;
   }
 
@@ -485,6 +488,85 @@
     };
     app.querySelectorAll('[data-f]').forEach((b) => (b.onclick = () => { resFilter = b.dataset.f; app.querySelectorAll('[data-f]').forEach((x) => x.classList.toggle('active', x === b)); renderList(); }));
     renderList();
+  }
+
+  /* ---------- Vue : cours ---------- */
+  // Mise en forme légère : **gras**, retours à la ligne.
+  const fmt = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+  const normST = (s) => String(s || 'Divers').split(/ [–-] |\(|:/)[0].trim().toLowerCase();
+  // Regroupe les questions d'un paragraphe en notions (sous-thèmes normalisés), dans l'ordre d'apparition.
+  function notions(pid) {
+    const groups = new Map();
+    Q.filter((q) => q.paragraphe === pid).sort((a, b) => (a.id < b.id ? -1 : 1)).forEach((q) => {
+      const k = normST(q.sous_theme);
+      if (!groups.has(k)) groups.set(k, { titre: String(q.sous_theme || 'Divers').split(/ [–-] /)[0].trim(), qs: [] });
+      groups.get(k).qs.push(q);
+    });
+    return [...groups.values()];
+  }
+  const uniq = (a) => [...new Set(a.filter(Boolean))];
+  function paraMastery(pid) {
+    let t = 0, j = 0, vues = 0, n = 0;
+    Q.forEach((q) => { if (q.paragraphe !== pid) return; n++; const st = S.stats[q.id]; if (st) { vues++; t += st.vues; j += st.justes; } });
+    return { n, vues, t, j };
+  }
+  function viewCours() {
+    const parts = location.hash.replace(/^#\/?/, '').split('/');
+    const tid = +parts[1], pid = parts[2] ? decodeURIComponent(parts[2]) : null;
+    S.lus = S.lus || {};
+    if (!THEME[tid]) {
+      const html = CFG.themes.map((t) => {
+        const ps = CFG.paragraphes.filter((p) => p.theme === t.id);
+        const lus = ps.filter((p) => S.lus[p.id]).length;
+        const ch = COURS.chapitres[t.id] || {};
+        return `<a class="card chap" href="#/cours/${t.id}"><div class="row between"><h3>Chapitre ${t.id}. ${esc(t.titre)}</h3>
+          <span class="muted small">${lus}/${ps.length} paragraphes lus</span></div>
+          ${ch.intro ? `<p class="small">${fmt(ch.intro)}</p>` : ''}${bar(pct(lus, ps.length), 'ok')}</a>`;
+      }).join('');
+      const tot = CFG.paragraphes.length, lus = CFG.paragraphes.filter((p) => S.lus[p.id]).length;
+      app.innerHTML = `<h1>Cours</h1><div class="card"><p>Un chapitre par thème du programme AMF. Chaque paragraphe comporte
+        <b>l'essentiel</b> à retenir, puis des <b>fiches notions</b> qui reprennent toutes les notions abordées par les ${Q.length} questions
+        de la banque (rappel, explication, source), avec un accès direct à l'entraînement.</p>
+        <p class="small muted">Méthode conseillée : lire un paragraphe, s'entraîner sur ses questions, puis revenir aux fiches des notions ratées.</p>
+        <div class="row"><span class="small">${lus}/${tot} paragraphes lus</span></div>${bar(pct(lus, tot), 'ok')}</div>${html}`;
+      return;
+    }
+    const t = THEME[tid], ch = COURS.chapitres[tid] || {};
+    const ps = CFG.paragraphes.filter((p) => p.theme === tid);
+    let html = `<p class="small"><a href="#/cours">← Tous les chapitres</a></p><h1>Chapitre ${tid}. ${esc(t.titre)}</h1>`;
+    if (ch.intro) html += `<div class="card"><p>${fmt(ch.intro)}</p></div>`;
+    html += `<div class="card toc"><h3>Sommaire</h3><ol>${ps.map((p) => `<li><a href="#/cours/${tid}/${encodeURIComponent(p.id)}">${esc(p.id)} ${esc(p.titre)}</a>
+      <span class="badge ${esc(p.cat)}">${esc(p.cat)}</span>${S.lus[p.id] ? ' <span class="badge ok">lu</span>' : ''}</li>`).join('')}</ol>
+      <div class="row"><button class="btn small" data-train="${tid}">S'entraîner sur tout le chapitre</button></div></div>`;
+    ps.forEach((p) => {
+      const c = COURS.paragraphes[p.id] || {}, m = paraMastery(p.id), ns = notions(p.id);
+      const chiffres = uniq(Q.filter((q) => q.paragraphe === p.id && q.type === 'chiffre').map((q) => q.rappel_cours));
+      html += `<section class="card para" id="p-${esc(p.id)}"><div class="row between"><h2>${esc(p.id)} ${esc(p.titre)}</h2>
+        <span><span class="badge ${esc(p.cat)}">Catégorie ${esc(p.cat)}</span> <span class="badge">${p.nb} q. à l'examen</span></span></div>`;
+      if (c.essentiel) html += `<h3>L'essentiel</h3>${c.essentiel.map((x) => `<p>${fmt(x)}</p>`).join('')}`;
+      if (c.a_retenir && c.a_retenir.length) html += `<div class="rappel retenir"><b>À retenir</b><ul>${c.a_retenir.map((x) => `<li>${fmt(x)}</li>`).join('')}</ul></div>`;
+      if (chiffres.length) html += `<details class="qdetail"><summary><span><b>Chiffres clés</b> (${chiffres.length})</span></summary><div class="body"><ul>${chiffres.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></details>`;
+      html += `<h3>Fiches notions (${ns.length})</h3>`;
+      html += ns.map((n) => {
+        const rap = uniq(n.qs.map((q) => q.rappel_cours)), src = uniq(n.qs.map((q) => q.source));
+        const ko = n.qs.filter((q) => S.errors[q.id]).length;
+        return `<details class="qdetail notion"><summary><span><b>${esc(n.titre)}</b> <span class="muted small">· ${n.qs.length} q.</span>${ko ? ` <span class="badge ko">${ko} à revoir</span>` : ''}
+          <br><span class="small">${rap.map(esc).join(' · ')}</span></span></summary><div class="body">
+          ${uniq(n.qs.map((q) => q.explication)).map((x) => `<p>${esc(x)}</p>`).join('')}
+          <p class="src small muted"><b>Sources :</b> ${src.map(esc).join(' ; ')}${n.qs.some((q) => q.a_verifier) ? ' · <span class="badge warn">point à vérifier</span>' : ''}</p>
+          <button class="btn small secondary" data-ids="${n.qs.map((q) => q.id).join(',')}" data-label="${esc(n.titre)}">S'entraîner sur cette notion</button></div></details>`;
+      }).join('');
+      html += `<div class="row" style="margin-top:.8rem"><button class="btn small" data-ids="${Q.filter((q) => q.paragraphe === p.id).map((q) => q.id).join(',')}" data-label="§ ${esc(p.id)}">S'entraîner sur ce paragraphe (${m.n} q.)</button>
+        <label class="check small"><input type="checkbox" data-lu="${esc(p.id)}" ${S.lus[p.id] ? 'checked' : ''}> Paragraphe lu</label>
+        <span class="muted small">${m.vues}/${m.n} vues${m.t ? ' · réussite ' + pct(m.j, m.t) + ' %' : ''}</span></div></section>`;
+    });
+    const nx = CFG.themes.find((x) => x.id === tid + 1);
+    html += `<div class="row between"><span>${THEME[tid - 1] ? `<a href="#/cours/${tid - 1}">← Chapitre ${tid - 1}</a>` : ''}</span><span>${nx ? `<a href="#/cours/${nx.id}">Chapitre ${nx.id} →</a>` : ''}</span></div>`;
+    app.innerHTML = html;
+    app.querySelectorAll('[data-ids]').forEach((b) => (b.onclick = () => { if (confirmReplace()) newSession('train', shuffle(b.dataset.ids.split(',')), 'Cours : ' + b.dataset.label); }));
+    app.querySelectorAll('[data-train]').forEach((b) => (b.onclick = () => { if (confirmReplace()) newSession('train', shuffle(Q.filter((q) => q.theme === tid).map((q) => q.id)).slice(0, 40), 'Cours : chapitre ' + tid); }));
+    app.querySelectorAll('[data-lu]').forEach((b) => (b.onchange = () => { if (b.checked) S.lus[b.dataset.lu] = Date.now(); else delete S.lus[b.dataset.lu]; save(); }));
+    if (pid) setTimeout(() => { const el = document.getElementById('p-' + pid); if (el) el.scrollIntoView(); }, 0);
   }
 
   /* ---------- Vue : données (export / import / réinitialisation) ---------- */

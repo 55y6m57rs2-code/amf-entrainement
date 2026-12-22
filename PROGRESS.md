@@ -7,9 +7,10 @@
 | 1. Site fonctionnel | ✅ Terminée et validée |
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
+| 4. Section Cours (demande du 22/12/2026) | en cours : chapitres 1 à 4 rédigés (12/54 paragraphes) |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** aucune : la banque compte 1 000 questions, toutes relues. Pistes possibles : vérifier les questions marquées a_verifier (chiffres 2026), mettre à jour T10-028 au passage à T+1 (11/10/2027).
+**Prochaine action :** section Cours : rédiger dans `cours.json` « l'essentiel » et « à retenir » des chapitres 5 à 12 (paragraphes 5.1 à 12.4), puis tester (Playwright) et mettre à jour GUIDE.md.
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -369,3 +370,13 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
   - T12-004 : plafonds du PEA et du PEA-PME ;
   - T12-005 : taux des prélèvements sociaux en 2026 (hausse prévue par la LFSS 2026).
 - Les questions d'exemple n'ont pas encore suivi le protocole complet de vérification (réponse à l'aveugle, puis contrôle sur sources). Il sera appliqué dès le lot 1.
+
+## Étape 4 : section Cours (demande du 22/12/2026)
+- Route `#/cours` (liste des chapitres, progression « paragraphes lus ») et `#/cours/<thème>/<paragraphe>`.
+- Un chapitre par thème. Pour chaque paragraphe du programme :
+  - « L'essentiel » et « À retenir », rédigés dans `cours.json` ;
+  - « Chiffres clés », extraits automatiquement des questions de type chiffre ;
+  - « Fiches notions » générées automatiquement à partir de **toutes** les questions du paragraphe, regroupées par sous-thème (rappel de cours, explications, sources, bouton « S'entraîner sur cette notion »). La couverture de toutes les thématiques des questions est donc garantie, y compris pour les questions ajoutées plus tard.
+- Case « Paragraphe lu » (stockée dans localStorage, clé `lus`).
+- Lien « Revoir le cours » dans chaque correction.
+- Avancement de la rédaction de `cours.json` : chapitres 1 à 4 faits.

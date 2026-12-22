@@ -1,0 +1,189 @@
+{
+ "chapitres": {
+  "1": {
+   "intro": "Qui régule quoi, en France, en Europe et dans le monde ; qui peut fournir des services d'investissement ; quel est l'environnement économique et monétaire ; quels instruments et services le droit financier définit. C'est le socle de vocabulaire de tout le programme."
+  },
+  "2": {
+   "intro": "Les règles de conduite qui s'imposent à tout prestataire et à ses collaborateurs : primauté de l'intérêt du client, gestion des conflits d'intérêts, organisation de la conformité et du contrôle interne, traitement des réclamations et médiation."
+  },
+  "3": {
+   "intro": "La lutte contre le blanchiment de capitaux et le financement du terrorisme (LCB-FT), la lutte contre la corruption et le respect des sanctions financières (gel des avoirs, embargos). Thème de catégorie A : connaissances indispensables."
+  },
+  "4": {
+   "intro": "Le règlement européen Abus de marché (MAR) : information privilégiée, opérations d'initiés, communication illicite, manipulation de marché, obligations des émetteurs et des intermédiaires, sanctions administratives et pénales."
+  }
+ },
+ "paragraphes": {
+  "1.1": {
+   "essentiel": [
+    "La régulation financière française repose sur deux autorités. L'**AMF** (Autorité des marchés financiers), autorité publique indépendante dotée de la personnalité morale et de l'autonomie financière, veille à la protection de l'épargne investie en instruments financiers, à l'information des investisseurs et au bon fonctionnement des marchés. Elle agrée les sociétés de gestion de portefeuille, approuve les prospectus, agrée les OPC, délivre les cartes professionnelles (RCCI, RCSI) et contrôle les CIF par l'intermédiaire de leurs associations.",
+    "L'**ACPR** (Autorité de contrôle prudentiel et de résolution), adossée à la Banque de France, agrée et contrôle les banques, les entreprises d'investissement et les assureurs sur le plan prudentiel, et contrôle leurs pratiques commerciales. Le **pôle commun AMF-ACPR** coordonne la protection de la clientèle : veille sur la commercialisation, point d'entrée unique pour le public (Assurance Banque Épargne Info Service).",
+    "Au sein de l'AMF, le **Collège** décide des poursuites et la **Commission des sanctions**, organe distinct, prononce les sanctions (jusqu'à 100 M€ ou 10 fois le profit). Le règlement général de l'AMF est homologué par arrêté du ministre de l'Économie. Le **HCSF** (Haut Conseil de stabilité financière) conduit la politique macroprudentielle, par exemple les limites d'octroi de crédit immobilier."
+   ],
+   "a_retenir": [
+    "AMF : marchés, émetteurs, épargne financière, SGP, CIF. ACPR : prudentiel des banques et assureurs, pratiques commerciales.",
+    "Collège = poursuites ; Commission des sanctions = décision. Recours : Conseil d'État (professionnels) ou cour d'appel de Paris.",
+    "Président de l'AMF : décret du Président de la République, 5 ans non renouvelables.",
+    "Composition administrative : transaction validée par la Commission des sanctions et publiée.",
+    "Médiateur de l'AMF : gratuit, amiable, non contraignant.",
+    "HCSF : macroprudentiel ; CCSF : concertation sur les relations entre établissements et clientèle."
+   ]
+  },
+  "1.2.1": {
+   "essentiel": [
+    "Le droit financier européen est adopté selon la **procédure législative ordinaire** : la Commission européenne propose, le Parlement européen et le Conseil adoptent. Un **règlement** s'applique directement dans tous les États ; une **directive** fixe des objectifs que chaque État transpose.",
+    "Le **processus Lamfalussy** organise quatre niveaux : niveau 1, le texte de principe ; niveau 2, les mesures techniques (actes délégués ou d'exécution de la Commission, souvent préparés par les autorités européennes) ; niveau 3, la convergence de la supervision (orientations et questions-réponses, appliquées selon le principe « se conformer ou s'expliquer ») ; niveau 4, le contrôle de l'application.",
+    "Le **Système européen de surveillance financière** (SESF) réunit le CERS (surveillance macroprudentielle) et trois autorités : l'**ESMA** (marchés, Paris), l'**ABE** (banques, Paris) et l'**EIOPA** (assurance et retraite, Francfort). L'ESMA supervise directement les agences de notation et les référentiels centraux. L'**union bancaire** confie à la BCE la supervision des grandes banques de la zone euro (MSU) et organise la résolution (MRU). L'union de l'épargne et des investissements (2025) prolonge l'union des marchés de capitaux."
+   ],
+   "a_retenir": [
+    "Règlement : application directe. Directive : transposition.",
+    "Lamfalussy : 1 principes, 2 mesures techniques, 3 convergence, 4 contrôle.",
+    "ESMA (Paris) : marchés ; ABE (Paris) : banques ; EIOPA (Francfort) : assurance ; CERS : risque systémique.",
+    "Union bancaire : MSU (BCE) + MRU (Conseil de résolution unique)."
+   ]
+  },
+  "1.2.2": {
+   "essentiel": [
+    "À l'échelle mondiale, le **Conseil de stabilité financière** (FSB), mandaté par le G20, coordonne les régulateurs et identifie les vulnérabilités du système. Le **Comité de Bâle**, hébergé par la BRI, élabore les normes prudentielles bancaires ; elles n'ont pas de force obligatoire et sont transposées (paquet CRR-CRD dans l'Union). L'**OICV** (IOSCO) réunit les régulateurs de marchés, dont l'AMF, et son accord multilatéral (MMoU) organise l'échange d'informations dans les enquêtes.",
+    "**Bâle III** renforce la quantité et la qualité des fonds propres (CET1 d'au moins 4,5 % des actifs pondérés, 8 % de fonds propres totaux, plus des coussins), introduit un ratio de levier non pondéré (3 %) et deux ratios de liquidité : le LCR à 30 jours (au moins 100 %) et le NSFR à un an."
+   ],
+   "a_retenir": [
+    "FSB : coordination mondiale (G20). Bâle : normes bancaires (BRI). OICV : régulateurs de marchés.",
+    "Bâle III : CET1 ≥ 4,5 %, levier ≥ 3 %, LCR ≥ 100 %."
+   ]
+  },
+  "1.3": {
+   "essentiel": [
+    "Les **prestataires de services d'investissement** (PSI) sont les établissements de crédit et les entreprises d'investissement agréés pour fournir des services d'investissement. Les entreprises d'investissement sont agréées par l'ACPR après approbation de leur programme d'activité par l'AMF ; les **sociétés de gestion de portefeuille** (SGP) sont agréées par l'AMF et peuvent, outre la gestion d'OPC, gérer sous mandat, conseiller et, sous conditions, recevoir et transmettre des ordres. Un établissement de paiement ne peut pas fournir de services d'investissement.",
+    "Le **passeport européen** permet à un PSI agréé dans un État d'intervenir dans toute l'Union, en libre prestation de services ou par une succursale, sur simple notification. L'**agent lié** agit pour le compte d'un seul PSI, qui répond de ses actes.",
+    "Le **conseiller en investissements financiers** (CIF) fournit du conseil en investissement : il est immatriculé à l'ORIAS, adhère à une association agréée par l'AMF, souscrit une assurance de responsabilité civile professionnelle et ne peut recevoir de fonds de ses clients que pour sa rémunération. Il doit justifier d'une compétence (diplôme, formation ou expérience). L'**ORIAS** tient le registre unique des intermédiaires : CIF, agents liés, intermédiaires en assurance, IOBSP, conseillers en investissements participatifs. Depuis le règlement européen ECSP, le financement participatif relève du statut de prestataire de services de financement participatif (PSFP).",
+    "Le **conseil en investissement** est une recommandation personnalisée, adaptée à la situation du client, portant sur un instrument donné. Un message diffusé au public n'en est pas un. En conseil **indépendant**, le prestataire reverse au client toute rétrocession. Le **démarchage** est une prise de contact non sollicitée, ou un déplacement au domicile ou sur le lieu de travail, en vue d'obtenir l'accord sur une opération."
+   ],
+   "a_retenir": [
+    "PSI = établissements de crédit + entreprises d'investissement. SGP : agrément AMF.",
+    "Passeport : libre prestation de services ou succursale, après notification.",
+    "CIF : ORIAS, association agréée, RC pro, pas de fonds des clients.",
+    "Agent lié : un seul mandant, responsable.",
+    "Conseil = recommandation personnalisée ; conseil indépendant = rétrocessions reversées.",
+    "ORIAS : CIF, agents liés, IOBSP, intermédiaires en assurance."
+   ]
+  },
+  "1.5.1": {
+   "essentiel": [
+    "La **politique monétaire** de la zone euro est conduite par la BCE et l'Eurosystème. Son objectif principal est la stabilité des prix, définie comme une inflation de 2 % à moyen terme mesurée par l'**IPCH**. Le conseil des gouverneurs, indépendant, fixe les taux directeurs (facilité de dépôt, opérations principales de refinancement, facilité de prêt marginal). Une hausse des taux renchérit le crédit, freine la demande et l'inflation, et fait baisser le prix des obligations existantes. L'**assouplissement quantitatif** consiste à acheter massivement des titres pour faire baisser les taux longs.",
+    "La **politique budgétaire** relève des États (dépenses, impôts), dans le cadre des règles européennes : déficit public de 3 % du PIB et dette de 60 % comme valeurs de référence.",
+    "Les principaux indicateurs sont le **PIB** (valeur ajoutée produite ; deux trimestres consécutifs de baisse définissent une récession technique), l'inflation (et l'inflation sous-jacente, hors énergie et alimentation), le chômage au sens du BIT, les indicateurs avancés comme les PMI (au-dessus de 50 : expansion). Le **taux réel** est approximativement le taux nominal moins l'inflation. Une **courbe des taux inversée** (taux courts supérieurs aux taux longs) annonce souvent un ralentissement. La désinflation est un ralentissement de la hausse des prix ; la déflation, une baisse des prix."
+   ],
+   "a_retenir": [
+    "BCE : stabilité des prix, cible de 2 % (IPCH), indépendance.",
+    "Hausse des taux : crédit plus cher, baisse du prix des obligations.",
+    "QE : achats de titres par la banque centrale.",
+    "Taux réel ≈ nominal − inflation.",
+    "Courbe inversée : signal de ralentissement."
+   ]
+  },
+  "1.5.2": {
+   "essentiel": [
+    "Les marchés internationaux de capitaux comprennent le **marché des changes** (le plus important au monde, de gré à gré et continu), le marché interbancaire, les marchés obligataires (dont les euro-obligations, émises dans une devise différente de celle du pays où elles sont placées) et les marchés d'actions. Le marché primaire est celui des émissions ; le marché secondaire, celui des échanges de titres existants.",
+    "Le **risque de change** touche tout investisseur qui détient des actifs libellés dans une autre devise : un actif en dollars perd de la valeur en euros si le dollar baisse. Une cotation EUR/USD donne le nombre de dollars pour un euro ; sa hausse signifie que l'euro s'apprécie. Un exportateur qui attend des dollars se couvre par une vente à terme. Le **carry trade** emprunte dans une devise à taux bas pour placer dans une devise à taux élevé.",
+    "Le **risque souverain** est celui de défaut d'un État ; il se lit dans l'écart de taux avec un emprunt de référence (spread OAT-Bund). Le **risque systémique** est celui d'une propagation des défaillances à l'ensemble du système, comme lors de la crise des subprimes, propagée par la titrisation. En période de crise, la **fuite vers la qualité** fait affluer les capitaux vers les actifs refuges. Le MES apporte une assistance aux États de la zone euro. Le dollar reste la principale devise de réserve."
+   ],
+   "a_retenir": [
+    "EUR/USD en hausse : euro plus fort, actifs en dollars moins valorisés en euros.",
+    "Euros = dollars / cours EUR/USD.",
+    "Risque souverain : spread contre le Bund. Risque systémique : contagion.",
+    "Fuite vers la qualité : vers les emprunts d'État les mieux notés."
+   ]
+  },
+  "1.8": {
+   "essentiel": [
+    "Le Code monétaire et financier distingue les **instruments financiers** en deux familles : les **titres financiers** (titres de capital émis par les sociétés par actions, titres de créance, parts ou actions d'OPC) et les **contrats financiers** (dérivés : options, contrats à terme, swaps). Les effets de commerce, les bons de caisse ou les parts sociales de SARL ne sont pas des instruments financiers. Un jeton conférant les mêmes droits qu'une action est un titre financier.",
+    "Les titres émis en France sont **dématérialisés** : ils sont inscrits en compte, au **nominatif** (chez l'émetteur ; nominatif pur ou administré) ou au **porteur** (chez un intermédiaire habilité). Ils peuvent aussi être inscrits dans un dispositif d'enregistrement électronique partagé (DEEP, technologie de type blockchain).",
+    "Les **services d'investissement** sont : réception-transmission d'ordres, exécution d'ordres pour compte de tiers, négociation pour compte propre, gestion de portefeuille pour compte de tiers, conseil en investissement, prise ferme, placement garanti et non garanti, exploitation d'un SMN ou d'un OTF. Les **services connexes** comprennent notamment la tenue de compte-conservation, le conseil aux entreprises en matière de structure du capital, le service de change lié, la recherche."
+   ],
+   "a_retenir": [
+    "Instruments financiers = titres financiers + contrats financiers.",
+    "Titres financiers : capital, créance, OPC.",
+    "Nominatif pur : chez l'émetteur ; porteur : chez l'intermédiaire.",
+    "Services d'investissement : RTO, exécution, compte propre, gestion, conseil, prise ferme, placement, SMN/OTF.",
+    "Tenue de compte-conservation : service connexe."
+   ]
+  },
+  "2.1": {
+   "essentiel": [
+    "Le prestataire doit agir d'une manière **honnête, loyale et professionnelle**, au mieux des intérêts de ses clients. Ce principe général irrigue toutes les règles de bonne conduite.",
+    "Les **conflits d'intérêts** se gèrent dans un ordre précis : les identifier (cartographie, registre des situations survenues ou potentielles), les prévenir et les gérer (politique écrite, barrières à l'information, indépendance des collaborateurs, rémunérations neutres), et seulement en dernier recours informer le client de façon précise, sur support durable. Les **barrières à l'information** (murailles de Chine) séparent les activités sensibles ; la conformité tient les listes de surveillance et d'interdiction. Le barattage (multiplier les opérations pour générer des commissions) est interdit ; les ordres groupés sont répartis selon une politique préétablie, sans favoriser le compte propre.",
+    "Les **avantages** reçus de tiers (rétrocessions) ne sont admis que s'ils améliorent la qualité du service, ne nuisent pas à l'intérêt du client et sont portés à sa connaissance (ex ante puis au moins annuellement). En conseil indépendant et en gestion sous mandat, ils sont reversés au client ; seuls les avantages non monétaires mineurs sont admis. La recherche est payée sur ressources propres ou via un compte de recherche.",
+    "Les **transactions personnelles** des collaborateurs sont encadrées (information du prestataire, enregistrement, interdictions ciblées). Le front running est interdit. Les collaborateurs sont tenus au **secret professionnel**, levé seulement dans les cas prévus par la loi (TRACFIN, autorités, juge pénal). Les cadeaux suivent une politique interne avec seuils et déclaration."
+   ],
+   "a_retenir": [
+    "Conflits : identifier → prévenir et gérer → informer en dernier recours.",
+    "Registre des conflits ; rapport à la direction au moins annuel.",
+    "Rétrocession : amélioration du service + information du client ; interdite en conseil indépendant et en gestion sous mandat.",
+    "Front running et barattage : interdits.",
+    "Secret professionnel : opposable, sauf exceptions légales."
+   ]
+  },
+  "2.2": {
+   "essentiel": [
+    "L'**organe de direction** est responsable de l'organisation du prestataire, de la conformité et de la politique de produits. Le contrôle interne s'organise en **trois lignes** : les opérationnels (1er niveau), la conformité et la gestion des risques (2e niveau, contrôle permanent) et l'audit interne (3e niveau, contrôle périodique).",
+    "La **fonction de conformité** est indépendante : elle ne participe pas aux activités qu'elle contrôle, sa rémunération n'en dépend pas, elle conseille, contrôle et adresse au moins un rapport annuel à la direction. Son responsable (RCSI dans un PSI, RCCI dans une SGP) est titulaire d'une carte professionnelle délivrée par l'AMF. La gestion des risques est elle aussi indépendante. L'externalisation n'exonère pas le prestataire de sa responsabilité (contrat écrit, contrôle du prestataire). Un plan de continuité d'activité protège les fonctions critiques ; le règlement DORA renforce la résilience numérique.",
+    "Les collaborateurs exerçant certaines fonctions (vente, gestion, conseil, compensation, post-marché, conformité) doivent justifier de **connaissances minimales**, vérifiées par l'examen certifié AMF ou par une vérification interne, dans les 6 mois de leur prise de fonction. La certification reste acquise en cas de changement d'employeur ; la vérification interne n'est valable qu'au sein du groupe. La **politique de rémunération** des vendeurs combine critères quantitatifs et qualitatifs et ne doit pas inciter à agir contre l'intérêt du client.",
+    "Les **conversations téléphoniques et communications électroniques** liées aux ordres sont enregistrées et conservées 5 ans (jusqu'à 7 ans sur demande). Les **lanceurs d'alerte** de bonne foi peuvent signaler en interne ou directement à l'AMF, et sont protégés contre les représailles. La **gouvernance des produits** impose de définir un marché cible positif et négatif, une stratégie de distribution et une revue périodique."
+   ],
+   "a_retenir": [
+    "Trois lignes : opérationnels, conformité et risques, audit interne.",
+    "Conformité : indépendante, rapport annuel, RCSI ou RCCI titulaire d'une carte AMF.",
+    "Connaissances minimales : examen certifié ou vérification interne, sous 6 mois.",
+    "Enregistrements : 5 ans (7 sur demande).",
+    "Lanceurs d'alerte : signalement interne ou externe, protection."
+   ]
+  },
+  "2.3": {
+   "essentiel": [
+    "Une **réclamation** est l'expression d'un mécontentement envers le professionnel ; une demande d'information, d'avis ou de service n'en est pas une. Le prestataire met en place une procédure de traitement gratuite (numéro non surtaxé), décrivant l'enregistrement, les circuits, les délais et les compétences. Une réclamation orale non résolue doit pouvoir être formalisée par écrit.",
+    "Les délais sont encadrés : **accusé de réception sous 10 jours ouvrables**, sauf réponse dans ce délai, et **réponse sous 2 mois** au plus à compter de l'envoi de la réclamation. Le client est informé des modalités de saisine et du médiateur compétent. Le suivi des réclamations sert à détecter les dysfonctionnements et à mettre en place des actions correctives.",
+    "En cas de désaccord, le client peut saisir le **médiateur** : médiateur de l'AMF (compétent pour les litiges relatifs aux instruments financiers) ou médiateur conventionné de l'établissement, le choix étant alors définitif. La médiation est gratuite, confidentielle, non contraignante, et suspend la prescription. Elle est irrecevable sans réclamation préalable, si le litige est déjà devant un juge ou un autre médiateur, ou au-delà d'un an après la réclamation écrite. L'avis est rendu en principe dans les 90 jours. La fiscalité et la politique commerciale sont hors du champ de la médiation."
+   ],
+   "a_retenir": [
+    "Réclamation = mécontentement (≠ demande d'information).",
+    "Accusé de réception : 10 jours ouvrables ; réponse : 2 mois.",
+    "Médiation : gratuite, confidentielle, non contraignante, suspend la prescription.",
+    "Saisine du médiateur : après réclamation écrite, dans l'année.",
+    "Avis du médiateur : 90 jours en principe."
+   ]
+  },
+  "3": {
+   "essentiel": [
+    "Le **blanchiment** consiste à justifier l'origine de biens issus de tout crime ou délit, y compris la fraude fiscale, ou à concourir à leur placement, dissimulation ou conversion. Il se déroule en trois étapes : placement (la plus facile à détecter), empilement, intégration. Il est puni de 5 ans et 375 000 €, 10 ans et 750 000 € s'il est aggravé. Le **financement du terrorisme** s'intéresse à la destination des fonds, qui peuvent être d'origine licite et de faible montant.",
+    "Les professionnels assujettis appliquent une **approche par les risques** fondée sur une classification des risques (clients, produits, canaux, pays). Avant toute relation d'affaires, ils **identifient et vérifient** le client et le **bénéficiaire effectif** (plus de 25 % du capital ou des droits de vote, ou contrôle par d'autres moyens ; registre des bénéficiaires effectifs au greffe, sans dispense de vérification propre). Sans identification possible, pas de relation. Pour un client occasionnel, l'identification s'impose au-delà de 15 000 € en principe. La vigilance est **constante**, simplifiée si le risque est faible (jamais en cas de soupçon), renforcée pour les PPE (autorisation de la direction, origine des fonds et du patrimoine ; qualité maintenue un an après la fin des fonctions), les pays tiers à haut risque et les opérations atypiques. Le tiers introducteur peut identifier, mais la responsabilité reste au professionnel. Les documents sont conservés 5 ans.",
+    "La **déclaration de soupçon** est adressée à **TRACFIN**, sans seuil, dès qu'il y a soupçon d'infraction punie de plus d'un an d'emprisonnement ou de financement du terrorisme. Elle est confidentielle : interdiction absolue d'en informer le client. Le déclarant de bonne foi bénéficie d'une immunité. TRACFIN peut s'opposer à une opération pendant 10 jours ouvrables. Les opérations en espèces de plus de 10 000 € par mois font l'objet d'une communication systématique (COSI). Les paiements en espèces sont plafonnés à 1 000 € pour un résident. Les transferts de crypto-actifs sont soumis à la travel rule. L'AMF et l'ACPR contrôlent les dispositifs ; l'AMLA (Francfort) coordonne la supervision européenne.",
+    "Le **gel des avoirs** s'applique immédiatement : aucun mouvement, aucune mise à disposition de fonds, information de la DG Trésor. La loi **Sapin 2** impose aux grandes entreprises un programme anticorruption en 8 mesures (code de conduite, alerte interne, cartographie, évaluation des tiers, contrôles comptables, formation, sanctions disciplinaires, contrôle interne), contrôlé par l'AFA. La corruption active consiste à offrir, la passive à solliciter ou accepter ; le trafic d'influence rémunère un abus d'influence."
+   ],
+   "a_retenir": [
+    "Blanchiment : placement, empilement, intégration ; 5 ans / 375 000 €.",
+    "Bénéficiaire effectif : plus de 25 % ou contrôle.",
+    "Déclaration de soupçon : TRACFIN, sans seuil, confidentielle, immunité de bonne foi.",
+    "PPE : vigilance renforcée, un an après la fin des fonctions.",
+    "Conservation : 5 ans. COSI : espèces > 10 000 € par mois.",
+    "Gel des avoirs : immédiat, DG Trésor. Sapin 2 : 8 mesures, AFA."
+   ]
+  },
+  "4": {
+   "essentiel": [
+    "Une **information privilégiée** est une information précise, non publique, concernant directement ou indirectement un émetteur ou un instrument financier, et qui, si elle était rendue publique, serait susceptible d'influencer sensiblement le cours. Dans un processus en plusieurs étapes, chaque étape intermédiaire peut en être une.",
+    "MAR interdit trois abus : l'**opération d'initié** (utiliser l'information pour acquérir, céder, annuler ou modifier un ordre, ou recommander d'en faire usage), la **communication illicite** d'une information privilégiée (hors exercice normal des fonctions ou sondage de marché encadré) et la **manipulation de marché** : ordres ou opérations donnant des indications trompeuses (spoofing, layering, wash trades), fixation du cours à un niveau anormal (marking the close), procédés fictifs, diffusion de fausses informations, manipulation d'un indice de référence.",
+    "Les **émetteurs** publient l'information privilégiée dès que possible ; un différé est possible sous leur responsabilité, avec notification à l'AMF après publication. Ils tiennent une **liste d'initiés** (identité, motif, date et heure d'accès, conservation 5 ans). Les **dirigeants** et personnes étroitement liées déclarent leurs transactions sous 3 jours ouvrés au-delà de 20 000 € par an, et s'abstiennent pendant la **fenêtre négative** de 30 jours avant la publication des résultats. Les rachats d'actions et la stabilisation bénéficient d'exemptions encadrées ; le contrat de liquidité est une pratique de marché admise. Les positions courtes nettes sont notifiées à partir de 0,1 % du capital et publiées à 0,5 %.",
+    "Les **intermédiaires** détectent et déclarent sans délai à l'AMF les ordres et opérations suspects (STOR), à ne pas confondre avec la déclaration de soupçon à TRACFIN. Les recommandations d'investissement doivent être objectives et mentionner les conflits d'intérêts. Les abus sont sanctionnés par l'AMF (jusqu'à 100 M€ ou 10 fois l'avantage, 15 % du chiffre d'affaires pour une personne morale) ou pénalement (délit d'initié : 5 ans d'emprisonnement), avec un **aiguillage** entre le parquet national financier et l'AMF : jamais deux poursuites pour les mêmes faits."
+   ],
+   "a_retenir": [
+    "Information privilégiée : précise, non publique, liée à un émetteur, influence sensible sur le cours.",
+    "Trois abus : opération d'initié, communication illicite, manipulation.",
+    "Liste d'initiés : conservation 5 ans.",
+    "Dirigeants : déclaration sous 3 jours ouvrés au-delà de 20 000 € par an ; fenêtre négative de 30 jours.",
+    "STOR à l'AMF ; déclaration de soupçon à TRACFIN.",
+    "Aiguillage PNF / AMF ; sanction jusqu'à 100 M€ ou 10 fois l'avantage."
+   ]
+  }
+ }
+}
