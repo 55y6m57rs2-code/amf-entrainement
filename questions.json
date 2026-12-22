@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-11"
+  "lot": "theme-12"
  },
  "questions": [
   {
@@ -39504,6 +39504,1005 @@
    ],
    "rappel_cours": "Fourchette indicative ; prix définitif après book building.",
    "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-051",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Fonds de roulement",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société a des capitaux permanents de 500 M€ et des actifs immobilisés de 380 M€. Quel est son fonds de roulement ?",
+   "propositions": [
+    "380 M€",
+    "−120 M€",
+    "880 M€",
+    "120 M€"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Fonds de roulement = capitaux permanents − actifs immobilisés = 500 − 380 = 120 M€.",
+   "pourquoi_faux": [
+    "C'est l'actif immobilisé.",
+    "Inversion du calcul.",
+    "Les montants ne s'additionnent pas.",
+    ""
+   ],
+   "rappel_cours": "FR = capitaux permanents − actif immobilisé.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-052",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Trésorerie nette",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société a un fonds de roulement de 120 M€ et un BFR de 90 M€. Quelle est sa trésorerie nette ?",
+   "propositions": [
+    "210 M€",
+    "30 M€",
+    "−30 M€",
+    "90 M€"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Trésorerie nette = fonds de roulement − BFR = 120 − 90 = 30 M€.",
+   "pourquoi_faux": [
+    "Les montants ne s'additionnent pas.",
+    "",
+    "Inversion du calcul.",
+    "C'est le BFR."
+   ],
+   "rappel_cours": "TN = FR − BFR.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-053",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Valeur d'entreprise",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une société a une capitalisation de 800 M€ et une dette nette de 200 M€. Quelle est sa valeur d'entreprise ?",
+   "propositions": [
+    "200,0 M€",
+    "1 000 M€",
+    "800 M€",
+    "600 M€"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Valeur d'entreprise = capitalisation boursière + dette nette = 800 + 200 = 1 000 M€.",
+   "pourquoi_faux": [
+    "C'est la dette nette.",
+    "",
+    "Elle ne se limite pas aux fonds propres.",
+    "La dette s'ajoute."
+   ],
+   "rappel_cours": "VE = capitalisation + dette nette.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-054",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Multiple VE/EBITDA",
+   "type": "calcul",
+   "difficulte": 3,
+   "enonce": "Une société a une valeur d'entreprise de 1 000 M€ et un EBITDA de 125 M€. Quel est son multiple VE/EBITDA ?",
+   "propositions": [
+    "10",
+    "0,125",
+    "12,5",
+    "8"
+   ],
+   "bonne_reponse": 3,
+   "explication": "VE / EBITDA = 1 000 / 125 = 8.",
+   "pourquoi_faux": [
+    "Erreur de calcul.",
+    "Calcul inversé.",
+    "Erreur de calcul.",
+    ""
+   ],
+   "rappel_cours": "VE/EBITDA : valorisation indépendante de la structure financière.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-055",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Taux de distribution",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société réalise un bénéfice net de 50 M€ et verse 20 M€ de dividendes. Quel est son taux de distribution ?",
+   "propositions": [
+    "60 %",
+    "250 %",
+    "40 %",
+    "20 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Taux de distribution = dividendes / bénéfice net = 20 / 50 = 40 %.",
+   "pourquoi_faux": [
+    "C'est la part mise en réserve.",
+    "Calcul inversé.",
+    "",
+    "C'est le montant en M€, pas un taux."
+   ],
+   "rappel_cours": "Taux de distribution = dividendes / résultat net.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-056",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Rentabilité économique",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel ratio rapporte le résultat d'exploitation après impôt aux capitaux investis ?",
+   "propositions": [
+    "Le rendement",
+    "La rentabilité financière",
+    "Le PER",
+    "La rentabilité économique"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La rentabilité économique (ROCE) mesure la performance de l'outil de production, indépendamment du mode de financement.",
+   "pourquoi_faux": [
+    "C'est dividende / cours.",
+    "Elle rapporte le résultat net aux capitaux propres.",
+    "C'est cours / BPA.",
+    ""
+   ],
+   "rappel_cours": "ROCE : résultat d'exploitation après impôt / capitaux investis.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-057",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Effet de levier",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quand l'endettement améliore-t-il la rentabilité des capitaux propres ?",
+   "propositions": [
+    "Quand la rentabilité économique dépasse le coût de la dette",
+    "Quand le coût de la dette dépasse la rentabilité économique",
+    "Toujours",
+    "Jamais"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'effet de levier est positif si la rentabilité économique est supérieure au coût de la dette après impôt ; dans le cas contraire, il devient un effet de massue.",
+   "pourquoi_faux": [
+    "",
+    "C'est l'effet de massue.",
+    "Pas toujours.",
+    "Il peut l'améliorer."
+   ],
+   "rappel_cours": "Levier positif : rentabilité économique > coût de la dette.",
+   "source": "Analyse financière",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-058",
+   "theme": 12,
+   "paragraphe": "12.1",
+   "categorie": "C",
+   "sous_theme": "Charges et produits exceptionnels",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans les comptes sociaux, où figure la plus-value de cession d'un immeuble ?",
+   "propositions": [
+    "Dans le résultat exceptionnel",
+    "Dans le chiffre d'affaires",
+    "Dans l'EBE",
+    "Dans les capitaux propres directement"
+   ],
+   "bonne_reponse": 0,
+   "explication": "En normes françaises, les opérations non courantes, comme les cessions d'immobilisations, sont classées dans le résultat exceptionnel.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas une vente courante.",
+    "Elle ne relève pas de l'exploitation.",
+    "Elle passe par le résultat."
+   ],
+   "rappel_cours": "Cession d'immobilisation : résultat exceptionnel.",
+   "source": "Plan comptable général",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-059",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Rapport financier annuel",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "Dans quel délai après la clôture de l'exercice une société cotée sur un marché réglementé publie-t-elle son rapport financier annuel ?",
+   "propositions": [
+    "3 mois",
+    "4 mois",
+    "1 an",
+    "6 mois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le rapport financier annuel est publié dans les 4 mois suivant la clôture ; le rapport semestriel dans les 3 mois suivant la fin du semestre.",
+   "pourquoi_faux": [
+    "Ce n'est pas le délai.",
+    "",
+    "Trop long.",
+    "Ce n'est pas le délai."
+   ],
+   "rappel_cours": "RFA : 4 mois ; semestriel : 3 mois.",
+   "source": "C. mon. fin., art. L. 451-1-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-060",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Seuils légaux",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces seuils fait partie des seuils légaux de déclaration de participation ?",
+   "propositions": [
+    "60 %",
+    "12 %",
+    "40 %",
+    "15 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Seuils légaux : 5, 10, 15, 20, 25, 30, 33,33, 50, 66,66, 90 et 95 % du capital ou des droits de vote.",
+   "pourquoi_faux": [
+    "Ce n'est pas un seuil légal.",
+    "Ce n'est pas un seuil légal.",
+    "Ce n'est pas un seuil légal.",
+    ""
+   ],
+   "rappel_cours": "Seuils : 5, 10, 15, 20, 25, 30, 1/3, 50, 2/3, 90, 95 %.",
+   "source": "C. com., art. L. 233-7",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-061",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Délai de déclaration de seuil",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Dans quel délai un actionnaire déclare-t-il un franchissement de seuil légal à la société et à l'AMF ?",
+   "propositions": [
+    "15 jours ouvrés",
+    "4 jours de bourse",
+    "24 heures",
+    "2 mois calendaires"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La déclaration est faite au plus tard avant la clôture du 4e jour de négociation suivant le franchissement.",
+   "pourquoi_faux": [
+    "Ce n'est pas le délai.",
+    "",
+    "Trop court.",
+    "Trop long."
+   ],
+   "rappel_cours": "Franchissement de seuil : 4 jours de négociation.",
+   "source": "C. com., art. L. 233-7 ; RG AMF, art. 223-14",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-062",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Défaut de déclaration",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle sanction frappe un actionnaire qui n'a pas déclaré un franchissement de seuil ?",
+   "propositions": [
+    "La perte des droits de vote",
+    "Une peine de prison automatique",
+    "La confiscation des titres",
+    "La nullité de son achat d'actions"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les actions excédant la fraction non déclarée sont privées du droit de vote pendant 2 ans après la régularisation, sans préjudice des sanctions de l'AMF.",
+   "pourquoi_faux": [
+    "",
+    "Elle n'est pas automatique.",
+    "Ce n'est pas la sanction.",
+    "L'achat reste valable."
+   ],
+   "rappel_cours": "Défaut de déclaration : privation des droits de vote 2 ans.",
+   "source": "C. com., art. L. 233-14",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-063",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Différé de publication",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "À quelles conditions un émetteur peut-il différer la publication d'une information privilégiée ?",
+   "propositions": [
+    "Intérêt légitime, secret gardé",
+    "Avec l'accord de ses actionnaires",
+    "Sur simple décision du dirigeant",
+    "Jamais, en aucun cas"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le différé suppose un intérêt légitime de l'émetteur, l'absence de risque d'induire le public en erreur et la confidentialité de l'information.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas la règle.",
+    "Des conditions s'appliquent.",
+    "Le différé est possible."
+   ],
+   "rappel_cours": "Différé : intérêt légitime, pas de tromperie, confidentialité.",
+   "source": "Règlement (UE) 596/2014, art. 17 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-064",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Liste d'initiés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qui doit établir la liste des personnes ayant accès à une information privilégiée ?",
+   "propositions": [
+    "L'émetteur",
+    "L'AMF",
+    "La bourse",
+    "Les actionnaires"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'émetteur, et les personnes agissant pour son compte, établissent et tiennent à jour la liste d'initiés, transmise à l'AMF sur demande.",
+   "pourquoi_faux": [
+    "",
+    "Elle peut la demander.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Liste d'initiés : tenue par l'émetteur.",
+   "source": "Règlement (UE) 596/2014, art. 18",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-065",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Rachat d'actions",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle part maximale de son capital une société peut-elle détenir dans le cadre d'un programme de rachat d'actions ?",
+   "propositions": [
+    "25 %",
+    "50 %",
+    "10 %",
+    "5 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le programme de rachat, autorisé par l'assemblée pour 18 mois au plus, est limité à 10 % du capital.",
+   "pourquoi_faux": [
+    "Ce n'est pas le plafond.",
+    "Ce n'est pas le plafond.",
+    "",
+    "Ce n'est pas le plafond."
+   ],
+   "rappel_cours": "Rachat d'actions : 10 % du capital, 18 mois.",
+   "source": "C. com., art. L. 22-10-62",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-066",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Droits de vote",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle information une société cotée publie-t-elle chaque mois en cas de variation ?",
+   "propositions": [
+    "Son chiffre d'affaires mensuel",
+    "Ses actions et droits de vote",
+    "La liste de ses actionnaires",
+    "Son cours moyen du mois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'émetteur publie le nombre total de droits de vote et d'actions composant le capital, s'il a varié par rapport à la publication précédente.",
+   "pourquoi_faux": [
+    "Ce n'est pas exigé.",
+    "",
+    "Ce n'est pas public.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Publication mensuelle : nombre d'actions et de droits de vote.",
+   "source": "RG AMF, art. 223-16",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-067",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Information des actionnaires",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Combien de jours au moins avant l'assemblée une société cotée publie-t-elle sur son site les documents destinés aux actionnaires ?",
+   "propositions": [
+    "7 jours",
+    "45 jours",
+    "21 jours",
+    "3 jours"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les documents destinés à l'assemblée sont publiés sur le site de la société au moins 21 jours avant la réunion.",
+   "pourquoi_faux": [
+    "Trop court.",
+    "Trop long.",
+    "",
+    "Trop court."
+   ],
+   "rappel_cours": "Documents d'assemblée : J−21 sur le site.",
+   "source": "C. com., art. R. 22-10-23",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-068",
+   "theme": 12,
+   "paragraphe": "12.2",
+   "categorie": "C",
+   "sous_theme": "Rapport de gouvernement d'entreprise",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel document décrit la composition du conseil et la rémunération des dirigeants d'une société cotée ?",
+   "propositions": [
+    "Le prospectus de base",
+    "Le rapport de gouvernance",
+    "La note d'opération",
+    "Le DIC du titre"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le rapport sur le gouvernement d'entreprise, joint au rapport de gestion, présente notamment la composition du conseil et la politique de rémunération.",
+   "pourquoi_faux": [
+    "Document d'émission.",
+    "",
+    "Partie d'un prospectus.",
+    "Document de produit."
+   ],
+   "rappel_cours": "Rapport sur le gouvernement d'entreprise.",
+   "source": "C. com., art. L. 22-10-8 et suivants",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-069",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Seuil de l'IFI",
+   "type": "chiffre",
+   "difficulte": 1,
+   "enonce": "À partir de quelle valeur nette du patrimoine immobilier un foyer est-il assujetti à l'IFI ?",
+   "propositions": [
+    "1 M€",
+    "2 M€",
+    "800 000 €",
+    "1,3 M€"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'IFI s'applique si le patrimoine immobilier net dépasse 1,3 M€ au 1er janvier ; le barème commence à 800 000 €.",
+   "pourquoi_faux": [
+    "Ce n'est pas le seuil.",
+    "Ce n'est pas le seuil.",
+    "C'est le début du barème.",
+    ""
+   ],
+   "rappel_cours": "IFI : seuil 1,3 M€.",
+   "source": "CGI, art. 964",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-070",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Abattement assurance vie",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel abattement annuel s'applique aux gains d'un rachat sur un contrat d'assurance vie de plus de 8 ans, pour un couple marié ?",
+   "propositions": [
+    "152 500 €",
+    "100 000 €",
+    "9 200 €",
+    "4 600 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Après 8 ans, les gains rachetés bénéficient d'un abattement annuel de 4 600 € pour une personne seule et 9 200 € pour un couple soumis à imposition commune.",
+   "pourquoi_faux": [
+    "C'est l'abattement au décès par bénéficiaire.",
+    "C'est l'abattement des donations.",
+    "",
+    "C'est l'abattement d'une personne seule."
+   ],
+   "rappel_cours": "Assurance vie > 8 ans : abattement 4 600 € / 9 200 €.",
+   "source": "CGI, art. 125-0 A",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-071",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Rappel fiscal des donations",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Au bout de combien de temps l'abattement sur les donations d'un parent à son enfant se reconstitue-t-il ?",
+   "propositions": [
+    "10 ans",
+    "15 ans",
+    "20 ans",
+    "6 ans"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les donations antérieures de plus de 15 ans ne sont pas rappelées : l'abattement de 100 000 € se reconstitue.",
+   "pourquoi_faux": [
+    "Ce n'est pas le délai actuel.",
+    "",
+    "Ce n'est pas le délai.",
+    "C'était l'ancienne règle."
+   ],
+   "rappel_cours": "Rappel fiscal : 15 ans.",
+   "source": "CGI, art. 784",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-072",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Plus-values immobilières",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Après combien d'années de détention une plus-value immobilière (hors résidence principale) est-elle exonérée d'impôt sur le revenu ?",
+   "propositions": [
+    "30 ans",
+    "8 ans",
+    "15 ans",
+    "22 ans"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'abattement pour durée de détention exonère la plus-value d'impôt sur le revenu après 22 ans, et de prélèvements sociaux après 30 ans.",
+   "pourquoi_faux": [
+    "C'est l'exonération des prélèvements sociaux.",
+    "Ce n'est pas la durée.",
+    "Ce n'est pas la durée.",
+    ""
+   ],
+   "rappel_cours": "Plus-value immobilière : IR 22 ans, PS 30 ans.",
+   "source": "CGI, art. 150 VC",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-073",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "PER individuel",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel avantage fiscal présentent en principe les versements volontaires sur un PER individuel ?",
+   "propositions": [
+    "Aucun",
+    "Ils sont déductibles du revenu imposable",
+    "Ils ouvrent un crédit d'impôt de 50 %",
+    "Ils sont exonérés de tout impôt à la sortie"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les versements volontaires sont déductibles du revenu imposable, dans la limite d'un plafond ; en contrepartie, la sortie en capital est imposée.",
+   "pourquoi_faux": [
+    "L'avantage existe.",
+    "",
+    "Sans rapport.",
+    "La sortie est imposée."
+   ],
+   "rappel_cours": "PER : versements déductibles, sortie imposée.",
+   "source": "CGI, art. 163 quatervicies",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-074",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Assurance vie au décès",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quel abattement s'applique, par bénéficiaire, aux capitaux décès d'assurance vie issus de primes versées avant 70 ans ?",
+   "propositions": [
+    "152 500 €",
+    "4 600 €",
+    "100 000 €",
+    "30 500 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Pour les primes versées avant 70 ans, chaque bénéficiaire profite d'un abattement de 152 500 € ; après 70 ans, un abattement global de 30 500 € s'applique aux primes.",
+   "pourquoi_faux": [
+    "",
+    "C'est l'abattement en cas de rachat.",
+    "C'est l'abattement en ligne directe.",
+    "C'est l'abattement global après 70 ans."
+   ],
+   "rappel_cours": "Décès : 152 500 € par bénéficiaire (avant 70 ans).",
+   "source": "CGI, art. 990 I et 757 B",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-075",
+   "theme": 12,
+   "paragraphe": "12.3",
+   "categorie": "C",
+   "sous_theme": "Valeurs mobilières à l'IFI",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Des actions de sociétés industrielles détenues en compte-titres entrent-elles dans l'assiette de l'IFI ?",
+   "propositions": [
+    "Oui, toujours",
+    "Oui, si elles sont cotées",
+    "Oui, au-delà de 10 %",
+    "Non"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'IFI ne porte que sur les actifs immobiliers, directs ou indirects ; les actions de sociétés industrielles en sont exclues.",
+   "pourquoi_faux": [
+    "L'IFI ne vise que l'immobilier.",
+    "Ce n'est pas la règle.",
+    "Ce n'est pas la règle.",
+    ""
+   ],
+   "rappel_cours": "IFI : immobilier seulement.",
+   "source": "CGI, art. 965",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-076",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Taux réduit d'IS",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Jusqu'à quel montant de bénéfice une PME éligible bénéficie-t-elle du taux réduit d'IS de 15 % ?",
+   "propositions": [
+    "42 500 €",
+    "500 000 €",
+    "38 120 €",
+    "100 000 €"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le taux réduit de 15 % s'applique jusqu'à 42 500 € de bénéfice pour les PME éligibles ; au-delà, le taux normal de 25 % s'applique.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas le plafond.",
+    "C'était l'ancien plafond.",
+    "Ce n'est pas le plafond."
+   ],
+   "rappel_cours": "IS PME : 15 % jusqu'à 42 500 €.",
+   "source": "CGI, art. 219 I b",
+   "a_verifier": true
+  },
+  {
+   "id": "T12-077",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Report en arrière",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Qu'est-ce que le report en arrière des déficits (carry-back) ?",
+   "propositions": [
+    "L'annulation fiscale d'un exercice",
+    "Le remboursement de l'IS par l'État",
+    "Imputer un déficit sur l'exercice passé",
+    "La déduction illimitée sur 10 ans"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Sur option, le déficit peut être imputé sur le bénéfice de l'exercice précédent, dans la limite de 1 M€ ; il crée une créance sur le Trésor.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Elle crée une créance, pas un remboursement immédiat.",
+    "",
+    "Ce n'est pas le mécanisme."
+   ],
+   "rappel_cours": "Carry-back : exercice précédent, 1 M€.",
+   "source": "CGI, art. 220 quinquies",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-078",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Report en avant",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Au-delà de 1 M€, dans quelle limite un déficit reporté en avant peut-il s'imputer sur le bénéfice d'un exercice ?",
+   "propositions": [
+    "10 % du bénéfice",
+    "100 % du bénéfice",
+    "50 % de l'excédent",
+    "Aucune limite"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le déficit s'impute sans limite de durée, à hauteur de 1 M€ plus 50 % du bénéfice excédant ce montant.",
+   "pourquoi_faux": [
+    "Ce n'est pas la limite.",
+    "Il est limité.",
+    "",
+    "Il y a une limite."
+   ],
+   "rappel_cours": "Report en avant : 1 M€ + 50 % de l'excédent.",
+   "source": "CGI, art. 209 I",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-079",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Quote-part de frais",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Sous le régime mère-fille, quelle part des dividendes reste imposée au titre de la quote-part de frais et charges ?",
+   "propositions": [
+    "5 %",
+    "25 %",
+    "0 %",
+    "12 %"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les dividendes sont exonérés, sauf une quote-part de frais et charges de 5 % réintégrée au résultat (1 % en intégration fiscale).",
+   "pourquoi_faux": [
+    "",
+    "C'est le taux d'IS.",
+    "Une quote-part reste imposée.",
+    "C'est la quote-part des plus-values de cession."
+   ],
+   "rappel_cours": "Mère-fille : quote-part de 5 %.",
+   "source": "CGI, art. 216",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-080",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Contribution sociale sur l'IS",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle contribution sociale s'ajoute à l'IS des grandes entreprises ?",
+   "propositions": [
+    "3,3 % de l'IS",
+    "10 % du chiffre d'affaires",
+    "17,2 % des dividendes",
+    "1 % du bénéfice net"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La contribution sociale de 3,3 % s'applique à l'IS dû au-delà d'un abattement de 763 000 €, pour les entreprises dont le chiffre d'affaires dépasse 7,63 M€.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Ce sont les prélèvements sociaux des particuliers.",
+    "Ce n'est pas l'assiette."
+   ],
+   "rappel_cours": "Contribution sociale : 3,3 % de l'IS.",
+   "source": "CGI, art. 235 ter ZC",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-081",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Sociétés soumises à l'IS",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Laquelle de ces sociétés est soumise de plein droit à l'IS ?",
+   "propositions": [
+    "Une EURL avec associé personne physique",
+    "Une SCI",
+    "Une SA",
+    "Une SNC"
+   ],
+   "bonne_reponse": 2,
+   "explication": "SA, SAS et SARL sont soumises de plein droit à l'IS ; les sociétés de personnes (SCI, SNC) et l'EURL d'une personne physique relèvent en principe de l'IR, sauf option.",
+   "pourquoi_faux": [
+    "Elle relève en principe de l'IR.",
+    "Elle relève en principe de l'IR.",
+    "",
+    "Elle relève en principe de l'IR."
+   ],
+   "rappel_cours": "IS de plein droit : SA, SAS, SARL.",
+   "source": "CGI, art. 206",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-082",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Dividendes hors mère-fille",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une société détient 2 % d'une autre et en reçoit des dividendes. Comment sont-ils imposés ?",
+   "propositions": [
+    "Au PFU de 30 %",
+    "À 5 % seulement",
+    "Ils sont exonérés",
+    "Au taux normal"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Sous le seuil de 5 % du régime mère-fille, les dividendes sont intégrés au résultat imposable au taux normal.",
+   "pourquoi_faux": [
+    "Le PFU vise les particuliers.",
+    "Ce serait la quote-part mère-fille.",
+    "Le régime mère-fille exige 5 %.",
+    ""
+   ],
+   "rappel_cours": "Dividendes hors mère-fille : taux normal.",
+   "source": "CGI, art. 145 et 216",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-083",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Durée de l'exercice",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quelle période l'IS est-il en principe calculé ?",
+   "propositions": [
+    "L'exercice comptable",
+    "Chaque trimestre",
+    "Chaque mois",
+    "L'année civile obligatoirement"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'IS est établi sur le bénéfice de l'exercice comptable, qui peut ne pas coïncider avec l'année civile.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas la base.",
+    "Ce n'est pas la base.",
+    "L'exercice peut différer de l'année civile."
+   ],
+   "rappel_cours": "IS : bénéfice de l'exercice.",
+   "source": "CGI, art. 209",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-084",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Option pour l'IS",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Une SCI peut-elle opter pour l'IS ?",
+   "propositions": [
+    "Oui, révocable chaque année",
+    "Non, jamais",
+    "Oui, option en principe irrévocable",
+    "Oui, seulement si elle est cotée"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les sociétés de personnes peuvent opter pour l'IS ; l'option est irrévocable, sauf renonciation possible jusqu'au cinquième exercice suivant.",
+   "pourquoi_faux": [
+    "Elle n'est pas révocable chaque année.",
+    "Elle peut opter.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Option IS : irrévocable après 5 exercices.",
+   "source": "CGI, art. 239",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-085",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Charges non déductibles",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Les amendes et pénalités payées par une société sont-elles déductibles de son bénéfice imposable ?",
+   "propositions": [
+    "Oui",
+    "Oui, à 50 %",
+    "Oui, si elles sont faibles",
+    "Non"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les sanctions pécuniaires et pénalités mises à la charge des entreprises ne sont pas déductibles.",
+   "pourquoi_faux": [
+    "Elles ne sont pas déductibles.",
+    "Elles ne sont pas déductibles.",
+    "Elles ne sont pas déductibles.",
+    ""
+   ],
+   "rappel_cours": "Amendes : non déductibles.",
+   "source": "CGI, art. 39-2",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-086",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "IS et dividendes versés",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Les dividendes versés par une société sont-ils déductibles de son résultat imposable ?",
+   "propositions": [
+    "Oui, au-delà de 1 M€",
+    "Oui, en totalité",
+    "Non, ils suivent l'impôt",
+    "Oui, à 40 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les dividendes distribuent le bénéfice après impôt : ils ne sont pas une charge déductible.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Ce n'est pas le cas.",
+    "",
+    "Ce n'est pas le cas."
+   ],
+   "rappel_cours": "Dividendes : non déductibles pour la société.",
+   "source": "Principes fiscaux",
+   "a_verifier": false
+  },
+  {
+   "id": "T12-087",
+   "theme": 12,
+   "paragraphe": "12.4",
+   "categorie": "C",
+   "sous_theme": "Paiement du solde de l'IS",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quand le solde de l'IS est-il en principe payé pour un exercice clos le 31 décembre ?",
+   "propositions": [
+    "Le 30 septembre suivant",
+    "Le 15 janvier suivant",
+    "Le 31 décembre même",
+    "Le 15 mai suivant"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le solde est versé au plus tard le 15 du 4e mois suivant la clôture, soit le 15 mai pour un exercice clos le 31 décembre.",
+   "pourquoi_faux": [
+    "Ce n'est pas l'échéance.",
+    "Ce n'est pas l'échéance.",
+    "Ce n'est pas l'échéance.",
+    ""
+   ],
+   "rappel_cours": "Solde d'IS : 15 mai (clôture au 31/12).",
+   "source": "CGI, art. 1668",
    "a_verifier": false
   }
  ]
