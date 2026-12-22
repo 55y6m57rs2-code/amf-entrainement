@@ -11,6 +11,12 @@
   },
   "4": {
    "intro": "Le règlement européen Abus de marché (MAR) : information privilégiée, opérations d'initiés, communication illicite, manipulation de marché, obligations des émetteurs et des intermédiaires, sanctions administratives et pénales."
+  },
+  "5": {
+   "intro": "Comment les produits sont conçus et distribués (gouvernance des produits), comment on peut aller au-devant du client (démarchage, vente à distance), et quels documents d'information encadrent l'offre (prospectus, DIC PRIIPs, communications publicitaires)."
+  },
+  "6": {
+   "intro": "Le cœur de la relation client, et le chapitre le plus lourd de l'examen : catégorisation et connaissance du client, adéquation et caractère approprié, information et nature du conseil, meilleure exécution, coûts et frais, capacité juridique, insolvabilité et dispositifs de garantie."
   }
  },
  "paragraphes": {
@@ -183,6 +189,160 @@
     "Dirigeants : déclaration sous 3 jours ouvrés au-delà de 20 000 € par an ; fenêtre négative de 30 jours.",
     "STOR à l'AMF ; déclaration de soupçon à TRACFIN.",
     "Aiguillage PNF / AMF ; sanction jusqu'à 100 M€ ou 10 fois l'avantage."
+   ]
+  },
+  "5.1": {
+   "essentiel": [
+    "La **gouvernance des produits** (MIF 2) s'impose au producteur et au distributeur, de façon proportionnée. Le producteur définit un **marché cible** selon cinq critères (type de client, connaissances et expérience, situation financière et capacité à subir des pertes, tolérance au risque, objectifs et besoins, dont les préférences de durabilité), avec un marché cible positif (à qui le produit convient) et négatif (à qui il ne doit pas être vendu). Il réalise une analyse de scénarios et revoit régulièrement le produit. Le distributeur affine ce marché cible, choisit une **stratégie de distribution** compatible et fait remonter les informations sur les ventes. Une vente hors marché cible est possible si elle est justifiée (diversification, couverture) et documentée.",
+    "Le **démarchage bancaire et financier** est soit une prise de contact non sollicitée, par quelque moyen que ce soit, avec une personne déterminée, soit le déplacement au domicile, sur le lieu de travail ou dans un lieu non destiné à la commercialisation, quelle que soit l'initiative. Il n'y a pas de démarchage à l'agence à l'initiative du client, ni pour les opérations habituelles d'un client existant, ni envers les investisseurs qualifiés et grandes personnes morales. Seuls démarchent les établissements habilités (PSI, banques, SGP pour leurs services et OPC, CIF…) et les personnes physiques qu'ils mandatent, enregistrées ; le mandant est responsable de plein droit. Le démarcheur informe sur son identité, son mandant, le produit et ses risques, les conditions et le droit de rétractation ; il ne reçoit jamais d'espèces ni de paiement à son ordre.",
+    "Ne peuvent pas être démarchés notamment les produits dont le risque maximal n'est pas connu ou excède l'apport, et les produits non autorisés à la commercialisation en France. Le démarché dispose en principe d'un **délai de rétractation de 14 jours**, sans motif ni pénalité, mais pas pour les opérations dont le prix dépend des marchés ; pour la RTO et l'exécution d'ordres, un **délai de réflexion de 48 heures** s'applique, pendant lequel aucun accord ne peut être recueilli.",
+    "La **vente à distance** de services financiers impose une information précontractuelle sur support durable avant tout engagement et ouvre un délai de rétractation de 14 jours (30 jours pour l'assurance vie et la retraite), avec un bouton de rétractation en ligne. Les **communications publicitaires** sont identifiables, correctes, claires, non trompeuses et présentent de façon équilibrée avantages et risques ; les performances passées portent sur 5 ans par périodes de 12 mois avec avertissement. La publicité électronique pour les contrats financiers très spéculatifs (CFD, forex, options binaires) est interdite."
+   ],
+   "a_retenir": [
+    "Marché cible : 5 critères, positif et négatif ; producteur et distributeur.",
+    "Démarchage : contact non sollicité ou déplacement hors des lieux de vente.",
+    "Interdits au démarchage : risque maximal inconnu ou perte supérieure à l'apport.",
+    "Rétractation : 14 jours ; RTO et exécution : réflexion de 48 heures ; pas de rétractation sur les opérations à prix de marché.",
+    "Vente à distance : 14 jours, 30 pour l'assurance vie.",
+    "Publicité : identifiable, équilibrée, performances passées sur 5 ans."
+   ]
+  },
+  "5.2": {
+   "essentiel": [
+    "Le **prospectus** (règlement 2017/1129) est requis pour une offre au public ou une admission sur un marché réglementé, sauf dispense : offre réservée aux investisseurs qualifiés, à moins de 150 personnes non qualifiées par État membre, petites offres sous le seuil national. L'AMF vérifie qu'il est complet, cohérent et compréhensible, sans se prononcer sur l'opportunité de l'opération. Il est valable 12 mois, complété par un supplément en cas de fait nouveau significatif (droit de retrait pour les souscripteurs). Son résumé tient en 7 pages A4 au plus ; un prospectus rédigé en anglais est accepté avec un résumé en français pour une offre en France. Le passeport permet d'utiliser un prospectus approuvé dans un autre État sur simple notification. Le document d'enregistrement universel (DEU) accélère les approbations.",
+    "Le **DIC PRIIPs** (document d'informations clés, 3 pages au plus) s'applique aux produits d'investissement packagés et fondés sur l'assurance (OPC, produits structurés, assurance vie en unités de compte…), mais pas aux actions et obligations simples, aux dépôts ou aux produits de retraite. Depuis le 1er janvier 2023, il a remplacé le DICI des OPCVM pour la clientèle de détail. L'**initiateur** le rédige et le réexamine au moins tous les 12 mois ; le vendeur ou le conseiller le remet avant la souscription. Il présente le produit, l'**indicateur synthétique de risque** (SRI de 1 à 7, combinant risque de marché et risque de crédit), quatre scénarios de performance (tensions, défavorable, intermédiaire, favorable), le risque de défaut de l'initiateur, les coûts, la durée de détention recommandée et les modalités de réclamation. Un produit complexe porte un avertissement de compréhension. Un DIC trompeur engage la responsabilité civile de l'initiateur."
+   ],
+   "a_retenir": [
+    "Prospectus : offre au public ; dispense sous 150 personnes non qualifiées par État ; validité 12 mois.",
+    "AMF : contrôle de complétude, cohérence, compréhensibilité, pas d'opportunité.",
+    "DIC PRIIPs : 3 pages, SRI de 1 à 7, 4 scénarios, réexamen annuel.",
+    "Depuis 2023 : DIC PRIIPs à la place du DICI pour les OPCVM."
+   ]
+  },
+  "6.1.1": {
+   "essentiel": [
+    "MIF 2 distingue trois **catégories de clients**, de la plus protégée à la moins protégée : client non professionnel (de détail), client professionnel (par nature : établissements financiers, grandes entreprises remplissant 2 des 3 critères de 20 M€ de bilan, 40 M€ de chiffre d'affaires et 2 M€ de capitaux propres, États ; ou sur option) et contrepartie éligible (pour la seule RTO, l'exécution et la négociation pour compte propre, sans les règles de meilleure exécution ni la plupart des règles de conduite). La catégorisation est faite avant la fourniture du service, avec information du client. Un client de détail peut devenir professionnel sur option (demande écrite, avertissement écrit sur les protections perdues, déclaration distincte, et respect de critères de taille et de compétence) ; tout client peut demander une protection plus élevée, que le PSI peut toujours accorder.",
+    "Le **test d'adéquation** s'applique au conseil en investissement et à la gestion de portefeuille. Il porte sur les connaissances et l'expérience, la situation financière (y compris la capacité à subir des pertes, notion objective distincte de la tolérance au risque, qui est une attitude) et les objectifs (horizon, finalité, tolérance au risque, préférences de durabilité : taxonomie, investissements durables SFDR, prise en compte des PAI). L'adéquation tient compte du portefeuille global et de la diversification. Sans informations suffisantes, ou si aucun produit n'est adapté, le PSI ne recommande rien ; un profil périmé ne peut pas fonder une recommandation. Un client qui agit contre l'avis réalise une opération non conseillée, tracée. Le questionnaire évite l'auto-évaluation et comporte des contrôles de cohérence ; pour une personne morale représentée, on apprécie les connaissances du représentant et la situation de la personne représentée. Les robo-advisors sont soumis aux mêmes règles.",
+    "Le **test du caractère approprié** s'applique aux autres services (RTO, exécution) : il porte sur les seules connaissances et expérience. Si le produit est inapproprié ou si le client ne répond pas, le PSI le met en garde, et peut exécuter si le client insiste. L'**exécution simple** (sans test) est possible si les conditions cumulatives sont réunies : instrument non complexe (actions cotées, obligations simples, instruments du marché monétaire, OPCVM non structurés), initiative du client, information du client, gestion des conflits d'intérêts, et pas d'octroi de crédit nouveau."
+   ],
+   "a_retenir": [
+    "3 catégories : non professionnel, professionnel, contrepartie éligible.",
+    "Grande entreprise : 2 sur 3 parmi 20 M€ de bilan, 40 M€ de CA, 2 M€ de capitaux propres.",
+    "Adéquation (conseil, gestion) : connaissances, situation financière, objectifs (dont durabilité).",
+    "Caractère approprié (autres services) : connaissances et expérience ; mise en garde.",
+    "Exécution simple : instrument non complexe + initiative du client + information.",
+    "Pas d'information suffisante en conseil = pas de recommandation."
+   ]
+  },
+  "6.1.2": {
+   "essentiel": [
+    "Les établissements disposent de **procédures écrites** de catégorisation et de connaissance du client. Les collectivités locales sont en principe des clients non professionnels, avec une option possible.",
+    "Les **conversations et communications** donnant lieu ou susceptibles de donner lieu à des transactions sont enregistrées et conservées au moins 5 ans ; les ordres reçus en face à face sont consignés sur un support durable. Le **secret professionnel** protège les informations des clients, y compris après la fin du contrat de travail ; il n'est pas opposable notamment à l'AMF, à l'ACPR, à la Banque de France, au juge pénal, à l'administration fiscale, aux douanes et à TRACFIN.",
+    "Le **RGPD** encadre les données personnelles : licéité (la LCB-FT repose sur une obligation légale), limitation des finalités, minimisation, exactitude, limitation de la conservation, sécurité. Les personnes ont des droits d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition ; l'établissement répond sous un mois (prolongeable de deux). Les sanctions peuvent atteindre 20 M€ ou 4 % du chiffre d'affaires mondial."
+   ],
+   "a_retenir": [
+    "Enregistrements : au moins 5 ans.",
+    "Secret non opposable : autorités de contrôle, juge pénal, fisc, douanes, TRACFIN.",
+    "RGPD : minimisation ; droit d'accès, réponse sous 1 mois."
+   ]
+  },
+  "6.2": {
+   "essentiel": [
+    "Toute information destinée aux clients est **correcte, claire et non trompeuse**, compréhensible par le client moyen visé et équilibrée. Le PSI informe sur lui-même (identité, agrément, autorité, langues, conflits), sur les instruments (nature, risques, levier, liquidité, garanties ; pour un produit composé, l'interaction de ses composantes) et sur les coûts. Depuis le « quick fix » de 2021, l'information est fournie par défaut sous forme électronique, le papier restant gratuit sur demande pour les clients de détail.",
+    "Avant de conseiller, le PSI indique si le conseil est **indépendant ou non**, s'il repose sur une analyse large ou restreinte, et ses liens avec les émetteurs. Le conseil indépendant suppose une large gamme diversifiée, non limitée aux produits du groupe, et une rémunération par honoraires : les rétrocessions sont intégralement reversées. Le conseil non indépendant peut porter sur une gamme restreinte et autorise les rétrocessions qui améliorent la qualité du service et sont déclarées. Un même conseiller ne fournit pas les deux types de conseil. Le CIF remet un document d'entrée en relation et une lettre de mission.",
+    "Pour un client de détail, tout conseil donne lieu à un **rapport d'adéquation** sur support durable, avant la transaction (juste après si elle est conclue à distance), expliquant pourquoi la recommandation est adaptée critère par critère. Les coûts sont présentés ex ante et ex post (au moins annuellement), en montant et en pourcentage, avec leur effet cumulé sur le rendement. Le client reçoit un **avis d'exécution** au plus tard le premier jour ouvrable suivant, un **relevé périodique** (au moins trimestriel) et, en gestion de portefeuille ou pour les positions à effet de levier, une alerte en cas de baisse de 10 % (puis par multiples de 10 %) au plus tard à la fin du jour ouvrable du franchissement."
+   ],
+   "a_retenir": [
+    "Information : correcte, claire, non trompeuse ; électronique par défaut.",
+    "Conseil indépendant : gamme large, honoraires, rétrocessions reversées.",
+    "Rapport d'adéquation : obligatoire pour tout conseil à un client de détail.",
+    "Coûts : ex ante et ex post annuel, en euros et en %.",
+    "Alerte de baisse de 10 % : gestion de portefeuille et positions à levier."
+   ]
+  },
+  "6.3": {
+   "essentiel": [
+    "Le principe général impose d'agir de manière **honnête, loyale et professionnelle, au mieux des intérêts du client**. Il se décline en obligations concrètes : ne pas facturer de frais sans information préalable ni base contractuelle ; comparer coût et complexité de produits équivalents et justifier son choix ; évaluer l'adéquation d'une offre groupée dans son ensemble et proscrire les ventes liées nuisibles ; surveiller les signaux d'alerte de barattage (rotation anormale, frais disproportionnés).",
+    "Les **rémunérations** et objectifs commerciaux ne doivent pas inciter à agir contre l'intérêt du client (critères qualitatifs). Les rétrocessions ne sont admises que si elles ne biaisent pas le conseil ; elles sont interdites en gestion de portefeuille et en conseil indépendant. Les collaborateurs disposent des **compétences** requises (qualification, expérience, formation continue, revue annuelle) en plus de la certification AMF dans les 6 mois. Le prestataire identifie les **clients vulnérables** et adapte sa relation.",
+    "En conseil, le prestataire est tenu d'une **obligation de moyens** : sa responsabilité suppose une faute, un préjudice et un lien de causalité. Il doit un **devoir de mise en garde** au client non averti sur les risques encourus."
+   ],
+   "a_retenir": [
+    "Honnête, loyal, professionnel, au mieux des intérêts du client.",
+    "Pas de frais sans information préalable.",
+    "Rétrocessions : interdites en gestion sous mandat et conseil indépendant.",
+    "Conseil : obligation de moyens ; mise en garde du client non averti."
+   ]
+  },
+  "6.4": {
+   "essentiel": [
+    "Le PSI qui **exécute** des ordres prend toutes les mesures suffisantes pour obtenir le meilleur résultat possible (**best execution**) ; celui qui **transmet** des ordres ou gère des portefeuilles sélectionne des intermédiaires qui le permettent (**best selection**). Les facteurs sont le prix, le coût, la rapidité, la probabilité d'exécution et de règlement, la taille et la nature de l'ordre. Pour un client de détail, le meilleur résultat s'apprécie en **coût total** (prix + coûts d'exécution) ; pour un professionnel, tous les facteurs sont pondérés.",
+    "La **politique d'exécution** précise, par catégorie d'instruments, les lieux d'exécution et l'importance relative des facteurs. Le client y consent (consentement simple) ; l'exécution hors plateforme exige son consentement exprès. Un lieu unique est admis s'il permet d'obtenir de façon constante le meilleur résultat. Le PSI surveille l'efficacité de sa politique, la réexamine au moins une fois par an, informe les clients des modifications importantes et doit pouvoir démontrer, sur demande, qu'il l'a respectée. Le rapport annuel « top 5 » a été supprimé. Une instruction spécifique du client prime, mais le PSI l'avertit qu'elle peut l'empêcher d'appliquer sa politique ; il ne doit pas l'inciter à en donner.",
+    "Les ordres sont traités de façon rapide et équitable ; un ordre limité sur actions non exécuté immédiatement est rendu public, sauf instruction contraire ; les ordres groupés sont répartis selon une politique préétablie. Le **front running** est interdit. En gré à gré, le PSI vérifie le caractère équitable du prix. Le **paiement pour flux d'ordres** (PFOF) est interdit dans l'Union depuis la fin de la période transitoire, le 30 juin 2026. Une contrepartie éligible peut demander à être traitée comme client pour bénéficier de la meilleure exécution."
+   ],
+   "a_retenir": [
+    "Exécutant : best execution ; transmetteur ou gérant : best selection.",
+    "Client de détail : coût total.",
+    "Politique d'exécution : consentement ; hors plateforme : consentement exprès.",
+    "Réexamen annuel, démonstration sur demande ; top 5 supprimé.",
+    "PFOF interdit depuis le 30/06/2026."
+   ]
+  },
+  "6.5": {
+   "essentiel": [
+    "Le client est informé de tous les **coûts et charges** : coûts du service (courtage, droits de garde, frais de tenue de compte, frais de gestion sous mandat), coûts des instruments (frais courants des OPC, coûts de structuration) et paiements de tiers, présentés de façon agrégée, en montant et en pourcentage. Le DIC PRIIPs distingue coûts ponctuels (entrée, sortie), récurrents (gestion, transaction) et accessoires (commission de surperformance).",
+    "Quelques mécanismes à savoir calculer : les **frais d'entrée** sont prélevés sur le montant versé et pèsent immédiatement sur la performance (après 3 % de frais, il faut environ 3,1 % de hausse pour revenir au capital) ; les frais affichés sont des maxima, souvent négociables. Les **frais de sortie** sont retranchés du montant racheté. Les **frais de gestion** sont prélevés sur l'actif et réduisent la valeur liquidative. Les effets des frais successifs se composent (multiplier les coefficients). Pour un courtage, on applique le minimum par ordre s'il est supérieur au pourcentage. La commission de mouvement est liée aux transactions du portefeuille ; les commissions de surperformance sont encadrées par l'ESMA. Les frais de transfert d'un PEA sont plafonnés à 15 € par ligne cotée (150 € au total) et 50 € par ligne non cotée."
+   ],
+   "a_retenir": [
+    "Coûts : service + instruments + paiements de tiers, en € et en %.",
+    "Frais successifs : se composent.",
+    "Courtage : appliquer le minimum par ordre.",
+    "Transfert de PEA : 15 € par ligne cotée, plafond de 150 €."
+   ]
+  },
+  "6.6": {
+   "essentiel": [
+    "Le contrat de services d'investissement suppose la **capacité** du client. Le **mineur** est représenté par ses parents (administration légale) ; les actes graves supposent l'autorisation du juge. Le majeur protégé peut être sous **sauvegarde de justice** (il conserve sa capacité, mais ses actes excessifs sont contestables), sous **curatelle** (il est assisté pour les actes de disposition) ou sous **tutelle** (il est représenté). Le **mandat de protection future** organise à l'avance la protection.",
+    "Le **mandataire** agit au nom et pour le compte du titulaire, dans les limites de la procuration ; le mandat prend fin notamment par la révocation ou le décès. Au décès d'un cotitulaire, le **compte joint** continue en principe de fonctionner avec le survivant. En cas de **démembrement**, l'usufruitier perçoit les revenus et le nu-propriétaire dispose du bien."
+   ],
+   "a_retenir": [
+    "Sauvegarde : capacité conservée. Curatelle : assistance. Tutelle : représentation.",
+    "Mineur : administration légale ; actes graves sous contrôle du juge.",
+    "Mandat : fin par révocation ou décès."
+   ]
+  },
+  "6.7": {
+   "essentiel": [
+    "Le particulier **surendetté** saisit la commission de surendettement de la Banque de France. Si son dossier est recevable, il est inscrit au FICP (7 ans au plus) et bénéficie de la suspension des poursuites. Les issues possibles sont un plan conventionnel, des mesures imposées ou, si la situation est irrémédiablement compromise, une procédure de rétablissement personnel, avec ou sans liquidation judiciaire.",
+    "Pour les entrepreneurs et les sociétés, les **procédures collectives** sont la sauvegarde (avant la cessation des paiements), le redressement judiciaire (cessation des paiements, poursuite de l'activité) et la liquidation judiciaire (cessation de l'activité, réalisation de l'actif). Le jugement d'ouverture arrête les poursuites individuelles et interdit de payer les créances antérieures ; les créanciers déclarent leurs créances dans les 2 mois de la publication au BODACC."
+   ],
+   "a_retenir": [
+    "Surendettement : Banque de France, FICP jusqu'à 7 ans.",
+    "Sauvegarde avant cessation des paiements ; redressement ; liquidation.",
+    "Déclaration de créances : 2 mois après le BODACC."
+   ]
+  },
+  "6.8": {
+   "essentiel": [
+    "Le **Fonds de garantie des dépôts et de résolution** (FGDR) indemnise les clients d'un établissement défaillant : **100 000 €** par déposant et par établissement pour les dépôts (plusieurs marques d'un même établissement ne donnent droit qu'à un plafond), plus un plafond distinct de 100 000 € pour les livrets A, LDDS et LEP ; jusqu'à 500 000 € supplémentaires pendant 3 mois pour certains dépôts exceptionnels (vente d'un logement, héritage). L'indemnisation des dépôts intervient sous 7 jours ouvrables. La quote-part de chaque cotitulaire d'un compte joint s'ajoute à ses dépôts personnels. La **garantie des titres** couvre jusqu'à 70 000 € l'impossibilité de restituer les titres, pas les pertes de marché. Le FGAP garantit les contrats d'assurance vie à hauteur de 70 000 € par assuré et par assureur.",
+    "Le PSI protège les avoirs de ses clients : **ségrégation** des fonds et des titres (comptes séparés, protégés en cas de faillite), interdiction d'utiliser les instruments des clients pour compte propre ou de les prêter sans leur consentement exprès et préalable. Les contrats de garantie financière avec transfert de propriété sont exclus avec les clients de détail. La protection d'ensemble s'appuie aussi sur le droit de la consommation et le contrôle de la DGCCRF."
+   ],
+   "a_retenir": [
+    "FGDR : 100 000 € de dépôts + 100 000 € pour livrets réglementés ; 70 000 € pour les titres.",
+    "Dépôts exceptionnels : jusqu'à 500 000 € pendant 3 mois.",
+    "Indemnisation : 7 jours ouvrables.",
+    "FGAP : 70 000 € par assuré et par assureur.",
+    "Prêt des titres des clients : consentement exprès et préalable."
+   ]
+  },
+  "6.9": {
+   "essentiel": [
+    "L'**intervention sur les produits** permet à l'ESMA (de façon temporaire) ou à une autorité nationale comme l'AMF (de façon permanente) d'interdire ou de restreindre la commercialisation de produits dangereux pour les investisseurs. Les **options binaires** sont interdites aux clients non professionnels.",
+    "Les **CFD** sont encadrés pour les clients non professionnels : effet de levier plafonné de 30:1 (devises majeures) à 2:1 (crypto-actifs), liquidation des positions lorsque la marge tombe à 50 % de la marge initiale, protection contre le solde négatif, interdiction des incitations commerciales et avertissement indiquant le pourcentage de comptes de particuliers perdants. L'AMF publie des **listes noires** de sites non autorisés et invite à vérifier l'agrément des intermédiaires."
+   ],
+   "a_retenir": [
+    "Intervention : ESMA temporaire, AMF permanente.",
+    "CFD : levier de 30:1 à 2:1, clôture à 50 %, pas de solde négatif, avertissement.",
+    "Options binaires interdites aux particuliers."
    ]
   }
  }
