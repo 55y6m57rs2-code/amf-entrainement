@@ -38031,7 +38031,7 @@
    "difficulte": 3,
    "enonce": "Un analyste doit être consulté sur une opération confidentielle. Comment l'appelle-t-on et que doit-on faire ?",
    "propositions": [
-    "Un franchissement, encadré",
+    "Un franchissement du mur, encadré",
     "Une recommandation publique",
     "Une fuite, à taire",
     "Un abus de marché autorisé"
@@ -38326,23 +38326,23 @@
    "sous_theme": "Démarchage et horaires",
    "type": "definition",
    "difficulte": 2,
-   "enonce": "Un démarcheur se rend au domicile d'un prospect sans rendez-vous à 23 h. Que prévoit la réglementation ?",
+   "enonce": "Que doit faire un démarcheur bancaire et financier dès le début du contact avec un prospect ?",
    "propositions": [
-    "Il n'est permis qu'à 23 h",
-    "Le démarchage est encadré",
-    "Il est obligatoire",
-    "Rien n'est prévu"
+    "Faire souscrire le jour même",
+    "Indiquer son identité et pour qui il agit",
+    "Remettre le DIC après la signature",
+    "Ne donner que son prénom"
    ],
    "bonne_reponse": 1,
-   "explication": "Le démarchage bancaire et financier est soumis à des règles strictes : carte de démarcheur, information sur l'identité, respect de la vie privée, délais de réflexion ou de rétractation.",
+   "explication": "Le démarcheur communique son nom, son adresse professionnelle, le nom de la personne pour le compte de laquelle il agit et son numéro d'enregistrement, avant de recueillir la situation du prospect.",
    "pourquoi_faux": [
-    "Sans rapport.",
+    "Des délais de réflexion ou de rétractation s'appliquent.",
     "",
-    "Sans rapport.",
-    "Il est encadré."
+    "Le DIC est remis avant la souscription.",
+    "Il doit s'identifier pleinement."
    ],
-   "rappel_cours": "Démarchage : activité encadrée.",
-   "source": "C. mon. fin., art. L. 341-1 et suivants",
+   "rappel_cours": "Démarchage : identification complète dès le contact.",
+   "source": "C. mon. fin., art. L. 341-11 et L. 341-12",
    "a_verifier": false
   },
   {
@@ -38357,7 +38357,7 @@
    "propositions": [
     "Seulement par une banque",
     "Non, jamais",
-    "Oui, avec une carte",
+    "Oui, dans le cadre du démarchage",
     "Oui, sans aucune formalité"
    ],
    "bonne_reponse": 2,
@@ -40297,7 +40297,7 @@
    "sous_theme": "Contribution sociale sur l'IS",
    "type": "chiffre",
    "difficulte": 3,
-   "enonce": "Quelle contribution sociale s'ajoute à l'IS des grandes entreprises ?",
+   "enonce": "Quelle contribution sociale sur l'IS s'ajoute, au-delà d'un abattement de 763 000 € d'impôt, à l'IS des grandes entreprises ?",
    "propositions": [
     "3,3 % de l'IS",
     "10 % du chiffre d'affaires",
