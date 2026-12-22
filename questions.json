@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-11"
+  "lot": "theme-6"
  },
  "questions": [
   {
@@ -27003,6 +27003,789 @@
    ],
    "rappel_cours": "Fait nouveau : supplément au prospectus, droit de rétractation.",
    "source": "Règlement (UE) 2017/1129, art. 23",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-191",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Option professionnel : critères",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Pour être traité comme client professionnel sur option, un client non professionnel doit remplir au moins combien des trois critères quantitatifs prévus par MIF 2 ?",
+   "propositions": [
+    "Deux critères sur trois",
+    "Les trois critères cumulativement",
+    "Un seul critère, au choix du client",
+    "Aucun, une simple demande écrite suffit"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'annexe II de MIF 2 exige qu'au moins deux des trois critères soient remplis : volume de transactions significatives, taille du portefeuille, expérience professionnelle dans le secteur financier. Le PSI apprécie en outre la compétence du client.",
+   "pourquoi_faux": [
+    "",
+    "Le cumul des trois n'est pas exigé.",
+    "Un seul critère ne suffit pas.",
+    "La demande écrite est nécessaire mais ne suffit pas : le PSI vérifie aussi les critères."
+   ],
+   "rappel_cours": "Option professionnel : 2 critères sur 3 + demande écrite + avertissement.",
+   "source": "Directive 2014/65/UE, annexe II, section II.1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-192",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Option professionnel : portefeuille",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Parmi les critères permettant à un particulier d'opter pour le statut de client professionnel, quel est le seuil relatif à la taille de son portefeuille d'instruments financiers (dépôts compris) ?",
+   "propositions": [
+    "Plus de 100 000 €",
+    "Plus de 1 000 000 €",
+    "Plus de 250 000 €",
+    "Plus de 500 000 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le portefeuille, défini comme les dépôts en espèces et les instruments financiers, doit dépasser 500 000 €.",
+   "pourquoi_faux": [
+    "100 000 € est le seuil de souscription de certains fonds professionnels.",
+    "1 M€ n'est pas le seuil de MIF 2.",
+    "250 000 € n'est pas le seuil retenu.",
+    ""
+   ],
+   "rappel_cours": "Portefeuille > 500 000 € (espèces + instruments).",
+   "source": "Directive 2014/65/UE, annexe II, section II.1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-193",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Option professionnel : transactions",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Le critère d'activité retenu pour l'option « client professionnel » porte sur des transactions d'une taille significative réalisées sur le marché concerné. À quelle fréquence moyenne ?",
+   "propositions": [
+    "5 par mois en moyenne sur les six derniers mois",
+    "20 par an sur les deux années précédentes",
+    "10 par trimestre sur les quatre trimestres précédents",
+    "1 par semaine en moyenne sur les douze derniers mois"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le client doit avoir effectué en moyenne 10 transactions d'une taille significative par trimestre au cours des quatre trimestres précédents.",
+   "pourquoi_faux": [
+    "Ce n'est pas la fréquence retenue par MIF 2.",
+    "Ce n'est pas la fréquence retenue par MIF 2.",
+    "",
+    "Ce n'est pas la fréquence retenue par MIF 2."
+   ],
+   "rappel_cours": "10 transactions significatives par trimestre, sur 4 trimestres.",
+   "source": "Directive 2014/65/UE, annexe II, section II.1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-194",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Option professionnel : expérience",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel est le troisième critère, à côté de l'activité de transaction et de la taille du portefeuille, qui permet à un particulier d'opter pour le statut de client professionnel ?",
+   "propositions": [
+    "Un an au moins dans le secteur financier, à un poste exigeant de connaître ces produits",
+    "Être titulaire d'un diplôme d'études supérieures en économie, en gestion ou en finance de marché",
+    "Avoir détenu un compte-titres pendant au moins cinq années consécutives",
+    "Avoir réussi l'examen de la certification professionnelle de l'AMF depuis moins de trois ans"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le troisième critère est l'expérience professionnelle : avoir travaillé au moins un an dans le secteur financier, à une position requérant une connaissance des transactions ou services envisagés.",
+   "pourquoi_faux": [
+    "",
+    "Un diplôme n'est pas un critère de MIF 2.",
+    "L'ancienneté d'un compte-titres n'est pas un critère.",
+    "La certification AMF n'est pas un critère de catégorisation."
+   ],
+   "rappel_cours": "Expérience : 1 an dans le secteur financier, poste pertinent.",
+   "source": "Directive 2014/65/UE, annexe II, section II.1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-195",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Option professionnel : portée",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un particulier remplit les critères pour devenir client professionnel sur option. L'option vaut-elle nécessairement pour tous les services et produits ?",
+   "propositions": [
+    "Oui, sauf pour les produits dérivés, toujours exclus de l'option",
+    "Non, elle peut ne viser que certains services, opérations ou produits",
+    "Oui, la catégorie s'applique toujours à l'ensemble de la relation avec le PSI",
+    "Non, elle ne peut porter que sur un seul produit, désigné dans la demande écrite"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'option peut être exercée de façon globale ou pour un ou plusieurs services, transactions ou types de transactions ou de produits. Un client peut ainsi être professionnel pour certains produits et non professionnel pour d'autres.",
+   "pourquoi_faux": [
+    "Aucune exclusion générale des dérivés n'est prévue.",
+    "",
+    "MIF 2 permet une catégorisation par service ou par produit.",
+    "L'option n'est pas limitée à un seul produit."
+   ],
+   "rappel_cours": "Catégorisation possible service par service ou produit par produit.",
+   "source": "Directive 2014/65/UE, annexe II, section II.2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-196",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Personne physique professionnelle",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un particulier très fortuné peut-il être client professionnel par nature au sens de MIF 2 ?",
+   "propositions": [
+    "Oui, s'il remplit deux des trois seuils de bilan, CA et capitaux propres",
+    "Oui, s'il exerce une profession réglementée dans le domaine du droit",
+    "Non, une personne physique ne peut être professionnelle que sur option",
+    "Oui, dès lors que son patrimoine financier dépasse 500 000 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les clients professionnels par nature sont des entités (établissements financiers, grandes entreprises, États, institutions…). Une personne physique ne peut devenir professionnelle que sur option, en remplissant les critères requis.",
+   "pourquoi_faux": [
+    "Ces seuils concernent les grandes entreprises.",
+    "La profession exercée ne suffit pas.",
+    "",
+    "500 000 € est un critère de l'option, pas de la catégorie par nature."
+   ],
+   "rappel_cours": "Particulier = professionnel seulement sur option.",
+   "source": "Directive 2014/65/UE, annexe II, section I",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-197",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Seuils des grandes entreprises",
+   "type": "calcul",
+   "difficulte": 2,
+   "enonce": "Une société affiche un total de bilan de 25 M€, un chiffre d'affaires de 30 M€ et des capitaux propres de 1,5 M€. Sans option de sa part, quelle est sa catégorie MIF 2 ?",
+   "propositions": [
+    "Contrepartie éligible, ses trois montants dépassant 1 M€",
+    "Client professionnel par nature, deux seuils sur trois étant atteints",
+    "Client professionnel par nature, son bilan dépassant 20 M€",
+    "Client non professionnel, un seul des trois seuils étant atteint"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Il faut atteindre deux des trois seuils : 20 M€ de bilan, 40 M€ de chiffre d'affaires, 2 M€ de capitaux propres. Ici seul le bilan dépasse le seuil : la société est non professionnelle, sauf option.",
+   "pourquoi_faux": [
+    "Les contreparties éligibles sont définies autrement.",
+    "Seul le seuil de bilan (20 M€) est atteint : CA < 40 M€ et capitaux propres < 2 M€.",
+    "Un seul seuil atteint ne suffit pas.",
+    ""
+   ],
+   "rappel_cours": "Grande entreprise : 2 seuils sur 3 (20 M€, 40 M€, 2 M€).",
+   "source": "Directive 2014/65/UE, annexe II, section I.2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-198",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Contrepartie éligible sur demande",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une grande entreprise, cliente professionnelle par nature, souhaite être traitée comme contrepartie éligible. Que doit obtenir le PSI ?",
+   "propositions": [
+    "Une autorisation préalable de l'AMF pour ce changement de catégorie",
+    "Sa confirmation expresse qu'elle accepte d'être traitée ainsi",
+    "Rien, ce traitement est automatique pour les grandes entreprises",
+    "Un avis favorable du commissaire aux comptes de l'entreprise"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Une entreprise qui n'est pas contrepartie éligible par nature peut être traitée comme telle si elle le confirme expressément, de façon générale ou pour chaque transaction.",
+   "pourquoi_faux": [
+    "Aucune autorisation de l'AMF n'est requise.",
+    "",
+    "Le traitement en contrepartie éligible n'est pas automatique pour ces entreprises.",
+    "Le commissaire aux comptes n'intervient pas."
+   ],
+   "rappel_cours": "Contrepartie éligible sur demande : confirmation expresse.",
+   "source": "Directive 2014/65/UE, art. 30 § 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-199",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Devoir du client professionnel",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client professionnel voit sa situation changer d'une façon qui pourrait modifier sa catégorie. Selon MIF 2, à qui revient-il d'en informer le PSI ?",
+   "propositions": [
+    "Au client professionnel lui-même",
+    "À l'AMF, qui en informe ensuite le PSI",
+    "Au PSI, qui doit le vérifier chaque mois",
+    "Au commissaire aux comptes du client"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les clients professionnels sont responsables d'informer le PSI de tout changement susceptible de modifier leur catégorie. Si le PSI constate que le client ne remplit plus les conditions, il prend les mesures appropriées.",
+   "pourquoi_faux": [
+    "",
+    "L'AMF n'intervient pas dans la catégorisation.",
+    "Le PSI n'a pas d'obligation de vérification mensuelle.",
+    "Le commissaire aux comptes n'a pas ce rôle."
+   ],
+   "rappel_cours": "Le client professionnel signale lui-même les changements de sa situation.",
+   "source": "Directive 2014/65/UE, annexe II, section II.2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-200",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Évaluation périodique de l'adéquation",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Un PSI s'est engagé à évaluer périodiquement l'adéquation des investissements recommandés à son client. À quelle fréquence minimale doit-il lui adresser un rapport périodique ?",
+   "propositions": [
+    "Une fois par trimestre",
+    "Une fois par mois",
+    "Une fois par an",
+    "Une fois tous les deux ans"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Lorsque le PSI fournit une évaluation périodique de l'adéquation, le rapport périodique est fourni au moins une fois par an ; il peut se limiter aux changements intervenus.",
+   "pourquoi_faux": [
+    "Le trimestre est la fréquence minimale du relevé en gestion de portefeuille.",
+    "Aucune fréquence mensuelle n'est imposée.",
+    "",
+    "Deux ans est trop long."
+   ],
+   "rappel_cours": "Évaluation périodique de l'adéquation : rapport au moins annuel.",
+   "source": "Directive 2014/65/UE, art. 25 § 6 ; règlement délégué (UE) 2017/565, art. 54 § 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-201",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Connaissances et expérience",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Parmi ces informations recueillies auprès d'un client, laquelle ne relève pas de ses connaissances et de son expérience ?",
+   "propositions": [
+    "Son niveau d'études et sa profession",
+    "Le montant de ses revenus réguliers",
+    "La nature et la fréquence de ses opérations passées",
+    "Les types d'instruments financiers qu'il connaît"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les revenus réguliers relèvent de la situation financière. Les connaissances et l'expérience portent sur les services et instruments connus, la nature, le volume et la fréquence des opérations passées, le niveau d'études et la profession.",
+   "pourquoi_faux": [
+    "Elle en relève.",
+    "",
+    "Elle en relève.",
+    "Elle en relève."
+   ],
+   "rappel_cours": "Revenus = situation financière ; études, opérations passées = connaissances et expérience.",
+   "source": "Règlement délégué (UE) 2017/565, art. 55",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-202",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Situation financière",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Lequel de ces éléments fait partie de la situation financière du client, au sens de l'évaluation de l'adéquation ?",
+   "propositions": [
+    "Son horizon de placement",
+    "Ses engagements financiers réguliers",
+    "Les produits complexes qu'il connaît",
+    "Sa préférence pour les fonds labellisés"
+   ],
+   "bonne_reponse": 1,
+   "explication": "La situation financière comprend la source et le montant des revenus réguliers, les actifs (liquidités, placements, immobilier) et les engagements financiers réguliers. Elle inclut la capacité à subir des pertes.",
+   "pourquoi_faux": [
+    "L'horizon relève des objectifs.",
+    "",
+    "C'est une question de connaissances.",
+    "Les préférences de durabilité relèvent des objectifs."
+   ],
+   "rappel_cours": "Situation financière : revenus, actifs, engagements réguliers, capacité à subir des pertes.",
+   "source": "Règlement délégué (UE) 2017/565, art. 54 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-203",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Comptes joints",
+   "type": "mise_en_situation",
+   "difficulte": 3,
+   "enonce": "Un couple ouvre un compte-titres joint et demande un conseil. Les deux époux ont des connaissances financières très différentes. Que recommandent les orientations de l'ESMA ?",
+   "propositions": [
+    "Évaluer uniquement le premier titulaire inscrit sur la convention de compte",
+    "Une politique fixant à l'avance qui est évalué ; à défaut, l'approche la plus prudente",
+    "Laisser le couple désigner librement à chaque opération celui qui est évalué",
+    "Faire la moyenne des connaissances et des situations financières des deux titulaires du compte"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PSI dispose d'une politique qui détermine, pour les groupes de clients et les comptes joints, qui fait l'objet de l'évaluation et comment elle est réalisée. À défaut d'accord, il retient l'approche la plus prudente.",
+   "pourquoi_faux": [
+    "Le choix du titulaire évalué ne dépend pas de l'ordre d'inscription.",
+    "",
+    "Le choix ne peut pas varier à chaque opération selon la convenance du client.",
+    "Une moyenne n'est pas prévue."
+   ],
+   "rappel_cours": "Compte joint : politique préétablie, approche la plus prudente.",
+   "source": "ESMA, orientations sur l'adéquation (ESMA35-43-3172), orientation 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-204",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Liquidité et horizon",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "M. Garnier aura besoin de son épargne dans deux ans pour un achat immobilier. Le conseiller envisage un fonds de capital investissement bloqué huit ans. Que penser de cette recommandation ?",
+   "propositions": [
+    "Elle est adaptée si le client signe une décharge de responsabilité",
+    "Elle est adaptée si le fonds présente un indicateur de risque faible",
+    "Elle est inadaptée : le produit est trop illiquide pour son horizon",
+    "Elle est adaptée dès lors que le fonds est agréé par l'AMF et diversifié"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'adéquation tient compte de l'horizon et des besoins de liquidité du client. Un produit bloqué huit ans ne convient pas à un besoin de fonds dans deux ans.",
+   "pourquoi_faux": [
+    "Une décharge ne rend pas adaptée une recommandation inadaptée.",
+    "Un risque faible ne compense pas l'illiquidité.",
+    "",
+    "L'agrément ne dit rien de l'adéquation."
+   ],
+   "rappel_cours": "Adéquation : horizon et besoins de liquidité du client.",
+   "source": "Règlement délégué (UE) 2017/565, art. 54 § 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-205",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Exécution simple : avertissement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Dans le cadre de l'exécution simple, comment le client est-il informé que le PSI ne vérifie pas le caractère approprié du service ou de l'instrument ?",
+   "propositions": [
+    "Par un rapport d'adéquation remis avant chaque ordre transmis",
+    "Il n'en est pas informé, l'exécution simple étant implicite",
+    "Par un avertissement, qui peut être fourni sous une forme normalisée",
+    "Par un courrier recommandé avec accusé de réception à chaque ordre"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le client est clairement informé que le PSI n'est pas tenu d'évaluer le caractère approprié et qu'il ne bénéficie donc pas de la protection correspondante. Cet avertissement peut être normalisé.",
+   "pourquoi_faux": [
+    "Il n'y a pas de rapport d'adéquation sans conseil.",
+    "L'information du client est une condition de l'exécution simple.",
+    "",
+    "Aucun courrier recommandé n'est exigé."
+   ],
+   "rappel_cours": "Exécution simple : avertissement au client, format normalisé possible.",
+   "source": "Directive 2014/65/UE, art. 25 § 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-206",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Préférences de durabilité : ordre de l'évaluation",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Selon l'ESMA, dans quel ordre le conseiller prend-il en compte les préférences de durabilité du client ?",
+   "propositions": [
+    "D'abord les préférences de durabilité, puis les autres critères d'adéquation",
+    "Au choix du conseiller, l'ordre étant sans incidence sur la recommandation",
+    "D'abord les critères classiques d'adéquation, puis les préférences de durabilité",
+    "Les préférences de durabilité seules, si le client les juge prioritaires"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le PSI identifie d'abord les produits adaptés au regard des connaissances, de la situation financière et des autres objectifs, puis, parmi eux, ceux qui répondent aux préférences de durabilité.",
+   "pourquoi_faux": [
+    "Les préférences ne passent pas avant les critères classiques.",
+    "L'ESMA prévoit un ordre précis.",
+    "",
+    "Elles ne remplacent jamais les autres critères."
+   ],
+   "rappel_cours": "Durabilité : évaluée en second, parmi les produits déjà adaptés.",
+   "source": "ESMA, orientations sur l'adéquation (ESMA35-43-3172), orientation 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-207",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Client sans préférence de durabilité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client indique ne pas avoir de préférence en matière de durabilité. Que peut lui recommander le conseiller ?",
+   "propositions": [
+    "Uniquement des produits classés article 8 ou article 9 au sens de SFDR",
+    "Uniquement des produits classés article 6 au sens de SFDR",
+    "Aucun produit tant que le client n'a pas exprimé de préférence",
+    "Des produits, qu'ils aient ou non des caractéristiques de durabilité"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un client sans préférence est considéré comme « neutre » : le PSI peut lui recommander des produits avec ou sans caractéristiques de durabilité.",
+   "pourquoi_faux": [
+    "Le client n'a exprimé aucune préférence pour ces produits.",
+    "Le conseiller n'est pas limité aux produits article 6.",
+    "L'absence de préférence n'empêche pas de conseiller.",
+    ""
+   ],
+   "rappel_cours": "Client sans préférence : produits avec ou sans durabilité.",
+   "source": "ESMA, orientations sur l'adéquation (ESMA35-43-3172)",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-208",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Objectif de préservation du capital",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Une cliente souhaite avant tout préserver son capital sur trois ans et accepte un rendement modeste. Lequel de ces produits est le plus cohérent avec son objectif ?",
+   "propositions": [
+    "Des warrants sur indice",
+    "Un fonds à effet de levier",
+    "Un fonds d'actions émergentes",
+    "Un fonds monétaire"
+   ],
+   "bonne_reponse": 3,
+   "explication": "L'objectif de préservation du capital oriente vers des produits peu volatils et liquides. Les autres produits exposent à des pertes importantes, voire totales.",
+   "pourquoi_faux": [
+    "Risque de perte totale de la prime.",
+    "Le levier amplifie les pertes.",
+    "Volatilité trop élevée pour un objectif de préservation.",
+    ""
+   ],
+   "rappel_cours": "Objectif de préservation du capital → produits peu volatils.",
+   "source": "Règlement délégué (UE) 2017/565, art. 54",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-209",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Marché cible et adéquation",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un produit est conçu pour un marché cible auquel le client appartient. Le conseiller peut-il en déduire que le produit lui est adapté ?",
+   "propositions": [
+    "Non, il doit toujours évaluer l'adéquation à sa situation propre",
+    "Oui, l'appartenance au marché cible vaut évaluation de l'adéquation",
+    "Oui, si le client est classé comme non professionnel et averti des risques",
+    "Oui, si le produit est distribué par le producteur lui-même"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le marché cible est défini pour un groupe de clients. L'adéquation est une évaluation individuelle, qui tient compte notamment du portefeuille et de la situation du client.",
+   "pourquoi_faux": [
+    "",
+    "Le marché cible ne remplace pas l'évaluation individuelle.",
+    "La catégorie du client ne dispense pas de l'évaluation.",
+    "La qualité du distributeur ne change rien."
+   ],
+   "rappel_cours": "Marché cible (groupe de clients) ≠ adéquation (client individuel).",
+   "source": "Directive 2014/65/UE, art. 24 et 25",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-210",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Conseil sur un produit simple",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un conseiller recommande des actions cotées, instrument non complexe, à un client de détail. Doit-il évaluer l'adéquation ?",
+   "propositions": [
+    "Non, si le client a déjà détenu des actions cotées par le passé",
+    "Non, il suffit d'évaluer le caractère approprié",
+    "Non, les instruments non complexes en sont dispensés",
+    "Oui, tout conseil impose d'évaluer l'adéquation"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le conseil en investissement impose toujours une évaluation de l'adéquation, quelle que soit la complexité du produit recommandé.",
+   "pourquoi_faux": [
+    "L'expérience du client ne dispense pas de l'évaluation.",
+    "Le caractère approprié s'applique aux services autres que le conseil et la gestion.",
+    "La dispense pour instruments non complexes concerne l'exécution simple, pas le conseil.",
+    ""
+   ],
+   "rappel_cours": "Conseil = adéquation, même pour un produit simple.",
+   "source": "Directive 2014/65/UE, art. 25 § 2",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-211",
+   "theme": 6,
+   "paragraphe": "6.1.1",
+   "categorie": "A",
+   "sous_theme": "Mise à jour des informations",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Selon les orientations de l'ESMA, de quoi dépend notamment la fréquence de mise à jour des informations recueillies sur le client ?",
+   "propositions": [
+    "De sa catégorie : seuls les clients professionnels sont mis à jour",
+    "De son profil de risque : plus il est élevé, plus la mise à jour est fréquente",
+    "Du montant de ses avoirs : la mise à jour n'est exigée qu'au-delà de 100 000 €",
+    "De son ancienneté : les clients anciens ne sont mis à jour qu'à leur demande"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le PSI définit une procédure de mise à jour, dont la fréquence peut varier selon le profil de risque du client et le type d'instruments recommandés.",
+   "pourquoi_faux": [
+    "Tous les clients concernés sont mis à jour.",
+    "",
+    "Aucun seuil de montant n'est fixé.",
+    "L'ancienneté ne dispense pas de mise à jour."
+   ],
+   "rappel_cours": "Mise à jour : fréquence selon le profil de risque.",
+   "source": "ESMA, orientations sur l'adéquation (ESMA35-43-3172), orientation 6",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-212",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "Enregistrements : durée prolongée",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Les enregistrements des conversations relatives aux ordres sont conservés au moins 5 ans. Jusqu'à combien d'années l'autorité compétente peut-elle demander qu'ils soient conservés ?",
+   "propositions": [
+    "7 ans",
+    "6 ans",
+    "10 ans",
+    "15 ans"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les enregistrements sont conservés 5 ans et, lorsque l'autorité compétente le demande, jusqu'à 7 ans.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas la durée maximale prévue.",
+    "10 ans n'est pas prévu par MIF 2.",
+    "15 ans n'est pas prévu."
+   ],
+   "rappel_cours": "Enregistrements : 5 ans, jusqu'à 7 ans sur demande de l'autorité.",
+   "source": "Directive 2014/65/UE, art. 16 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-213",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "Enregistrements : accès du client",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client demande une copie de l'enregistrement de la conversation au cours de laquelle il a passé un ordre. Que prévoit MIF 2 ?",
+   "propositions": [
+    "Il ne peut pas l'obtenir, l'enregistrement étant réservé à l'AMF",
+    "Il ne peut l'obtenir que sur décision d'un juge",
+    "Il peut l'obtenir uniquement si l'ordre a été exécuté",
+    "L'enregistrement lui est fourni sur demande"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les enregistrements des communications avec le client sont mis à sa disposition s'il en fait la demande, pendant la durée de conservation.",
+   "pourquoi_faux": [
+    "L'enregistrement n'est pas réservé aux autorités.",
+    "Aucune décision judiciaire n'est exigée.",
+    "Le droit d'accès ne dépend pas de l'exécution de l'ordre.",
+    ""
+   ],
+   "rappel_cours": "Enregistrements : fournis au client sur demande.",
+   "source": "Directive 2014/65/UE, art. 16 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-214",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "Ordres en face à face",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client passe un ordre lors d'un rendez-vous en agence. Comment le PSI en garde-t-il la trace ?",
+   "propositions": [
+    "Il consigne l'entretien sur un support durable, par exemple un compte rendu écrit",
+    "Il doit le faire confirmer par un notaire dans les 48 heures",
+    "Il doit obligatoirement filmer l'entretien avec l'accord du client",
+    "Il n'a rien à conserver, seules les conversations téléphoniques sont concernées"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les ordres reçus par d'autres canaux que le téléphone ou l'écrit électronique sont consignés sur un support durable ; les entretiens en face à face peuvent l'être par un compte rendu ou des notes écrites.",
+   "pourquoi_faux": [
+    "",
+    "Aucune intervention d'un notaire n'est prévue.",
+    "Aucun enregistrement vidéo n'est exigé.",
+    "Les ordres passés en face à face doivent aussi être tracés."
+   ],
+   "rappel_cours": "Face à face : compte rendu écrit sur support durable.",
+   "source": "Directive 2014/65/UE, art. 16 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-215",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "Équipements personnels",
+   "type": "piege",
+   "difficulte": 3,
+   "enonce": "Un conseiller souhaite échanger avec ses clients sur les ordres via la messagerie de son téléphone personnel, que l'établissement ne peut pas enregistrer. Que prévoit la réglementation ?",
+   "propositions": [
+    "Le PSI peut l'autoriser si le client y consent par écrit",
+    "Le PSI peut l'autoriser pour les clients professionnels uniquement",
+    "Le PSI peut l'autoriser si le conseiller conserve lui-même les messages",
+    "Le PSI doit l'interdire, faute de pouvoir enregistrer ces échanges"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le PSI prend toutes les mesures raisonnables pour empêcher ses collaborateurs d'utiliser des équipements privés pour ces communications lorsqu'il ne peut pas les enregistrer ou les copier.",
+   "pourquoi_faux": [
+    "Le consentement du client ne lève pas l'obligation d'enregistrement.",
+    "L'obligation vaut pour tous les clients.",
+    "La conservation par le conseiller ne suffit pas.",
+    ""
+   ],
+   "rappel_cours": "Équipement privé non enregistrable : interdit pour les échanges liés aux ordres.",
+   "source": "Règlement délégué (UE) 2017/565, art. 76 § 1",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-216",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "Communications électroniques",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "L'obligation d'enregistrement des communications relatives aux transactions s'applique-t-elle aux échanges par courriel et messagerie instantanée ?",
+   "propositions": [
+    "Oui, elle vise le téléphone comme les échanges électroniques",
+    "Non, elle ne vise que les ordres passés en agence",
+    "Oui, mais seulement pour les échanges avec les clients professionnels",
+    "Non, elle ne vise que les conversations téléphoniques"
+   ],
+   "bonne_reponse": 0,
+   "explication": "MIF 2 impose l'enregistrement des conversations téléphoniques et des communications électroniques qui donnent lieu ou sont susceptibles de donner lieu à des transactions.",
+   "pourquoi_faux": [
+    "",
+    "Les ordres en agence relèvent d'un autre dispositif.",
+    "L'obligation concerne tous les clients.",
+    "Les communications électroniques sont aussi visées."
+   ],
+   "rappel_cours": "Enregistrement : téléphone + communications électroniques.",
+   "source": "Directive 2014/65/UE, art. 16 § 7",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-217",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "RGPD : portabilité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client invoque son droit à la portabilité de ses données personnelles. Que peut-il obtenir ?",
+   "propositions": [
+    "Ses données, dans un format structuré et lisible par machine",
+    "La correction des données inexactes ou incomplètes le concernant",
+    "L'arrêt de toute prospection commerciale à son égard",
+    "La suppression immédiate de toutes ses données, sans exception"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Le droit à la portabilité permet de recevoir les données fournies dans un format structuré, couramment utilisé et lisible par machine, et de les transmettre à un autre responsable de traitement.",
+   "pourquoi_faux": [
+    "",
+    "C'est le droit de rectification.",
+    "C'est le droit d'opposition à la prospection.",
+    "C'est le droit à l'effacement, avec des limites."
+   ],
+   "rappel_cours": "Portabilité : format structuré, lisible par machine.",
+   "source": "Règlement (UE) 2016/679 (RGPD), art. 20",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-218",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "RGPD : prospection",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client s'oppose à recevoir de la prospection commerciale de sa banque. Doit-il justifier sa demande ?",
+   "propositions": [
+    "Oui, il doit invoquer un motif légitime tenant à sa situation",
+    "Non, il peut s'y opposer à tout moment, sans motif",
+    "Non, mais l'opposition ne prend effet qu'au renouvellement du contrat",
+    "Oui, et la banque dispose de trois mois pour statuer"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'opposition au traitement à des fins de prospection est un droit absolu : la personne peut l'exercer à tout moment, sans justification.",
+   "pourquoi_faux": [
+    "Aucun motif n'est exigé pour la prospection.",
+    "",
+    "L'opposition prend effet sans attendre.",
+    "Aucun délai de trois mois n'est prévu."
+   ],
+   "rappel_cours": "Opposition à la prospection : à tout moment, sans motif.",
+   "source": "Règlement (UE) 2016/679 (RGPD), art. 21 § 2 et 3",
+   "a_verifier": false
+  },
+  {
+   "id": "T06-219",
+   "theme": 6,
+   "paragraphe": "6.1.2",
+   "categorie": "C",
+   "sous_theme": "Secret professionnel : levée par le client",
+   "type": "mise_en_situation",
+   "difficulte": 2,
+   "enonce": "Un client souhaite que sa banque communique à son expert-comptable le détail de ses placements. La banque peut-elle le faire ?",
+   "propositions": [
+    "Non, seule l'administration fiscale peut recevoir ces informations",
+    "Oui, si le client l'a expressément autorisée",
+    "Non, le secret est absolu et ne peut jamais être levé",
+    "Oui, sans autorisation, l'expert-comptable étant tenu au secret"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le secret professionnel protège le client, qui peut autoriser expressément l'établissement à communiquer des informations le concernant à un tiers.",
+   "pourquoi_faux": [
+    "D'autres destinataires sont possibles avec l'accord du client.",
+    "",
+    "Le client peut lever le secret à son profit.",
+    "Le secret de l'expert-comptable ne dispense pas de l'autorisation du client."
+   ],
+   "rappel_cours": "Le client peut lever le secret par une autorisation expresse.",
+   "source": "C. mon. fin., art. L. 511-33",
    "a_verifier": false
   }
  ]
