@@ -8,10 +8,10 @@
 | 2. Banque de questions (500) | ✅ 500/500 (lots 1 à 9), toutes relues à l'aveugle |
 | 2 bis. Extension à 1 000 questions | ✅ 1000/1000 (lots 10 à 18), toutes relues à l'aveugle |
 | 4. Section Cours (demande du 22/12/2026) | ✅ 12 chapitres, 54/54 paragraphes rédigés, 738 fiches notions couvrant les 1 000 questions |
-| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 290/500 (lots 19-27) ; relecture à l'aveugle des lots 19-25 : 234/234 |
+| 5. Extension à 1 500 questions (demande du 22/12/2026) | en cours : 337/500 (lots 19-28) ; relecture à l'aveugle des lots 19-27 : 290/290 |
 | 3. Finitions | ✅ `tools/valider.py` + `GUIDE.md` (local, GitHub Pages / Netlify / Vercel, ajout de questions) |
 
-**Prochaine action :** relecture à l'aveugle des lots 26-27, puis lot 28 (T9 : 48 questions).
+**Prochaine action :** lot 29 (T1 : 66 questions, + 1 question § 9.4 manquante), puis T2, T5, T10, T11, T12.
 
 **Règles de travail :** consigne de l'utilisateur du 16/12/2026 : enchaîner tous les lots **sans attendre de relecture** ; commit + push après chaque lot ; `python3 tools/valider.py` doit afficher « OK » avant chaque commit.
 
@@ -394,3 +394,5 @@ T1 55 · T2 30 · T3 20 · T4 15 · T5 30 · T6 95 · T7 80 · T8 95 (dont ≈ 5
 - Lot 23 (T7 +39, T07-161 à 199) : T07-192 réécrit (aplatissement de la courbe), car il doublait T01-041.
 - Lots 24-25 (T7 +65) : relecture à l'aveugle des lots 23-25 : 104/104. Retouches : T07-246 (distracteur « biens divers » remplacé), T07-211 (mécanisme de la barrière explicité), T07-245 (« sauf dérogation »), T07-176 (« acheter (négocier) »). À vérifier : T07-217 (LEP 10 000 €), T07-218 (livret jeune 1 600 €), T07-250 (comptes certifiés en biens divers).
 - Lot 26 : T07-265 (MiCA, communications) + T8 § 8.1, 8.2.1, 8.2.2 (T08-191 à 214). À vérifier : T08-193 (carte professionnelle du RCCI).
+- Lot 27 (T8 § 8.4 à 8.6, T08-215 à 245) : relecture à l'aveugle des lots 26-27 : 56/56. Retouche : T08-237 (distracteur remplacé).
+- Lot 28 (T9, T09-061 à 107, 47 questions ; il manque 1 question § 9.4). À vérifier : T09-072 (couverture du SRD).

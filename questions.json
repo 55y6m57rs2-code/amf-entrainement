@@ -2,7 +2,7 @@
  "meta": {
   "description": "Banque de questions d'entraînement à la certification AMF, rédigées pour ce projet (sans lien avec la base officielle de l'AMF).",
   "programme": "AMF DOC-2010-09, annexe 1, applicable au 01/01/2027",
-  "lot": "theme-8"
+  "lot": "theme-9"
  },
  "questions": [
   {
@@ -34604,7 +34604,7 @@
    "propositions": [
     "Non, c'est interdit",
     "Oui, sans limite",
-    "Oui, s'il a emprunté les titres au préalable",
+    "Oui, jusqu'à 10 % de l'actif",
     "Oui, jusqu'à 50 % de l'actif"
    ],
    "bonne_reponse": 0,
@@ -34833,6 +34833,1275 @@
    ],
    "rappel_cours": "Indicielle améliorée : légère surperformance, faible TE.",
    "source": "Notions de gestion",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-061",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Euronext Access",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'Euronext Access ?",
+   "propositions": [
+    "Un SMN aux exigences allégées",
+    "Un dépositaire central",
+    "Le marché réglementé principal",
+    "Une chambre de compensation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Euronext Access (ex-Marché libre) est un système multilatéral de négociation aux conditions d'admission allégées, destiné aux petites entreprises.",
+   "pourquoi_faux": [
+    "",
+    "C'est le rôle d'Euroclear.",
+    "C'est Euronext Paris.",
+    "C'est le rôle de LCH SA."
+   ],
+   "rappel_cours": "Euronext Access : SMN aux exigences allégées.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-062",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Euronext Growth",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Une PME souhaite s'introduire sur Euronext Growth. Quel intervenant doit l'accompagner ?",
+   "propositions": [
+    "Le FGDR",
+    "Un listing sponsor",
+    "Un notaire",
+    "Un commissaire aux apports"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Sur Euronext Growth, SMN destiné aux PME, l'émetteur est accompagné par un listing sponsor, qui l'assiste lors de l'admission et pendant sa cotation.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Aucun rôle ici.",
+    "Pas obligatoire pour l'introduction."
+   ],
+   "rappel_cours": "Euronext Growth : SMN pour PME, listing sponsor.",
+   "source": "Règles d'Euronext Growth",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-063",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Compartiments d'Euronext",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Sur Euronext Paris, à partir de quelle capitalisation une société est-elle classée dans le compartiment A ?",
+   "propositions": [
+    "Plus de 150 M€",
+    "Plus de 500 M€",
+    "Plus de 10 Md€",
+    "Plus de 1 Md€"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Compartiment A : capitalisation supérieure à 1 Md€ ; B : de 150 M€ à 1 Md€ ; C : moins de 150 M€.",
+   "pourquoi_faux": [
+    "C'est le seuil du compartiment B.",
+    "Ce n'est pas le seuil.",
+    "Ce n'est pas le seuil.",
+    ""
+   ],
+   "rappel_cours": "Compartiments : A > 1 Md€ ; B 150 M€-1 Md€ ; C < 150 M€.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-064",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Prix d'équilibre du fixing",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment est déterminé le cours d'un fixing ?",
+   "propositions": [
+    "C'est la moyenne des ordres",
+    "Le prix qui maximise les échanges",
+    "C'est un prix fixé chaque jour par l'AMF",
+    "C'est le cours de la veille"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Au fixing, les ordres sont confrontés et le cours retenu est celui qui permet d'échanger le plus grand nombre de titres.",
+   "pourquoi_faux": [
+    "Ce n'est pas une moyenne.",
+    "",
+    "L'AMF ne fixe pas les cours.",
+    "Il change à chaque fixing."
+   ],
+   "rappel_cours": "Fixing : prix qui maximise le volume échangé.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-065",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Fragmentation",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Une action du CAC 40 s'échange sur Euronext, mais aussi sur des SMN concurrents. Comment appelle-t-on ce phénomène ?",
+   "propositions": [
+    "La fragmentation",
+    "La compensation",
+    "La dématérialisation",
+    "L'internalisation"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Depuis MIF 1, la concurrence entre lieux d'exécution répartit les échanges d'un même titre sur plusieurs plateformes.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Ce n'est pas la notion."
+   ],
+   "rappel_cours": "Fragmentation : même titre, plusieurs plateformes.",
+   "source": "Directive 2014/65/UE",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-066",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Transactions négociées",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment s'échangent en général les blocs de titres de taille importante ?",
+   "propositions": [
+    "Par des transactions négociées",
+    "Par le livre blanc",
+    "Uniquement au fixing de clôture",
+    "Par des ordres au marché passés en séance"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les blocs sont souvent négociés de gré à gré puis déclarés ou exécutés comme transactions négociées, pour limiter l'impact sur les cours.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Ils peuvent aussi être négociés autrement.",
+    "Un ordre au marché aurait un impact fort."
+   ],
+   "rappel_cours": "Blocs : transactions négociées.",
+   "source": "Euronext ; MiFIR, art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-067",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Coupe-circuits",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle capacité MIF 2 impose-t-il aux plateformes en cas de mouvement de prix brutal ?",
+   "propositions": [
+    "Annuler toutes les transactions de la journée",
+    "Interrompre ou limiter la négociation",
+    "Garantir le cours de clôture",
+    "Fermer le marché pour un mois"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les plateformes doivent pouvoir interrompre temporairement ou limiter la négociation en cas de forte variation des prix (coupe-circuits).",
+   "pourquoi_faux": [
+    "Ce n'est pas la règle.",
+    "",
+    "Aucune garantie de cours.",
+    "Ce n'est pas la règle."
+   ],
+   "rappel_cours": "Coupe-circuits obligatoires.",
+   "source": "Directive 2014/65/UE, art. 48 § 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-068",
+   "theme": 9,
+   "paragraphe": "9.1",
+   "categorie": "C",
+   "sous_theme": "Pré-ouverture",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "À quelle heure commence la phase de pré-ouverture sur Euronext Paris ?",
+   "propositions": [
+    "7 h 15",
+    "8 h 30",
+    "9 h 00",
+    "6 h 00"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La pré-ouverture débute à 7 h 15 : les ordres s'accumulent sans transaction jusqu'au fixing d'ouverture de 9 h.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas l'horaire.",
+    "C'est le fixing d'ouverture.",
+    "Ce n'est pas l'horaire."
+   ],
+   "rappel_cours": "Pré-ouverture : 7 h 15 ; ouverture : 9 h.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-069",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre limité exécuté",
+   "type": "cas_pratique",
+   "difficulte": 2,
+   "enonce": "Un client passe un ordre d'achat limité à 25 €. Le carnet affiche 200 titres à vendre à 24,90 €. À quel prix est-il exécuté ?",
+   "propositions": [
+    "Il n'est pas exécuté",
+    "24,95 €",
+    "25 €",
+    "24,90 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La limite fixe le prix maximal : l'ordre est exécuté au meilleur prix disponible, 24,90 €.",
+   "pourquoi_faux": [
+    "Une contrepartie existe.",
+    "Sans rapport.",
+    "La limite est un prix maximal.",
+    ""
+   ],
+   "rappel_cours": "Limite d'achat = prix maximal.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-070",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Ordre à tout prix",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Quel autre nom donne-t-on à l'ordre au marché ?",
+   "propositions": [
+    "Ordre à tout prix",
+    "Ordre à cours limité",
+    "Ordre à seuil",
+    "Ordre stop"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'ordre au marché, dit aussi « à tout prix », est prioritaire mais sans maîtrise du prix.",
+   "pourquoi_faux": [
+    "",
+    "Il fixe un prix.",
+    "Il se déclenche à un seuil.",
+    "Synonyme d'ordre à seuil."
+   ],
+   "rappel_cours": "Au marché = à tout prix.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-071",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Plage de déclenchement",
+   "type": "cas_pratique",
+   "difficulte": 3,
+   "enonce": "Un client place un ordre de vente à plage de déclenchement : seuil 40 €, limite 38 €. Le cours chute directement de 41 € à 37 €. Que se passe-t-il ?",
+   "propositions": [
+    "Il est exécuté à 40 €",
+    "Il est annulé d'office par l'AMF",
+    "Il reste en carnet, non exécuté",
+    "Il est exécuté à 37 €"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le seuil déclenche l'ordre, mais la limite de 38 € interdit de vendre en dessous : il reste dans le carnet.",
+   "pourquoi_faux": [
+    "Aucun échange à 40 €.",
+    "L'AMF n'intervient pas.",
+    "",
+    "La limite l'interdit."
+   ],
+   "rappel_cours": "Plage : seuil + limite ; exécution non garantie.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-072",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Couverture au SRD",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Quelle couverture minimale est exigée au SRD quand elle est constituée en espèces ?",
+   "propositions": [
+    "25 %",
+    "100 %",
+    "40 %",
+    "20 %"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La couverture minimale au SRD est de 20 % en espèces ou titres monétaires, 25 % en obligations, 40 % en actions.",
+   "pourquoi_faux": [
+    "C'est la couverture en obligations.",
+    "Ce n'est pas la règle.",
+    "C'est la couverture en actions.",
+    ""
+   ],
+   "rappel_cours": "SRD : 20 % espèces, 25 % obligations, 40 % actions.",
+   "source": "RG AMF",
+   "a_verifier": true
+  },
+  {
+   "id": "T09-073",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Modification d'un ordre",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Un client modifie la limite de son ordre en carnet. Quel effet sur sa priorité ?",
+   "propositions": [
+    "Il passe en tête du carnet",
+    "Il garde sa priorité",
+    "Il perd sa priorité",
+    "L'ordre est annulé d'office"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Modifier le prix, ou augmenter la quantité, fait perdre la priorité temporelle : l'ordre est réhorodaté.",
+   "pourquoi_faux": [
+    "Ce n'est pas le cas.",
+    "Il la perd.",
+    "",
+    "Il est simplement réhorodaté."
+   ],
+   "rappel_cours": "Modification de prix : perte de priorité.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-074",
+   "theme": 9,
+   "paragraphe": "9.2",
+   "categorie": "A",
+   "sous_theme": "Coût d'un achat",
+   "type": "calcul",
+   "difficulte": 1,
+   "enonce": "Un client achète 100 actions à 50 €, avec un courtage de 0,5 %. Combien paie-t-il ?",
+   "propositions": [
+    "5 000 €",
+    "4 975 €",
+    "5 050 €",
+    "5 025 €"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Montant brut = 5 000 € ; courtage = 25 € ; total = 5 025 €.",
+   "pourquoi_faux": [
+    "Le courtage s'ajoute.",
+    "Le courtage ne se retranche pas à l'achat.",
+    "Erreur de calcul.",
+    ""
+   ],
+   "rappel_cours": "Achat : brut + frais.",
+   "source": "Calcul",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-075",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Cotations des internalisateurs",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle obligation de transparence pèse sur un internalisateur systématique pour les actions liquides ?",
+   "propositions": [
+    "Publier l'identité de ses clients",
+    "Publier des prix fermes",
+    "Publier ses comptes chaque mois",
+    "Ne traiter qu'au fixing"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Pour les actions liquides, l'internalisateur systématique publie des prix fermes, au moins pour la taille standard de marché.",
+   "pourquoi_faux": [
+    "Les clients restent anonymes.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "IS : prix fermes publiés.",
+   "source": "Règlement (UE) 600/2014, art. 14",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-076",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Ordres de taille élevée",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Sur quoi porte la dérogation pré-négociation dite « ordres de taille élevée » ?",
+   "propositions": [
+    "Les ordres de grande taille",
+    "Les ordres des particuliers",
+    "Les ordres au marché",
+    "Les ordres sur obligations d'État de la zone euro"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les ordres d'une taille élevée par rapport à la taille normale de marché peuvent être dispensés de transparence pré-négociation, pour limiter leur impact.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas le critère.",
+    "Ce n'est pas le critère.",
+    "Ce n'est pas le critère."
+   ],
+   "rappel_cours": "LIS : ordres de grande taille.",
+   "source": "Règlement (UE) 600/2014, art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-077",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Système de gestion des ordres",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Sur quoi porte la dérogation pré-négociation pour les ordres en système de gestion des ordres ?",
+   "propositions": [
+    "Des ordres pas encore divulgués",
+    "Des ordres des seuls PSI",
+    "Des ordres exécutés en séance",
+    "Des ordres annulés dans la journée"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les ordres conservés dans un système de gestion des ordres (par exemple un ordre stop ou une quantité cachée) peuvent ne pas être affichés avant leur divulgation au marché.",
+   "pourquoi_faux": [
+    "",
+    "Ce n'est pas le critère.",
+    "La post-négociation s'applique.",
+    "Ils ne sont plus en carnet."
+   ],
+   "rappel_cours": "Gestion des ordres : ordres en attente de divulgation.",
+   "source": "Règlement (UE) 600/2014, art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-078",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Transparence hors actions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle nouveauté MIF 2 a-t-il apportée en matière de transparence ?",
+   "propositions": [
+    "L'anonymat des transactions vis-à-vis de l'AMF",
+    "La suppression de la transparence",
+    "La fin des APA",
+    "L'extension aux instruments autres que les actions"
+   ],
+   "bonne_reponse": 3,
+   "explication": "MIF 1 visait surtout les actions ; MIF 2 étend la transparence aux obligations, produits structurés, dérivés et quotas d'émission.",
+   "pourquoi_faux": [
+    "Les déclarations sont nominatives.",
+    "Elle a été renforcée.",
+    "Les APA ont été créés.",
+    ""
+   ],
+   "rappel_cours": "MIF 2 : transparence étendue aux instruments autres que les actions.",
+   "source": "Règlement (UE) 600/2014, art. 8 à 11",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-079",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Obligation de négociation des actions",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Où un PSI doit-il en principe faire négocier les actions admises sur un marché réglementé ?",
+   "propositions": [
+    "Uniquement au fixing de clôture",
+    "Uniquement de gré à gré",
+    "Sur une plateforme ou un IS",
+    "Uniquement sur une plateforme étrangère"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'obligation de négociation des actions impose d'exécuter les transactions sur un marché réglementé, un SMN, un internalisateur systématique ou une plateforme équivalente d'un pays tiers.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Le gré à gré est l'exception.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Actions : obligation de négociation sur plateforme ou IS.",
+   "source": "Règlement (UE) 600/2014, art. 23",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-080",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Obligation de négociation des dérivés",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que prévoit MiFIR pour certains dérivés de gré à gré standardisés et liquides ?",
+   "propositions": [
+    "Leur négociation sur plateforme",
+    "Leur interdiction",
+    "Leur garantie par l'État",
+    "Leur vente aux seuls particuliers"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les dérivés soumis à l'obligation de compensation d'EMIR et jugés suffisamment liquides doivent être négociés sur un marché réglementé, un SMN ou un OTF.",
+   "pourquoi_faux": [
+    "",
+    "Ils ne sont pas interdits.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Dérivés standardisés : obligation de négociation sur plateforme.",
+   "source": "Règlement (UE) 600/2014, art. 28",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-081",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Identification dans les déclarations",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Comment une personne physique est-elle identifiée dans les déclarations de transactions MiFIR ?",
+   "propositions": [
+    "Par son seul nom",
+    "Par un identifiant national",
+    "Par son numéro de téléphone",
+    "Elle n'est pas identifiée"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le client personne physique est identifié par un identifiant national (en France, une concaténation de la nationalité, de la date de naissance et du nom) ; une personne morale par son LEI.",
+   "pourquoi_faux": [
+    "Insuffisant.",
+    "",
+    "Sans rapport.",
+    "Elle est identifiée."
+   ],
+   "rappel_cours": "Déclaration : identifiant national ou LEI.",
+   "source": "Règlement délégué (UE) 2017/590",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-082",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Destinataire des déclarations",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "En France, à quelle autorité les PSI déclarent-ils leurs transactions sur instruments financiers ?",
+   "propositions": [
+    "La Banque de France",
+    "L'ACPR",
+    "L'ESMA directement",
+    "L'AMF"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les déclarations de transactions sont adressées à l'autorité compétente, l'AMF, au plus tard à J+1, éventuellement via un ARM.",
+   "pourquoi_faux": [
+    "Elle n'est pas destinataire.",
+    "Elle n'est pas destinataire.",
+    "L'ESMA reçoit les données via les autorités.",
+    ""
+   ],
+   "rappel_cours": "Déclarations : AMF, J+1.",
+   "source": "Règlement (UE) 600/2014, art. 26",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-083",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Données de marché",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quelles conditions les plateformes doivent-elles mettre à disposition leurs données de marché ?",
+   "propositions": [
+    "Sur décision de l'AMF",
+    "Gratuitement et en temps réel",
+    "À un coût commercial raisonnable",
+    "Aux seuls membres du marché"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les plateformes publient leurs données sur une base commerciale raisonnable, en séparant les données pré et post-négociation ; elles sont gratuites après 15 minutes.",
+   "pourquoi_faux": [
+    "Ce n'est pas la règle.",
+    "Seules les données différées de 15 minutes sont gratuites.",
+    "",
+    "Elles sont accessibles à tous."
+   ],
+   "rappel_cours": "Données : base commerciale raisonnable.",
+   "source": "Règlement (UE) 600/2014, art. 13",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-084",
+   "theme": 9,
+   "paragraphe": "9.3",
+   "categorie": "C",
+   "sous_theme": "Synchronisation des horloges",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Pourquoi MIF 2 impose-t-il la synchronisation des horloges des plateformes et de leurs membres ?",
+   "propositions": [
+    "Pour fixer les horaires de cotation",
+    "Pour calculer les impôts de bourse",
+    "Pour retracer l'ordre des faits",
+    "Pour accélérer les ordres"
+   ],
+   "bonne_reponse": 2,
+   "explication": "L'horodatage synchronisé, jusqu'à la microseconde pour le trading à haute fréquence, permet de reconstituer la chronologie des ordres et de détecter les abus.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Ce n'est pas l'objectif."
+   ],
+   "rappel_cours": "Horloges synchronisées : surveillance des marchés.",
+   "source": "Règlement délégué (UE) 2017/574",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-085",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Ratio ordres/transactions",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Pourquoi les plateformes encadrent-elles le ratio entre ordres non exécutés et transactions ?",
+   "propositions": [
+    "Pour fixer le prix de référence",
+    "Pour protéger les dividendes",
+    "Pour réduire l'impôt sur les transactions",
+    "Pour limiter les messages"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Le ratio maximal d'ordres non exécutés par transaction limite les envois massifs d'ordres, notamment algorithmiques, qui pourraient perturber le marché.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Ratio ordres/transactions plafonné.",
+   "source": "Règlement délégué (UE) 2017/566",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-086",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Haute fréquence",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Lequel de ces éléments caractérise la négociation algorithmique à haute fréquence ?",
+   "propositions": [
+    "La détention longue des titres",
+    "Un ordre par semaine",
+    "La saisie manuelle des ordres",
+    "Des serveurs colocalisés"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La haute fréquence repose sur une infrastructure minimisant la latence (colocalisation), sur une décision sans intervention humaine et sur un débit élevé de messages.",
+   "pourquoi_faux": [
+    "C'est l'inverse.",
+    "Volume trop faible.",
+    "Pas d'intervention humaine.",
+    ""
+   ],
+   "rappel_cours": "HFT : colocalisation, automatisme, messages nombreux.",
+   "source": "Directive 2014/65/UE, art. 4",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-087",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Accès électronique direct",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Un membre de marché permet à un client d'envoyer directement ses ordres avec son code. Qui reste responsable de ces ordres ?",
+   "propositions": [
+    "La plateforme",
+    "Le client seul",
+    "Le membre",
+    "L'AMF"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le membre qui fournit un accès électronique direct reste responsable des ordres transmis et doit mettre en place des contrôles.",
+   "pourquoi_faux": [
+    "Ce n'est pas elle.",
+    "Le membre reste responsable.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Accès direct : le membre reste responsable.",
+   "source": "Directive 2014/65/UE, art. 17 § 5",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-088",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Teneurs de marché",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'obtient en général un teneur de marché en échange de ses engagements de présence et de fourchette ?",
+   "propositions": [
+    "Des tarifs favorables",
+    "Un siège au collège de l'AMF",
+    "Une garantie de l'État",
+    "Une exonération fiscale"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Les plateformes accordent aux teneurs de marché des avantages, notamment tarifaires, en contrepartie d'engagements de présence et d'écart maximal.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Teneur de marché : engagements contre avantages.",
+   "source": "Directive 2014/65/UE, art. 48",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-089",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Investisseurs institutionnels",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Lequel de ces acteurs est un investisseur institutionnel ?",
+   "propositions": [
+    "Un artisan",
+    "Un étudiant",
+    "Un assureur",
+    "Un particulier"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Les investisseurs institutionnels gèrent de grandes masses de capitaux : assureurs, fonds de pension, sociétés de gestion, caisses de retraite.",
+   "pourquoi_faux": [
+    "Investisseur individuel.",
+    "Investisseur individuel.",
+    "",
+    "Investisseur individuel."
+   ],
+   "rappel_cours": "Institutionnels : assureurs, fonds de pension, SGP.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-090",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Séparation bancaire",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Que prévoit la loi bancaire française de 2013 pour les activités spéculatives pour compte propre ?",
+   "propositions": [
+    "Leur filialisation",
+    "Leur garantie par l'État",
+    "Leur exonération fiscale",
+    "Leur accès aux particuliers"
+   ],
+   "bonne_reponse": 0,
+   "explication": "La loi de séparation et de régulation des activités bancaires de 2013 impose de cantonner dans une filiale les activités spéculatives pour compte propre au-delà de certains seuils.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Loi 2013 : filialisation des activités spéculatives.",
+   "source": "Loi n° 2013-672",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-091",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Contrôles pré-négociation",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quel contrôle un PSI membre de marché doit-il appliquer avant d'envoyer des ordres ?",
+   "propositions": [
+    "Un appel systématique au client",
+    "Une validation par l'AMF",
+    "Un contrôle fiscal",
+    "Des limites de prix et de taille"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Les PSI qui négocient sur les marchés mettent en place des contrôles pré-négociation (limites de prix, de quantité, de position) pour éviter les ordres erronés.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "L'AMF ne valide pas chaque ordre.",
+    "Sans rapport.",
+    ""
+   ],
+   "rappel_cours": "Contrôles pré-négociation : prix, quantité, position.",
+   "source": "Règlement délégué (UE) 2017/589",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-092",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Kill switch",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Qu'est-ce qu'un « kill switch » ?",
+   "propositions": [
+    "Une procédure de faillite",
+    "Un indice boursier de volatilité",
+    "L'annulation des ordres en cours",
+    "Une coupure d'électricité"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le kill switch permet d'annuler immédiatement tout ou partie des ordres non exécutés, en cas d'urgence, notamment lors d'un dysfonctionnement algorithmique.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Kill switch : annulation immédiate des ordres.",
+   "source": "Règlement délégué (UE) 2017/589, art. 12",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-093",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Positions courtes",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Une position courte nette sur une action doit être déclarée à l'autorité à partir de 0,1 % du capital. À partir de quel seuil est-elle publiée ?",
+   "propositions": [
+    "0,2 %",
+    "0,5 %",
+    "1 %",
+    "5 %"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Les positions courtes nettes sur actions sont déclarées à l'autorité dès 0,1 % du capital, et rendues publiques dès 0,5 %.",
+   "pourquoi_faux": [
+    "Ce n'est pas le seuil.",
+    "",
+    "Ce n'est pas le seuil.",
+    "C'est le premier seuil de franchissement pour les actionnaires."
+   ],
+   "rappel_cours": "Positions courtes : 0,1 % (autorité), 0,5 % (public).",
+   "source": "Règlement (UE) 236/2012",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-094",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Vente à nu",
+   "type": "piege",
+   "difficulte": 2,
+   "enonce": "Un investisseur vend des actions sans les détenir, sans les avoir empruntées ni s'être assuré de pouvoir le faire. Est-ce permis ?",
+   "propositions": [
+    "Oui, au SRD",
+    "Oui, s'il est particulier",
+    "Oui, sans limite",
+    "Non, c'est interdit"
+   ],
+   "bonne_reponse": 3,
+   "explication": "La vente à découvert « à nu » d'actions est interdite : le vendeur doit avoir emprunté les titres, conclu un accord d'emprunt ou obtenu une assurance raisonnable de les trouver.",
+   "pourquoi_faux": [
+    "Le SRD ne l'autorise pas.",
+    "Aucune exception.",
+    "Ce n'est pas le cas.",
+    ""
+   ],
+   "rappel_cours": "Vente à nu d'actions : interdite.",
+   "source": "Règlement (UE) 236/2012, art. 12",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-095",
+   "theme": 9,
+   "paragraphe": "9.4",
+   "categorie": "C",
+   "sous_theme": "Banque centrale",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Comment la BCE intervient-elle sur les marchés ?",
+   "propositions": [
+    "Par la cotation des entreprises européennes",
+    "Par le conseil aux particuliers",
+    "Par sa politique monétaire",
+    "Par le placement de fonds actions"
+   ],
+   "bonne_reponse": 2,
+   "explication": "La BCE et les banques centrales nationales interviennent par des opérations d'open market, des facilités permanentes et des achats d'actifs.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "Sans rapport.",
+    "",
+    "Ce n'est pas son rôle."
+   ],
+   "rappel_cours": "BCE : opérations de politique monétaire.",
+   "source": "Traité sur le fonctionnement de l'UE, art. 127",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-096",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Structure de l'ISIN",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Comment est composé un code ISIN ?",
+   "propositions": [
+    "4 caractères",
+    "12 caractères dont un code pays",
+    "9 chiffres",
+    "20 caractères dont un code entité"
+   ],
+   "bonne_reponse": 1,
+   "explication": "L'ISIN compte 12 caractères : 2 lettres de code pays, 9 caractères alphanumériques et 1 chiffre de contrôle.",
+   "pourquoi_faux": [
+    "C'est le MIC.",
+    "",
+    "Ce n'est pas la structure.",
+    "C'est le LEI."
+   ],
+   "rappel_cours": "ISIN : 2 + 9 + 1 = 12 caractères.",
+   "source": "Norme ISO 6166",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-097",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Préfixe français",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Par quelles lettres commence le code ISIN d'une action émise par une société française ?",
+   "propositions": [
+    "XP",
+    "FR",
+    "EU",
+    "PA"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le préfixe est le code ISO du pays : FR pour la France.",
+   "pourquoi_faux": [
+    "C'est le début du MIC XPAR.",
+    "",
+    "Ce n'est pas un code pays ISIN.",
+    "Ce n'est pas un code pays."
+   ],
+   "rappel_cours": "ISIN français : FR.",
+   "source": "Norme ISO 6166",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-098",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "LEI",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quel organisme attribue les LEI en France ?",
+   "propositions": [
+    "Euronext",
+    "La BCE",
+    "L'AMF",
+    "L'INSEE"
+   ],
+   "bonne_reponse": 3,
+   "explication": "En France, l'INSEE est l'unité opérationnelle locale chargée d'attribuer les LEI, qui doivent être renouvelés chaque année.",
+   "pourquoi_faux": [
+    "Ce n'est pas elle.",
+    "Ce n'est pas elle.",
+    "Ce n'est pas elle.",
+    ""
+   ],
+   "rappel_cours": "LEI : INSEE, renouvellement annuel.",
+   "source": "GLEIF",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-099",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Fournisseurs de données",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Comment appelle-t-on les sociétés qui diffusent les données de marché ?",
+   "propositions": [
+    "Des dépositaires",
+    "Des fournisseurs de données",
+    "Des notaires",
+    "Des chambres de compensation"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Des fournisseurs de données (data vendors) agrègent et diffusent cours, informations et analyses, contre abonnement.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Data vendors : diffusion des données.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-100",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Plafonnement du CAC 40",
+   "type": "chiffre",
+   "difficulte": 3,
+   "enonce": "Dans le CAC 40, quel est le poids maximal d'une valeur ?",
+   "propositions": [
+    "10 %",
+    "25 %",
+    "15 %",
+    "20 %"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le CAC 40 est pondéré par la capitalisation flottante, avec un plafond de 15 % par valeur.",
+   "pourquoi_faux": [
+    "Ce n'est pas le plafond.",
+    "Ce n'est pas le plafond.",
+    "",
+    "Ce n'est pas le plafond."
+   ],
+   "rappel_cours": "CAC 40 : flottant, plafond de 15 %.",
+   "source": "Euronext, règles de l'indice",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-101",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Révision du CAC 40",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "À quelle fréquence la composition du CAC 40 est-elle revue ?",
+   "propositions": [
+    "Jamais, elle est figée",
+    "Chaque jour",
+    "Tous les 5 ans",
+    "Chaque trimestre"
+   ],
+   "bonne_reponse": 3,
+   "explication": "Un comité de l'indice revoit la composition chaque trimestre, selon des critères de capitalisation flottante et de liquidité.",
+   "pourquoi_faux": [
+    "Elle est revue.",
+    "Trop fréquent.",
+    "Trop rare.",
+    ""
+   ],
+   "rappel_cours": "CAC 40 : revue trimestrielle.",
+   "source": "Euronext, règles de l'indice",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-102",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Indice de rendement",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Quelle différence y a-t-il entre le CAC 40 et le CAC 40 GR ?",
+   "propositions": [
+    "Le second couvre 400 valeurs",
+    "Le second est équipondéré",
+    "Le second inclut les dividendes",
+    "Le second exclut les valeurs bancaires"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le CAC 40 est un indice de prix ; le CAC 40 GR (gross return) réinvestit les dividendes bruts.",
+   "pourquoi_faux": [
+    "Non.",
+    "Non.",
+    "",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Indice de prix vs indice de rendement.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-103",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Euro Stoxx 50",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Que regroupe l'indice Euro Stoxx 50 ?",
+   "propositions": [
+    "50 valeurs de la zone euro",
+    "50 PME françaises cotées",
+    "50 sociétés américaines",
+    "50 obligations d'État"
+   ],
+   "bonne_reponse": 0,
+   "explication": "L'Euro Stoxx 50 regroupe 50 grandes capitalisations de la zone euro.",
+   "pourquoi_faux": [
+    "",
+    "Sans rapport.",
+    "Sans rapport.",
+    "Sans rapport."
+   ],
+   "rappel_cours": "Euro Stoxx 50 : 50 valeurs de la zone euro.",
+   "source": "Stoxx",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-104",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Indices de volatilité",
+   "type": "definition",
+   "difficulte": 2,
+   "enonce": "Que mesure un indice comme le VIX ou le VCAC ?",
+   "propositions": [
+    "La volatilité implicite",
+    "Les taux d'intérêt",
+    "Le niveau des dividendes",
+    "Le volume échangé en séance"
+   ],
+   "bonne_reponse": 0,
+   "explication": "Ces indices mesurent la volatilité implicite déduite des prix des options sur indice : ils reflètent l'anxiété des investisseurs.",
+   "pourquoi_faux": [
+    "",
+    "Non.",
+    "Non.",
+    "Non."
+   ],
+   "rappel_cours": "VIX, VCAC : volatilité implicite.",
+   "source": "Notions de marché",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-105",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Base du CAC 40",
+   "type": "chiffre",
+   "difficulte": 2,
+   "enonce": "Quelle base a été retenue pour le CAC 40 lors de sa création ?",
+   "propositions": [
+    "10 000 points en 2000",
+    "1 000 points fin 1987",
+    "100 points fin 1999",
+    "500 points en 1980"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le CAC 40 a été créé avec une base de 1 000 points au 31 décembre 1987.",
+   "pourquoi_faux": [
+    "Non.",
+    "",
+    "Non.",
+    "Non."
+   ],
+   "rappel_cours": "CAC 40 : base 1 000 au 31/12/1987.",
+   "source": "Euronext",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-106",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "MSCI World",
+   "type": "definition",
+   "difficulte": 1,
+   "enonce": "Que couvre l'indice MSCI World ?",
+   "propositions": [
+    "Les matières premières",
+    "Les seules actions émergentes",
+    "Les actions des pays développés",
+    "Les obligations mondiales"
+   ],
+   "bonne_reponse": 2,
+   "explication": "Le MSCI World couvre les grandes et moyennes capitalisations des pays développés.",
+   "pourquoi_faux": [
+    "Sans rapport.",
+    "C'est le MSCI Emerging Markets.",
+    "",
+    "Ce n'est pas un indice obligataire."
+   ],
+   "rappel_cours": "MSCI World : actions des pays développés.",
+   "source": "MSCI",
+   "a_verifier": false
+  },
+  {
+   "id": "T09-107",
+   "theme": 9,
+   "paragraphe": "9.5",
+   "categorie": "C",
+   "sous_theme": "Données de référence",
+   "type": "definition",
+   "difficulte": 3,
+   "enonce": "Quelle base de l'ESMA recense les données de référence des instruments financiers ?",
+   "propositions": [
+    "ORIAS",
+    "FIRDS",
+    "FICP",
+    "REGAFI"
+   ],
+   "bonne_reponse": 1,
+   "explication": "Le système FIRDS de l'ESMA recense les données de référence des instruments admis à la négociation dans l'Union (ISIN, CFI, émetteur…).",
+   "pourquoi_faux": [
+    "Registre des intermédiaires.",
+    "",
+    "Fichier d'incidents de crédit.",
+    "Registre des établissements agréés."
+   ],
+   "rappel_cours": "FIRDS : données de référence des instruments.",
+   "source": "Règlement (UE) 600/2014, art. 27",
    "a_verifier": false
   }
  ]
